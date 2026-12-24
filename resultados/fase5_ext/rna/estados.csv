@@ -1,0 +1,127 @@
+estudo,unidade,grupo,tempo,filtro,painel,celulas,positivas,fracao
+organoide,GSM7864390,ASCL1,~D5 pós-exposição,principal,suporte,994,7,0.007042253521126761
+organoide,GSM7864390,ASCL1,~D5 pós-exposição,principal,ciclo,994,219,0.22032193158953722
+organoide,GSM7864390,ASCL1,~D5 pós-exposição,principal,neuronal,994,21,0.02112676056338028
+organoide,GSM7864390,ASCL1,~D5 pós-exposição,principal,bipolar,994,0,0.0
+organoide,GSM7864390,ASCL1,~D5 pós-exposição,principal,neuronal_suporte,994,0,0.0
+organoide,GSM7864390,ASCL1,~D5 pós-exposição,principal,neuronal_sem_suporte,994,21,0.02112676056338028
+organoide,GSM7864390,ASCL1,~D5 pós-exposição,principal,neuronal_ciclo,994,5,0.005030181086519115
+organoide,GSM7864390,ASCL1,~D5 pós-exposição,estrito,suporte,503,2,0.003976143141153081
+organoide,GSM7864390,ASCL1,~D5 pós-exposição,estrito,ciclo,503,114,0.22664015904572565
+organoide,GSM7864390,ASCL1,~D5 pós-exposição,estrito,neuronal,503,9,0.017892644135188866
+organoide,GSM7864390,ASCL1,~D5 pós-exposição,estrito,bipolar,503,0,0.0
+organoide,GSM7864390,ASCL1,~D5 pós-exposição,estrito,neuronal_suporte,503,0,0.0
+organoide,GSM7864390,ASCL1,~D5 pós-exposição,estrito,neuronal_sem_suporte,503,9,0.017892644135188866
+organoide,GSM7864390,ASCL1,~D5 pós-exposição,estrito,neuronal_ciclo,503,0,0.0
+organoide,GSM7864392,GFP,~D5 pós-exposição,principal,suporte,2758,15,0.005438723712835388
+organoide,GSM7864392,GFP,~D5 pós-exposição,principal,ciclo,2758,174,0.0630891950688905
+organoide,GSM7864392,GFP,~D5 pós-exposição,principal,neuronal,2758,4,0.0014503263234227702
+organoide,GSM7864392,GFP,~D5 pós-exposição,principal,bipolar,2758,0,0.0
+organoide,GSM7864392,GFP,~D5 pós-exposição,principal,neuronal_suporte,2758,0,0.0
+organoide,GSM7864392,GFP,~D5 pós-exposição,principal,neuronal_sem_suporte,2758,4,0.0014503263234227702
+organoide,GSM7864392,GFP,~D5 pós-exposição,principal,neuronal_ciclo,2758,1,0.00036258158085569254
+organoide,GSM7864392,GFP,~D5 pós-exposição,estrito,suporte,563,1,0.0017761989342806395
+organoide,GSM7864392,GFP,~D5 pós-exposição,estrito,ciclo,563,19,0.03374777975133215
+organoide,GSM7864392,GFP,~D5 pós-exposição,estrito,neuronal,563,0,0.0
+organoide,GSM7864392,GFP,~D5 pós-exposição,estrito,bipolar,563,0,0.0
+organoide,GSM7864392,GFP,~D5 pós-exposição,estrito,neuronal_suporte,563,0,0.0
+organoide,GSM7864392,GFP,~D5 pós-exposição,estrito,neuronal_sem_suporte,563,0,0.0
+organoide,GSM7864392,GFP,~D5 pós-exposição,estrito,neuronal_ciclo,563,0,0.0
+retinosfera,GSM7864393,ASCL1,D8 pós-exposição segundo texto,principal,suporte,4517,45,0.009962364401151207
+retinosfera,GSM7864393,ASCL1,D8 pós-exposição segundo texto,principal,ciclo,4517,1104,0.24441000664157628
+retinosfera,GSM7864393,ASCL1,D8 pós-exposição segundo texto,principal,neuronal,4517,1033,0.22869160947531547
+retinosfera,GSM7864393,ASCL1,D8 pós-exposição segundo texto,principal,bipolar,4517,0,0.0
+retinosfera,GSM7864393,ASCL1,D8 pós-exposição segundo texto,principal,neuronal_suporte,4517,4,0.0008855435023245517
+retinosfera,GSM7864393,ASCL1,D8 pós-exposição segundo texto,principal,neuronal_sem_suporte,4517,1029,0.2278060659729909
+retinosfera,GSM7864393,ASCL1,D8 pós-exposição segundo texto,principal,neuronal_ciclo,4517,212,0.04693380562320124
+retinosfera,GSM7864393,ASCL1,D8 pós-exposição segundo texto,estrito,suporte,3613,40,0.011071132023249377
+retinosfera,GSM7864393,ASCL1,D8 pós-exposição segundo texto,estrito,ciclo,3613,1027,0.28425131469692777
+retinosfera,GSM7864393,ASCL1,D8 pós-exposição segundo texto,estrito,neuronal,3613,802,0.22197619706615002
+retinosfera,GSM7864393,ASCL1,D8 pós-exposição segundo texto,estrito,bipolar,3613,0,0.0
+retinosfera,GSM7864393,ASCL1,D8 pós-exposição segundo texto,estrito,neuronal_suporte,3613,3,0.0008303349017437033
+retinosfera,GSM7864393,ASCL1,D8 pós-exposição segundo texto,estrito,neuronal_sem_suporte,3613,799,0.22114586216440632
+retinosfera,GSM7864393,ASCL1,D8 pós-exposição segundo texto,estrito,neuronal_ciclo,3613,192,0.05314143371159701
+retinosfera,GSM7864394,GFP,D8 pós-exposição segundo texto,principal,suporte,4322,53,0.012262841277186487
+retinosfera,GSM7864394,GFP,D8 pós-exposição segundo texto,principal,ciclo,4322,594,0.13743637204997686
+retinosfera,GSM7864394,GFP,D8 pós-exposição segundo texto,principal,neuronal,4322,222,0.051365108745950946
+retinosfera,GSM7864394,GFP,D8 pós-exposição segundo texto,principal,bipolar,4322,0,0.0
+retinosfera,GSM7864394,GFP,D8 pós-exposição segundo texto,principal,neuronal_suporte,4322,3,0.0006941230911614993
+retinosfera,GSM7864394,GFP,D8 pós-exposição segundo texto,principal,neuronal_sem_suporte,4322,219,0.05067098565478945
+retinosfera,GSM7864394,GFP,D8 pós-exposição segundo texto,principal,neuronal_ciclo,4322,88,0.02036094400740398
+retinosfera,GSM7864394,GFP,D8 pós-exposição segundo texto,estrito,suporte,4041,48,0.011878247958426132
+retinosfera,GSM7864394,GFP,D8 pós-exposição segundo texto,estrito,ciclo,4041,584,0.14451868349418462
+retinosfera,GSM7864394,GFP,D8 pós-exposição segundo texto,estrito,neuronal,4041,215,0.05320465231378372
+retinosfera,GSM7864394,GFP,D8 pós-exposição segundo texto,estrito,bipolar,4041,0,0.0
+retinosfera,GSM7864394,GFP,D8 pós-exposição segundo texto,estrito,neuronal_suporte,4041,3,0.0007423904974016332
+retinosfera,GSM7864394,GFP,D8 pós-exposição segundo texto,estrito,neuronal_sem_suporte,4041,212,0.05246226181638208
+retinosfera,GSM7864394,GFP,D8 pós-exposição segundo texto,estrito,neuronal_ciclo,4041,88,0.02177678792378124
+camundongo,GSM9555815,mKate,D56 pós-exposição,principal,suporte,1895,1654,0.8728232189973615
+camundongo,GSM9555815,mKate,D56 pós-exposição,principal,ciclo,1895,8,0.004221635883905013
+camundongo,GSM9555815,mKate,D56 pós-exposição,principal,neuronal,1895,0,0.0
+camundongo,GSM9555815,mKate,D56 pós-exposição,principal,bipolar,1895,0,0.0
+camundongo,GSM9555815,mKate,D56 pós-exposição,principal,neuronal_suporte,1895,0,0.0
+camundongo,GSM9555815,mKate,D56 pós-exposição,principal,neuronal_sem_suporte,1895,0,0.0
+camundongo,GSM9555815,mKate,D56 pós-exposição,principal,neuronal_ciclo,1895,0,0.0
+camundongo,GSM9555815,mKate,D56 pós-exposição,estrito,suporte,1297,1230,0.9483423284502699
+camundongo,GSM9555815,mKate,D56 pós-exposição,estrito,ciclo,1297,8,0.006168080185042405
+camundongo,GSM9555815,mKate,D56 pós-exposição,estrito,neuronal,1297,0,0.0
+camundongo,GSM9555815,mKate,D56 pós-exposição,estrito,bipolar,1297,0,0.0
+camundongo,GSM9555815,mKate,D56 pós-exposição,estrito,neuronal_suporte,1297,0,0.0
+camundongo,GSM9555815,mKate,D56 pós-exposição,estrito,neuronal_sem_suporte,1297,0,0.0
+camundongo,GSM9555815,mKate,D56 pós-exposição,estrito,neuronal_ciclo,1297,0,0.0
+camundongo,GSM9555816,mKate,D56 pós-exposição,principal,suporte,5168,2563,0.49593653250773995
+camundongo,GSM9555816,mKate,D56 pós-exposição,principal,ciclo,5168,134,0.025928792569659444
+camundongo,GSM9555816,mKate,D56 pós-exposição,principal,neuronal,5168,153,0.029605263157894735
+camundongo,GSM9555816,mKate,D56 pós-exposição,principal,bipolar,5168,359,0.06946594427244582
+camundongo,GSM9555816,mKate,D56 pós-exposição,principal,neuronal_suporte,5168,53,0.010255417956656347
+camundongo,GSM9555816,mKate,D56 pós-exposição,principal,neuronal_sem_suporte,5168,100,0.01934984520123839
+camundongo,GSM9555816,mKate,D56 pós-exposição,principal,neuronal_ciclo,5168,8,0.0015479876160990713
+camundongo,GSM9555816,mKate,D56 pós-exposição,estrito,suporte,3221,1269,0.3939770257683949
+camundongo,GSM9555816,mKate,D56 pós-exposição,estrito,ciclo,3221,124,0.03849736106799131
+camundongo,GSM9555816,mKate,D56 pós-exposição,estrito,neuronal,3221,144,0.044706612853151195
+camundongo,GSM9555816,mKate,D56 pós-exposição,estrito,bipolar,3221,342,0.1061782055262341
+camundongo,GSM9555816,mKate,D56 pós-exposição,estrito,neuronal_suporte,3221,51,0.015833592052157716
+camundongo,GSM9555816,mKate,D56 pós-exposição,estrito,neuronal_sem_suporte,3221,93,0.02887302080099348
+camundongo,GSM9555816,mKate,D56 pós-exposição,estrito,neuronal_ciclo,3221,8,0.0024837007140639552
+camundongo,GSM9555817,YAP5SA,D56 pós-exposição,principal,suporte,1185,908,0.7662447257383966
+camundongo,GSM9555817,YAP5SA,D56 pós-exposição,principal,ciclo,1185,54,0.04556962025316456
+camundongo,GSM9555817,YAP5SA,D56 pós-exposição,principal,neuronal,1185,0,0.0
+camundongo,GSM9555817,YAP5SA,D56 pós-exposição,principal,bipolar,1185,1,0.0008438818565400844
+camundongo,GSM9555817,YAP5SA,D56 pós-exposição,principal,neuronal_suporte,1185,0,0.0
+camundongo,GSM9555817,YAP5SA,D56 pós-exposição,principal,neuronal_sem_suporte,1185,0,0.0
+camundongo,GSM9555817,YAP5SA,D56 pós-exposição,principal,neuronal_ciclo,1185,0,0.0
+camundongo,GSM9555817,YAP5SA,D56 pós-exposição,estrito,suporte,934,773,0.8276231263383298
+camundongo,GSM9555817,YAP5SA,D56 pós-exposição,estrito,ciclo,934,51,0.05460385438972163
+camundongo,GSM9555817,YAP5SA,D56 pós-exposição,estrito,neuronal,934,0,0.0
+camundongo,GSM9555817,YAP5SA,D56 pós-exposição,estrito,bipolar,934,1,0.0010706638115631692
+camundongo,GSM9555817,YAP5SA,D56 pós-exposição,estrito,neuronal_suporte,934,0,0.0
+camundongo,GSM9555817,YAP5SA,D56 pós-exposição,estrito,neuronal_sem_suporte,934,0,0.0
+camundongo,GSM9555817,YAP5SA,D56 pós-exposição,estrito,neuronal_ciclo,934,0,0.0
+camundongo,GSM9555818,YAP5SA,D56 pós-exposição,principal,suporte,1151,885,0.7688966116420504
+camundongo,GSM9555818,YAP5SA,D56 pós-exposição,principal,ciclo,1151,52,0.045178105994787145
+camundongo,GSM9555818,YAP5SA,D56 pós-exposição,principal,neuronal,1151,0,0.0
+camundongo,GSM9555818,YAP5SA,D56 pós-exposição,principal,bipolar,1151,0,0.0
+camundongo,GSM9555818,YAP5SA,D56 pós-exposição,principal,neuronal_suporte,1151,0,0.0
+camundongo,GSM9555818,YAP5SA,D56 pós-exposição,principal,neuronal_sem_suporte,1151,0,0.0
+camundongo,GSM9555818,YAP5SA,D56 pós-exposição,principal,neuronal_ciclo,1151,0,0.0
+camundongo,GSM9555818,YAP5SA,D56 pós-exposição,estrito,suporte,921,752,0.8165038002171553
+camundongo,GSM9555818,YAP5SA,D56 pós-exposição,estrito,ciclo,921,50,0.05428881650380022
+camundongo,GSM9555818,YAP5SA,D56 pós-exposição,estrito,neuronal,921,0,0.0
+camundongo,GSM9555818,YAP5SA,D56 pós-exposição,estrito,bipolar,921,0,0.0
+camundongo,GSM9555818,YAP5SA,D56 pós-exposição,estrito,neuronal_suporte,921,0,0.0
+camundongo,GSM9555818,YAP5SA,D56 pós-exposição,estrito,neuronal_sem_suporte,921,0,0.0
+camundongo,GSM9555818,YAP5SA,D56 pós-exposição,estrito,neuronal_ciclo,921,0,0.0
+camundongo,GSM9555819,YAP5SA,D56 pós-exposição,principal,suporte,2338,1427,0.6103507271171942
+camundongo,GSM9555819,YAP5SA,D56 pós-exposição,principal,ciclo,2338,8,0.003421727972626176
+camundongo,GSM9555819,YAP5SA,D56 pós-exposição,principal,neuronal,2338,33,0.014114627887082978
+camundongo,GSM9555819,YAP5SA,D56 pós-exposição,principal,bipolar,2338,65,0.027801539777587682
+camundongo,GSM9555819,YAP5SA,D56 pós-exposição,principal,neuronal_suporte,2338,11,0.004704875962360992
+camundongo,GSM9555819,YAP5SA,D56 pós-exposição,principal,neuronal_sem_suporte,2338,22,0.009409751924721984
+camundongo,GSM9555819,YAP5SA,D56 pós-exposição,principal,neuronal_ciclo,2338,1,0.000427715996578272
+camundongo,GSM9555819,YAP5SA,D56 pós-exposição,estrito,suporte,1192,613,0.514261744966443
+camundongo,GSM9555819,YAP5SA,D56 pós-exposição,estrito,ciclo,1192,8,0.006711409395973154
+camundongo,GSM9555819,YAP5SA,D56 pós-exposição,estrito,neuronal,1192,30,0.025167785234899327
+camundongo,GSM9555819,YAP5SA,D56 pós-exposição,estrito,bipolar,1192,61,0.051174496644295304
+camundongo,GSM9555819,YAP5SA,D56 pós-exposição,estrito,neuronal_suporte,1192,11,0.009228187919463088
+camundongo,GSM9555819,YAP5SA,D56 pós-exposição,estrito,neuronal_sem_suporte,1192,19,0.015939597315436243
+camundongo,GSM9555819,YAP5SA,D56 pós-exposição,estrito,neuronal_ciclo,1192,1,0.0008389261744966443
