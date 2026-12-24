@@ -2,6 +2,12 @@
 
 **24 de dezembro de 2026** · Pesquisa em português sobre preservação da visão, regeneração e recuperação funcional.
 
+## Fase 4 · Validação e limites das hipóteses
+
+[**Relatório dos cinco eixos**](docs/fase4/RELATORIO_FINAL.md) · [RHO](docs/fase4/RHO.md) · [Reproduzir e conferir](docs/fase4/REPRODUZIR.md) · [Resultados negativos](docs/fase4/RESULTADOS_NEGATIVOS.md) · [Acesso pendente](docs/fase4/PENDENCIAS_ACESSO.md)
+
+Em 119 trocas de RHO, separar fundo da posição e desvio da troca não melhorou a previsão de expressão de superfície sobre o escore composto. A sinalização sob luz permanece sem teste. Em PRPF31, quatro bibliotecas agrupadas permitiram examinar expressão por classe celular, sem replicação suficiente entre doadores. RUSH2A permanece bloqueado por acesso. O painel e os relatórios anteriores preservam suas edições originais.
+
 ## Fase 3 · Simulações e busca de padrões
 
 [**Ler o relatório da Fase 3**](relatorios/Fase3.pdf) · [Pistas e limites](descobertas/README.md) · [Simulações](simulacoes/README.md) · [Atlas de 96 genes](atlas-mutacional/README.md) · [Padrões matemáticos](padroes-matematicos/README.md) · [Reproduzir e conferir](validacao/fase3.md)
