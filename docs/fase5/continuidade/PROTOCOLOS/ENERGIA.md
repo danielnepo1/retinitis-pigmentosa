@@ -20,3 +20,7 @@ Antes de calcular, conhecemos os resultados da edição anterior, os artigos, a 
 ## Recursos
 
 O HEAD para os arquivos S6 e figura 6 da versão Dryad 463784 retornou HTTP 403. Não baixar imagens em massa nem contornar acesso. Triagem em PubMed, leitura de metadados e arquivos suplementares compactos. Menos de 5 MB para triagem e menos de 1 MB para os quatro arquivos da análise. Reserva de 30 MB locais além do ambiente da Fase 5. Processamento em CPU sem cobrança externa ou compras. Apenas estatísticas derivadas e metadados de proveniência no Git.
+
+### Adendo de auditoria após inspeção dos valores
+
+24/12/2026 UTC, após congelar o protocolo em `4116579`. A variação dos picos absolutos e a descrição do artigo motivaram a consulta à [tabela de abundância da figura 5](https://doi.org/10.7554/eLife.71185), dados 1. Vimos as linhas de picos, as medidas relativas e o p ajustado publicado de ATP antes deste adendo. Em P4, contrastar, separadamente, a média publicada dos seis valores relativos ao WT com a razão bruta de médias de picos de ATP, glicose, NAD+ e NADH. Reaplicar as duas regras de NAD+ e referência constante à escala publicada, para diagnosticar dependência da escala. Não substituir os resultados primários nem imputar fatores de normalização, ADP, lactato, emparelhamento de colunas ou variância de WT ausentes dessa tabela. Acrescentam-se uma planilha de 20.013 bytes e a consulta à ficha de transparência. Essa comparação pós-inspeção não recebe novo intervalo ou critério de sucesso.
