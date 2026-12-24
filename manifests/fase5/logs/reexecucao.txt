@@ -1,0 +1,115 @@
+db9cd23c52bbff4b4e5bfac8201aece33a94e3bd
+Python 3.12.14
+charset-normalizer==3.5.2
+contourpy==1.3.3
+cycler==0.12.1
+fonttools==4.61.1
+h5py==3.15.1
+kiwisolver==1.4.9
+matplotlib==3.10.8
+numpy==2.3.5
+packaging==26.3
+pillow==13.0.0
+pyparsing==3.3.2
+python-dateutil==4.0.0
+reportlab==4.4.9
+scipy==1.17.0
+tzdata==2026.6
++ set -euo pipefail
+++ dirname scripts/fase5/reproduzir.sh
++ cd scripts/fase5/../..
++ export OPENBLAS_NUM_THREADS=1 PYTHONHASHSEED=1 MPLBACKEND=Agg
++ OPENBLAS_NUM_THREADS=1
++ PYTHONHASHSEED=1
++ MPLBACKEND=Agg
++ case "${1:-}" in
++ python3 -m pip check
+No broken requirements found.
++ python3 scripts/fase4/verificar.py
+OK · 78 arquivos congelados, 108 registros de fontes. Os caches externos são conferidos pelos respectivos geradores quando usados.
++ python3 scripts/fase4/auditar_base.py
+{'genes': 96, 'estritos': 73, 'ids': 2700, 'missense': 481, 'trocas': 478, 'posicoes': 426} {'espectro': [], 'janela': ['PRPH2', 'RHO'], 'lacunas': ['EYS', 'PRPH2', 'RHO', 'USH2A']} 26169 PMIDs
++ python3 -m unittest discover -s tests/fase4
+.................................
+----------------------------------------------------------------------
+Ran 33 tests in 0.439s
+
+OK
++ python3 -m scripts.fase5.rho
+McKee 660, Roushar 119, posições externas 74
++ [[ -z '' ]]
++ python3 -m scripts.fase5.idua --piloto
+{'arquivo': 'macula0.h5ad', 'estudo': 'GSE137537', 'celulas': 20091, 'grupos': 27, 'genes': 8, 'sha256': '3a310f4bdf4c5ffb6663249150952dd4b04afc8a33a32570dffa53483ca966e3'}
++ python3 -m scripts.fase5.idua
+Células 105073 grupos gene × classe 480 contrastes 96
++ python3 scripts/fase5/metab.py
+5C · ATP RCS 1.487739 × | redução gráfica P23H 0.324752
++ python3 -m scripts.fase5.figuras
++ python3 scripts/fase5/glia_organoides.py --piloto
++ python3 scripts/fase5/glia_organoides.py
+PRPF31, linhas reproduzidas: 533
++ python3 scripts/fase5/glia_prox1.py
+GSM8815025 1058
+GSM8815026 1073
+GSM8815027 575
+GSM8815028 574
+GSM8815029 1907
+GSM8809048 12000
+GSM8809049 13109
+GSM8809050 12000
+GSM8809051 9289
++ python3 scripts/fase5/glia_figuras.py
++ python3 -m scripts.fase5.auditoria
+Segmento 4 • 333 trocas, posições=23, ganho 0.003860093
+Segmento 5 • 9 trocas, posições=1, ganho -0.023788576
+Segmento 14 • 311 trocas, posições=23, ganho 0.005787998
+Log2 <0 • treino 549/653, teste 4/102, previsto em teste B 56, A 67
+RHO dois_basais • 653 treino, 102 teste em 74 posições, ganho -0.021480938, IC nominal [-0.045863921, 0.002018780]
+RHO somente_MEE • 653 treino, 102 teste em 74 posições, ganho 0.001242979, IC nominal [-0.030239277, 0.033168936]
+RHO • 4350 linhas de predições, 30 MAE/RMSE e 10 contrastes reproduzidos
+GSE137537 conjunto Bastonetes ≥20 • mediana -0.117176424, 1/3 positivos
+GSE137537 conjunto Cones ≥20 • mediana 1.158093773, 2/3 positivos
+GSE137537 periferia Bastonetes ≥20 • mediana -0.373101348, 1/3 positivos
+GSE137537 periferia Cones ≥20 • mediana 1.383908106, 1/2 positivos
+GSE148077 conjunto Bastonetes ≥20 • mediana 0.000000000, 3/7 positivos
+GSE148077 conjunto Cones ≥20 • mediana 0.288964560, 3/6 positivos
+GSE148077 periferia Bastonetes ≥20 • mediana -0.805933782, 0/2 positivos
+GSE137537 conjunto Bastonetes ≥50 • mediana -0.117176424, 1/3 positivos
+GSE137537 conjunto Cones ≥50 • mediana 2.809269670, 2/2 positivos
+GSE137537 periferia Bastonetes ≥50 • mediana -0.373101348, 1/3 positivos
+GSE148077 conjunto Bastonetes ≥50 • mediana 0.081830684, 3/5 positivos
+GSE148077 conjunto Cones ≥50 • mediana 0.288964560, 2/4 positivos
+Atlas • 480 resumos de classes e 96 contrastes reproduzidos
++ python3 -m unittest discover -s tests/fase5 -v
+test_limit_and_independent_units (test_glia.MixtureTest.test_limit_and_independent_units) ... ok
+test_missing_or_repeated_class (test_glia.MixtureTest.test_missing_or_repeated_class) ... ok
+test_mixture_only_and_small_class (test_glia.MixtureTest.test_mixture_only_and_small_class) ... ok
+test_no_duplicate_rpgr_library_and_balance (test_glia.MixtureTest.test_no_duplicate_rpgr_library_and_balance) ... ok
+test_captured_wells_and_unequal_followup (test_glia.ProxTest.test_captured_wells_and_unequal_followup) ... ok
+test_equal_gsm_weights_and_unavailable (test_glia.ProxTest.test_equal_gsm_weights_and_unavailable) ... ok
+test_joint_detection_and_strict_threshold (test_glia.ProxTest.test_joint_detection_and_strict_threshold) ... ok
+test_boundaries_and_full_library (test_glia.RdsTest.test_boundaries_and_full_library) ... ok
+test_duplicate_coordinates_and_invalid_counts (test_glia.RdsTest.test_duplicate_coordinates_and_invalid_counts) ... ok
+test_cone_anchor_ignores_both_test_media (test_metab.DomainTests.test_cone_anchor_ignores_both_test_media) ... ok
+test_duplicate_or_missing_condition (test_metab.DomainTests.test_duplicate_or_missing_condition) ... ok
+test_nad_response_has_no_target_atp (test_metab.DomainTests.test_nad_response_has_no_target_atp) ... ok
+test_no_pooling_by_column (test_metab.DomainTests.test_no_pooling_by_column) ... ok
+test_nonpositive_slope_and_conflicting_scale (test_metab.DomainTests.test_nonpositive_slope_and_conflicting_scale) ... ok
+test_null_nad_change (test_metab.DomainTests.test_null_nad_change) ... ok
+test_scale_and_lactate_holdout (test_metab.DomainTests.test_scale_and_lactate_holdout) ... ok
+test_escopo_controles_e_privacidade (test_transferencia.Retina.test_escopo_controles_e_privacidade) ... ok
+test_pareamento_regular_e_ausencia (test_transferencia.Retina.test_pareamento_regular_e_ausencia) ... ok
+test_bloqueia_posicao_ate_sem_covariavel (test_transferencia.Transferencia.test_bloqueia_posicao_ate_sem_covariavel) ... ok
+test_conflito_publicado (test_transferencia.Transferencia.test_conflito_publicado) ... ok
+test_duplicatas_de_posicao_no_reajuste (test_transferencia.Transferencia.test_duplicatas_de_posicao_no_reajuste) ... ok
+test_nulo_e_ausencia (test_transferencia.Transferencia.test_nulo_e_ausencia) ... ok
+test_rotulo_externo_inacessivel (test_transferencia.Transferencia.test_rotulo_externo_inacessivel) ... ok
+test_teste_publicado (test_transferencia.Transferencia.test_teste_publicado) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.199s
+
+OK
++ python3 scripts/fase4/verificar.py
+OK · 78 arquivos congelados, 108 registros de fontes. Os caches externos são conferidos pelos respectivos geradores quando usados.
++ git diff --exit-code --stat -- resultados/fase5 resultados/fase4 manifests/fase4
