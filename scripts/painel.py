@@ -58,10 +58,24 @@ def pack(x):
     return json.dumps(x,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
 
 
+def fase3():
+    def table(p):return rows(BASE/p)
+    h=tables()[0]
+    a=table('atlas-mutacional/rp.csv')
+    data=dict(genes=table('atlas-mutacional/cobertura.csv'),
+        controles={x['gene']:x for x in table('atlas-mutacional/gnomad.csv')},
+        sites=[[x['gene'],x['id'],x['efeito'] or x['tipo'],x['proteina'][1:-1],x['proteina']] for x in a],
+        titulos={x['id']:x['titulo'] for x in h},
+        motivos={x['id']:x['motivo'] for x in table('simulacoes/criterios.csv')},
+        espaciais=table('padroes-matematicos/dna/espaco.csv'),
+        stats=table('padroes-matematicos/dna/testes.csv')+table('padroes-matematicos/dna/sensibilidade.csv'),
+        **{k:table('simulacoes/'+k+'.csv') for k in ('cenarios','interacoes','prioridades')})
+    return (HERE/'fase3.html').read_text().replace('__DADOS3__',pack(data))
+
 def html():
     base=initial()
     template=(HERE/'painel.html').read_text()
-    return (template.replace('__MAPA__',(HERE/'mapa.js').read_text())
+    return (template.replace('__FASE3__',fase3()).replace('__MAPA__',(HERE/'mapa.js').read_text())
             .replace('__EXTRA__',pack(extra(base))).replace('__DADOS__',pack(base)))
 
 

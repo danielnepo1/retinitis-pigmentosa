@@ -25,6 +25,38 @@ def check(browser,w):
     page.locator('article summary').first.click()
     assert 'Müller' in page.locator('article details').first.text_content()
     fit()
+    page.locator('#fase3 > summary').click()
+    def choose3(index):
+        page.locator('#trilhas3 button').nth(index).click()
+        fit()
+    for option in ['Recuperação','Correção da causa','Preservação']:
+        page.locator('#f3obj').select_option(option)
+        fit()
+    choose3(1)
+    page.locator('#f3stage').select_option('inicial')
+    page.locator('#f3kind').select_option('com custo')
+    assert '40.000' in page.locator('#resposta3').text_content()
+    page.locator('#f3id').select_option('H09+H10')
+    page.locator('#f3stage').select_option('avançado')
+    assert 'Interação' in page.locator('#resposta3').text_content()
+    page.locator('#f3kind').select_option('nulo')
+    assert page.locator('#resposta3 tr').last.locator('td').last.text_content()=='0'
+    choose3(2)
+    assert page.locator('#f3gene option').count()==96
+    assert '256 posições' in page.locator('#resposta3').text_content()
+    page.locator('#f3gene').select_option('RNU4-2')
+    assert 'Menos de dez' in page.locator('#resposta3').text_content()
+    assert 'RNA não codificante' in page.locator('#resposta3').text_content()
+    page.locator('#f3gene').select_option('USH2A')
+    assert page.locator('.hist button').count()==10
+    page.locator('.hist button').first.click()
+    fit()
+    choose3(3)
+    page.locator('#f3panel').select_option('7')
+    page.locator('#f3grupo').select_option('reserva')
+    assert 'Grantham' in page.locator('#resposta3').text_content()
+    fit()
+    page.locator('#fase3 > summary').click()
     tab(0)
     assert page.locator('article').count()==12
     page.locator('#prox').click()
@@ -51,7 +83,7 @@ def check(browser,w):
     page.locator('#tema').click()
     page.locator('#maior').click()
     fit()
-    print(w,'px · 10 coleções, mapa, filtros e contraste OK')
+    print(w,'px · Fase 3, 10 coleções, mapa, filtros e contraste OK')
     page.close()
 
 if __name__=='__main__':

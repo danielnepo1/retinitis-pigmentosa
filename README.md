@@ -2,6 +2,18 @@
 
 **24 de dezembro de 2026** · Pesquisa em português sobre preservação da visão, regeneração e recuperação funcional.
 
+## Fase 3 · Simulações e busca de padrões
+
+[**Ler o relatório da Fase 3**](relatorios/Fase3.pdf) · [Pistas e limites](descobertas/README.md) · [Simulações](simulacoes/README.md) · [Atlas de 96 genes](atlas-mutacional/README.md) · [Padrões matemáticos](padroes-matematicos/README.md) · [Reproduzir e conferir](validacao/fase3.md)
+
+Simulamos as dez hipóteses e cinco combinações em três estágios. **Nenhuma demonstrou cura.** Na comparação entre as dez propostas, H05 é a primeira pergunta sobre a causa molecular no subgrupo elegível de USH2A. H01 investiga a preservação de cones em diferentes genótipos. Em perda avançada, H10 busca função assistida e H09 investiga reposição celular. A posição de cada hipótese depende de suposições sobre duração e segurança.
+
+Dos **96 genes** examinados, 73 apresentaram variantes de RP no filtro estrito, 46 entraram nos 480 pares de comparação e oito tinham amostra para os testes espaciais. Quatro mostraram agrupamento. Nenhum apresentou ciclo regular confirmado. Uma [análise da rodopsina](descobertas/README.md) separa a contribuição da posição na proteína e a da troca de aminoácido para o tráfego celular.
+
+No [painel offline](https://github.com/danielnepo1/retinose-pigmentar/raw/refs/heads/main/Painel.html), expanda **Fase 3** e escolha **Prioridades**, **Simulações**, **Variantes** ou **Padrões**. Em Simulações, compare H01 no estágio intermediário sob ação persistente, transitória ou com custo adicional. Em Variantes, escolha RHO e selecione uma faixa da proteína para abrir os registros do ClinVar.
+
+## Biblioteca e cruzamentos anteriores
+
 [Relatório de cinco páginas](relatorios/Cruzamentos.pdf) · [Dez perguntas de pesquisa](hipoteses/README.md) · [Análise dos organoides](expressao-genica/README.md) · [Limites e resultados negativos](resultados-negativos/README.md) · [Reprodução](validacao/README.md)
 
 [Baixar o painel](https://github.com/danielnepo1/retinose-pigmentar/raw/refs/heads/main/Painel.html) · [Resumo inicial](Resumo.pdf) · [Mecanismos](docs/mecanismos.md) · [Análise e hipótese](docs/analise.md) · [Método e fontes](docs/metodo.md)

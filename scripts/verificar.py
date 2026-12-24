@@ -55,7 +55,7 @@ def main():
             assert id in nct,(file,id)
         for link in re.findall(r'\]\(([^)]+)\)',st):
             if '://' not in link:assert (file.parent/link.split('#',1)[0]).exists(),(file,link)
-    payload=(BASE/'Painel.html').read_text().split('type="application/json">')[1].split('</script>')[0]
+    payload=(BASE/'Painel.html').read_text().split('id="base" type="application/json">')[1].split('</script>')[0]
     tabs=json.loads(payload)
     assert [len(t) for t in tabs]==[38,98,330,18829]
     assert tabs[0]==E and {r[0] for r in tabs[3]}==pm
