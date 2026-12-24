@@ -54,7 +54,7 @@ def main():
         for id in re.findall(r'clinicaltrials\.gov/study/(NCT\d+)',st):
             assert id in nct,(file,id)
         for link in re.findall(r'\]\(([^)]+)\)',st):
-            if '://' not in link:assert (file.parent/link).exists(),(file,link)
+            if '://' not in link:assert (file.parent/link.split('#',1)[0]).exists(),(file,link)
     payload=(BASE/'Painel.html').read_text().split('type="application/json">')[1].split('</script>')[0]
     tabs=json.loads(payload)
     assert [len(t) for t in tabs]==[38,98,330,18829]

@@ -2,6 +2,24 @@
 
 Edição congelada em 24/12/2026 UTC. Os scripts usam caminhos relativos ao repositório. Os dados públicos brutos ficam nas pastas irmãs `fontes` e `fase2cache`, fora do Git. Não publique dados de pessoas, credenciais, matrizes com identificadores individuais ou textos protegidos. Os arquivos de curadoria usam tabulação e UTF-8. As tabelas calculadas usam vírgula e ponto decimal. Abra identificadores e símbolos como texto.
 
+## Verificar esta edição sem rede
+
+Os dois comandos abaixo usam a biblioteca padrão do Python. Execute a partir da raiz do repositório, com as asserções habilitadas.
+
+```sh
+python3 scripts/verificar.py
+python3 scripts/verificar_fase2.py
+```
+
+O primeiro verifica a coleção inicial e a extração de resultados. O segundo confere identificadores, exclusão de retratações, citações, destinos locais e âncoras, ligações entre tabelas, filtros dos organoides, marcadores de sensibilidade, direção no teste externo, correspondência entre dados e painel e o arquivo PDF. Recalcula os 2.837 testes hipergeométricos por combinatória e os valores ajustados, além das sobreposições em dois limites. São testes de consistência e reprodução computacional, sem validação clínica.
+
+O [painel](../Painel.html) e as quatro páginas de curadoria podem ser reconstruídos com `python3 scripts/rede.py` seguido de `python3 scripts/painel.py`. Edite os arquivos TSV de origem antes de gerar os respectivos README. Para a verificação visual, usamos Chromium com Playwright 1.62.0 e pypdf 6.21.4. O primeiro programa testa navegação a 375 e 1.280 pixels sem acessar a rede. O segundo imprime o [HTML do relatório](../relatorios/cruzamentos.html) em cinco páginas A4 e confere margens e links.
+
+```sh
+python3 scripts/testar_painel.py
+python3 scripts/relatorio.py
+```
+
 ## Refazer a coleta em outra edição
 
 Use uma cópia em pasta nova, com os dois diretórios irmãos vazios. As respostas são armazenadas localmente. Copiar caches antigos para uma nova edição mistura datas e pode reaproveitar uma consulta cujo texto mudou. Atualize primeiro a [base inicial](../docs/metodo.md) se necessário. Em Python 3.12, as versões testadas das bibliotecas científicas estão no arquivo de requisitos.

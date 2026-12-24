@@ -30,7 +30,7 @@ def save(path, entries):
         w=csv.DictWriter(f,fieldnames=list(entries[0]),lineterminator='\n')
         w.writeheader()
         for row in entries:
-            w.writerow({k:("'"+v if isinstance(v,str) and v.lstrip().startswith(('=','@','+','-')) and not re.fullmatch(r'[-+]?\d+(\.\d+)?',v) else v) for k,v in row.items()})
+            w.writerow({k:("'"+v if isinstance(v,str) and v.lstrip().startswith(('=','@','+','-')) and not re.fullmatch(r'[-+]?\d+(\.\d+)?([eE][-+]?\d+)?',v) else v) for k,v in row.items()})
     tmp.replace(path)
 
 

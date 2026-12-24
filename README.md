@@ -2,9 +2,9 @@
 
 **24 de dezembro de 2026** · Pesquisa em português sobre preservação da visão, regeneração e recuperação funcional.
 
-[Dez perguntas de pesquisa](hipoteses/README.md) · [Análise dos organoides](expressao-genica/README.md) · [Limites e resultados negativos](resultados-negativos/README.md) · [Reprodução](validacao/README.md)
+[Relatório de cinco páginas](relatorios/Cruzamentos.pdf) · [Dez perguntas de pesquisa](hipoteses/README.md) · [Análise dos organoides](expressao-genica/README.md) · [Limites e resultados negativos](resultados-negativos/README.md) · [Reprodução](validacao/README.md)
 
-[Resumo de quatro páginas](Resumo.pdf) · [Painel de busca](Painel.html) · [Mecanismos](docs/mecanismos.md) · [Análise e hipótese](docs/analise.md) · [Método e fontes](docs/metodo.md)
+[Baixar o painel](https://github.com/danielnepo1/retinose-pigmentar/raw/refs/heads/main/Painel.html) · [Resumo inicial](Resumo.pdf) · [Mecanismos](docs/mecanismos.md) · [Análise e hipótese](docs/analise.md) · [Método e fontes](docs/metodo.md)
 
 ## Qual é a conclusão?
 
@@ -33,7 +33,7 @@ Não há cura comprovada para todas as formas de retinose pigmentar (RP). A doen
 
 ## Como explorar
 
-Baixe e abra **Painel.html** em um navegador com JavaScript. A busca funciona localmente. Só é preciso internet para consultar as fontes originais. Use **A+**, **A−** e **Modo escuro** para ajustar a leitura. Caso o visualizador não execute o painel, abra o arquivo baixado diretamente. Também é possível ler os textos em Markdown e as tabelas em CSV.
+Baixe e abra [Painel.html](Painel.html) em um navegador com JavaScript. Em **Mapa**, pesquise H02, escolha CLRN1 e clique em **Abrir em Expressão**. Abra os detalhes da retina saudável e dos organoides para comparar os sinais. Em **Controles**, pesquise RPGR para conferir o resultado primário. A busca funciona localmente. Só é preciso internet para consultar as fontes originais. Use **A+**, **A−** e **Modo escuro** para ajustar a leitura. Caso o visualizador não execute o painel, abra o arquivo baixado diretamente. Também é possível ler os textos em Markdown e as tabelas em CSV.
 
 ### Coleção inicial preservada
 
