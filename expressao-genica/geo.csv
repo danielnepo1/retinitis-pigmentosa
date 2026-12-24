@@ -1,0 +1,5 @@
+﻿matriz,geo,pmid,arquivo,url,separador,sha256
+RP2,GSE148300,32531192,GSE148300_rawCounts.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE148nnn/GSE148300/suppl/GSE148300_rawCounts.txt.gz,tab,487c9a55a13f6dce03e28e5eee1aecf3e5e4b331f2b09531e4dbdd5d52be3882
+CEP290,GSE327431,42183349,GSE327431_CEP290_gene_CPM_normalized.csv.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE327nnn/GSE327431/suppl/GSE327431_CEP290_gene_CPM_normalized.csv.gz,",",8cd264f247f30044f203de0138f679e19d8737daee8d9f0c1adbd31178273a9f
+PRPF31,GSE206529,35974011,GSE206529_Prpf31-Organoids-counts-FeatureCounts-Ensemble.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE206nnn/GSE206529/suppl/GSE206529_Prpf31-Organoids-counts-FeatureCounts-Ensemble.txt.gz,tab,4db17f525ac60b8f10e68257a0add40c45529caa790315dfced8e5e1f74e3822
+PRPF31-EPR,GSE206529,35974011,GSE206529_Prpf31-RPE-counts-FeatureCounts-Ensemble.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE206nnn/GSE206529/suppl/GSE206529_Prpf31-RPE-counts-FeatureCounts-Ensemble.txt.gz,tab,e78d34264452283df35fc0eb7fc44ab457a1f87d8641f5c302de6902776a1a13

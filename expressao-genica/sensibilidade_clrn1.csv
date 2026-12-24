@@ -1,0 +1,17 @@
+﻿matriz,contraste,marcador,log2_bruto,delta_log2_relativo
+RP2,KO vs controle · D150,GLUL,0.52768,0.59887
+RP2,KO vs controle · D150,RLBP1,0.52768,0.30051
+RP2,R120X vs controle · D150,GLUL,0.60541,0.1917
+RP2,R120X vs controle · D150,RLBP1,0.60541,0.25203
+PRPF31,Cys247X vs isogênico · D100,GLUL,0.439,0.62258
+PRPF31,Cys247X vs isogênico · D100,RLBP1,0.439,-0.36679
+PRPF31,Cys247X vs assintomático · D100,GLUL,0.66513,0.36502
+PRPF31,Cys247X vs assintomático · D100,RLBP1,0.66513,0.8576
+PRPF31,Cys247X vs controle · D100,GLUL,0.80536,0.67381
+PRPF31,Cys247X vs controle · D100,RLBP1,0.80536,-0.16705
+PRPF31,Cys247X vs isogênico · D130,GLUL,0.32949,0.21273
+PRPF31,Cys247X vs isogênico · D130,RLBP1,0.32949,-0.297
+PRPF31,Cys247X vs assintomático · D130,GLUL,0.64306,-0.19099
+PRPF31,Cys247X vs assintomático · D130,RLBP1,0.64306,1.02453
+PRPF31,Cys247X vs controle · D130,GLUL,0.64954,0.36557
+PRPF31,Cys247X vs controle · D130,RLBP1,0.64954,0.18441

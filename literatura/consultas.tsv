@@ -1,0 +1,17 @@
+tema	expressao
+glia_muller	("Muller glia"[tiab] OR "Müller glia"[tiab] OR "Müller cells"[tiab]) AND (regeneration[tiab] OR reprogramming[tiab] OR neurogenesis[tiab])
+regeneracao_animal	(retina[tiab] OR retinal[tiab]) AND (zebrafish[tiab] OR newt[tiab] OR salamander[tiab]) AND (regeneration[tiab] OR regenerative[tiab])
+transplante	("photoreceptor transplantation"[tiab] OR "photoreceptor replacement"[tiab] OR "retinal sheet"[tiab] OR "retinal organoid transplantation"[tiab] OR ("material transfer"[tiab] AND photoreceptor*[tiab]))
+neuroprotecao	("MacTel"[tiab] OR "macular telangiectasia"[tiab] OR "retinitis pigmentosa"[tiab]) AND (CNTF[tiab] OR "ciliary neurotrophic"[tiab] OR "NT-501"[tiab] OR revakinagene[tiab])
+complemento	("geographic atrophy"[tiab] OR "inherited retinal degeneration"[tiab] OR "retinitis pigmentosa"[tiab]) AND (pegcetacoplan[tiab] OR avacincaptad[tiab] OR C3[tiab] OR complement[tiab] OR microglia[tiab])
+nad	(retin*[tiab] OR photoreceptor*[tiab] OR glaucoma[tiab] OR "optic neuropathy"[tiab] OR "amyotrophic lateral sclerosis"[tiab] OR ALS[tiab]) AND (SARM1[tiab] OR nicotinamide[tiab] OR NMNAT1[tiab])
+terapia_genica	(OTOF[tiab] OR otoferlin[tiab] OR ABCA4[tiab] OR MYO7A[tiab] OR USH2A[tiab]) AND ("gene therapy"[tiab] OR "dual AAV"[tiab] OR "dual vector"[tiab] OR trans-splicing[tiab] OR "split intein"[tiab])
+rna	("spinal muscular atrophy"[tiab] OR "Duchenne"[tiab] OR "Usher syndrome"[tiab] OR "retinitis pigmentosa"[tiab] OR CEP290[tiab]) AND (nusinersen[tiab] OR "exon skipping"[tiab] OR antisense[tiab] OR ultevursen[tiab]) AND (trial[tiab] OR efficacy[tiab] OR randomized[tiab] OR retina*[tiab])
+mitocondria	("Leber hereditary optic neuropathy"[tiab] OR "Leber's hereditary optic neuropathy"[tiab] OR LHON[tiab]) AND (mitochondrial[tiab] OR "gene therapy"[tiab]) AND (trial[tiab] OR vision[tiab] OR clinical[tiab])
+proteostase	(rhodopsin[tiab] OR P23H[tiab] OR "Parkinson"[tiab] OR Parkinson's[tiab]) AND ("pharmacological chaperone"[tiab] OR chaperones[tiab] OR ambroxol[tiab] OR "protein misfolding"[tiab] OR "chemical chaperone"[tiab])
+metabolismo	("retinal degeneration"[tiab] OR photoreceptor*[tiab] OR "retinitis pigmentosa"[tiab] OR "diabetic retinopathy"[tiab]) AND (RdCVF[tiab] OR NXNL1[tiab] OR TXNIP[tiab] OR metformin[tiab] OR "cone survival"[tiab] OR "N-acetylcysteine"[tiab] OR TUDCA[tiab])
+morte_celular	(photoreceptor*[tiab] OR "retinal degeneration"[tiab] OR "retinitis pigmentosa"[tiab]) AND (olaparib[tiab] OR PARP[tiab] OR HDAC[tiab] OR ferroptosis[tiab] OR calpain[tiab] OR NRF2[tiab] OR ferrostatin[tiab])
+envelhecimento	(photoreceptor*[tiab] OR "retinal degeneration"[tiab] OR "retinal pigment epithelium"[tiab]) AND (senescence[tiab] OR senolytic*[tiab])
+circuito	("retinal degeneration"[tiab] OR "retinitis pigmentosa"[tiab]) AND (optogenetic*[tiab] OR photoswitch*[tiab] OR "retinoic acid"[tiab] OR prosthesis[tiab])
+microglia	("Alzheimer"[tiab] OR Alzheimer's[tiab] OR "retinal degeneration"[tiab]) AND microglia*[tiab] AND TREM2[tiab] AND (phagocytosis[tiab] OR clearance[tiab])
+oncologia	("ovarian cancer"[tiab] OR "breast cancer"[tiab]) AND olaparib[tiab] AND (randomized[tiab] OR randomised[tiab]) AND phase[tiab]
