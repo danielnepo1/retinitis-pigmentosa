@@ -22,3 +22,11 @@ Comparar médias de frações por arquivo (exposto menos controle, pontos percen
 ## Orçamento e controle
 
 Até 1,1 GB de transferência pública em cache separado (aproximadamente 0,66 GB USH2A, 48 MB USH1C, 123 MB ASCL1, 47 MB YAP e metadados). Primeiro conferir formato e dimensões, validar valores e processar matrizes esparsas separadamente. Memória de trabalho prevista ≤6 GB. Sem FASTQ, API paga ou publicação de células. Registrar hashes, códigos de acesso, direitos, números de exclusão e versões. Não usar a matriz restrita USH3A, PMID 42545893.
+
+## Adendo exploratório após ver os resultados
+
+24/12/2026 UTC. Já observamos CLRN1 positivo nas quatro comparações, sinais neuronais com suporte raros em humanos, profundidades distintas por arquivo e contaminação ou anotação como alternativas. Manter sem alterações os comparadores e sinais da v1. Examinar três objeções adicionais no filtro principal.
+
+1. Substituir apenas para diagnóstico a seleção glial por detecção simultânea de SOX9 e VIM, marcadores presentes em análises de glia dos artigos de Wenck e Zhang. Essa dupla também marca progenitores. Medir a interseção sobre união com os rótulos anteriores e os contrastes de CLRN1 e STAT3 com os mesmos pisos e fórmula. Discordância de sinal ou falta de cobertura enfraquece a interpretação de especificidade celular.
+2. Para os quatro painéis simples de 5E, restringir a arquivos com pelo menos 20 perfis de ≥2000 UMI. Comparar as frequências nessa seleção e a expectativa sob amostragem sem reposição de 2000 UMI por perfil. Profundidade de 2000 abaixo de todas as medianas principais, escolhida após o exame dos dados. Se sumirem as diferenças, uma explicação de captura se torna mais plausível. Não estimar coexistência de painéis pela multiplicação de suas marginais.
+3. Em YAP retirar um arquivo por vez e relatar extremos para avaliar a influência da heterogeneidade observada. Não usar a remoção para escolher um resultado favorável.
