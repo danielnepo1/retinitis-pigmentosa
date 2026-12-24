@@ -23,3 +23,7 @@ Extrair resultados agregados da patologia retiniana e do EPR no modelo canino de
 ## Recursos e saída
 
 Primeira opção de aquisição é o TAR de 40 MB no GEO. Ler matrizes compactadas em sequência, usar somente cache externo e limitar dados de entrada e temporários a 250 MB de disco, consumo de memória a 512 MB e processamento a dez minutos de CPU local. Custo financeiro previsto de R$ 0. Registrar URLs, versões, condição de uso e SHA-256 dos arquivos obtidos. Versionar código, testes offline, proveniência e tabelas agregadas por estudo e região. Sem matrizes, sequências, barcodes ou linhas de resultados por doador no Git.
+
+### Esclarecimento pré-análise
+
+A direção publicada para ALDH1A3 é firme para acessibilidade, modalidade distinta. Mantemos seu RNA como leitura descritiva e usamos WFDC1 e SULF1 como controles maculares de RNA e ELN e SLC4A5 como controles periféricos de RNA (figura 2A). Exigimos a direção esperada em pelo menos três dos quatro controles nas medianas primárias para interpretar o contraste regional. A decisão foi tomada após a leitura da documentação da fonte e verificação do cabeçalho e dimensões, antes de calcular qualquer expressão. [Figuras 2 e 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10616710/)
