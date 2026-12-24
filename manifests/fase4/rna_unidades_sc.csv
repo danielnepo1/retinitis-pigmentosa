@@ -1,0 +1,5 @@
+accession,amostra,linhagem,doador,organoides,diferenciacoes,pool,tempo,condicao,lote,tipo_celular,unidade_independente,origem
+GSE307923,GSM9234020,WTSIi004-A,WTSIi004-A_doador_unico,6,3 agrupadas,d85_wt,85,WT,202404,retinal organoid,pool; n=1 por condicao/tempo,GEO GSM; PMID41595581 secao 2.10
+GSE307923,GSM9234021,UNEWi004-A,UNEWi004-A_doador_unico,6,3 agrupadas,d85_mut,85,MUT,202404,retinal organoid,pool; n=1 por condicao/tempo,GEO GSM; PMID41595581 secao 2.10
+GSE307923,GSM9234022,WTSIi004-A,WTSIi004-A_doador_unico,6,3 agrupadas,d285_wt,285,WT,202404,retinal organoid,pool; n=1 por condicao/tempo,GEO GSM; PMID41595581 secao 2.10
+GSE307923,GSM9234023,UNEWi004-A,UNEWi004-A_doador_unico,6,3 agrupadas,d285_mut,285,MUT,202404,retinal organoid,pool; n=1 por condicao/tempo,GEO GSM; PMID41595581 secao 2.10

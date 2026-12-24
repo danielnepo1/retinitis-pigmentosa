@@ -79,7 +79,7 @@ def simulate(p, model='M3', scenario='nulo', dt=.02, duration=4.):
 def write(name, rows):
     rows=list(rows)
     with (OUT/name).open('w',encoding='utf-8',newline='') as f:
-        w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+        w=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator="\n");w.writeheader();w.writerows(rows)
 
 
 def quantiles(x):

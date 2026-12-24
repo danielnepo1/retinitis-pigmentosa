@@ -40,8 +40,8 @@ O PMID 40157442 incluiu 103 olhos com SP em pelo menos dois momentos e 80 com KP
 
 ## Rascunho local em inglês — NÃO ENVIADO
 
-To: RCC@jaeb.org  
-Cc: FFB@jaeb.org  
+To: RCC@jaeb.org<br>
+Cc: FFB@jaeb.org<br>
 Subject: Eligibility and minimum-data inquiry — RUSH2A 48-month secondary research
 
 Dear RUSH2A Coordinating Center,
@@ -56,7 +56,7 @@ Please advise availability of the following minimum fields: pseudonymous partici
 
 Could you clarify publication/presentation notice or review requirements for this public release, the required acknowledgement/disclaimer, permitted aggregate outputs and code publication, and any restrictions on redistribution, retention and deletion? Please also confirm whether the study's original approvals cover this proposed secondary use or what separate ethics determination is required. No request form boxes or contractual attestations have yet been completed; no signature is provided in this draft.
 
-Kind regards,  
+Kind regards,<br>
 [Prospective requestor — name, truthful affiliation/status and contact details to be completed by the person reviewing this draft]
 
 ## Execução e limites

@@ -1,0 +1,9 @@
+gene,omitido,datasets,status_por_dataset,status_global,n_datasets,p,q,limite
+CLRN1,nenhum,GSE148300|GSE206529|RDH12_deduplicado,"{""GSE148300"": ""consistente"", ""GSE206529"": ""consistente"", ""RDH12_deduplicado"": ""consistente""}",divergente,3,,,diagnostico direcional; contrastes nao independentes; escalas nao somadas
+CLRN1,GSE148300,GSE206529|RDH12_deduplicado,"{""GSE206529"": ""consistente"", ""RDH12_deduplicado"": ""consistente""}",divergente,2,,,diagnostico direcional; contrastes nao independentes; escalas nao somadas
+CLRN1,GSE206529,GSE148300|RDH12_deduplicado,"{""GSE148300"": ""consistente"", ""RDH12_deduplicado"": ""consistente""}",divergente,2,,,diagnostico direcional; contrastes nao independentes; escalas nao somadas
+CLRN1,RDH12_deduplicado,GSE148300|GSE206529,"{""GSE148300"": ""consistente"", ""GSE206529"": ""consistente""}",consistente,2,,,diagnostico direcional; contrastes nao independentes; escalas nao somadas
+STAT3,nenhum,GSE148300|GSE206529|RDH12_deduplicado,"{""GSE148300"": ""consistente"", ""GSE206529"": ""consistente"", ""RDH12_deduplicado"": ""divergente""}",divergente,3,,,diagnostico direcional; contrastes nao independentes; escalas nao somadas
+STAT3,GSE148300,GSE206529|RDH12_deduplicado,"{""GSE206529"": ""consistente"", ""RDH12_deduplicado"": ""divergente""}",divergente,2,,,diagnostico direcional; contrastes nao independentes; escalas nao somadas
+STAT3,GSE206529,GSE148300|RDH12_deduplicado,"{""GSE148300"": ""consistente"", ""RDH12_deduplicado"": ""divergente""}",divergente,2,,,diagnostico direcional; contrastes nao independentes; escalas nao somadas
+STAT3,RDH12_deduplicado,GSE148300|GSE206529,"{""GSE148300"": ""consistente"", ""GSE206529"": ""consistente""}",consistente,2,,,diagnostico direcional; contrastes nao independentes; escalas nao somadas
