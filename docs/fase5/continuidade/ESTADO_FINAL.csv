@@ -53,9 +53,9 @@ E02,Sobreposição RDH12,reproduzida,CONCLUÍDO,CONCLUÍDO,20 colunas em 21862 g
 5H2,Quantificar tarefas e durabilidade no PIONEER,,BLOQUEADO POR DADOS,BLOQUEADO POR DADOS,Apêndice e protocolo final com resultados por visita. Ver PENDENCIAS_ACESSO.md,../CLINICA.md
 5H3,Reserva neural residual modifica ganho em tarefas,,NÃO TESTADO,NÃO TESTADO,Hipótese de modificação de resposta sem controle adequado de seleção e treino,../CLINICA.md
 X01,Obtenção de um painel quantitativo de ativação sob luz de Scott 2019,,,CONCLUÍDO,34 missense em 33 posições confirmadas em duas versões da mesma tabela,RHO.md
-X02,"T ≥0,70 implica sinal ≥0,70 no painel dirigido",,,REFUTADO NO ESCOPO TESTADO,9 de 23 ficaram abaixo do corte de sinal. Cinco atravessam a verificação de margens,RHO.md
+X02,"T ≥0,70 implica sinal ≥0,70 no painel dirigido",,,REFUTADO NO ESCOPO TESTADO,9 de 23 ficaram abaixo do corte de sinal. Cinco persistem ao levar as margens em conta,RHO.md
 X03,Incluir T em B reduz MAE do repórter no painel dirigido,,,INCONCLUSIVO,Intervalo de ganho com reajuste inclui zero,RHO.md
-X04,Transferir o modelo ampliado dirigido supera a média em novas posições de colônias,,,REFUTADO NO ESCOPO TESTADO,20 posições distintas. MAE 0.449 contra 0.269 com a média,RHO.md
+X04,Transferir o modelo ampliado dirigido supera a média em novas posições de colônias,,,REFUTADO NO ESCOPO TESTADO,"20 posições distintas. MAE 0,449 contra 0,269 com a média",RHO.md
 X05,Discordância específica da mesma variante em bastonetes humanos,,,NÃO TESTADO,Precisaria de sinal basal e evocado e quantidade funcional no mesmo contexto,RHO.md
 X06,Seis metabólitos medidos na mesma unidade em retina total,,,CONCLUÍDO,Nmnat1 P4. Seis amostras por grupo,ENERGIA.md
 X07,ATP proporcional ao NAD+ melhora frente à persistência em P4,,,INCONCLUSIVO,Ganho incerto e sensível à escala,ENERGIA.md

@@ -25,7 +25,9 @@ TABLE = 'https://ndownloader.figshare.com/files/13722851'
 THESIS = 'https://utoronto.scholaris.ca/server/api/core/bitstreams/7d6f90ab-5fcf-4737-a3e1-9011ed5492b8/content'
 
 
-def source(path, url, digest):
+def source(path, url, digest, fetch=True):
+    if not path.exists() and not fetch:
+        raise FileNotFoundError(path)
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
         with urlopen(url, timeout=60) as response:
@@ -65,11 +67,11 @@ def figshare(book):
                    resposta=float(row['G']), semi_IC95=float(row['H']))
 
 
-def extract():
+def extract(fetch=True):
     book = source(CACHE/'scott.xlsx', TABLE,
-                  '2d727e906a8174819e1b6fa75fbf35c7a7e2e4f96722ad416922b5dd25aa3f77')
+                  '2d727e906a8174819e1b6fa75fbf35c7a7e2e4f96722ad416922b5dd25aa3f77',fetch)
     thesis = source(CACHE/'sco_thesis', THESIS,
-                    'a8fdfd1c6102ca8f40a518c3725a4b6ab349d07111eb81e9ae6f1f053a274cc3')
+                    'a8fdfd1c6102ca8f40a518c3725a4b6ab349d07111eb81e9ae6f1f053a274cc3',fetch)
     lines = subprocess.check_output(['pdftotext','-f','98','-l','99','-layout',str(thesis),'-'],
                                     text=True).splitlines()
     # S2.2 quebra três nomes e seus valores em linhas consecutivas.
@@ -82,7 +84,7 @@ def extract():
             raise ValueError((row['troca'], match))
     write(M/'rho_s2.csv', rows)
     ref = read(ROOT/'padroes-matematicos/proteinas/fontes.tsv')[0]
-    manian = source(ROOT.parent/'rhocache'/ref['arquivo'],ref['url'],ref['sha256'])
+    manian = source(ROOT.parent/'rhocache'/ref['arquivo'],ref['url'],ref['sha256'],fetch)
     wanted = {r['troca'] for r in rows + read(M/'rho_colonias.csv')}
     write(M/'rho_manian.csv', (
         dict(troca=r['protein'], T=float(r['composite_score']), EP=float(r['composite_SE']),
@@ -219,6 +221,8 @@ def run():
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--obter', action='store_true',help='Verificar fontes e reextrair entradas')
-    if parser.parse_args().obter:
-        extract()
+    parser.add_argument('--cache',action='store_true',help='Reextrair sem acesso à rede')
+    args = parser.parse_args()
+    if args.obter or args.cache:
+        extract(fetch=args.obter and not args.cache)
     run()

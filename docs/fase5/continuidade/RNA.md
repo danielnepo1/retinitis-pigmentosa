@@ -2,6 +2,8 @@
 
 **A previsão de queda de CLRN1 em glia putativa falhou em dois novos estudos.** Nos três subclones USH2A e na linhagem USH1C, o contraste foi positivo. O sentido persistiu com filtros mais estritos e com a retirada de um organoide por vez. Os controles compartilhados, uma única diferenciação em USH2A e a incerteza de classificação limitam a conclusão às culturas observadas.
 
+**Ressalva da revisão.** Ao combinar a seleção alternativa SOX9/VIM com a omissão de um organoide por vez, o contraste de G8 passa a variar de −0,326 a +0,347 log₂. Os outros três permanecem positivos. Esse diagnóstico posterior distingue o sinal principal da sua estabilidade e limita a conclusão sobre G8. [Parecer e contra-análise](PARECER.md)
+
 Nos dois sistemas humanos de ASCL1, houve mais perfis com marcadores neuronais. A magnitude variou fortemente com a profundidade de leitura. A detecção simultânea de marcadores de suporte foi rara até nos controles. **O teste sobre conservação do suporte glial ficou inconclusivo.**
 
 [Protocolo e adendo](PROTOCOLOS/RNA.md) · [Fontes e direitos](../../../manifests/fase5_ext/rna_fontes.csv) · [Unidades](../../../manifests/fase5_ext/rna_unidades.csv) · [Tabelas](../../../resultados/fase5_ext/rna/) · [Estudos anteriores](../GLIA_RNA.md)

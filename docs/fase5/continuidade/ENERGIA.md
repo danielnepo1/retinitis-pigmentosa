@@ -2,6 +2,8 @@
 
 **A nova matriz permite medir glicose, lactato, NAD+, NADH, ATP e ADP na mesma amostra de retina. A pergunta sobre a função de cones individuais continua aberta.** A evidência contra usar o ATP do tecido como substituto do estado dos cones veio de outro experimento. Em uma condição de explante murino, o ATP atingiu 114% do controle e a densidade do marcador Arr3 ficou em 9%. Essa discordância é de médias experimentais, sem vínculo individual entre ensaios.
 
+**Ressalva da revisão.** O ganho de ATP frente à persistência para prever Arr3 passou de −0,038 para +0,050 quando se omitiu FCCP. A omissão de cada braço variou entre −0,118 e +0,050. Esse diagnóstico posterior mostra a fragilidade da classificação média dos preditores. A discordância observada sob 1,9-DDF permanece. [Parecer e contra-análise](PARECER.md)
+
 [Protocolo e adendos](PROTOCOLOS/ENERGIA.md) · [Primeira edição](../METABOLISMO.md) · [Fontes](../../../manifests/fase5_ext/energia_fontes.csv) · [Código](../../../scripts/fase5_ext/energia.py) · [Grupos e dispersão](../../../resultados/fase5_ext/energia/grupos.csv) · [Razões](../../../resultados/fase5_ext/energia/razoes.csv) · [Previsões e erros](../../../resultados/fase5_ext/energia/previsoes.csv)
 
 ![Razões metabólicas em P4 e separação entre razão de ATP e de Arr3 em explantes](../../../resultados/fase5_ext/energia/transferencia.png)
