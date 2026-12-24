@@ -1,0 +1,65 @@
+{
+  "data_coleta_utc": "2026-12-24",
+  "clinicaltrials": {
+    "apiVersion": "2.0.5",
+    "dataTimestamp": "2026-12-22T10:00:05"
+  },
+  "orphanet_xml": "2026-12-14 08:14:04",
+  "publicacoes": 18829,
+  "por_conjunto": {
+    "principal": 16589,
+    "complementar": 1970,
+    "referencia": 270
+  },
+  "retratacoes": 9,
+  "estudos": 330,
+  "tipo": {
+    "INTERVENTIONAL": 218,
+    "OBSERVATIONAL": 110,
+    "EXPANDED_ACCESS": 2
+  },
+  "estado": {
+    "COMPLETED": 140,
+    "TERMINATED": 20,
+    "RECRUITING": 56,
+    "UNKNOWN": 40,
+    "ACTIVE_NOT_RECRUITING": 37,
+    "NOT_YET_RECRUITING": 19,
+    "WITHDRAWN": 7,
+    "SUSPENDED": 2,
+    "ENROLLING_BY_INVITATION": 7,
+    "APPROVED_FOR_MARKETING": 1,
+    "NO_LONGER_AVAILABLE": 1
+  },
+  "pares": 672,
+  "orpha_791": {
+    "Disease-causing germline mutation(s) in": 89,
+    "Disease-causing germline mutation(s) (loss of function) in": 7,
+    "Candidate gene tested in": 2
+  },
+  "proteinas": 131,
+  "total": {
+    "n": 330,
+    "com_resultados": 41,
+    "com_vinculo": 109,
+    "ambos": 25
+  },
+  "intervencao": {
+    "n": 218,
+    "com_resultados": 40,
+    "com_vinculo": 86,
+    "ambos": 25
+  },
+  "concluida": {
+    "n": 96,
+    "com_resultados": 33,
+    "com_vinculo": 58,
+    "ambos": 23
+  },
+  "randomizada_concluida": {
+    "n": 36,
+    "com_resultados": 16,
+    "com_vinculo": 23,
+    "ambos": 12
+  }
+}
