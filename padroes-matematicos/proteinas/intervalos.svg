@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 965 366" role="img" aria-labelledby="title desc">
+<title id="title">O modelo ampliado prevê melhor?</title>
+<desc id="desc">Os quatro intervalos de confiança de 95% do ganho de correlação atravessam zero. Duas comparações de tráfego e duas de resposta à presença de retinal.</desc>
+<rect width="965" height="366" rx="10" fill="#f4f8f7"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#173345">
+<text x="24" y="37" font-size="22" font-weight="bold">O modelo ampliado prevê melhor?</text>
+<text x="24" y="65" font-size="16">Variação da correlação de Spearman com IC de 95% por posição</text>
+<text x="24" y="101" font-size="15" font-weight="bold" fill="#05574e">Tráfego com informação estrutural adicional</text>
+<text x="24" y="208" font-size="15" font-weight="bold" fill="#814516">Resposta com estimativa de energia adicional</text>
+<text x="755" y="100" font-size="14" font-weight="bold">Mudança [IC de 95%]</text>
+<path d="M294.0 110v72" stroke="#c5d6d7" stroke-width="1.5"/>
+<path d="M294.0 217v72" stroke="#c5d6d7" stroke-width="1.5"/>
+<text x="294.0" y="311" text-anchor="middle" font-size="14">−0,08</text>
+<path d="M382.0 110v72" stroke="#c5d6d7" stroke-width="1.5"/>
+<path d="M382.0 217v72" stroke="#c5d6d7" stroke-width="1.5"/>
+<text x="382.0" y="311" text-anchor="middle" font-size="14">−0,04</text>
+<path d="M470.0 110v72" stroke="#6d7e8b" stroke-width="1.5"/>
+<path d="M470.0 217v72" stroke="#6d7e8b" stroke-width="1.5"/>
+<text x="470.0" y="311" text-anchor="middle" font-size="14">0</text>
+<path d="M558.0 110v72" stroke="#c5d6d7" stroke-width="1.5"/>
+<path d="M558.0 217v72" stroke="#c5d6d7" stroke-width="1.5"/>
+<text x="558.0" y="311" text-anchor="middle" font-size="14">+0,04</text>
+<path d="M646.0 110v72" stroke="#c5d6d7" stroke-width="1.5"/>
+<path d="M646.0 217v72" stroke="#c5d6d7" stroke-width="1.5"/>
+<text x="646.0" y="311" text-anchor="middle" font-size="14">+0,08</text>
+<path d="M734.0 110v72" stroke="#c5d6d7" stroke-width="1.5"/>
+<path d="M734.0 217v72" stroke="#c5d6d7" stroke-width="1.5"/>
+<text x="734.0" y="311" text-anchor="middle" font-size="14">+0,12</text>
+<text x="24" y="136" font-size="16">AlphaFold v6 · 104 trocas</text>
+<path d="M376.72 131H730.55" stroke="#097164" stroke-width="4" stroke-linecap="round"/>
+<circle cx="555.69" cy="131" r="7" fill="#097164" stroke="white" stroke-width="1"/>
+<text x="755" y="136" font-size="14">+0,039 [−0,042 a +0,118]</text>
+<text x="24" y="172" font-size="16">5W0P · 108 trocas</text>
+<path d="M410.09 167H660.83" stroke="#097164" stroke-width="4" stroke-linecap="round"/>
+<circle cx="540.35" cy="167" r="7" fill="#097164" stroke="white" stroke-width="1"/>
+<text x="755" y="172" font-size="14">+0,032 [−0,027 a +0,087]</text>
+<text x="24" y="243" font-size="16">TM2 · 343 trocas</text>
+<path d="M351.53 238H499.4" stroke="#984d1b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="430.31" cy="238" r="7" fill="#984d1b" stroke="white" stroke-width="1"/>
+<text x="755" y="243" font-size="14">−0,018 [−0,054 a +0,013]</text>
+<text x="24" y="279" font-size="16">TM7 · 317 trocas</text>
+<path d="M328.71 274H474.78" stroke="#984d1b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="409.72" cy="274" r="7" fill="#984d1b" stroke="white" stroke-width="1"/>
+<text x="755" y="279" font-size="14">−0,027 [−0,064 a +0,002]</text>
+<text x="24" y="344" font-size="15">As quatro estimativas são incertas. Cada intervalo inclui a possibilidade de ganho zero.</text>
+</g></svg>

@@ -1,0 +1,9 @@
+unidade,grupo,n,trafego,fundo,desvio
+alelo,rp,59,0.434831,0.571661,-0.136829
+alelo,ref,59,0.984001,0.937746,0.046255
+posicao,rp,40,0.476195,0.656806,-0.180611
+posicao,ref,55,0.996308,0.944171,0.052137
+posicao_exclusiva,rp,37,0.459052,0.637164,-0.178111
+posicao_exclusiva,ref,52,1.003847,0.946774,0.057073
+posicao_fora_45a55,rp,28,0.607221,0.762342,-0.15512
+posicao_fora_45a55,ref,50,1.007839,0.955082,0.052758

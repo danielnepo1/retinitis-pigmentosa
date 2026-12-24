@@ -1,0 +1,19 @@
+{
+  "gene": "RHO",
+  "hipotese": "H04",
+  "padrao": "M03",
+  "trocas": 6612,
+  "posicoes": 348,
+  "duas_medidas": 6340,
+  "trocas_externas": 119,
+  "rho_entre_estudos": 0.850227,
+  "pearson_entre_estudos": 0.93286,
+  "pearson_log10_entre_estudos": 0.971763,
+  "rho_estresse_trafego": -0.781595,
+  "n_estresse": 38,
+  "clinvar_p": 115,
+  "clinvar_p_com_escore_ge_070": 40,
+  "permutacoes_por_estrutura": 100000,
+  "bootstrap_externo": 10000,
+  "semente": 170401
+}

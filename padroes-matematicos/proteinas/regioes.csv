@@ -1,0 +1,5 @@
+regiao,n_trocas,n_posicoes,media_trafego,abaixo_070,abaixo_050,ambos_metodos
+Externo,1691,89,0.78006755,553,482,1484
+Membrana,3059,161,0.91339828,473,348,3027
+Citoplasma,1862,98,1.03543246,23,11,1829
+Todos,6612,348,0.91366528,1049,841,6340

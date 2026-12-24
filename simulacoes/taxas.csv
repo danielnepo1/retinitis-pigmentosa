@@ -1,0 +1,18 @@
+pmid,gene,medida,perda_anual_pct,ic_inf_pct,ic_sup_pct,recorte
+30582903,PRPF31,Área do campo visual III,8.1,5.6,10.6,RP manifesta
+30582903,PRPF31,Amplitude do ERG de cones,7.3,5.4,9.1,RP manifesta
+30582903,PRPF31,Área da zona elipsoide,5.4,3.7,7.1,RP manifesta
+12202526,RHO,Área do campo visual,2.6,,,RP dominante
+12202526,RHO,Área do campo visual,7.4,,,C-terminal
+12202526,RHO,Área do campo visual,1.7,,,Domínio globular
+12202526,RHO,Área do campo visual,1.1,,,Região plug
+12202526,RHO,Amplitude do ERG,8.7,,,RP dominante
+40157442,USH2A,Volume do campo total VTOT,8.6,7.2,10.0,RUSH2A
+40157442,USH2A,Volume do campo central V30,6.4,5.3,7.5,RUSH2A
+40157442,USH2A,Volume do campo periférico VPERIPH,13.6,10.4,16.7,RUSH2A
+40157442,USH2A,Perimetria cinética III4e,12.1,8.1,15.9,RUSH2A
+37261916,EYS,Amplitude do ERG de cones a 30 Hz,16.0,13.1,18.9,Tabela suplementar 2
+37261916,PRPF31,Amplitude do ERG de cones a 30 Hz,9.6,7.4,11.8,Tabela suplementar 2
+37261916,RHO,Amplitude do ERG de cones a 30 Hz,6.8,5.3,8.3,Tabela suplementar 2
+37261916,RPGR,Amplitude do ERG de cones a 30 Hz,9.0,7.2,10.8,Tabela suplementar 2
+37261916,USH2A,Amplitude do ERG de cones a 30 Hz,15.0,13.5,16.5,Tabela suplementar 2

@@ -1,0 +1,9 @@
+data	consulta	total	pmids_por_relevancia
+2026-12-24	"(retinitis pigmentosa OR inherited retinal dystrophy) AND mutations AND (Grantham OR hydrophobicity OR ""physicochemical"")"	31	36157073 36362148 41009537 34756884 34798368
+2026-12-24	"(""retinitis pigmentosa"" OR ""rhodopsin"") AND (periodicity OR periodic) AND (variant OR mutation) AND rhodopsin"	86	15332440 25838418 34680161 33603678 40171795
+2026-12-24	"(rhodopsin OR USH2A) AND ""retinitis pigmentosa"" AND (clustering OR hotspot OR ""mutational spectrum"")"	50	32188678 34948090 25649381 20238025 36038193
+2026-12-24	"""retinitis pigmentosa"" AND (""ribosome pausing"" OR ""ribosomal pausing"" OR ""codon usage"" OR ""translation kinetics"")"	0	—
+2026-12-24	"(""retinitis pigmentosa"" AND ""cysteine residues"" AND (USH2A OR EYS OR CRB1))"	0	—
+2026-12-24	"PRPH2 AND (D2 loop OR intradiscal) AND (mutations OR variants) AND retinitis pigmentosa"	11	39930215 37466729 31914632 38474159 32213850
+2026-12-24	"""rhodopsin"" AND (mutational scanning OR missense) AND (signaling OR trafficking) AND ""retinitis pigmentosa"""	25	33728518 27117643 25359768 32386558 23690606
+2026-12-24	"""EYS"" AND ""retinitis pigmentosa"" AND (clustering OR distribution OR hotspot) AND missense"	0	—
