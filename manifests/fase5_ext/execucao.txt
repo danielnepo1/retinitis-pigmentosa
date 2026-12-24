@@ -1,0 +1,98 @@
+Thu Dec 24 23:43:18 UTC 2026
+acb0b21236f25a38e6dd7b818838ffe04fe2582c
+Python 3.12.14
+No broken requirements found.
+OK · 78 arquivos congelados, 108 registros de fontes. Os caches externos são conferidos pelos respectivos geradores quando usados.
+OK · 82 hashes, 168 fontes, 53 itens, oito percursos, 11 domínios, 4.350 previsões e 96 contrastes. Conferência offline da edição depositada.
+OK · 480 pares, 267 registros de fonte, 70 itens, nove bloqueios, 15 percursos e cinco eixos de dados.
+OK · 93 arquivos da continuidade conferidos por SHA-256.
+Testes em tests/fase4
+.................................
+----------------------------------------------------------------------
+Ran 33 tests in 0.341s
+
+OK
+Testes em tests/fase5
+........................
+----------------------------------------------------------------------
+Ran 24 tests in 0.180s
+
+OK
+Testes em tests/fase5_ext
+.................................
+----------------------------------------------------------------------
+Ran 33 tests in 0.120s
+
+OK
+{'genes': 96, 'estritos': 73, 'ids': 2700, 'missense': 481, 'trocas': 478, 'posicoes': 426} {'espectro': [], 'janela': ['PRPH2', 'RHO'], 'lacunas': ['EYS', 'PRPH2', 'RHO', 'USH2A']} 26169 PMIDs
+total 86 -0.001539602 OK
+segmento 86 -0.000831119 OK
+sem_janela 66 -0.004541047 OK
+ambos 84 -0.001113668 OK
+sem_pares 41 -0.01361331 OK
+Scott S2 conferida com S2.2 e Manian verificado por SHA-256.
+{'painel': 'dirigido', 'n': 34, 'posicoes': 33, 'spearman': np.float64(0.6769066493825743), 'T0_sinal0': 10, 'T0_sinal1': 1, 'T1_sinal0': 9, 'T1_sinal1': 14}
+{'painel': 'colônias', 'n': 23, 'posicoes': 23, 'spearman': np.float64(0.4041501976284585), 'T0_sinal0': 1, 'T0_sinal1': 1, 'T1_sinal0': 10, 'T1_sinal1': 11}
+{'painel': 'colônias sem fundo', 'n': 23, 'posicoes': 23, 'spearman': np.float64(0.3735177865612649), 'T0_sinal0': 2, 'T0_sinal1': 0, 'T1_sinal0': 10, 'T1_sinal1': 11}
+Discordâncias além de ambas as margens ['T4K', 'M39R', 'L125R', 'A164V', 'V345M']
+PIONEER · cenários lógicos de sobreposição [(0, 4), (1, 5), (2, 6)]
+original 1.5.1 OK
+final 2.3 OK
+emendas 1.5.1 a 2.3 OK
+sap2 2.0 OK
+sap1 1.0 OK
+Energia · 19 animais, 5 grupos de RMN, verificação de duas escalas em P4.
+OK · energia, duas escalas, intervalo de ganho principal e cinco MAE.
+Analisando GSE290344_matrix.mtx.gz
+Analisando GSM9860785_Sample1_raw_feature_bc_matrix.h5
+Analisando GSM9860786_Sample2_raw_feature_bc_matrix.h5
+Analisando GSM9860787_Sample3_raw_feature_bc_matrix.h5
+Analisando GSM9860788_Sample4_raw_feature_bc_matrix.h5
+Analisando GSM9860789_Sample5_raw_feature_bc_matrix.h5
+Analisando GSM9860790_Sample6_raw_feature_bc_matrix.h5
+Analisando GSM9860791_Sample7_raw_feature_bc_matrix.h5
+Analisando GSM7864390_repro_organoids_ascl1_filtered_feature_bc_matrix.h5
+Analisando GSM7864392_repro_organoids_gfp_filtered_feature_bc_matrix.h5
+Analisando GSM7864393_repro_retinosphere_ascl1_filtered_feature_bc_matrix.h5
+Analisando GSM7864394_repro_retinosphere_gfp_filtered_feature_bc_matrix.h5
+Analisando GSM9555815_mkate1_filtered_feature_bc_matrix.h5
+Analisando GSM9555816_mkate2_filtered_feature_bc_matrix.h5
+Analisando GSM9555817_yap5sa1_filtered_feature_bc_matrix.h5
+Analisando GSM9555818_yap5sa2_filtered_feature_bc_matrix.h5
+Analisando GSM9555819_yap5sa3_filtered_feature_bc_matrix.h5
+ESTADO_FINAL.csv 70
+Counter({'INCONCLUSIVO': 17, 'CONCLUÍDO': 13, 'REFUTADO NO ESCOPO TESTADO': 12, 'NÃO TESTADO': 10, 'PARCIALMENTE CONCLUÍDO': 9, 'BLOQUEADO POR DADOS': 9})
+MECANISMOS.csv 15
+FONTES.csv 267
+Resumo · 3 páginas
+Fontes · S2, 34 trocas e Manian, 57 entradas
+dirigido posição MAE {'M0': 0.48799, 'mediana': 0.46909, 'T': 0.30748, 'B': 0.49893, 'M3': 0.42834}
+dirigido segmento MAE {'M0': 0.50317, 'mediana': 0.52667, 'T': 0.30378, 'B': 0.54734, 'M3': 0.5169}
+colônias posição MAE {'M0': 0.2657, 'mediana': 0.27205, 'T': 0.28139, 'B': 0.39858, 'M3': 0.42124}
+colônias segmento MAE {'M0': 0.25842, 'mediana': 0.26219, 'T': 0.27952, 'B': 0.41952, 'M3': 0.43896}
+Transferência · T < 0,70 no teste ['G188E']
+colônias transferência MAE {'M0': 0.2686, 'mediana': 0.3863, 'T': 0.2768, 'B': 0.49197, 'M3': 0.44945}
+colônias sem fundo posição MAE {'M0': 0.31884, 'mediana': 0.32762, 'T': 0.33936, 'B': 0.48318, 'M3': 0.51183}
+colônias sem fundo segmento MAE {'M0': 0.30999, 'mediana': 0.31543, 'T': 0.33709, 'B': 0.50276, 'M3': 0.52762}
+colônias sem fundo transferência MAE {'M0': 0.28776, 'mediana': 0.37524, 'T': 0.32693, 'B': 0.52121, 'M3': 0.49561}
+RHO · 800 previsões, 32 linhas de desempenho e 32 contrastes com limites percentis
+PIONEER · 3 cenários, ambos os sinais possíveis
+Energia · P4, duas escalas e intervalo do ganho proporcional
+Arr3 · ganho de ATP frente a 1, omitindo um braço por vez {'no RPE': -0.079, '1,9-DDF': -0.00492, 'Shikonin': -0.11779, 'FCCP': 0.04963}
+CLRN1 · SOX9/VIM, omissões B7 1.6562 2.1029
+CLRN1 · SOX9/VIM, omissões E11 0.7599 1.2066
+CLRN1 · SOX9/VIM, omissões G8 -0.3256 0.3469
+CLRN1 · SOX9/VIM, omissões USH1C-1 0.2127 0.7588
+RNA · CLRN1 a partir de contagens agregadas e estados por arquivo
+EPR · 48 contrastes pareados a partir das matrizes de RNA
+RHO · 2.000 reajustes com pesos no painel dirigido
+RNA · 21 organoides, glia e CLRN1 a partir das matrizes
+OK · 78 arquivos congelados, 108 registros de fontes. Os caches externos são conferidos pelos respectivos geradores quando usados.
+OK · 82 hashes, 168 fontes, 53 itens, oito percursos, 11 domínios, 4.350 previsões e 96 contrastes. Conferência offline da edição depositada.
+OK · 480 pares, 267 registros de fonte, 70 itens, nove bloqueios, 15 percursos e cinco eixos de dados.
+OK · 93 arquivos da continuidade conferidos por SHA-256.
+156.0.8078.79
+390 px · seletores, seis filtros, 70 itens, 15 percursos e painel anterior OK
+1280 px · seletores, seis filtros, 70 itens, 15 percursos e painel anterior OK
+OK · sem diferenças em arquivos regenerados ou novos arquivos não rastreados.
+Thu Dec 24 23:44:11 UTC 2026
