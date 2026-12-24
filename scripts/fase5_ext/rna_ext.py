@@ -5,6 +5,7 @@ from statistics import mean, median
 
 import numpy as np
 
+import rna_sensibilidade as sensitivity
 from rna_matrizes import (
     MAN, MARKERS, OUT, assignments, classify, cpm, inputs, quality, read_h5, read_hashing, reduce_rna, save
 )
@@ -27,7 +28,7 @@ GLIAL = {"organoide": ("GFP", "ASCL1"), "retinosfera": ("GFP", "ASCL1"), "camund
 
 
 def samples(accession, tags):
-    """Mapeamento dos arquivos contra o manifest GEO. Não inferir o grupo a partir de RNA."""
+    """Mapeamento dos arquivos contra o manifesto GEO. Não inferir o grupo a partir de RNA."""
     if accession == "GSE290344":
         return [dict(estudo="USH2A", unidade=tag, grupo=tag.rsplit(".", 1)[0], tempo="D225") for tag in tags]
     number = int(accession[3:])
@@ -60,7 +61,7 @@ def aggregate(key, counts, totals):
             data = counts[chosen, ORGAN.index(g)]
             rows.append(dict(base, gene=g, contagem=int(data.sum()), detectadas=int((data > 0).sum()),
                              cpm=1e6 * int(data.sum()) / lib))
-    return rows, composition
+    return rows, composition, labels == GLIA
 
 
 def ratio(a, b):
@@ -120,7 +121,7 @@ def state_rows(state_data):
                            exposto_pct=mean(a), controle_pct=mean(b), contraste_pp=mean(a)-mean(b))
 
 
-def analyze(accession, series, bulk, composition, state_data, audit, units):
+def analyze(accession, series, bulk, composition, state_data, audit, units, alt, depth):
     hashing = accession == "GSE290344"
     if hashing:
         genes, matrix, n, tags, hto = read_hashing()
@@ -130,7 +131,7 @@ def analyze(accession, series, bulk, composition, state_data, audit, units):
     mapping = samples(accession, tags)
     design = mapping[0]["estudo"]
     organoid = design in GROUPS
-    x, lib, detected, mito, mt = reduce_rna(genes, matrix, ORGAN if organoid else STATE)
+    x, lib, detected, mito, mt = reduce_rna(genes, matrix, ORGAN + ["SOX9", "VIM"] if organoid else STATE)
     for filt in FILTERS:
         strict = filt == "estrito"
         keep = quality(detected, lib, mito, hashing, strict)
@@ -148,10 +149,15 @@ def analyze(accession, series, bulk, composition, state_data, audit, units):
             if selected.sum() < 20:
                 raise ValueError(f"Unidade não avaliável: {sample}")
             if organoid:
-                results, proportions = aggregate(key, x[selected], lib[selected])
+                results, proportions, glia = aggregate(key, x[selected], lib[selected])
+                if not strict:
+                    alt.extend(sensitivity.compare_labels(key, glia, np.all(x[selected, -2:] > 0, axis=1),
+                                                          x[selected], lib[selected], ORGAN))
                 bulk.extend(results)
                 composition.extend(proportions)
             else:
+                if not strict:
+                    depth.extend(sensitivity.depth(key, x[selected], lib[selected], PANELS, STATE))
                 for panel, flag in states(x[selected]).items():
                     state_data.append(dict(key, painel=panel, celulas=len(flag),
                                            positivas=int(flag.sum()), fracao=float(flag.mean())))
@@ -160,12 +166,13 @@ def analyze(accession, series, bulk, composition, state_data, audit, units):
 def main(fetch):
     records = inputs(fetch)
     bulk, composition, state_data, audit, units = [], [], [], [], []
+    alt, depth = [], []
     for r in records:
         name = r["arquivo"]
         if name.endswith(".mtx.gz") or name.endswith(".h5"):
             print("Analisando", name, flush=True)
             analyze("GSE290344" if name.endswith(".mtx.gz") else name,
-                    r["estudo"], bulk, composition, state_data, audit, units)
+                    r["estudo"], bulk, composition, state_data, audit, units, alt, depth)
     if len(units) != 60 or len({(r["unidade"], r["filtro"]) for r in units}) != len(units):
         raise ValueError("Unidades não conferem")
     save(MAN / "rna_unidades.csv", units)
@@ -175,6 +182,11 @@ def main(fetch):
     save(OUT / "contrastes.csv", contrast_rows(bulk))
     save(OUT / "estados.csv", state_data)
     save(OUT / "estados_contrastes.csv", state_rows(state_data))
+    save(OUT / "sox9_vim.csv", alt)
+    save(OUT / "sox9_vim_contrastes.csv", sensitivity.alt_contrasts(alt, GROUPS, ratio))
+    save(OUT / "profundidade.csv", depth)
+    save(OUT / "profundidade_contrastes.csv", sensitivity.depth_compare(depth, GLIAL))
+    save(OUT / "yap_omissoes.csv", sensitivity.omit_file(state_data))
 
 
 if __name__ == "__main__":
