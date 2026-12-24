@@ -1,0 +1,43 @@
+serie,grupo,analito,n,unidade,media,dp
+E18.5,WT,NAD+,3,pico LC-MS/MS,5159578.853,1061275.073
+E18.5,WT,NADH,3,pico LC-MS/MS,298189.68,50229.89369
+E18.5,WT,ATP,3,pico LC-MS/MS,4118896.933,810360.3309
+E18.5,WT,ADP,3,pico LC-MS/MS,8917269.04,1886987.818
+E18.5,WT,Lactate,3,pico LC-MS/MS,31512334.7,6702516.54
+E18.5,KO,NAD+,4,pico LC-MS/MS,3754361.895,876615.6601
+E18.5,KO,NADH,4,pico LC-MS/MS,232004.4032,48361.31129
+E18.5,KO,ATP,4,pico LC-MS/MS,13650067.04,7018877.979
+E18.5,KO,ADP,4,pico LC-MS/MS,4791340.7,2324338.889
+E18.5,KO,Lactate,4,pico LC-MS/MS,22296247.56,12959582.45
+P4,WT,NAD+,6,pico LC-MS/MS,3451400.613,1035597.674
+P4,WT,NADH,6,pico LC-MS/MS,93379.99,32258.51853
+P4,WT,ATP,6,pico LC-MS/MS,7083322.113,2887721.168
+P4,WT,ADP,6,pico LC-MS/MS,37110018.27,12126359.39
+P4,WT,Glucose,6,pico LC-MS/MS,2432572.914,412459.2523
+P4,WT,Lactate,6,pico LC-MS/MS,25640817.89,9250935.596
+P4,KO,NAD+,6,pico LC-MS/MS,1880997.76,449824.7842
+P4,KO,NADH,6,pico LC-MS/MS,64613.57667,20828.71406
+P4,KO,ATP,6,pico LC-MS/MS,5004714.45,1636298.493
+P4,KO,ADP,6,pico LC-MS/MS,30749312.97,4564631.868
+P4,KO,Glucose,6,pico LC-MS/MS,3235332.244,698910.1652
+P4,KO,Lactate,6,pico LC-MS/MS,15239420.6,1818639.864
+P15,Control,NAD+,5,"RMN, escala µM da publicação",15.12,1.58
+P15,Control,ATP,5,"RMN, escala µM da publicação",111.64,4.07
+P15,Control,ADP,5,"RMN, escala µM da publicação",91.8,3.18
+P15,Control,Lactate,5,"RMN, escala µM da publicação",28.96,10.15
+P15,no RPE,NAD+,5,"RMN, escala µM da publicação",14.56,0.63
+P15,no RPE,ATP,5,"RMN, escala µM da publicação",102.16,12.37
+P15,no RPE,ADP,5,"RMN, escala µM da publicação",56.96,21.71
+P15,no RPE,Lactate,5,"RMN, escala µM da publicação",107.26,26.54
+P15,"1,9-DDF",NAD+,5,"RMN, escala µM da publicação",20.27,3.68
+P15,"1,9-DDF",ATP,5,"RMN, escala µM da publicação",126.97,6.27
+P15,"1,9-DDF",ADP,5,"RMN, escala µM da publicação",91.36,39.62
+P15,"1,9-DDF",Lactate,5,"RMN, escala µM da publicação",17.77,2.35
+P15,Shikonin,NAD+,5,"RMN, escala µM da publicação",16.74,1
+P15,Shikonin,ATP,5,"RMN, escala µM da publicação",62.28,7.13
+P15,Shikonin,ADP,5,"RMN, escala µM da publicação",123.4,21.35
+P15,Shikonin,Lactate,5,"RMN, escala µM da publicação",21.12,4.3
+P15,FCCP,NAD+,5,"RMN, escala µM da publicação",12.07,1.21
+P15,FCCP,ATP,5,"RMN, escala µM da publicação",78.04,8.75
+P15,FCCP,ADP,5,"RMN, escala µM da publicação",133.96,13.92
+P15,FCCP,Lactate,5,"RMN, escala µM da publicação",132.39,27.23
