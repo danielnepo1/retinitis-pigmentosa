@@ -1,0 +1,21 @@
+{
+  "seed": 20261224,
+  "n": 256,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "script_sha256": "e375be30731bfd6737b4bf82d8312fda7f5f80b1e0b367c76bf401009d8dbf35",
+  "fontes_sha256": "a32e099e0fcd0ead97f1cf6b3d5d5df4b9f4a3c1c488b2c9449020d13f23311e",
+  "comando": "python3 scripts/fase4/metabolismo.py",
+  "dados": "cenários assumidos; sem ajuste biológico",
+  "protocolo_sha256": "96c236cbb4690083faf5d4f0fa48838b14b910388c85edcbd2bd200414b58b10",
+  "arquivos": {
+    "resultados/fase4/metabolismo/cenarios.csv": "ea53d48fbbe5d825ebf76313251c5444d29ec96cee8a0fe66710c97cedeb4502",
+    "resultados/fase4/metabolismo/convergencia.csv": "716d95d92adb71011a555de93693b02595747227f15669739ea650fac60c9a1a",
+    "resultados/fase4/metabolismo/holdout_sintetico.csv": "b99ebb0860efa13920beb3f46be106d032e7f6d64d576b093f27734a2feb148a",
+    "resultados/fase4/metabolismo/identificabilidade.csv": "53f62d9a1ae8859bbbad0cfc0e19fa89dff8c737284a6d6de178e1b5842e4652",
+    "resultados/fase4/metabolismo/interacoes.csv": "31f68822a7a51f9dbe58f0b8550928ee55f41c48a4e2ca81bb6700c6155cf39a",
+    "resultados/fase4/metabolismo/parametros.csv": "33d7a3bc5d797d3733bc908e352e199815795215a82f43e09e086ed59f5b1cd5",
+    "resultados/fase4/metabolismo/sensibilidade_global.csv": "8d9d16e1ca919b2cf0ddfd78869368f1c296daedbf4993838fdbaf2252f99eac"
+  }
+}

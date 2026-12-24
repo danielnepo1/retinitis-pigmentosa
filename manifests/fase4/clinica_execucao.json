@@ -1,0 +1,42 @@
+{
+  "data_utc": "2026-12-24T15:37:02.889770+00:00",
+  "branch": "fase4/validacao-independente",
+  "protocolo": "docs/fase4/PROTOCOLOS/RUSH2A.md",
+  "protocolo_congelado_commit_informado_pelo_integrador": "581dac3",
+  "estado_rush": "BLOQUEADO POR ACESSO",
+  "comandos": [
+    {
+      "comando": "python -m unittest discover -s tests/fase4 -p 'test_rush*.py' -v",
+      "resultado": "9 testes sintéticos PASS"
+    },
+    {
+      "comando": "python scripts/fase4/rush_contract.py",
+      "resultado": "BLOQUEADO POR ACESSO"
+    },
+    {
+      "comando": "sha256 via hashlib dos arquivos de manifests/fase4/clinica_fontes.csv",
+      "resultado": "15 fontes conferidas"
+    },
+    {
+      "comando": "csv.DictReader matriz.csv",
+      "resultado": "7 estudos; campos alinhados"
+    }
+  ],
+  "coleta_publica": [
+    "curl -L --fail --max-time 30 URL -o /workspace/scratch/clinica/arquivo",
+    "pdftotext -layout GovDoc7.pdf GovDoc7.txt",
+    "zipfile/XML request.docx",
+    "pdftoppm -f 21 -singlefile -png -scale-to 1400 GovDoc7.pdf governance21",
+    "PubMed get_articles, get_full_text_articles (paginado), get_copyright_status"
+  ],
+  "limites": [
+    "sem dados individuais ou dicionário oficial",
+    "sem mensagens/acordos/assinaturas",
+    "sem ajuste/modelo/análise clínica",
+    "matriz narrativa não exaustiva; resumos para artigos fechados",
+    "hashes JAEB apontam scratch local, verificáveis por nova aquisição mas página viva pode mudar",
+    "sem API paga/créditos",
+    "erro inicial bs4 ausente: substituído por HTMLParser da biblioteca padrão; chamada PMC corrigida para pmc_ids; nenhum impacto nos dados"
+  ],
+  "historicos_alterados": false
+}
