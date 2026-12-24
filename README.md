@@ -4,7 +4,7 @@
 
 ## Fase 4 · Validação e limites das hipóteses
 
-[**Relatório dos cinco eixos**](docs/fase4/RELATORIO_FINAL.md) · [RHO](docs/fase4/RHO.md) · [Reproduzir e conferir](docs/fase4/REPRODUZIR.md) · [Resultados negativos](docs/fase4/RESULTADOS_NEGATIVOS.md) · [Acesso pendente](docs/fase4/PENDENCIAS_ACESSO.md)
+[**Relatório dos cinco eixos**](docs/fase4/RELATORIO_FINAL.md) · [Resumo executivo em PDF](relatorios/Fase4-resumo.pdf) · [RHO](docs/fase4/RHO.md) · [Reproduzir e conferir](docs/fase4/REPRODUZIR.md) · [Resultados negativos](docs/fase4/RESULTADOS_NEGATIVOS.md) · [Acesso pendente](docs/fase4/PENDENCIAS_ACESSO.md)
 
 Em 119 trocas de RHO, separar fundo da posição e desvio da troca não melhorou a previsão de expressão de superfície sobre o escore composto. A sinalização sob luz permanece sem teste. Em PRPF31, quatro bibliotecas agrupadas permitiram examinar expressão por classe celular, sem replicação suficiente entre doadores. RUSH2A permanece bloqueado por acesso. O painel e os relatórios anteriores preservam suas edições originais.
 
