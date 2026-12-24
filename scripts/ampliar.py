@@ -92,15 +92,20 @@ def extrair(arquivos,ids):
             if pm not in ids:continue
             book=art.tag=='PubmedBookArticle'
             a=m if book else m.find('Article')
-            t=tx(a.find('ArticleTitle')) or tx(a.find('Book/BookTitle'))
+            t=tx(a.find('ArticleTitle')) or tx(a.find('VernacularTitle')) or tx(a.find('Book/BookTitle'))
+            author=a.find('AuthorList/Author')
+            nome=(author.findtext('LastName') or author.findtext('CollectiveName') or '') if author is not None else ''
+            j=tx(a.find('Book/BookTitle' if book else 'Journal/ISOAbbreviation'))
+            online=a.findtext('ArticleDate/Year','')
+            ids_art={x.get('IdType'):x.text for x in art.findall(('BookDocument' if book else 'PubmedData')+'/ArticleIdList/ArticleId')}
             ano=a.findtext('ContributionDate/Year' if book else 'Journal/JournalIssue/PubDate/Year','')
             ano=ano or a.findtext('Journal/JournalIssue/PubDate/MedlineDate','')[:4] or a.findtext('Book/PubDate/Year','')
             abs_text=' '.join(tx(i) for i in a.findall('Abstract/AbstractText'))
-            doi=art.findtext('PubmedData/ArticleIdList/ArticleId[@IdType="doi"]','') if not book else ''
+            doi=ids_art.get('doi','')
             ptype=sorted({x.text for x in a.findall('PublicationType' if book else 'PublicationTypeList/PublicationType')})
             retr='Retracted Publication' in ptype or m.find('CommentsCorrectionsList/CommentsCorrections[@RefType="RetractionIn"]') is not None
             nct=' '.join(sorted(set(re.findall(r'NCT[0-9]{8}(?![0-9])',(t+' '+abs_text+' '+' '.join(tx(x) for x in a.findall('.//AccessionNumber'))).upper()))))
-            yield dict(pmid=pm,ano=ano,titulo=t,doi=doi,tipos=' | '.join(ptype),retratado='sim' if retr else 'nao',nct=nct,url=f'https://pubmed.ncbi.nlm.nih.gov/{pm}/'), abs_text
+            yield dict(pmid=pm,ano=ano,online=online,titulo=t,primeiro_autor=nome,revista=j,doi=doi,pmc=ids_art.get('pmc',''),tipos=' | '.join(ptype),retratado='sim' if retr else 'nao',nct=nct,url=f'https://pubmed.ncbi.nlm.nih.gov/{pm}/'), abs_text
 
 
 def main():

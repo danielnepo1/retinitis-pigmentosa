@@ -1,0 +1,254 @@
+﻿id,tipo,nome,url
+Contexto|Atrofia geográfica na degeneração macular relacionada à idade,Contexto,Atrofia geográfica na degeneração macular relacionada à idade,
+Contexto|Atrofia muscular espinhal (AME),Contexto,Atrofia muscular espinhal (AME),
+Contexto|Bardet-Biedl e degenerações precoces,Contexto,Bardet-Biedl e degenerações precoces,
+Contexto|Câncer ovariano e reparo do DNA,Contexto,Câncer ovariano e reparo do DNA,
+Contexto|Demência na doença de Parkinson,Contexto,Demência na doença de Parkinson,
+Contexto|Distrofia muscular de Duchenne,Contexto,Distrofia muscular de Duchenne,
+Contexto|Doença de Alzheimer e processamento de lipídios,Contexto,Doença de Alzheimer e processamento de lipídios,
+Contexto|Doenças do desenvolvimento e distrofias da retina,Contexto,Doenças do desenvolvimento e distrofias da retina,
+Contexto|Esclerose lateral amiotrófica (ELA),Contexto,Esclerose lateral amiotrófica (ELA),
+Contexto|Glaucoma,Contexto,Glaucoma,
+Contexto|Neuropatia óptica hereditária de Leber (LHON),Contexto,Neuropatia óptica hereditária de Leber (LHON),
+Contexto|Optogenética e fotofármacos,Contexto,Optogenética e fotofármacos,
+Contexto|Organoides humanos e transplantes,Contexto,Organoides humanos e transplantes,
+"Contexto|Peixe-zebra, tritão e camundongo",Contexto,"Peixe-zebra, tritão e camundongo",
+Contexto|Retinopatia diabética,Contexto,Retinopatia diabética,
+Contexto|Senescência e acúmulo de colesterol,Contexto,Senescência e acúmulo de colesterol,
+Contexto|Surdez por OTOF e doença de Stargardt,Contexto,Surdez por OTOF e doença de Stargardt,
+Contexto|Telangiectasia macular tipo 2 (MacTel),Contexto,Telangiectasia macular tipo 2 (MacTel),
+Controle|C3 e micróglia,Controle,C3 e micróglia,
+Controle|CNTF em RP,Controle,CNTF em RP,
+Controle|NAC Attack,Controle,NAC Attack,
+Controle|PDE6A,Controle,PDE6A,
+Controle|RPE65 bialélico,Controle,RPE65 bialélico,
+Controle|RPGR em LUMEOS,Controle,RPGR em LUMEOS,
+Controle|RPGR em XIRIUS,Controle,RPGR em XIRIUS,
+Controle|STAT3,Controle,STAT3,
+Controle|TUDCA,Controle,TUDCA,
+Controle|Valproato,Controle,Valproato,
+Controle|jCell,Controle,jCell,
+Gene|ABCA1,Gene,ABCA1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29
+Gene|ABCA4,Gene,ABCA4,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34
+Gene|ABCG1,Gene,ABCG1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:73
+Gene|ALDH1A1,Gene,ALDH1A1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:402
+Gene|ALDH1A2,Gene,ALDH1A2,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:15472
+Gene|ASCL1,Gene,ASCL1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:738
+Gene|BBS1,Gene,BBS1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:966
+Gene|BDNF,Gene,BDNF,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1033
+Gene|BSG,Gene,BSG,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1116
+Gene|C3,Gene,C3,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1318
+Gene|CFB,Gene,CFB,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1037
+Gene|CFH,Gene,CFH,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4883
+Gene|CLRN1,Gene,CLRN1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:12605
+Gene|CNGB1,Gene,CNGB1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2151
+Gene|CNTF,Gene,CNTF,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2169
+Gene|CNTFR,Gene,CNTFR,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2170
+Gene|CRX,Gene,CRX,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2383
+Gene|FGF2,Gene,FGF2,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3676
+Gene|GBA1,Gene,GBA1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4177
+Gene|GLUL,Gene,GLUL,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4341
+Gene|GPX4,Gene,GPX4,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4556
+Gene|HDAC1,Gene,HDAC1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4852
+Gene|HDAC2,Gene,HDAC2,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4853
+Gene|HMOX1,Gene,HMOX1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5013
+Gene|IGF1,Gene,IGF1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5464
+Gene|ITGAM,Gene,ITGAM,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6149
+Gene|ITGB2,Gene,ITGB2,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6155
+Gene|LDHB,Gene,LDHB,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6541
+Gene|MERTK,Gene,MERTK,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7027
+Gene|MT-ND4,Gene,MT-ND4,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7459
+Gene|NFE2L2,Gene,NFE2L2,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7782
+Gene|NFIA,Gene,NFIA,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7784
+Gene|NFIB,Gene,NFIB,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7785
+Gene|NFIX,Gene,NFIX,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7788
+Gene|NMNAT1,Gene,NMNAT1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:17877
+Gene|NXNL1,Gene,NXNL1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25179
+Gene|OTOF,Gene,OTOF,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:8515
+Gene|PARP1,Gene,PARP1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:270
+Gene|PARP2,Gene,PARP2,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:272
+Gene|PDE6B,Gene,PDE6B,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:8786
+Gene|PRKAA1,Gene,PRKAA1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9376
+Gene|PRKAA2,Gene,PRKAA2,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9377
+Gene|PROX1,Gene,PROX1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9459
+Gene|PRPF31,Gene,PRPF31,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:15446
+Gene|RARA,Gene,RARA,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9864
+Gene|RARB,Gene,RARB,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9865
+Gene|RARG,Gene,RARG,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9866
+Gene|RCVRN,Gene,RCVRN,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9937
+Gene|RDH12,Gene,RDH12,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19977
+Gene|RHO,Gene,RHO,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:10012
+Gene|RLBP1,Gene,RLBP1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:10024
+Gene|RNU4-2,Gene,RNU4-2,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:10193
+Gene|RNU6-1,Gene,RNU6-1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:10227
+Gene|RNU6-2,Gene,RNU6-2,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34270
+Gene|RNU6-8,Gene,RNU6-8,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34285
+Gene|RNU6-9,Gene,RNU6-9,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34269
+Gene|RP2,Gene,RP2,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:10274
+Gene|SARM1,Gene,SARM1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:17074
+Gene|SLC2A1,Gene,SLC2A1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11005
+Gene|SMN1,Gene,SMN1,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11117
+Gene|SMN2,Gene,SMN2,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11118
+Gene|STAT3,Gene,STAT3,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11364
+Gene|TREM2,Gene,TREM2,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:17761
+Gene|TXNIP,Gene,TXNIP,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16952
+Gene|USH2A,Gene,USH2A,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:12601
+Mecanismo|Canais iônicos e morte celular,Mecanismo,Canais iônicos e morte celular,
+Mecanismo|Correção de RNA específica do alelo,Mecanismo,Correção de RNA específica do alelo,
+Mecanismo|Defesa antioxidante e ferro no epitélio,Mecanismo,Defesa antioxidante e ferro no epitélio,
+Mecanismo|Energia dos cones após a perda dos bastonetes,Mecanismo,Energia dos cones após a perda dos bastonetes,
+Mecanismo|Integração de células transplantadas,Mecanismo,Integração de células transplantadas,
+Mecanismo|Limites da regeneração pela glia de Müller,Mecanismo,Limites da regeneração pela glia de Müller,
+Mecanismo|Perda de NAD e degeneração neuronal,Mecanismo,Perda de NAD e degeneração neuronal,
+Mecanismo|Resposta da glia e dos fotorreceptores,Mecanismo,Resposta da glia e dos fotorreceptores,
+Mecanismo|Rodopsina estável além do transporte,Mecanismo,Rodopsina estável além do transporte,
+Mecanismo|Ruído do circuito e visão assistida,Mecanismo,Ruído do circuito e visão assistida,
+NCT|NCT00447980,NCT,NCT00447980,https://clinicaltrials.gov/study/NCT00447980
+NCT|NCT00447993,NCT,NCT00447993,https://clinicaltrials.gov/study/NCT00447993
+NCT|NCT00999609,NCT,NCT00999609,https://clinicaltrials.gov/study/NCT00999609
+NCT|NCT01233609,NCT,NCT01233609,https://clinicaltrials.gov/study/NCT01233609
+NCT|NCT01844986,NCT,NCT01844986,https://clinicaltrials.gov/study/NCT01844986
+NCT|NCT02193074,NCT,NCT02193074,https://clinicaltrials.gov/study/NCT02193074
+NCT|NCT02851797,NCT,NCT02851797,https://clinicaltrials.gov/study/NCT02851797
+NCT|NCT02914366,NCT,NCT02914366,https://clinicaltrials.gov/study/NCT02914366
+NCT|NCT03063021,NCT,NCT03063021,https://clinicaltrials.gov/study/NCT03063021
+NCT|NCT03073733,NCT,NCT03073733,https://clinicaltrials.gov/study/NCT03073733
+NCT|NCT03116113,NCT,NCT03116113,https://clinicaltrials.gov/study/NCT03116113
+NCT|NCT03146078,NCT,NCT03146078,https://clinicaltrials.gov/study/NCT03146078
+NCT|NCT03293524,NCT,NCT03293524,https://clinicaltrials.gov/study/NCT03293524
+NCT|NCT03316300,NCT,NCT03316300,https://clinicaltrials.gov/study/NCT03316300
+NCT|NCT03319849,NCT,NCT03319849,https://clinicaltrials.gov/study/NCT03319849
+NCT|NCT03326336,NCT,NCT03326336,https://clinicaltrials.gov/study/NCT03326336
+NCT|NCT03525600,NCT,NCT03525600,https://clinicaltrials.gov/study/NCT03525600
+NCT|NCT03525613,NCT,NCT03525613,https://clinicaltrials.gov/study/NCT03525613
+NCT|NCT03797469,NCT,NCT03797469,https://clinicaltrials.gov/study/NCT03797469
+NCT|NCT04068207,NCT,NCT04068207,https://clinicaltrials.gov/study/NCT04068207
+NCT|NCT04611503,NCT,NCT04611503,https://clinicaltrials.gov/study/NCT04611503
+NCT|NCT04671433,NCT,NCT04671433,https://clinicaltrials.gov/study/NCT04671433
+NCT|NCT04945772,NCT,NCT04945772,https://clinicaltrials.gov/study/NCT04945772
+NCT|NCT05282953,NCT,NCT05282953,https://clinicaltrials.gov/study/NCT05282953
+NCT|NCT05537220,NCT,NCT05537220,https://clinicaltrials.gov/study/NCT05537220
+NCT|NCT05748873,NCT,NCT05748873,https://clinicaltrials.gov/study/NCT05748873
+NCT|NCT05788536,NCT,NCT05788536,https://clinicaltrials.gov/study/NCT05788536
+NCT|NCT06319872,NCT,NCT06319872,https://clinicaltrials.gov/study/NCT06319872
+NCT|NCT06323772,NCT,NCT06323772,https://clinicaltrials.gov/study/NCT06323772
+NCT|NCT06627179,NCT,NCT06627179,https://clinicaltrials.gov/study/NCT06627179
+NCT|NCT06628947,NCT,NCT06628947,https://clinicaltrials.gov/study/NCT06628947
+NCT|NCT06789445,NCT,NCT06789445,https://clinicaltrials.gov/study/NCT06789445
+NCT|NCT06891885,NCT,NCT06891885,https://clinicaltrials.gov/study/NCT06891885
+Objetivo|Preservação,Objetivo,Preservação,
+Objetivo|Recuperação funcional,Objetivo,Recuperação funcional,
+Objetivo|Regeneração,Objetivo,Regeneração,
+PMID|15766753,PMID,15766753,https://pubmed.ncbi.nlm.nih.gov/15766753/
+PMID|21508111,PMID,21508111,https://pubmed.ncbi.nlm.nih.gov/21508111/
+PMID|21788663,PMID,21788663,https://pubmed.ncbi.nlm.nih.gov/21788663/
+PMID|22110077,PMID,22110077,https://pubmed.ncbi.nlm.nih.gov/22110077/
+PMID|23668681,PMID,23668681,https://pubmed.ncbi.nlm.nih.gov/23668681/
+PMID|25957687,PMID,25957687,https://pubmed.ncbi.nlm.nih.gov/25957687/
+PMID|26139610,PMID,26139610,https://pubmed.ncbi.nlm.nih.gov/26139610/
+PMID|27457255,PMID,27457255,https://pubmed.ncbi.nlm.nih.gov/27457255/
+PMID|27701378,PMID,27701378,https://pubmed.ncbi.nlm.nih.gov/27701378/
+PMID|28004814,PMID,28004814,https://pubmed.ncbi.nlm.nih.gov/28004814/
+PMID|28065882,PMID,28065882,https://pubmed.ncbi.nlm.nih.gov/28065882/
+PMID|28712537,PMID,28712537,https://pubmed.ncbi.nlm.nih.gov/28712537/
+PMID|28746305,PMID,28746305,https://pubmed.ncbi.nlm.nih.gov/28746305/
+PMID|29091570,PMID,29091570,https://pubmed.ncbi.nlm.nih.gov/29091570/
+PMID|29879277,PMID,29879277,https://pubmed.ncbi.nlm.nih.gov/29879277/
+PMID|30345884,PMID,30345884,https://pubmed.ncbi.nlm.nih.gov/30345884/
+PMID|31080404,PMID,31080404,https://pubmed.ncbi.nlm.nih.gov/31080404/
+PMID|31209071,PMID,31209071,https://pubmed.ncbi.nlm.nih.gov/31209071/
+PMID|31805012,PMID,31805012,https://pubmed.ncbi.nlm.nih.gov/31805012/
+PMID|31902528,PMID,31902528,https://pubmed.ncbi.nlm.nih.gov/31902528/
+PMID|32028545,PMID,32028545,https://pubmed.ncbi.nlm.nih.gov/32028545/
+PMID|32312889,PMID,32312889,https://pubmed.ncbi.nlm.nih.gov/32312889/
+PMID|32531192,PMID,32531192,https://pubmed.ncbi.nlm.nih.gov/32531192/
+PMID|33004674,PMID,33004674,https://pubmed.ncbi.nlm.nih.gov/33004674/
+PMID|33107823,PMID,33107823,https://pubmed.ncbi.nlm.nih.gov/33107823/
+PMID|33121974,PMID,33121974,https://pubmed.ncbi.nlm.nih.gov/33121974/
+PMID|33491671,PMID,33491671,https://pubmed.ncbi.nlm.nih.gov/33491671/
+PMID|33537951,PMID,33537951,https://pubmed.ncbi.nlm.nih.gov/33537951/
+PMID|33798654,PMID,33798654,https://pubmed.ncbi.nlm.nih.gov/33798654/
+PMID|33847261,PMID,33847261,https://pubmed.ncbi.nlm.nih.gov/33847261/
+PMID|33895329,PMID,33895329,https://pubmed.ncbi.nlm.nih.gov/33895329/
+PMID|33907370,PMID,33907370,https://pubmed.ncbi.nlm.nih.gov/33907370/
+PMID|34265077,PMID,34265077,https://pubmed.ncbi.nlm.nih.gov/34265077/
+PMID|34792559,PMID,34792559,https://pubmed.ncbi.nlm.nih.gov/34792559/
+PMID|35300301,PMID,35300301,https://pubmed.ncbi.nlm.nih.gov/35300301/
+PMID|35302843,PMID,35302843,https://pubmed.ncbi.nlm.nih.gov/35302843/
+PMID|35327647,PMID,35327647,https://pubmed.ncbi.nlm.nih.gov/35327647/
+PMID|35472194,PMID,35472194,https://pubmed.ncbi.nlm.nih.gov/35472194/
+PMID|35974011,PMID,35974011,https://pubmed.ncbi.nlm.nih.gov/35974011/
+PMID|36207571,PMID,36207571,https://pubmed.ncbi.nlm.nih.gov/36207571/
+PMID|36350566,PMID,36350566,https://pubmed.ncbi.nlm.nih.gov/36350566/
+PMID|36980924,PMID,36980924,https://pubmed.ncbi.nlm.nih.gov/36980924/
+PMID|37440060,PMID,37440060,https://pubmed.ncbi.nlm.nih.gov/37440060/
+PMID|37456870,PMID,37456870,https://pubmed.ncbi.nlm.nih.gov/37456870/
+PMID|37852949,PMID,37852949,https://pubmed.ncbi.nlm.nih.gov/37852949/
+PMID|37865470,PMID,37865470,https://pubmed.ncbi.nlm.nih.gov/37865470/
+PMID|38065067,PMID,38065067,https://pubmed.ncbi.nlm.nih.gov/38065067/
+PMID|38423215,PMID,38423215,https://pubmed.ncbi.nlm.nih.gov/38423215/
+PMID|38486269,PMID,38486269,https://pubmed.ncbi.nlm.nih.gov/38486269/
+PMID|38508835,PMID,38508835,https://pubmed.ncbi.nlm.nih.gov/38508835/
+PMID|38815945,PMID,38815945,https://pubmed.ncbi.nlm.nih.gov/38815945/
+PMID|39060177,PMID,39060177,https://pubmed.ncbi.nlm.nih.gov/39060177/
+PMID|39167399,PMID,39167399,https://pubmed.ncbi.nlm.nih.gov/39167399/
+PMID|39627217,PMID,39627217,https://pubmed.ncbi.nlm.nih.gov/39627217/
+PMID|39808594,PMID,39808594,https://pubmed.ncbi.nlm.nih.gov/39808594/
+PMID|40133314,PMID,40133314,https://pubmed.ncbi.nlm.nih.gov/40133314/
+PMID|40138453,PMID,40138453,https://pubmed.ncbi.nlm.nih.gov/40138453/
+PMID|40365019,PMID,40365019,https://pubmed.ncbi.nlm.nih.gov/40365019/
+PMID|40389413,PMID,40389413,https://pubmed.ncbi.nlm.nih.gov/40389413/
+PMID|40587145,PMID,40587145,https://pubmed.ncbi.nlm.nih.gov/40587145/
+PMID|40693847,PMID,40693847,https://pubmed.ncbi.nlm.nih.gov/40693847/
+PMID|40825661,PMID,40825661,https://pubmed.ncbi.nlm.nih.gov/40825661/
+PMID|41085057,PMID,41085057,https://pubmed.ncbi.nlm.nih.gov/41085057/
+PMID|41282901,PMID,41282901,https://pubmed.ncbi.nlm.nih.gov/41282901/
+PMID|41358132,PMID,41358132,https://pubmed.ncbi.nlm.nih.gov/41358132/
+PMID|41513982,PMID,41513982,https://pubmed.ncbi.nlm.nih.gov/41513982/
+PMID|41769936,PMID,41769936,https://pubmed.ncbi.nlm.nih.gov/41769936/
+PMID|41848364,PMID,41848364,https://pubmed.ncbi.nlm.nih.gov/41848364/
+PMID|41981307,PMID,41981307,https://pubmed.ncbi.nlm.nih.gov/41981307/
+PMID|41992230,PMID,41992230,https://pubmed.ncbi.nlm.nih.gov/41992230/
+PMID|42183349,PMID,42183349,https://pubmed.ncbi.nlm.nih.gov/42183349/
+PMID|42389350,PMID,42389350,https://pubmed.ncbi.nlm.nih.gov/42389350/
+PMID|42390169,PMID,42390169,https://pubmed.ncbi.nlm.nih.gov/42390169/
+PMID|42545893,PMID,42545893,https://pubmed.ncbi.nlm.nih.gov/42545893/
+PMID|42842903,PMID,42842903,https://pubmed.ncbi.nlm.nih.gov/42842903/
+PMID|42884126,PMID,42884126,https://pubmed.ncbi.nlm.nih.gov/42884126/
+Pergunta|H01,Pergunta,H01,
+Pergunta|H02,Pergunta,H02,
+Pergunta|H03,Pergunta,H03,
+Pergunta|H04,Pergunta,H04,
+Pergunta|H05,Pergunta,H05,
+Pergunta|H06,Pergunta,H06,
+Pergunta|H07,Pergunta,H07,
+Pergunta|H08,Pergunta,H08,
+Pergunta|H09,Pergunta,H09,
+Pergunta|H10,Pergunta,H10,
+Substância|9-cis-9-desmetil-retinal,Substância,9-cis-9-desmetil-retinal,
+Substância|Ambroxol,Substância,Ambroxol,
+Substância|Dasatinibe,Substância,Dasatinibe,
+Substância|Deferiprona,Substância,Deferiprona,
+Substância|Dipalmitato de zeaxantina,Substância,Dipalmitato de zeaxantina,
+Substância|Dissulfiram,Substância,Dissulfiram,
+Substância|F5257-0462,Substância,F5257-0462,
+Substância|Ferrostatina-1,Substância,Ferrostatina-1,
+Substância|Givinostate,Substância,Givinostate,
+Substância|Halofantrina,Substância,Halofantrina,
+Substância|ITH12674,Substância,ITH12674,
+Substância|Idebenona,Substância,Idebenona,
+Substância|KIO-301,Substância,KIO-301,
+Substância|Metformina,Substância,Metformina,
+Substância|Minociclina,Substância,Minociclina,
+Substância|N-acetilcisteína (NAC),Substância,N-acetilcisteína (NAC),
+Substância|Nicotinamida,Substância,Nicotinamida,
+Substância|Olaparibe,Substância,Olaparibe,
+Substância|Pegcetacoplana,Substância,Pegcetacoplana,
+Substância|Piruvato de sódio,Substância,Piruvato de sódio,
+Substância|Quercetina,Substância,Quercetina,
+Substância|Sulforafano,Substância,Sulforafano,
+Substância|TUDCA,Substância,TUDCA,
+Substância|UDCA,Substância,UDCA,
+Substância|Vorinostate (SAHA),Substância,Vorinostate (SAHA),
+Substância|YC-001,Substância,YC-001,
+Substância|Ácido valproico,Substância,Ácido valproico,
