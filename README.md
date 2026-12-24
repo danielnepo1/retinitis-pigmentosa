@@ -1,6 +1,8 @@
 # Retinose pigmentar • biblioteca de pesquisa
 
-**Edição de 24 de dezembro de 2026** · Revisão narrativa em português, índice bibliográfico e cruzamento de dados agregados.
+**24 de dezembro de 2026** · Pesquisa em português sobre preservação da visão, regeneração e recuperação funcional.
+
+[Dez perguntas de pesquisa](hipoteses/README.md) · [Análise dos organoides](expressao-genica/README.md) · [Limites e resultados negativos](resultados-negativos/README.md) · [Reprodução](validacao/README.md)
 
 [Resumo de quatro páginas](Resumo.pdf) · [Painel de busca](Painel.html) · [Mecanismos](docs/mecanismos.md) · [Análise e hipótese](docs/analise.md) · [Método e fontes](docs/metodo.md)
 
@@ -10,9 +12,30 @@ Não há cura comprovada para todas as formas de retinose pigmentar (RP). A doen
 
 **Hipótese priorizada para investigação.** Enquanto houver cones funcionais, em formas iniciadas nos bastonetes, será possível diminuir a perda de visão central protegendo os cones do estresse metabólico e oxidativo além de tratar a causa primária? A evidência em animais justifica a pergunta. O benefício adicional e a segurança dessa combinação em seres humanos não foram demonstrados. [Fundamentos e critérios para refutar a hipótese](docs/analise.md)
 
+## O que mudou com o cruzamento dos estudos?
+
+**Um sinal que não se generalizou.** Em organoides de RP2 e PRPF31, CLRN1 e STAT3 foram os dois genes que mantiveram o sentido da mudança em oito comparações com diferentes referências e um piso de expressão de 1 CPM. Aumentar o piso excluiu CLRN1. Em RDH12 dominante, CLRN1 caiu e STAT3 variou entre subgrupos. A [análise dos dados](expressao-genica/README.md) mostra por que estudar o tipo celular e o estágio antes de sugerir uma intervenção. As réplicas de culturas não correspondem a pacientes independentes.
+
+**Uma pergunta prioritária.** A [H01](hipoteses/README.md#h01) investiga se o uso de glicose e lactato pode ajudar a identificar os cones ainda recuperáveis. A [H09](hipoteses/README.md#h09) exige integração funcional de células novas em estágios avançados. A [H10](hipoteses/README.md#h10) avalia o que um circuito que sobreviveu à degeneração ainda pode fazer. São objetivos e medidas de sucesso diferentes.
+
+| Para investigar | Conteúdo |
+|---|---|
+| [Literatura](literatura/README.md) | 26.169 registros PubMed distintos após união por PMID, 20 com marca de retratação. Veja a [expansão](literatura/indice.csv) e os [filtros](literatura/consultas.tsv). |
+| [Mecanismos](mecanismos/README.md) | 184 genes entre atlas inicial, componentes de vias e comparadores. [Catálogo com HGNC, Ensembl e ClinVar](mecanismos/genes.csv). |
+| [Outras doenças](outras-doencas/README.md) | 18 comparações entre áreas. Os [36 ensaios selecionados](outras-doencas/ensaios.csv) acrescentam 11 NCTs aos 330 iniciais, totalizando 341. |
+| [Terapia gênica e RNA](terapia-genica/README.md) | Como interpretar resultados de RPE65, RPGR, PDE6A, USH2A e o precedente de outras doenças. |
+| [Regeneração celular](regeneracao-celular/README.md) | Glia de Müller, animais regenerativos, organoides, integração e visão assistida. |
+| [Substâncias](substancias/README.md) | 27 fichas com modelo, desfecho, riscos, evidências desfavoráveis e referências. |
+| [Expressão gênica](expressao-genica/README.md) | 105.073 células de entrada em dois atlas saudáveis e cinco séries de modelos humanos. |
+| [Cruzamentos](cruzamentos/README.md) | Sobreposições em 12 condições, 2.837 testes de vias e rede com 253 nós e 393 ligações. |
+| [Hipóteses](hipoteses/README.md) | Perguntas com evidência, explicações rivais, originalidade e critérios de refutação. |
+| [Controles](resultados-negativos/README.md) | 11 exemplos para separar efeito demonstrado, incerteza, dano e resultado pendente. |
+
 ## Como explorar
 
 Baixe e abra **Painel.html** em um navegador com JavaScript. A busca funciona localmente. Só é preciso internet para consultar as fontes originais. Use **A+**, **A−** e **Modo escuro** para ajustar a leitura. Caso o visualizador não execute o painel, abra o arquivo baixado diretamente. Também é possível ler os textos em Markdown e as tabelas em CSV.
+
+### Coleção inicial preservada
 
 | Para explorar | Arquivo | Cobertura |
 |---|---|---|
@@ -30,4 +53,4 @@ Baixe e abra **Painel.html** em um navegador com JavaScript. A busca funciona lo
 
 O índice não é uma revisão sistemática exaustiva nem contém todos os textos integrais. As fichas usam fontes selecionadas, principalmente resumos científicos, dados de registro e documentos oficiais. Não há dados individuais, prescrição, estimativa de prognóstico pessoal ou validação clínica da hipótese. Status de estudos mudam. O repositório não se atualiza sozinho.
 
-Este projeto contém apenas informações públicas de pesquisa. Mantenha a cópia em local privado. Não inclua laudos, sequências pessoais, nomes ou prontuários no histórico Git. As instruções para conferir e atualizar a edição estão no [método](docs/metodo.md).
+Este repositório é público e contém apenas informações públicas de pesquisa. Não inclua laudos, sequências pessoais, nomes ou prontuários no histórico Git. Consulte o [método inicial](docs/metodo.md) e a [validação da expansão](validacao/README.md).
