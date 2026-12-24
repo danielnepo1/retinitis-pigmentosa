@@ -1,0 +1,18 @@
+id,proposicao,estado,escopo_ou_entrada_minima,fonte
+X01,Obtenção de um painel quantitativo de ativação sob luz de Scott 2019,CONCLUÍDO,34 missense em 33 posições confirmadas em duas versões da mesma tabela,RHO.md
+X02,"T ≥0,70 implica sinal ≥0,70 no painel dirigido",REFUTADO NO ESCOPO TESTADO,9 de 23 ficaram abaixo do corte de sinal. Cinco atravessam a verificação de margens,RHO.md
+X03,Incluir T em B reduz MAE do repórter no painel dirigido,INCONCLUSIVO,Intervalo de ganho com reajuste inclui zero,RHO.md
+X04,Transferir o modelo ampliado dirigido supera a média em novas posições de colônias,REFUTADO NO ESCOPO TESTADO,20 posições distintas. MAE 0.449 contra 0.269 com a média,RHO.md
+X05,Discordância específica da mesma variante em bastonetes humanos,NÃO TESTADO,Precisaria de sinal basal e evocado e quantidade funcional no mesmo contexto,RHO.md
+X06,Seis metabólitos medidos na mesma unidade em retina total,CONCLUÍDO,Nmnat1 P4. Seis amostras por grupo,ENERGIA.md
+X07,ATP proporcional ao NAD+ melhora frente à persistência em P4,INCONCLUSIVO,Ganho incerto e sensível à escala,ENERGIA.md
+X08,ATP proporcional à glicose tecidual melhora frente à persistência em P4,REFUTADO NO ESCOPO TESTADO,Contraste secundário de picos sem ajuste por multiplicidade,ENERGIA.md
+X09,ATP tecidual como indicador de cones,PARCIALMENTE CONCLUÍDO,Médias por braço e marcação Arr3. Sem vínculo funcional entre ensaios,ENERGIA.md
+X10,Viés regional consistente de IDUA no EPR saudável,INCONCLUSIVO,Quatro pares com inversão do sinal após filtro,LISOSSOMOS.md
+X11,Identificação de compartimento causal da deficiência retiniana de IDUA,NÃO TESTADO,Requer enzima ativa e substrato mensurados no EPR e fotorreceptores comparáveis,LISOSSOMOS.md
+X12,Queda tardia de CLRN1 em glia se repete em USH2A e USH1C,REFUTADO NO ESCOPO TESTADO,Quatro contrastes positivos em 21 organoides sem replicação populacional,RNA.md
+X13,Marcadores neuronais e manutenção do suporte depois de ASCL1,INCONCLUSIVO,Dependência de profundidade e detecção rara do painel de suporte,RNA.md
+X14,Sinal de marcadores bipolares após YAP independe de arquivo,REFUTADO NO ESCOPO TESTADO,Direção inverte ao omitir arquivo de controle em material agrupado,RNA.md
+X15,Verificar regras originais e revisadas de Hirami,CONCLUÍDO,Cinco documentos conferidos. Versão 2.3 corrige direção de FST,CLINICA.md
+X16,Delimitar concordância possível entre sensibilidade e tarefas no PIONEER,CONCLUÍDO,Zero a quatro com ambas as melhoras documentadas. Sentido não identificado,CLINICA.md
+X17,Estimar concordância observada em visita e condição comparáveis,BLOQUEADO POR DADOS,Tabulação conjunta autorizada e denominadores por visita. Ver PENDENCIAS_ACESSO.md,CLINICA.md
