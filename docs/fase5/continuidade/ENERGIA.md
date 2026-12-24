@@ -71,7 +71,8 @@ A busca dirigida por PubMed combinou retina ou fotorreceptores, metabolismo ou g
 ```sh
 python3 scripts/fase5_ext/energia.py --obter
 python3 scripts/fase5_ext/energia.py
+python3 scripts/fase5_ext/energia_conferir.py
 python3 -m unittest discover -s tests/fase5_ext -p 'test_energia*.py' -v
 ```
 
-A opção de obtenção baixa somente entradas ausentes para `../scratch/energia` ou `ENERGIA_CACHE`. Sem ela o cálculo é offline. Os oito testes de integridade, amostragem e cálculo funcionam com o clone e as dependências instaladas. Uma segunda execução em cache novo produziu seis CSV e um PNG com hashes idênticos. Nenhuma medição individual humana foi usada.
+A opção de obtenção baixa somente entradas ausentes para `../scratch/energia` ou `ENERGIA_CACHE`. Sem ela o cálculo é offline. Os oito testes de integridade, amostragem e cálculo funcionam com o clone e as dependências instaladas. Uma segunda execução em cache novo produziu seis CSV e um PNG com hashes idênticos. Uma [segunda implementação](../../../scripts/fase5_ext/energia_conferir.py) deste eixo leu os picos pela posição de cada linha nas planilhas. Conferiu as razões por analito nas duas escalas, os percentis por animal das razões simples, os limites do ganho proporcional e os cinco erros médios dos explantes com tolerância absoluta de 5,1 × 10⁻⁹. A checagem não recalcula M0–M4 e não constitui revisão humana independente. Nenhuma medição individual humana foi usada.
