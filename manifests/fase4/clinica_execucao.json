@@ -38,5 +38,6 @@
     "sem API paga/créditos",
     "erro inicial bs4 ausente: substituído por HTMLParser da biblioteca padrão; chamada PMC corrigida para pmc_ids; nenhum impacto nos dados"
   ],
-  "historicos_alterados": false
+  "historicos_alterados": false,
+  "complemento": "Revisão posterior incluiu Argus II (8 estudos, 16 fontes) e teste de esquema de visitas (10 testes RUSH2A). Protocolo v1.0.1 apenas editorial em f5ca330."
 }

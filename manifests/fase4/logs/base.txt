@@ -1,0 +1,91 @@
+23294062f00d866585d77c7fdd13ec27471844ac
+Python 3.12.14
++ python scripts/verificar.py
+OK · fontes, tabelas, comparações numéricas, painel e arquivos desta edição.
+exit 0
++ python scripts/verificar_fase2.py
+OK · 26.169 PMIDs, 341 NCTs, 184 genes, 2.837 testes, controle externo, rede, painel e links.
+exit 0
++ python scripts/verificar_fase3.py
+OK · 96 genes, 2.700 variantes de RP, seis pareamentos, CpG, ajustes múltiplos, RHO e simulações.
+exit 0
++ python simulacoes/verificar.py
+OK · H01 a H10, cinco pares, invariantes, convergência, controles e três prioridades.
+exit 0
++ python padroes-matematicos/proteinas/verificar.py
+OK · RHO, 6.612 trocas, duas geometrias, testes condicionais, validações e controles.
+exit 0
++ python padroes-matematicos/redes/verificar.py
+OK · M04 e M05 · 121 medidas, 39 testes de expressão, 96 genes, 24 testes clínicos e dois controles.
+exit 0
++ python simulacoes/modelo.py
+avançado com custo 10000 erro MC máx. 0.05614
+avançado nulo 10000 erro MC máx. 0.0
+exit 0
++ python simulacoes/ancoras.py
+exit 0
++ python simulacoes/confrontar.py
+exit 0
++ python simulacoes/priorizar.py
+exit 0
++ python padroes-matematicos/dna/testar.py
+{'gene': 'RHO', 'pares': 59, 'teste': 'lacunas', 'estatistica': -0.345715, 'extremo': '', 'p': 4e-05, 'q': 0.00022667}
+{'gene': 'USH2A', 'pares': 101, 'teste': 'lacunas', 'estatistica': -0.323504, 'extremo': '', 'p': 0.000489995, 'q': 0.00208248}
+exit 0
++ python scripts/rede.py
+{'data': '2026-12-24', 'pubmed': 26169, 'adicionais': 7340, 'retratacoes': 20, 'preprints': 146, 'registros': 341, 'genes': 184, 'pares_gene_documento': 10770, 'documentos_com_mencao': 7725, 'temas': {'circuito': 546, 'complemento': 697, 'envelhecimento': 282, 'glia_muller': 648, 'metabolismo': 511, 'microglia': 353, 'mitocondria': 885, 'morte_celular': 492, 'nad': 873, 'neuroprotecao': 87, 'oncologia': 123, 'proteostase': 1731, 'regeneracao_animal': 604, 'rna': 776, 'selecao': 52, 'terapia_genica': 223, 'transplante': 174}, 'hipoteses': 10, 'substancias': 27, 'comparacoes': 18, 'controles': 11, 'nos': 253, 'arestas': 393}
+exit 0
++ python scripts/painel.py
+exit 0
++ python padroes-matematicos/proteinas/rho.py
+{'gene': 'RHO', 'hipotese': 'H04', 'padrao': 'M03', 'trocas': 6612, 'posicoes': 348, 'duas_medidas': 6340, 'trocas_externas': 119, 'rho_entre_estudos': 0.850227, 'pearson_entre_estudos': 0.93286, 'pearson_log10_entre_estudos': 0.971763, 'rho_estresse_trafego': -0.781595, 'n_estresse': 38, 'clinvar_p': 115, 'clinvar_p_com_escore_ge_070': 40, 'permutacoes_por_estrutura': 100000, 'bootstrap_externo': 10000, 'semente': 170401}
+exit 0
++ python padroes-matematicos/proteinas/grafico.py
+exit 0
++ python descobertas/cruzar.py
+exit 0
++ python padroes-matematicos/dna/espectro.py
+Posições distintas 40 55
+exit 0
++ python atlas-mutacional/dominios.py
+UniProt 91
+exit 0
++ python descobertas/topologia.py
+exit 0
++ python scripts/organoides.py
+exit 0
++ python scripts/triagem.py
+oito 183 ['CLRN1', 'STAT3']
+oito_cpm5 183 ['STAT3']
+exit 0
++ python scripts/rdh12.py
+21862 linhas conferidas nos dois arquivos
+exit 0
++ python padroes-matematicos/redes/m04.py
+exit 0
++ python padroes-matematicos/redes/m05.py
+exit 0
++ python padroes-matematicos/redes/sensibilidade.py
+exit 0
++ python padroes-matematicos/redes/figura.py
+exit 0
++ python padroes-matematicos/redes/verificar.py --matrizes
+OK · M04 e M05 · 121 medidas, 39 testes de expressão, 96 genes, 24 testes clínicos e dois controles.
+exit 0
++ python scripts/testar_painel.py
+1280 px · Fase 3, 10 coleções, mapa, filtros e contraste OK
+375 px · Fase 3, 10 coleções, mapa, filtros e contraste OK
+exit 0
++ python scripts/relatorio.py --fase3
+3 1831 3
+4 1745 5
+exit 0
++ python scripts/relatorio.py
+4 1916 14
+5 1751 4
+exit 0
+ relatorios/Cruzamentos.pdf | Bin 152461 -> 152461 bytes
+ relatorios/Fase3.pdf       | Bin 113858 -> 113858 bytes
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+pdftotext -layout relatorios/Cruzamentos.pdf exit 0
+pdftotext -layout relatorios/Fase3.pdf exit 0
