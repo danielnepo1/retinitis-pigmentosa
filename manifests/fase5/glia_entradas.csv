@@ -1,0 +1,12 @@
+arquivo,bytes,sha256,url
+GSM8815025_GCAM0_gene_TPM.csv.gz,1330078,bae01b24938312649715de062c57b369c13a6ff0a491a571ec21b4ec864d782b,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8815nnn/GSM8815025/suppl/GSM8815025_GCAM0_gene_TPM.csv.gz
+GSM8815026_GAM0_gene_TPM.csv.gz,1708027,71a80950fd4c1f4de20f8030ac7710cbe069cebcf4b9c15d631cbb51f9d6ae01,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8815nnn/GSM8815026/suppl/GSM8815026_GAM0_gene_TPM.csv.gz
+GSM8815027_GCAM4_rep1_gene_TPM.csv.gz,1100915,a4240aaa3ce2ca2d5561b78660d30cad79c1de57c98f84870da8e8f968964f9d,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8815nnn/GSM8815027/suppl/GSM8815027_GCAM4_rep1_gene_TPM.csv.gz
+GSM8815028_GCAM4_rep2_gene_TPM.csv.gz,1053660,ed5512d6a23288098a42f1b431a62edc834abd9f76e4a38aa720ae4e001bf92a,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8815nnn/GSM8815028/suppl/GSM8815028_GCAM4_rep2_gene_TPM.csv.gz
+GSM8815029_GAM4_gene_TPM.csv.gz,5665540,f4de60749796be2d19f2c6536524cc984616332a3f5078808334914cc291b351,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8815nnn/GSM8815029/suppl/GSM8815029_GAM4_gene_TPM.csv.gz
+GSM8809048_cko_MNUd0.tar.gz,44445634,ee92f0bd601ba8497eb4bbfda41773511d0117a7d8fb169fe51843bdfb6a76b5,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8809nnn/GSM8809048/suppl/GSM8809048_cko_MNUd0.tar.gz
+GSM8809049_cko_MNUd4.tar.gz,76973879,a3e88d8c3012e19a05ececce9963ff9ccb65759382873b02dcf9f6a5a3330b42,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8809nnn/GSM8809049/suppl/GSM8809049_cko_MNUd4.tar.gz
+GSM8809050_wt_MNUd0.tar.gz,47477181,9bb01d875bc44e06cb0270d8c2ff001b53f1fb2915a4243ab4a92b2343a83ce1,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8809nnn/GSM8809050/suppl/GSM8809050_wt_MNUd0.tar.gz
+GSM8809051_wt_MNUd4.tar.gz,41292105,6dad1996790c1f57518ccba9fa7b97de9f03d1103c1a8685a625c8fcb06c2d79,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8809nnn/GSM8809051/suppl/GSM8809051_wt_MNUd4.tar.gz
+sc.final2.rds,1480039867,295e89325cb907006a8f00aee8883023f8b370aaee80c9b17ac958eb5c4ba086,https://ndownloader.figshare.com/files/49174195
+lee_source,730833,378a1193f4adabb3e5189b8b78a8111b1063b0da0d98ff9d34c7e78986d54031,https://pmc-oa-opendata.s3.amazonaws.com/PMC11937340.1/41467_2025_58290_MOESM4_ESM.xlsx
