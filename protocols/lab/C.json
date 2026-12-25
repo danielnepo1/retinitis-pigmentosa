@@ -18,6 +18,18 @@
     "assistida": 0.0,
     "organizacao": null
   },
+  "units": {
+    "sobrevivencia": "u.a.",
+    "glia": "u.a.",
+    "ciclo": "u.a.",
+    "marcador": "u.a.",
+    "novas": "u.a.",
+    "diferenciacao": "u.a.",
+    "integracao": "u.a.",
+    "funcao": "u.a.",
+    "assistida": "u.a.",
+    "organizacao": "u.a."
+  },
   "mechanism": "linear",
   "intervention_or_parameter_change": {
     "name": "Incremento de marcador e ciclo",

@@ -16,6 +16,16 @@
     "A": 0.4,
     "D": 0.6
   },
+  "units": {
+    "G": "adimensional",
+    "L": "adimensional",
+    "P": "adimensional",
+    "C": "adimensional",
+    "N": "adimensional",
+    "H": "adimensional",
+    "A": "adimensional",
+    "D": "adimensional"
+  },
   "mechanism": "M3",
   "intervention_or_parameter_change": {
     "name": "Incremento relativo de capacidade",

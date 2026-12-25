@@ -215,8 +215,13 @@ def analyze(root: Path) -> dict:
             "YC-001 e OCT-980 são distintos. A resposta por variante a OCT-980 permanece bloqueada.",
         ],
         "metrics": [
-            {"label": "Discordâncias em Scott", "value": discordant, "unit": f"de {n} trocas"},
-            {"label": "Mantidas com margens", "value": len(robust), "unit": "trocas"},
+            {
+                "label": "Discordâncias em Scott",
+                "value": discordant,
+                "unit": f"de {n} trocas",
+                "scale": n,
+            },
+            {"label": "Mantidas com margens", "value": len(robust), "unit": "trocas", "scale": n},
             {
                 "label": "MAE da média na transferência",
                 "value": transfer["MAE"]["M0"],

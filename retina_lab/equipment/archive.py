@@ -26,7 +26,7 @@ KEYS = {
 class Archive(Instrument):
     """Contagens de linhas por controle de qualidade, sem inferir replicação biológica."""
 
-    def calibrate(self):
+    def calibrate(self, blank=0.0, standard=1.0):
         return {
             "sha256": HASHES[self.id],
             "calibrated": False,
@@ -40,7 +40,7 @@ class Archive(Instrument):
             raise ValueError("Leitura inválida para a escala do arquivo")
         return "zero" if raw == 0 else "ok"
 
-    def measure(self, row):
+    def measure(self, row, rng=None, calibration=None, failure=False):
         raw = row[self.observable]
         value = None if raw == "" else float(raw)
         if self.id == "rna" and value is not None:
@@ -53,7 +53,9 @@ class Archive(Instrument):
                 raise ValueError("CPM incompatível com a contagem e a biblioteca")
         return self.export_result(value, self.quality_control(value))
 
-    def execute(self):
+    def execute(self, state=None, rng=None, calibration=None, failure=False):
+        if state is not None or rng is not None or calibration is not None or failure:
+            raise ValueError("Leitor de arquivo não aceita estado simulado")
         raw = (ROOT / self.source).read_bytes()
         digest = sha256(raw).hexdigest()
         if digest != self.calibrate()["sha256"]:
