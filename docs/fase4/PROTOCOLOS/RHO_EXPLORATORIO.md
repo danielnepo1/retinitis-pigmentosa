@@ -1,0 +1,5 @@
+# RHO · complemento exploratório após os resultados
+
+A versão inicial permanece em RHO.md. O ganho ajustado M3 contra S foi pequeno e negativo e o intervalo condicional não inclui a repetição do ajuste. Para avaliar esse limite após conhecer os resultados, repetir o contraste em Roushar com 2.000 amostras de posições com reposição, PCG64 4711. Em cada uma, refazer toda a validação deixando uma posição de fora, inclusive todas as suas cópias. Manter multiplicidade de posições nos ajustes e nos erros e resumir ganho por percentis de 95%. Repetir o mesmo diagnóstico sem descritores, por mínimos quadrados com intercepto (T sozinho contra F e D). Não usar estas extensões para escolher o modelo ou alterar o teste congelado. O objetivo é investigar se a conclusão depende da penalização e da incerteza ignorada.
+
+Em complemento, conferir o número de posições presentes nas primeiras e últimas linhas exibidas do notebook de Chen. Essas linhas apareceram depois do congelamento, não constituem uma tabela analítica nem fornecem o escore final harmonizado. Não reconstruir escores por digitalização. Conferir se há cobertura mínima antes de qualquer uso.

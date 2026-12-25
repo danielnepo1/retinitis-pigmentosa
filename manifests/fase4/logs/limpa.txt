@@ -1,0 +1,98 @@
+e0b0fa1dc5cd5be12c2ac491b738a828ec0d4e21
+Python 3.12.14
+No broken requirements found.
+pdftotext version 25.03.0
++ python scripts/verificar.py
+OK · fontes, tabelas, comparações numéricas, painel e arquivos desta edição.
+exit 0
++ python scripts/verificar_fase2.py
+OK · 26.169 PMIDs, 341 NCTs, 184 genes, 2.837 testes, controle externo, rede, painel e links.
+exit 0
++ python scripts/verificar_fase3.py
+OK · 96 genes, 2.700 variantes de RP, seis pareamentos, CpG, ajustes múltiplos, RHO e simulações.
+exit 0
++ python simulacoes/verificar.py
+OK · H01 a H10, cinco pares, invariantes, convergência, controles e três prioridades.
+exit 0
++ python padroes-matematicos/proteinas/verificar.py
+OK · RHO, 6.612 trocas, duas geometrias, testes condicionais, validações e controles.
+exit 0
++ python padroes-matematicos/redes/verificar.py
+OK · M04 e M05 · 121 medidas, 39 testes de expressão, 96 genes, 24 testes clínicos e dois controles.
+exit 0
++ python -m scripts.fase4.rho_validar
+RHO · 14 recortes, 74 modelos, 60 contrastes
+exit 0
++ python -m scripts.fase4.rho_auditar
+total 86 -0.001539602 OK
+segmento 86 -0.000831119 OK
+sem_janela 66 -0.004541047 OK
+ambos 84 -0.001113668 OK
+sem_pares 41 -0.01361331 OK
+exit 0
++ python -m scripts.fase4.rho_figuras
+exit 0
++ python scripts/fase4/metabolismo.py
+{"modelos": 5, "cenarios": 25, "max_erro_balanco": 4.440892098500626e-14, "max_diferenca_dt": 0.002657470419504371}
+exit 0
++ python scripts/fase4/rush_contract.py
+BLOQUEADO POR ACESSO — somente contrato e testes sintéticos; nenhuma análise clínica executada
+exit 0
++ python scripts/fase4/rna.py --pilot
+{"sample": "GSM9234020", "genes": 41157, "barcodes": 1107949, "nnz": 6381059, "csr_bytes": 76737340, "cells_qc": 3036}
+exit 0
++ python scripts/fase4/rna.py --run
+scRNA GSM9234020 done 0.79
+scRNA GSM9234021 done 1.61
+scRNA GSM9234022 done 1.27
+scRNA GSM9234023 done 0.58
+exit 0
++ python scripts/fase4/rna_manifest.py
+GEO samples 109 matched columns 88 / 89
+exit 0
++ python scripts/fase4/rna_report.py
+historical effects checked 144 maximum rounding difference 4.984451974499038e-06
+exit 0
++ python -m unittest discover -s tests/fase4 -v
+test_capacity_is_confounded_with_rates (test_metabolismo.MetabolismoTest.test_capacity_is_confounded_with_rates) ... ok
+test_invalid (test_metabolismo.MetabolismoTest.test_invalid) ... ok
+test_mass_and_nonnegative_even_large_step (test_metabolismo.MetabolismoTest.test_mass_and_nonnegative_even_large_step) ... ok
+test_no_carbon_or_reduced_pool_no_production (test_metabolismo.MetabolismoTest.test_no_carbon_or_reduced_pool_no_production) ... ok
+test_null_and_reduced_models_ignore_missing_mechanism (test_metabolismo.MetabolismoTest.test_null_and_reduced_models_ignore_missing_mechanism) ... ok
+test_numerical_refinement_and_synthetic_null (test_metabolismo.MetabolismoTest.test_numerical_refinement_and_synthetic_null) ... ok
+test_predictions_and_folds (test_rho.PublishedTables.test_predictions_and_folds) ... ok
+test_exclude_whole_target_set (test_rho.SyntheticRho.test_exclude_whole_target_set) ... ok
+test_hgvs (test_rho.SyntheticRho.test_hgvs) ... ok
+test_leakage (test_rho.SyntheticRho.test_leakage) ... ok
+test_missing_duplicates (test_rho.SyntheticRho.test_missing_duplicates) ... ok
+test_null_and_position_weights (test_rho.SyntheticRho.test_null_and_position_weights) ... ok
+test_missing_series_is_not_independent_replication (test_rna.MissingSeries.test_missing_series_is_not_independent_replication) ... ok
+test_annotation_requires_two_markers_and_margin (test_rna.RnaMethods.test_annotation_requires_two_markers_and_margin) ... ok
+test_cpm_full_library_not_panel_denominator (test_rna.RnaMethods.test_cpm_full_library_not_panel_denominator) ... ok
+test_direction_does_not_average_away_disagreement (test_rna.RnaMethods.test_direction_does_not_average_away_disagreement) ... ok
+test_lodo_omits_whole_datasets_and_preserves_vst (test_rna.RnaMethods.test_lodo_omits_whole_datasets_and_preserves_vst) ... ok
+test_module_requires_three_eligible_genes (test_rna.RnaMethods.test_module_requires_three_eligible_genes) ... ok
+test_target_genes_cannot_assign_cells (test_rna.RnaMethods.test_target_genes_cannot_assign_cells) ... ok
+test_composition_and_units (test_rna.RnaOutputs.test_composition_and_units) ... ok
+test_no_mixed_units_in_module_summary (test_rna.RnaOutputs.test_no_mixed_units_in_module_summary) ... ok
+test_rdh12_identity (test_rna.RnaOutputs.test_rdh12_identity) ... ok
+test_sc_contrasts_have_no_cell_pvalues (test_rna.RnaOutputs.test_sc_contrasts_have_no_cell_pvalues) ... ok
+test_access_blocked (test_rush_contract.RushContract.test_access_blocked) ... ok
+test_baseline_leakage_rejected (test_rush_contract.RushContract.test_baseline_leakage_rejected) ... ok
+test_ftp_boundaries_and_insufficient (test_rush_contract.RushContract.test_ftp_boundaries_and_insufficient) ... ok
+test_grid_missing_and_duplicates_rejected (test_rush_contract.RushContract.test_grid_missing_and_duplicates_rejected) ... ok
+test_grouping_stable_with_repeated_eyes_visits (test_rush_contract.RushContract.test_grouping_stable_with_repeated_eyes_visits) ... ok
+test_original_eye_not_best_followup (test_rush_contract.RushContract.test_original_eye_not_best_followup) ... ok
+test_pairing_identity_and_direction (test_rush_contract.RushContract.test_pairing_identity_and_direction) ... ok
+test_reliability_and_repeat_requirements (test_rush_contract.RushContract.test_reliability_and_repeat_requirements) ... ok
+test_ties_preserved (test_rush_contract.RushContract.test_ties_preserved) ... ok
+test_units_missing_quality_duplicates_window (test_rush_visits.VisitContract.test_units_missing_quality_duplicates_window) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.447s
+
+OK
+exit 0
++ python -m scripts.fase4.rho_retreino
+[{'ensaio': 'Roushar', 'metodo': 'ridge_com_B', 'n_posicoes': 86, 'mae_T': np.float64(0.10808162081155183), 'mae_F_D': np.float64(0.10962122279996382), 'ganho': np.float64(-0.0015396019884119927), 'li95': np.float64(-0.007838717289852021), 'ls95': np.float64(0.005891545662514805), 'repeticoes': 2000, 'seed': 4711}, {'ensaio': 'Roushar', 'metodo': 'ols_sem_B', 'n_posicoes': 86, 'mae_T': np.float64(0.09183416336672953), 'mae_F_D': np.float64(0.09241589974741042), 'ganho': np.float64(-0.000581736380680889), 'li95': np.float64(-0.0030722466515083315), 'ls95': np.float64(0.001609992555397259), 'repeticoes': 2000, 'seed': 4711}]
+exit 0

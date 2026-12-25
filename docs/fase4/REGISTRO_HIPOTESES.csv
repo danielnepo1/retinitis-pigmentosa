@@ -1,0 +1,27 @@
+id,proposicao,estado_base,limite
+A01,Atlas 96 com 73 estritos,reproduzida,derivados versionados
+A02,Periodicidade robusta,não reproduzida,sem generalização da fase
+A03,Lacunas menores nos quatro genes,reproduzida,condicional ao pareamento
+M01,Enriquecimento em extremos,não reproduzida,q 0.969
+M02,Assimetria de códons,não reproduzida,q 0.978
+M03,Química e ganho estrutural,parcialmente reproduzida,efeito químico atenuado com controle
+M04,Transferência do limiar,contradita,MAE pior nesta reserva
+M05,Associações da rede,não reproduzida,24 testes
+R01,Decomposição dos pares RHO,reproduzida,descritiva
+R02,Ganho no ensaio de sinalização,não testada,alvo distinto
+U01,Valor incremental para EZ aos 48 meses,não testada,coorte restrita
+H01,Energia dos cones,inconclusiva,cenários dependentes das premissas
+H02,Resposta glial compartilhada,inconclusiva,mistura celular
+H03,NAD neuronal,inconclusiva,interação imposta
+H04,Estabilidade além do tráfego,inconclusiva,falta estabilidade experimental pareada
+H05,Correção de RNA de USH2A,não testada,prognóstico não testa correção
+H06,Ferro e epitélio,inconclusiva,depende do estado inicial
+H07,Canais e morte celular,inconclusiva,teste espacial sem suporte
+H08,Regeneração endógena,inconclusiva,conectividade
+H09,Integração de enxerto,inconclusiva,sobrevida não estabelece integração
+H10,Função assistida,inconclusiva,dispositivo e treino
+H01+H03,Interação,não testada,apenas simulação
+H01+H05,Interação,não testada,apenas simulação
+H01+H06,Interação,não testada,apenas simulação
+H02+H08,Interação,não testada,apenas simulação
+H09+H10,Interação,não testada,apenas simulação
