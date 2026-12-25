@@ -1,4 +1,4 @@
-"""Estimativas empíricas por par virtual. Sem inferência populacional."""
+"""Empirical estimates by virtual pair, no population inference."""
 
 from collections import defaultdict
 from statistics import fmean

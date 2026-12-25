@@ -1,0 +1,75 @@
+{
+  "hypothesis_id": "LAB-B",
+  "model_id": "B",
+  "model_version": "1.0",
+  "protocol_version": "1.0",
+  "mode": "SYNTHETIC",
+  "research_question": "Does raising capacity alter the ATP fraction in the face of persistence?",
+  "biological_context": "H01 · abstract energy compartment",
+  "initial_state": {
+    "G": 1.05,
+    "L": 1.05,
+    "P": 0.2,
+    "C": 0.0,
+    "N": 0.6050000000000001,
+    "H": 0.495,
+    "A": 0.4,
+    "D": 0.6
+  },
+  "units": {
+    "G": "dimensionless",
+    "L": "dimensionless",
+    "P": "dimensionless",
+    "C": "dimensionless",
+    "N": "dimensionless",
+    "H": "dimensionless",
+    "A": "dimensionless",
+    "D": "dimensionless"
+  },
+  "mechanism": "M3",
+  "intervention_or_parameter_change": {
+    "name": "Relative capacity increase",
+    "strength": 0.35,
+    "start": 0
+  },
+  "comparison_groups": [
+    "control",
+    "scenario"
+  ],
+  "experimental_unit": "Replicated virtual unit",
+  "controls": [
+    "No change",
+    "White 0",
+    "Default 1"
+  ],
+  "observation_schedule": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "time_unit": "τ",
+  "unit": "a.u.",
+  "instrument_ids": [
+    "atp",
+    "nad"
+  ],
+  "primary_endpoint": "A",
+  "analysis_plan": "Final paired differences in τ=4, mean and empirical quantis 2.5–97.5%. Reference Δ=0.",
+  "calibration_date": "Synthetic scale 0–1. No biological adjustment.",
+  "held_out_validation_date": "Feng RCS and P4 in different analyses with frozen forecasts.",
+  "falsification_criterion": "If Δ ATP ≤ 0.04, gain above the noise not shown in the scenario.",
+  "uncertainty_plan": "Uniform initial variation ±0.02 per unit. Uniform independent reading error ±0.01. No imputation.",
+  "resource_budget": {
+    "replicas": 8,
+    "max_readings": 1024
+  },
+  "seed": 42,
+  "solver_config": {
+    "method": "sequential balance",
+    "step": 0.02,
+    "atol": 1e-10,
+    "rtol": 0
+  }
+}

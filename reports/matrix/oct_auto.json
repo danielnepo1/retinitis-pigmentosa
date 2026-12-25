@@ -1,0 +1,137 @@
+{
+  "anchors": 275,
+  "anchors_sha256": "b2c40f2c674128fb2fe5de9211f5d4ca5c217c37c0eb897044ec1991f78316a4",
+  "annotations": "ae61b43b11c51f39a755b3b63ba4a6353adb99b1e581792c360caa6740df2611",
+  "degradation": {
+    "linear": {
+      "high": 8.216752,
+      "low": 0.884314,
+      "mean": 3.639256
+    },
+    "spline": {
+      "high": 8.551422,
+      "low": 0.784973,
+      "mean": 3.708328
+    }
+  },
+  "dimensions": {
+    "496×512": 275
+  },
+  "exploratory": {
+    "caution": "Review motivated by errors already seen. Still requires independent data.",
+    "degradation": {
+      "linear": {
+        "high": 0.424914,
+        "low": 0.246657,
+        "mean": 0.332508
+      },
+      "spline": {
+        "high": 0.381018,
+        "low": 0.18581,
+        "mean": 0.278665
+      }
+    },
+    "metrics": {
+      "anchors": {
+        "bias": -0.109539,
+        "border_mae": [
+          4.251289,
+          4.411946
+        ],
+        "border_p95": [
+          42.670937,
+          40.238125
+        ],
+        "mae": 1.490491,
+        "p95": 5.3
+      },
+      "linear": {
+        "bias": -0.213946,
+        "border_mae": [
+          7.237124,
+          7.037622
+        ],
+        "border_p95": [
+          26.831719,
+          25.689219
+        ],
+        "mae": 1.768653,
+        "p95": 5.356562,
+        "projected": 0
+      },
+      "spline": {
+        "bias": -0.199836,
+        "border_mae": [
+          7.514281,
+          7.329174
+        ],
+        "border_p95": [
+          24.573744,
+          23.644035
+        ],
+        "mae": 1.634573,
+        "p95": 4.648879,
+        "projected": 0
+      }
+    },
+    "protocol": "paired-support-v1"
+  },
+  "fidelity": "F2",
+  "hidden": 255,
+  "images_sha256": "5d817c4acac3120385a55b875ced8e29fb3403f2010eac132f1ba58fba617b44",
+  "layers": [
+    "ILM",
+    "OBRPE"
+  ],
+  "limits": [
+    "Automatic extraction restricted to both external borders.",
+    "Partition by volume. Physical orientation, scale and bond between unconfirmed participants.",
+    "Readings reported only in the resized grid of 512 × 512 px."
+  ],
+  "metrics": {
+    "anchors": {
+      "bias": -4.462694,
+      "border_mae": [
+        10.105931,
+        14.589246
+      ],
+      "border_p95": [
+        97.355,
+        115.813125
+      ],
+      "mae": 5.615945,
+      "p95": 24.712812
+    },
+    "linear": {
+      "bias": -3.706989,
+      "border_mae": [
+        9.652144,
+        12.810671
+      ],
+      "border_p95": [
+        48.64375,
+        60.724687
+      ],
+      "mae": 5.075402,
+      "p95": 17.266094,
+      "projected": 0
+    },
+    "spline": {
+      "bias": -3.464776,
+      "border_mae": [
+        9.743409,
+        12.949851
+      ],
+      "border_p95": [
+        41.852357,
+        53.462421
+      ],
+      "mae": 5.064236,
+      "p95": 16.529026,
+      "projected": 0
+    }
+  },
+  "protocol": "oct5k-rasti-gradient-v1",
+  "unit": "px",
+  "volumes": 20
+}

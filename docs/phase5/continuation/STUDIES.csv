@@ -1,0 +1,18 @@
+id,proposition,status,scope_or_input_minimum,source
+X01,Obtaining a quantitative activation panel in light of Scott 2019,COMPLETED,34 missense in 33 positions confirmed in two versions of the same table,RHO.md
+X02,T ≥0.70 implies signal ≥0.70 in the targeted panel,REFUTED WITHIN SCOPE,9 out of 23 were below the signal cutoff. Five persist when taking the margins into account,RHO.md
+X03,Include T in B reduces reporter's MAE in the targeted panel,INCONCLUSIVE,Gain interval with readjustment includes zero,RHO.md
+X04,The expanded model from the targeted panel outperforms the mean at new positions in the colony panel,REFUTED WITHIN SCOPE,20 distinct positions. MAE 0.449 versus 0.269 for the mean,RHO.md
+X05,Specific disagreement of the same variant in human rods,UNTESTED,It would require basal and evoked signal and functional quantity in the same context,RHO.md
+X06,Six metabolites measured in the same unit in whole retina,COMPLETED,Nmnat1 P4. Six samples per group,ENERGY.md
+X07,ATP proportional to NAD+ improves against persistence in P4,INCONCLUSIVE,Uncertain and scale sensitive gain,ENERGY.md
+X08,ATP proportional to tissue glucose improves in view of persistence in P4,REFUTED WITHIN SCOPE,Secondary contrast of peaks without multiplicity adjustment,ENERGY.md
+X09,Tissue ATP as an indicator of cones,PARTIALLY COMPLETED,Averages per arm and Arr3 marking. No functional link between tests,ENERGY.md
+X10,Consistent regional IDUA bias in healthy RPE,INCONCLUSIVE,Four pairs with signal inversion after filter,LYSOSOMES.md
+X11,Identification of causal compartment of IDUA retinal deficiency,UNTESTED,Requires active enzyme and substrate measured in RPE and comparable photoreceptors,LYSOSOMES.md
+X12,Late glial CLRN1 decrease recurs in USH2A and USH1C,REFUTED WITHIN SCOPE,Four positive contrasts in 21 organoids without population replication,RNA.md
+X13,Neuronal markers and support maintenance after ASCL1,INCONCLUSIVE,Depth dependence and rare detection of the support panel,RNA.md
+X14,Sign of bipolar markers after YAP does not depend on file,REFUTED WITHIN SCOPE,Direction reverses when omit control file in grouped material,RNA.md
+X15,Check original and revised Hirami rules,COMPLETED,Five documents checked. Version 2.3 corrects FST direction,CLINICAL.md
+X16,Delimiting possible agreement between sensitivity and tasks in PIONEER,COMPLETED,Zero to four participants with both documented improvements. Direction remains unidentified.,CLINICAL.md
+X17,Estimate agreement observed in a comparable visit and condition,BLOCKED BY DATA,Authorized joint table and denominators by visit. See PENDING_ACCESS.md,CLINICAL.md

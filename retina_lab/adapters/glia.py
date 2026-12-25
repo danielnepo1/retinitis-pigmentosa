@@ -1,4 +1,4 @@
-"""Reanálise C. Mantém separados os desenhos de Lee e os pools de organoides."""
+"""Reanalysis C. Keeps Lee's drawings and organoid pools separate."""
 
 import csv
 import math
@@ -36,7 +36,7 @@ def _read(root, name):
 
 def _check(value, reference):
     if not math.isclose(value, float(reference), abs_tol=1e-10, rel_tol=0):
-        raise ValueError("Resultado de glia divergente da referência da Fase 5")
+        raise ValueError("Diverging glia result of Phase 5 reference")
 
 
 def _interaction(rows, design, quality, panel):
@@ -53,7 +53,7 @@ def _interaction(rows, design, quality, panel):
             continue
         n, k = int(row["total"]), int(row["positivas"])
         if n < 20 or not 0 <= k <= n or row["gsm"] in seen:
-            raise ValueError("Cobertura insuficiente, fração inválida ou GSM repetido")
+            raise ValueError("Insufficient coverage, invalid fraction or repeated GSM")
         seen.add(row["gsm"])
         fractions[row["grupo"], int(row["dia"])].append(100 * k / n)
     if {key: len(v) for key, v in fractions.items()} != {
@@ -62,7 +62,7 @@ def _interaction(rows, design, quality, panel):
         (exposed, 0): 1,
         (exposed, 4): 1,
     }:
-        raise ValueError("Desenho de Lee incompleto ou incompatível")
+        raise ValueError("Incomplete or incompatible Lee design")
     baseline = fractions[exposed, 0][0] - fractions["controle", 0][0]
     contrasts = [fractions[exposed, 4][0] - c - baseline for c in fractions["controle", 4]]
     return {
@@ -91,7 +91,7 @@ def _lee(root):
 
 
 def _organoids(root):
-    """Recalcula razões por classe. Cada par condição/dia tem só um pool por braço."""
+    """Recalculates class ratios. Each condition/day pair has only one pool per arm."""
     pairs = defaultdict(dict)
     ids = {}
     for row in _read(root, "organoides_pseudobulk"):
@@ -101,11 +101,11 @@ def _organoids(root):
         key = (row["etiologia"], row["dia"], row["anotacao"], row["gene"])
         sample = row["amostra"]
         if group in pairs[key] or ids.setdefault(sample, (*key[:2], group)) != (*key[:2], group):
-            raise ValueError("Identidade de pool inconsistente")
+            raise ValueError("Consistent pool identity")
         k, n = int(row["contagem"]), int(row["biblioteca"])
         cells = int(row["celulas"])
         if n <= 0 or not 0 <= k <= n or not 0 < cells <= int(row["total_celulas"]):
-            raise ValueError("Contagem ou denominador inválido")
+            raise ValueError("Invalid count or denominator")
         pairs[key][group] = {"cpm": 1e6 * k / n, "celulas": cells}
     checks = {
         (r["etiologia"], r["dia"], r["anotacao"], r["gene"]): r
@@ -113,14 +113,14 @@ def _organoids(root):
         if r["classe"] == "Glia_de_Muller" and r["gene"] in ("CLRN1", "STAT3")
     }
     if pairs.keys() != checks.keys() or len(pairs) != 24 or len(ids) != 12:
-        raise ValueError("Conjunto de organoides diferente do recorte congelado")
+        raise ValueError("Organoid set other than frozen cut")
     result = {}
     for key, arms in pairs.items():
         if set(arms) != {"afetada", "controle"}:
-            raise ValueError("Contraste sem controle ou condição afetada")
+            raise ValueError("Contrast without control or condition affected")
         eligible = all(a["celulas"] >= 20 and a["cpm"] >= 1 for a in arms.values())
         if eligible != bool(int(checks[key]["elegivel"])):
-            raise ValueError("Elegibilidade divergente")
+            raise ValueError("Diversifying eligibility")
         effect = None
         if eligible:
             effect = math.log2((arms["afetada"]["cpm"] + 1) / (arms["controle"]["cpm"] + 1))
@@ -130,7 +130,7 @@ def _organoids(root):
 
 
 def _ambiguity(root):
-    """Diagnóstico de posto, não estima um mecanismo ou eficácia."""
+    """Post diagnosis, does not estimate a mechanism or efficacy."""
     rd10 = {}
     for row in _read(root, "prox1_acuidade"):
         if (row["modelo"], row["painel"]) != ("rd10", "7i"):
@@ -139,8 +139,8 @@ def _ambiguity(root):
         _check(delta, row["diferenca"])
         age = row["idade_medida"]
         if delta < 0 or age in rd10:
-            raise ValueError("Recorte rd10 incompatível com o diagnóstico não negativo")
-        # Δ = P + I. Os extremos projetam o mesmo contraste observado.
+            raise ValueError("Cut rd10 incompatible with non-negative diagnosis")
+        # Δ = P + I. The extremes project the same contrast observed.
         extremes = {"preservacao": (delta, 0.0), "integracao": (0.0, delta)}
         rd10[age] = {
             "delta_escala_planilha": delta,
@@ -148,7 +148,7 @@ def _ambiguity(root):
             "residuos_ajuste": {name: delta - (p + i) for name, (p, i) in extremes.items()},
         }
     if set(rd10) != {"25", "35", "45", "60"}:
-        raise ValueError("Faltam idades rd10")
+        raise ValueError("Missing ages rd10")
     return {
         "rd10": rd10,
         "interpretacao": "P + I tem posto 1 para 2 contribuições por idade. "
@@ -157,7 +157,7 @@ def _ambiguity(root):
 
 
 def analyze(root: Path) -> dict:
-    """Aplica o protocolo 5E e o recorte de Müller de 5F a derivados locais."""
+    """Apply protocol 5E and the 5F Müller cut to local derivatives."""
     panels = _lee(root)
     pools = _organoids(root)
     primary = panels["SMART"]["principal"]["ciclo"]["interacao_pp"]

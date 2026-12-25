@@ -1,4 +1,4 @@
-"""Distingue o teste de superfície de RHO dos controles de sinal em levedura."""
+"""Distinguish RHO surface test from yeast signal controls."""
 
 from collections import defaultdict
 from statistics import fmean, median
@@ -10,7 +10,7 @@ _NORMALIZATION = "resultados/fase5_ext/rho/normalizacao.csv"
 _PREDICTIONS = "resultados/fase5/rho/predicoes.csv"
 _PERFORMANCE = "resultados/fase5/rho/desempenho.csv"
 _CONTRASTS = "resultados/fase5/rho/contrastes.csv"
-# Edições fixadas em manifests/{fase5_ext,fase5}/integridade.csv.
+# Issues set in manifests/{phase5_ext,phase5}/integrity.csv.
 _HASHES = {
     _CONTROLS: "f67fac69bbf24464f48d86e52233119a5768007145b0199f09ec81b8187e4781",
     _NORMALIZATION: "86adb169fc551cce370932fc750cf3cb0359226aa5d3a50d1c86958c3d57cbc1",
@@ -26,7 +26,7 @@ def _controls():
         if row["troca"] in ("WT", "VETOR"):
             samples[row["tabela"], row["troca"]].append(float(row["sinal"]))
     tables = sorted({t for t, _ in samples})
-    # Verificação contra os denominadores publicados. Nenhuma troca entra no ajuste.
+    # Check against published denominators. No change enters the adjustment.
     for row in _rows(_NORMALIZATION, _HASHES):
         for kind, column in (("WT", "WT"), ("VETOR", "vetor")):
             _equal(median(samples[row["tabela"], kind]), row[column])
@@ -54,7 +54,7 @@ def _controls():
 
 
 def _surface():
-    """Reavalia as predições congeladas sem otimizar parâmetros sobre Roushar."""
+    """Reevaluate frozen predictions without optimizing parameters on Roushar."""
     panels = defaultdict(list)
     for row in _rows(_PREDICTIONS, _HASHES):
         if row["ajuste"] == "dois_basais" and row["painel"] in ("McKee", "Transporte"):
@@ -67,7 +67,7 @@ def _surface():
         or (len(train), len(fit_positions), len(test), len(test_positions)) != (653, 47, 102, 74)
         or any(r["grupo"] != "externo" for r in test)
     ):
-        raise ValueError("Partição de superfície inválida ou posições compartilhadas")
+        raise ValueError("Invalid surface partition or shared positions")
 
     def external(path):
         return [
@@ -96,7 +96,7 @@ def _surface():
 
 
 def audit():
-    """Auditoria descritiva. Nenhum parâmetro é transferido ao simulador."""
+    """Descriptive audit. No parameter is transferred to the simulator."""
     surface = _surface()
     controls = _controls()
     lower, upper = surface["historical_ci95"]

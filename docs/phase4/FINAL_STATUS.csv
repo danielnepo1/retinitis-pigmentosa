@@ -1,0 +1,32 @@
+id,proposition,final_status,limit
+A01,"Atlas of 96 genes, 73 meeting strict criteria",reproduced,versioned derivatives
+A02,Robust periodicity,not reproduced,without generalization of the phase
+A03,Smaller gaps in the four genes,reproduced,conditional to matching
+M01,Enrichment at extremes,not reproduced,q 0.969
+M02,Asymmetries of codons,not reproduced,q 0.978
+M03,Chemistry and structural gain,partially reproduced,chemical effect attenuated with control
+M04,Transfer of the threshold,contradicted,MAE was worse in this holdout set
+M05,Network associations,not reproduced,24 testes
+R01,Decomposition of RHO pairs,reproduced,descritiva
+R02,Gain in the signaling test,not tested,"S2 absent, no signage test"
+U01,Incremental value for EZ at 48 months,not tested,"ACCESS-BLOKE, Synthetic Contract Only"
+H01,Cones energy,inconclusive,"Conditional scenarios, without calibration cohort"
+H02,Shared glial response,inconclusive,"Divergence of RNA, without causal glial response test"
+H03,Neuronal NAD,inconclusive,Variable signal H01/NAD interaction
+H04,Stability beyond traffic,inconclusive,Surface prediction does not establish stability or function
+H05,USH2A RNA Correction,not tested,prognosis does not test correction
+H06,Iron and epithelium,inconclusive,depends on the initial state
+H07,Channels and Cell Death,inconclusive,unsupported spatial test
+H08,Endogenous regeneration,inconclusive,Limited duration of preclinical evidence
+H09,Integration of grafts,inconclusive,"Initial human survival, uncertain integration"
+H10,Assisted function,inconclusive,Initial human evidence in selected tasks
+H01+H03,Interaction,not tested,simulation only
+H01+H05,Interaction,not tested,simulation only
+H01+H06,Interaction,not tested,simulation only
+H02+H08,Interaction,not tested,simulation only
+H09+H10,Interaction,not tested,simulation only
+R03,Separation improves surface in Roushar,not reproduced,small difference and CI with retraining includes zero
+R04,T improves B in Roushar,reproduced,"retrospective comparison in the trial, classification restricted to the calculation"
+R05,M3 exceeds M0 per McKee segment,contradicted,3 segments
+E01,Uniform CLRN1 and STAT3 changes across series,contradicted,heterogeneous descriptive contrasts
+E02,RDH12 Overlay,reproduced,20 columns in 21862 genes

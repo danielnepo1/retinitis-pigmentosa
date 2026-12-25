@@ -1,21 +1,21 @@
 # Retina Lab Engine v1.0
 
-Centro local de pesquisa computacional sobre retinose pigmentar. **Análises** reprocessa derivados públicos versionados. **Experimentos** gera cenários sintéticos pareados para examinar premissas. A distinção permanece no protocolo, nos resultados e na bancada. Nenhum cenário demonstra recuperação visual ou indica tratamento.
+Retina Lab supports local computational research on retinitis pigmentosa. **Analysis** reprocesses versioned public data derivatives. **Experiments** generates paired synthetic scenarios to examine assumptions. Protocols, results and the bench maintain this distinction. No scenario demonstrates visual recovery or indicates treatment.
 
-[Relatório e prioridades](RELATORIO.md) · [Base](BASE.md) · [Auditoria independente](AUDITORIA.md) · [Referência numérica](../../resultados/lab/reference.json)
+[Report and priorities](REPORT.md) · [Base](BASE.md) · [Independent audit](AUDIT.md) · [Numeric reference](../../results/lab/reference.json)
 
-## Primeira execução
+## Getting started
 
-Use a raiz desta revisão em Linux com Python 3.12. O núcleo e a interface funcionam sem rede, serviço de IA, instalação externa ou compilação de JavaScript. O servidor é individual e não tem autenticação própria. Mantenha-o em localhost ou atrás de um acesso privado autenticado.
+Start from the repository root on Linux with Python 3.12. The core and interface work offline without an AI service, additional installations or JavaScript compilation. The single-user server has no built-in authentication. Keep it on localhost or behind authenticated private access.
 
 ~~~sh
 python -m retina_lab verify
 python -m retina_lab serve
 ~~~
 
-Abra **http://127.0.0.1:3000**. Em **Bancada**, escolha A e consulte a evidência. Abra **Configurar simulação**, mantenha a semente 42 e execute. Em **Alterar configuração**, troque o incremento de 0,35 para 0. Compare os contrastes. O deslocamento de tráfego desaparece sem deslocar o sinal. Veja em **Análises** os dados de Scott que motivam a pergunta. As ilustrações do projeto são desenhos conceituais, sem conteúdo de microscopia ou de participantes.
+Open **http://127.0.0.1:3000**. In **Bench**, choose A and review the evidence. Select **Configure simulation**, keep seed 42 and run. Edit the configuration and change the increment from 0.35 to 0. Compare the contrasts. The trafficking shift disappears without shifting the signal. See Scott’s motivating data in **Analysis**. Illustrations are conceptual drawings and contain no microscopy or participant data.
 
-Em **Projetos**, veja H01–H10, as hipóteses rivais, os bloqueios e a prioridade de investigação. Em **Caderno**, filtre os 70 registros, examine os protocolos, o atlas e o histórico local. Em uma execução, confira a dispersão por tempo, os controles, o registro de eventos e a proveniência. A reexecução verifica o hash com uma computação nova. Exportar baixa um pacote ZIP para reprodução.
+In **Projects**, review H01–H10, competing hypotheses, blockers and priorities. In **Notebook**, filter 70 records and examine protocols, the atlas and local history. Inspect time dispersion, controls, event logs and provenance for each run. Replay recomputes the hash. Export a ZIP file for reproduction.
 
 ## CLI
 
@@ -32,57 +32,57 @@ python -m retina_lab run C --until 2
 python -m retina_lab history
 ~~~
 
-Copie os identificadores de 64 caracteres da saída, substituindo ID, ID1 e ID2. Compare apenas execuções completas da mesma família no mesmo ambiente.
+Copy the 64-character identifiers of the output, replacing ID, ID1 and ID2. Compare only complete executions of the same family in the same environment.
 
 ~~~sh
 python -m retina_lab resume ID
 python -m retina_lab replay ID
 python -m retina_lab compare ID1 ID2
-python -m retina_lab export ID pacote.zip
+python -m retina_lab export ID package.zip
 ~~~
 
-Para um novo protocolo, copie [A](../../protocols/lab/A.json), [B](../../protocols/lab/B.json) ou [C](../../protocols/lab/C.json) para fora da pasta congelada. Use JSON ou, opcionalmente, YAML com PyYAML 6.0.3 instalado em ambiente virtual por `python -m pip install -r retina_lab/requirements.txt`. O arquivo precisa ser válido antes das opções da CLI. Campos editáveis nesta edição:
+For a new protocol, copy [A](../../protocols/lab/A.json), [B](../../protocols/lab/B.json) or [C](../../protocols/lab/C.json) out of the frozen directory. Use JSON or optionally YAML with PyYAML 6.0.3 installed in virtual environment by `python -m pip install -r retina_lab/requirements.txt`. The file needs to be valid before CLI options. Editable fields in this edition:
 
-| Campo | Valores admitidos |
+| Field | Values admitted |
 |---|---|
-| seed | Inteiro de 0 a 2147483647 |
-| resource_budget.replicas | 2 a 32 |
-| intervention_or_parameter_change.strength | 0 a 0,5 em A e C. 0 a 1 em B |
-| mechanism | M0 a M4 em B |
-| observation_schedule | Inteiros crescentes de 0 a 4, incluindo os extremos |
+| seed | Integer from 0 to 2147483647 |
+| resource_budget.replicas | 2 to 32 |
+| intervention_or_parameter_change.strength | 0 to 0.5 in A and C. 0 to 1 in B |
+| mechanism | M0 to M4 in B |
+| observation_schedule | Strictly increasing integers from 0 to 4, including both endpoints |
 
-As três perguntas, unidades, controles e planos analíticos ficam vinculados ao modelo. Outra pergunta exige implementar e versionar o respectivo contrato e testes. O laboratório não ajusta modelos novos com o conjunto de teste. Os dados públicos já conhecidos servem à reprodução retrospectiva. Não importe dados reservados neste ambiente. Um ajuste futuro com resultado inédito precisa de avaliador separado e armazenamento segregado.
+Each of the three questions has its own model, units, controls and analysis plan. A new question requires implementing, versioning and testing its contract. The lab does not fit new models on the test set. Known public data support retrospective reproduction. Keep held-out data out of this environment. Future validation with unseen outcomes requires a separate evaluator and segregated storage.
 
-## Arquitetura, identidade e retomada
+## Architecture, identity and resumption
 
-1. [Evidências](../../retina_lab/evidence/registry.py) liga os adaptadores a hashes [congelados](../../manifests/lab/inputs.json). Arquivos herdados preservam a proveniência da [continuidade](../fase5/continuidade/FONTES.csv). A aplicação não baixa matrizes. Os painéis HTML anteriores permanecem disponíveis sem modificação.
-2. [Biologia](../../retina_lab/biology/state.py) inicializa uma unidade virtual por réplica e cópias pareadas entre condições. Cada cenário tem transições explícitas. Quantidades desconhecidas ficam ausentes. Veja as [fichas](RELATORIO.md).
-3. [Desenho](../../retina_lab/core/experiment.py) aceita exclusivamente combinações verificadas, com unidades, orçamento e instrumentos compatíveis. O motor congela uma cópia do plano antes da primeira etapa.
-4. [Instrumentos](../../retina_lab/equipment/registry.py) observam somente o canal contratado. Os [leitores](../../retina_lab/equipment/archive.py) verificam os arquivos originais de derivados. Não há instrumentos biologicamente calibrados nesta edição.
-5. [Agendamento](../../retina_lab/core/scheduler.py) usa fila serial, trava local e substituição atômica por etapa. Ordem fixa de tempo, instrumento e unidade. O basal precede a intervenção, cada lote virtual ocupa um turno, e cada etapa termina antes da seguinte. Não há espera biológica real. O servidor local processa um trabalho de simulação por vez. O orçamento limita leituras e réplicas, sem reserva física de RAM ou escalonador distribuído.
-6. [Análise](../../retina_lab/analysis/validation.py) usa apenas observações e compara cenários pareados. Os três adaptadores de reanálise mantêm os desenhos históricos. O [planejador](../../retina_lab/analysis/planner.py) ordena prioridades explícitas.
-7. [Bancada](../../retina_lab/dashboard/) consome a API local. A API recebe apenas protocolos ou identificadores. Não há rota de edição de valores, pesos, leituras ou decisões.
+1. [Evidence](../../retina_lab/evidence/registry.py) connects adapters to hashes [frozen](../../manifests/lab/inputs.json). Inherited archives preserve the provenance of [continuity](../phase5/continuation/SOURCES.csv). The application does not download matrices. Previous HTML panels remain available without modification.
+2. [Biology](../../retina_lab/biology/state.py) initializes a virtual unit per replicate and paired copies between conditions. Each scenario has explicit transitions. Unknown quantities are absent. See [model descriptions](REPORT.md).
+3. [Design](../../retina_lab/core/experiment.py) accepts exclusively verified combinations, with compatible units, budget and instruments. The engine freezes a copy of the plan before the first step.
+4. [Instruments](../../retina_lab/equipment/registry.py) only observe the contracted channel. The [readers](../../retina_lab/equipment/archive.py) check the original derivative files. There are no biologically calibrated instruments in this issue.
+5. The [scheduler](../../retina_lab/core/scheduler.py) uses a serial queue, a local lock and atomic replacement at each step. Time, instrument and unit follow a fixed order. Baseline precedes intervention. Each virtual batch takes one turn, and each step ends before the next. The local server processes one simulation at a time without waiting for biological time to pass. The budget limits readings and replicates. It does not reserve RAM or schedule distributed work.
+6. [Analysis](../../retina_lab/analysis/validation.py) uses only observations and compares paired scenarios. The three re-analysis adapters maintain historical designs. The [planner](../../retina_lab/analysis/planner.py) directs explicit priorities.
+7. [Bench](../../retina_lab/dashboard/) consumes the local API. The API only receives protocols or identifiers. There is no editing route for values, weights, readings or decisions.
 
-A identidade inclui a base, os arquivos Python, o ambiente, hashes das entradas e o protocolo completo com versão, estado inicial, mudanças, solver e semente. O conteúdo é serializado em JSON canônico ordenado dentro desta implementação, com SHA-256. Cada fluxo MT19937 é endereçado por semente, família e réplica. Para as leituras entram ainda grupo, instrumento e instante. Manter os endereços comuns entre configurações controla ruído nas diferenças. A agenda não desloca o fluxo. A identidade detecta alterações acidentais e não equivale a assinatura digital.
+Identity includes the base, Python files, environment, input hashes and complete protocol with version, initial status, changes, solver and seed. The content is serialized in canonical JSON ordered within this implementation, with SHA-256. Each MT19937 stream is addressed by seed, family and replica. For readings, there are also groups, instruments and instants. Sharing addresses across settings controls noise in differences. The schedule doesn't shift the flow. Identity detects accidental changes and does not provide a digital signature.
 
-Em `resultados/lab/runs/`, ignorado pelo Git, cada JSON contém um checkpoint verificável. O log audit.jsonl anota eventos de execução, retomada ou replay, tempo UTC e custo real em segundos fora do conteúdo determinístico. Repetir a identidade reutiliza o registro. Se uma parada anterior ao progresso salvo for solicitada, o motor preserva o histórico e recusa a solicitação. Em caso de interrupção, a última etapa incompleta será recalculada a partir da última barreira persistida. Reinicie o processo após mudar código.
+In `results/lab/runs/`, ignored by Git, each JSON contains a verifiable checkpoint. The log audit.jsonl notes running, resuming or replaying events, UTC time and actual cost in seconds outside of deterministic content. Repeat identity reuses the record. If a stop prior to progress is requested, the engine preserves the history and refuses the request. In the event of interruption, the last incomplete step shall be recalculated from the last remaining barrier. Restart the process after changing code.
 
-O pacote ZIP de uma simulação inclui código Python, plano, estados, medições sintéticas, versão e hashes. Extraia em uma cópia limpa da [base exata](BASE.md) no mesmo ambiente e execute o comando de LEIA-ME.txt. Os derivados reais ficam na base. O pacote não inclui o painel web, as fontes externas nem dados individuais. Para a distribuição completa use a branch do laboratório.
+The ZIP package of a simulation includes Python code, plan, states, synthetic measurements, version and hashes. Extract on a clean copy of [exact basis](BASE.md) in the same environment and execute the command of README.txt. The real derivatives are at the base. The package does not include the web panel, external sources or individual data. For full distribution use the laboratory branch.
 
-## Reprodução e fronteiras
+## Reproduction and limitations
 
 ~~~sh
 python -m unittest discover -s tests/lab -v
 python -m retina_lab verify
 ~~~
 
-A segunda rotina confere [arquivos da distribuição](../../manifests/lab/release.json), reanalisa A–C em armazenamento temporário, roda simulações e replay e compara com a referência. Em ambiente igual, exige hashes idênticos. Entre ambientes, compara métricas, decisões e resumos numéricos com tolerância absoluta de 10⁻¹⁰. Essa equivalência não testa cada ponto da trajetória. A paridade entre plataformas distintas não foi demonstrada. Use Python 3.12.14 em Linux x86_64 glibc 2.41 para a referência.
+The second command verifies [distribution files](../../manifests/lab/release.json), re-analyzes A–C in temporary storage, runs simulations and replay and compares with the reference. In an equal environment, it requires identical hashes. Between environments, compare metrics, decisions and numerical summaries with absolute tolerance of 10⁻¹⁰. This equivalence does not test each point of the trajectory. The parity between different platforms has not been demonstrated. Use Python 3.12.14 on Linux x86_64 glibc 2.41 for reference.
 
-O teste opcional `PYTHONPATH=. python tests/lab/browser.py` usa Playwright 1.62.0 e Chromium em porta temporária. As regressões anteriores seguem o [procedimento rápido](../fase5/continuidade/REPRODUZIR.md). Os logs documentam a execução sem regeneração dos estudos originais.
+Optional test `PYTHONPATH=. python tests/lab/browser.py` uses Playwright 1.62.0 and Chromium on a temporary port. Previous regressions follow the [rapid procedure](../phase5/continuation/REPRODUCE.md). The logs document the execution without regeneration of the original studies.
 
-## Dependências e interoperabilidade
+## Dependencies and interoperability
 
-- O solver discreto conserva o esquema histórico. [solve_ivp](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html) exigiria justificar uma EDO contínua e testar equivalência. SciPy já integra o ambiente histórico. O núcleo não a exige.
-- Os cenários ainda não têm cinética fisiológica e unidades suficientes para reivindicar representação validada em [SBML](https://sbml.org/). Protocolos JSON não implementam [SED-ML](https://sed-ml.org/). O ZIP não é OMEX. A adoção de [BioSimulators](https://github.com/biosimulators/Biosimulators_utils) requer testes de ida e volta de modelos e eventos.
-- Não houve importação de [BioModels](https://biomodels.org/). Exigir publicação, licença, versão, unidades e reprodução de referência antes de usar. [OME](https://www.openmicroscopy.org/) é pertinente quando existirem imagens e metadados ópticos autorizados. Os formatos futuros não foram instalados ou certificados.
-- A interface inclui Inter latino de @fontsource-variable/inter 5.2.8 ([OFL](../../retina_lab/dashboard/inter-LICENSE.txt)) e símbolos de lucide-static 0.468.0 ([licenças](../../retina_lab/dashboard/lucide-LICENSE.txt)). Não carrega bibliotecas de terceiros em tempo de execução. PyYAML opcional usa licença MIT. A base histórica não concede uma licença geral de redistribuição de estudos.
+- The discrete solver keeps the historical scheme. [solve_ivp](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html) would require justifying a continuous ODE and testing equivalence. SciPy is part of the historical environment. The core doesn't require it.
+- The scenarios still do not have enough physiological kinetics and units to claim validated representation in [SBML](https://sbml.org/). JSON Protocols do not implement [SED-ML](https://sed-ml.org/). ZIP isn't OMEX. The adoption of [BioSimulators](https://github.com/biosimulators/Biosimulators_utils) requires round-trip testing of models and events.
+- No import of [BioModels](https://biomodels.org/). Require publication, license, version, units and reference playback before use. [OME](https://www.openmicroscopy.org/) is relevant when there are authorised optical images and metadata. Future formats have not been installed or certified.
+- The interface includes Inter Latin from @fontsource-variable/inter 5.2.8 ([OFL](../../retina_lab/dashboard/inter-LICENSE.txt)) and symbols of lucide-static 0.468.0 ([licenses](../../retina_lab/dashboard/lucide-LICENSE.txt)). Do not load third party libraries in runtime. PyYAML optional uses MIT license. The historical basis does not grant a general permit for the redistribution of studies.

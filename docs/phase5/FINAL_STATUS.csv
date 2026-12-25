@@ -1,0 +1,54 @@
+id,proposition,status_phase4,status_phase5,scope_or_input_minimum,source
+A01,"Atlas of 96 genes, 73 meeting strict criteria",reproduced,COMPLETED,versioned derivatives,../phase4/FINAL_STATUS.csv
+A02,Robust periodicity,not reproduced,INCONCLUSIVE,without generalization of the phase,../phase4/FINAL_STATUS.csv
+A03,Smaller gaps in the four genes,reproduced,COMPLETED,conditional to matching,../phase4/FINAL_STATUS.csv
+M01,Enrichment at extremes,not reproduced,INCONCLUSIVE,q 0.969,../phase4/FINAL_STATUS.csv
+M02,Asymmetries of codons,not reproduced,INCONCLUSIVE,q 0.978,../phase4/FINAL_STATUS.csv
+M03,Chemistry and structural gain,partially reproduced,PARTIALLY COMPLETED,chemical effect attenuated with control,../phase4/FINAL_STATUS.csv
+M04,Transfer of the threshold,contradicted,REFUTED WITHIN SCOPE,MAE was worse in this holdout set,../phase4/FINAL_STATUS.csv
+M05,Network associations,not reproduced,INCONCLUSIVE,24 testes,../phase4/FINAL_STATUS.csv
+R01,Decomposition of RHO pairs,reproduced,COMPLETED,descritiva,../phase4/FINAL_STATUS.csv
+R02,Gain in the signaling test,not tested,BLOCKED BY DATA,Chen’s final Dataset S2 with dictionary and scales. See PENDING_ACCESS.md,RHO.md
+U01,Incremental value for EZ at 48 months,not tested,BLOCKED BY DATA,"JAEB authorization, dictionary, grid and pairs eye/visit. See PENDING_ACCESS.md",CLINICAL.md
+H01,Cones energy,inconclusive,PARTIALLY COMPLETED,Three contrasts in different domains. A joint test in cones is missing.,METABOLISM.md
+H02,Shared glial response,inconclusive,INCONCLUSIVE,"Divergence of RNA, without causal glial response test",../phase4/FINAL_STATUS.csv
+H03,Neuronal NAD,inconclusive,INCONCLUSIVE,NAD+ ratio does not reproduce proportionally that of ATP in RCS retina,METABOLISM.md
+H04,Stability beyond traffic,inconclusive,INCONCLUSIVE,One mapped substitution with transducin kinetics. Stability has not been validated as a predictor,RHO.md
+H05,USH2A RNA Correction,not tested,UNTESTED,prognosis does not test correction,../phase4/FINAL_STATUS.csv
+H06,Iron and epithelium,inconclusive,INCONCLUSIVE,depends on the initial state,../phase4/FINAL_STATUS.csv
+H07,Channels and Cell Death,inconclusive,INCONCLUSIVE,unsupported spatial test,../phase4/FINAL_STATUS.csv
+H08,Endogenous regeneration,inconclusive,PARTIALLY COMPLETED,Cell cycle and progenitor markers diverged. Original cell fate and support remain uncertain,GLIA_RNA.md
+H09,Integration of grafts,inconclusive,PARTIALLY COMPLETED,Anatomical survival in two people. No unambiguous local microperimetric gain,CLINICAL.md
+H10,Assisted function,inconclusive,PARTIALLY COMPLETED,"Open PIONEER, ten participants, device dependency and retrospective threshold",CLINICAL.md
+H01+H03,Interaction,not tested,UNTESTED,simulation only,../phase4/FINAL_STATUS.csv
+H01+H05,Interaction,not tested,UNTESTED,simulation only,../phase4/FINAL_STATUS.csv
+H01+H06,Interaction,not tested,UNTESTED,simulation only,../phase4/FINAL_STATUS.csv
+H02+H08,Interaction,not tested,UNTESTED,simulation only,../phase4/FINAL_STATUS.csv
+H09+H10,Interaction,not tested,UNTESTED,simulation only,../phase4/FINAL_STATUS.csv
+R03,Separation improves surface in Roushar,not reproduced,INCONCLUSIVE,small difference and CI with retraining includes zero,../phase4/FINAL_STATUS.csv
+R04,T improves B in Roushar,reproduced,COMPLETED,"retrospective comparison in the trial, classification restricted to the calculation",../phase4/FINAL_STATUS.csv
+R05,M3 exceeds M0 per McKee segment,contradicted,REFUTED WITHIN SCOPE,3 segments,../phase4/FINAL_STATUS.csv
+E01,Uniform CLRN1 and STAT3 changes across series,contradicted,REFUTED WITHIN SCOPE,Inversion of CLRN1 in RPGR and STAT3 composition. No estimated population effect,GLIA_RNA.md
+E02,RDH12 Overlay,reproduced,COMPLETED,20 columns in 21862 genes,../phase4/FINAL_STATUS.csv
+5B1,YC-001 gain in the surface response forecast at 9-cis-retinal,,INCONCLUSIVE,Criterion failed on McKee and Roushar. Intervals include no gain,RHO.md
+5B2,Direct transfer of the McKee average response signal to Roushar,,REFUTED WITHIN SCOPE,Majority reductions in McKee and minority in external testing.,RHO.md
+5B3,Variant response to OCT-980,,BLOCKED BY DATA,Quantitative matrix with Octant vehicle and controls. See PENDING_ACCESS.md,RHO.md
+5B4,Transducin activation and trafficking,,PARTIALLY COMPLETED,R135G could be mapped. Rate and amplitude differ. Two documented exclusions,RHO.md
+5B5,Scott Complementary Panel,,BLOCKED BY DATA,Signaling table and denominators. See PENDING_ACCESS.md,RHO.md
+5C1,Dryad Inventory and identification of usable aggregates,,COMPLETED,Index and documentation of 14 files. Full microscopy out of scope,METABOLISM.md
+5C2,The average WT of two classes predicts better than null response in P23H,,REFUTED WITHIN SCOPE,An aggregate contrast. Error 41.9 against 32.5 percentage points,METABOLISM.md
+5C3,Direct proportionality NAD+ and ATP exceeds persistence in RCS,,REFUTED WITHIN SCOPE,One condition in whole retina. Ratios 2.225 and 1.488,METABOLISM.md
+5C4,Joint validation of H01 in cones,,BLOCKED BY DATA,"There is no substrate, redox, energy and function in the same unit. See PENDING_ACCESS.md",METABOLISM.md
+5C5,Substrate dependence of rd1 cones,,PARTIALLY COMPLETED,PercevalHR in three media. Figure already published and exploratory reading,METABOLISM.md
+5D1,Atlas extension and IDUA matrix,,COMPLETED,Twelve variants and two comparators. Historical denominators maintained,IDUA.md
+5D2,Joint IDUA expression preference in rods and cones,,INCONCLUSIVE,Positive median criteria failed. Low class detection and selection,IDUA.md
+5D3,Abnormal processing of Arg100Gly in the retina,,BLOCKED BY DATA,There is evidence in blood. There is a lack of allelic RNA of retinal context. See PENDING_ACCESS.md,IDUA.md
+5D4,Gly197Ala splicing change,,UNTESTED,Computer prediction without endogenous transcript analysis,IDUA.md
+5E1,Uniform cycle signature increase after disturbing PROX1,,REFUTED WITHIN SCOPE,"SMART and 10x discordant. Low detection, different methods and interventions",GLIA_RNA.md
+5E2,Permissive glial state predicts functional integration,,INCONCLUSIVE,No cell fate tracked by state or linked individual function,GLIA_RNA.md
+5F1,Get and process RPGR,,COMPLETED,"65,101 cells, eight libraries from two non-isogenic lines",GLIA_RNA.md
+5F2,Population replication of disease signatures,,BLOCKED BY DATA,Independent lines and differentiations by stage. See PENDING_ACCESS.md,GLIA_RNA.md
+5G1,Preparation for minimum access RUSH2A,,COMPLETED,"Revised drafts and synthetic contract. No submission, collection or signature",CLINICAL.md
+5H1,Comparative evaluation of recovery strategies,,PARTIALLY COMPLETED,Matrix covering eleven domains. No controlled efficacy comparison,CLINICAL.md
+5H2,Quantify tasks and durability in PIONEER,,BLOCKED BY DATA,Appendix and final protocol with results per visit. See PENDING_ACCESS.md,CLINICAL.md
+5H3,Residual neural reserve modifies gain in tasks,,UNTESTED,Hypothesis of response modification without adequate selection and training control,CLINICAL.md

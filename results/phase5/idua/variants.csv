@@ -1,0 +1,15 @@
+id,type,NM_000203.5,protein_or_consequence,RSA_pct_WT,abundance_pct_WT_fig2B,processing_or_splicing,context_phenotypic,source
+v1,series,c.271C>T,p.His91Tyr,1.14,24,processamento reduzido,RP in the Biallelic series,Lin Fig 2
+v2,series,c.1460G>A,p.Trp487Ter,,,parada prevista,RP in the Biallelic series,Lin T2
+v3,series,c.298A>G,p.Arg100Gly,133.36,,competent cDNA / exon 2 jump and cryptic site in the blood RNA,RP in the Biallelic series,Lin Fig 2 and S2 / Yu
+v4,series,c.1205G>A,p.Trp402Ter,,,parada prevista,RP in the Biallelic series,Lin T2
+v5,series,c.1598C>A,p.Pro533Gln,,,Arg and Gln disagree in the publication / without assigning the RSA of p.Pro533Arg,RP in the Biallelic series,Lin T2 and discussion / Yu
+v6,series,c.1855C>T,p.Arg619Ter,,,parada prevista,RP in the Biallelic series,Lin T2
+v7,series,c.386-2A>G,p.?,,,canonical aceptor / uncertain protein consequence,RP in the Biallelic series,Lin T2
+v8,series,c.590G>C,p.Gly197Ala,97.71,67,splicing predicted without confirmation RNA,RP in the Biallelic series,Lin Fig 2 and discussion
+v9,series,c.794G>A,p.Gly265Asp,1.44,,previous re-used assay,RP in the Biallelic series,Lin Fig 2 / Yu
+v10,series,c.1045G>T,p.Asp349Tyr,,71,undetectable activity despite similar processing to WT,RP in the Biallelic series,Lin Fig 2B and S4
+v11,series,c.1148G>A,p.Arg383His,0.60,23,processamento reduzido,RP in the biallelic series and external description in attenuated MPS I,Lin Fig 2 / PMID 42161901
+v12,series,c.208C>T,p.Gln70Ter,,,stop and change processing in RNA assay,RP in the Biallelic series,Lin T2 and S2
+v13,comparator,c.956C>T,p.Ala319Val,1.15,19,processamento reduzido,MPS I atenuada / comparador externo,Lin Fig 2 and S4
+v14,comparator,c.406G>A,p.Ala136Thr,92.01,60,specific activity near WT,suspected MPS I attenuated / external comparator,Lin Fig 2

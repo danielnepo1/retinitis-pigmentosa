@@ -1,4 +1,4 @@
-"""Contrastes e salvaguardas da reanálise de glia."""
+"""Contrasts and safeguards of the review of glia."""
 
 import json
 import unittest
@@ -7,7 +7,8 @@ from unittest.mock import patch
 
 from retina_lab.adapters import glia
 
-ROOT = Path(__file__).resolve().parents[2]
+from retina_english import source
+ROOT = source()
 
 
 class GliaTest(unittest.TestCase):
@@ -25,7 +26,7 @@ class GliaTest(unittest.TestCase):
         self.assertTrue(self.data["criterio_5E"]["aumento_contrariado"])
         smart = self.data["prox1"]["SMART"]
         primary = smart["principal"]["ciclo"]
-        # Por arquivo, sem ponderar pelo número de células recuperadas.
+        # By file, without considering the number of cells recovered.
         self.assertAlmostEqual(primary["interacao_pp"], -100 * ((1 / 575 + 2 / 574) / 2 + 1 / 1073))
         self.assertTrue(all(x < 0 for x in primary["por_controle_d4_pp"]))
         self.assertAlmostEqual(smart["estrito"]["ciclo"]["interacao_pp"], -1.37869, places=5)

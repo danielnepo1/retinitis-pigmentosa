@@ -1,88 +1,108 @@
-# Retinose pigmentar • biblioteca de pesquisa
+# Retinitis Pigmentosa Research Library
 
-**24 de dezembro de 2026** · Pesquisa em português sobre preservação da visão, regeneração e recuperação funcional.
+**24 December 2026** · Research on vision preservation, regeneration and functional recovery.
 
-## Fase 5 · Continuidade da validação funcional
+[English edition and reproducibility](ENGLISH_EDITION.md) · [Retina Lab](docs/lab/README.md) · [Campaigns](docs/campaigns/README.md) · [Matrix](docs/matrix/README.md) · [Scientist](docs/matrix/SCIENTIST_V4.md) · [Origins summary](reports/Retina-Origins-summary.pdf)
 
-[**Relatório atualizado e decisões**](docs/fase5/continuidade/RELATORIO_FINAL.md) · [Resumo em PDF](relatorios/Fase5-continuidade.pdf) · [Painel offline atualizado](Painel-fase5.html) · [Inventário dos 70 itens](docs/fase5/continuidade/ESTADO_FINAL.csv) · [Reprodução](docs/fase5/continuidade/REPRODUZIR.md) · [Parecer](docs/fase5/continuidade/PARECER.md) · [Acesso e minutas](docs/fase5/continuidade/PENDENCIAS_ACESSO.md)
+To run Matrix locally on Linux with Python 3.12, start at the repository root.
 
-Em Scott, nove das 23 trocas de rodopsina com tráfego ≥0,70 tiveram sinal sob luz abaixo de 0,70 no ensaio em levedura. A previsão ampliada errou mais que a média simples em 20 posições de outro painel. O teste primário de Chen continua aguardando o Dataset S02. A continuidade acrescenta medições metabólicas conjuntas de retina, 21 organoides em dois novos estudos, EPR humano, análises de ASCL1 e YAP e uma auditoria dos desfechos de transplante e optogenética.
+~~~sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r retina_matrix/requirements.txt
+python -m retina_matrix verify
+python -m retina_matrix serve --port 3000
+~~~
 
-O [registro dos resultados negativos](docs/fase5/continuidade/RESULTADOS_NEGATIVOS.md) preserva os limites de cada evidência. O novo painel contém as edições anteriores. Os arquivos históricos continuam disponíveis abaixo.
+Open [Matrix](http://127.0.0.1:3000/). For historical commands and exact reproduction of archived results, run `python3 -m retina_english restore ../original` from the repository root and follow the original instructions in the restored directory.
 
-## Fase 5 · Validação funcional e mecanismos
+## Retina Origins · causal investigation
 
-[**Relatório e decisões de pesquisa**](docs/fase5/RELATORIO_FINAL.md) · [Resumo de três páginas](relatorios/Fase5-resumo.pdf) · [Painel offline](Painel.html) · [Reproduzir](docs/fase5/REPRODUZIR.md) · [Resultados negativos](docs/fase5/RESULTADOS_NEGATIVOS.md) · [Acessos](docs/fase5/PENDENCIAS_ACESSO.md)
+[Scientific report](docs/origins/SCIENTIFIC_REPORT.md) · [16 questions](docs/origins/QUESTIONS.md) · [Causal map](docs/origins/CAUSAL_MAP.md) · [Protocols](docs/origins/PROTOCOLS.md) · [Reproduction](docs/origins/REPRODUCE.md) · [Audit](docs/origins/AUDIT.md)
 
-O teste externo em 102 trocas de RHO não demonstrou ganho ao incluir a resposta a YC-001. A pergunta sobre sinalização sob luz ainda depende da tabela de Chen. Processamos os organoides RPGR, comparamos IDUA em dois atlas e confrontamos modelos de energia com medições experimentais. [O inventário](docs/fase5/ESTADO_FINAL.csv) preserva os estados anteriores. No painel, expanda **Fase 5** para explorar as evidências e os elos ainda hipotéticos de oito percursos.
+Five retrospective comparisons examine RHO function, disc renewal, secondary cone loss, RPE metabolism and reversibility. The data illustrate the limits of a shared explanation. In rd1, for example, two markers peaked on the same day without apparent colocalization. The **Causal investigation** section of Matrix (`#origins`) shows competing predictions and identifies missing measurements. For research only.
 
-## Fase 4 · Validação e limites das hipóteses
+## Phase 5 · Follow-up to functional validation
 
-[**Relatório dos cinco eixos**](docs/fase4/RELATORIO_FINAL.md) · [Resumo executivo em PDF](relatorios/Fase4-resumo.pdf) · [RHO](docs/fase4/RHO.md) · [Reproduzir e conferir](docs/fase4/REPRODUZIR.md) · [Resultados negativos](docs/fase4/RESULTADOS_NEGATIVOS.md) · [Acesso pendente](docs/fase4/PENDENCIAS_ACESSO.md)
+[**Updated report and decisions**](docs/phase5/continuation/FINAL_REPORT.md) · [PDF summary](reports/Phase5-continuation.pdf) · [Updated offline panel](Dashboard-phase5.html) · [Inventory of 70 items](docs/phase5/continuation/FINAL_STATUS.csv) · [Reproduction](docs/phase5/continuation/REPRODUCE.md) · [Assessment](docs/phase5/continuation/ASSESSMENT.md) · [Pending access and drafts](docs/phase5/continuation/PENDING_ACCESS.md)
 
-Em 119 trocas de RHO, separar fundo da posição e desvio da troca não melhorou a previsão de expressão de superfície sobre o escore composto. A sinalização sob luz permanece sem teste. Em PRPF31, quatro bibliotecas agrupadas permitiram examinar expressão por classe celular, sem replicação suficiente entre doadores. RUSH2A permanece bloqueado por acesso. O painel e os relatórios anteriores preservam suas edições originais.
+In the Scott dataset, nine of 23 rhodopsin substitutions with trafficking ≥0.70 had a light response below 0.70 in a yeast assay. At 20 positions in another panel, the expanded model made larger prediction errors than the simple mean. The primary test still awaits Chen’s Dataset S02. This update adds joint retinal metabolic measurements, 21 organoids from two additional studies, analyses of human RPE, ASCL1 and YAP, and an audit of transplantation and optogenetic outcomes.
 
-## Fase 3 · Simulações e busca de padrões
+The [negative results register](docs/phase5/continuation/NEGATIVE_RESULTS.md) records the limitations of each finding. The updated dashboard includes earlier editions. Historical files are available below.
 
-[**Ler o relatório da Fase 3**](relatorios/Fase3.pdf) · [Pistas e limites](descobertas/README.md) · [Simulações](simulacoes/README.md) · [Atlas de 96 genes](atlas-mutacional/README.md) · [Padrões matemáticos](padroes-matematicos/README.md) · [Reproduzir e conferir](validacao/fase3.md)
+## Phase 5 · Functional validation and mechanisms
 
-Simulamos as dez hipóteses e cinco combinações em três estágios. **Nenhuma demonstrou cura.** Na comparação entre as dez propostas, H05 é a primeira pergunta sobre a causa molecular no subgrupo elegível de USH2A. H01 investiga a preservação de cones em diferentes genótipos. Em perda avançada, H10 busca função assistida e H09 investiga reposição celular. A posição de cada hipótese depende de suposições sobre duração e segurança.
+[**Research report and decisions**](docs/phase5/FINAL_REPORT.md) · [Three-page summary](reports/Phase5-summary.pdf) · [Offline Panel](Dashboard.html) · [Reproduce](docs/phase5/REPRODUCE.md) · [Negative results](docs/phase5/NEGATIVE_RESULTS.md) · [Pending access](docs/phase5/PENDING_ACCESS.md)
 
-Dos **96 genes** examinados, 73 apresentaram variantes de RP no filtro estrito, 46 entraram nos 480 pares de comparação e oito tinham amostra para os testes espaciais. Quatro mostraram agrupamento. Nenhum apresentou ciclo regular confirmado. Uma [análise da rodopsina](descobertas/README.md) separa a contribuição da posição na proteína e a da troca de aminoácido para o tráfego celular.
+In an external test of 102 RHO substitutions, including the YC-001 response did not improve prediction. Testing light signaling still requires the Chen table. We analyzed RPGR organoids, compared IDUA in two atlases and tested energy models against experimental measurements. The [inventory](docs/phase5/FINAL_STATUS.csv) preserves earlier decisions. Expand **Phase 5** in the dashboard to explore the evidence and proposed links across eight pathways.
 
-No [painel offline](https://github.com/danielnepo1/retinose-pigmentar/raw/refs/heads/main/Painel.html), expanda **Fase 3** e escolha **Prioridades**, **Simulações**, **Variantes** ou **Padrões**. Em Simulações, compare H01 no estágio intermediário sob ação persistente, transitória ou com custo adicional. Em Variantes, escolha RHO e selecione uma faixa da proteína para abrir os registros do ClinVar.
+## Phase 4 · Validation and limits of hypotheses
 
-## Biblioteca e cruzamentos anteriores
+[**Five-axis report**](docs/phase4/FINAL_REPORT.md) · [Executive PDF Summary](reports/Phase4-summary.pdf) · [RHO](docs/phase4/RHO.md) · [Reproduce and verify](docs/phase4/REPRODUCE.md) · [Negative results](docs/phase4/NEGATIVE_RESULTS.md) · [Pending access](docs/phase4/PENDING_ACCESS.md)
 
-[Relatório de cinco páginas](relatorios/Cruzamentos.pdf) · [Dez perguntas de pesquisa](hipoteses/README.md) · [Análise dos organoides](expressao-genica/README.md) · [Limites e resultados negativos](resultados-negativos/README.md) · [Reprodução](validacao/README.md)
+For 119 RHO substitutions, separating the positional background from the effect of the amino acid substitution did not improve prediction of surface expression over the composite score. Light signaling remained untested in this phase. Four pooled PRPF31 libraries allowed us to examine expression by cell class, with insufficient replication across donors. Access restrictions still prevent the RUSH2A analysis. Earlier versions of the dashboard and reports remain available.
 
-[Baixar o painel](https://github.com/danielnepo1/retinose-pigmentar/raw/refs/heads/main/Painel.html) · [Resumo inicial](Resumo.pdf) · [Mecanismos](docs/mecanismos.md) · [Análise e hipótese](docs/analise.md) · [Método e fontes](docs/metodo.md)
+## Phase 3 · Simulations and pattern search
 
-## Qual é a conclusão?
+[**Read Phase 3 report**](reports/Phase3.pdf) · [Findings and limitations](findings/README.md) · [Simulations](simulations/README.md) · [96-gene atlas](mutation-atlas/README.md) · [Mathematical patterns](mathematical-patterns/README.md) · [Reproduce and verify](validation/phase3.md)
 
-Não há cura comprovada para todas as formas de retinose pigmentar (RP). A doença reúne condições genéticas diferentes. Em um subgrupo com mutações confirmadas nas duas cópias de **RPE65** e células retinianas viáveis suficientes, o voretigeno neparvoveque (Luxturna) melhorou a capacidade de navegar em baixa iluminação. A indicação é para a distrofia hereditária correspondente. Não se demonstrou interrupção definitiva do processo degenerativo. [Carta da Anvisa](https://www.gov.br/anvisa/pt-br/assuntos/sangue/terapias-avancadas/ensaios-clinicos-autorizados/cartas-de-aprovacao/carta-de-aprovacao-luxturna.pdf/@@download/file) · [Ensaio randomizado](https://pubmed.ncbi.nlm.nih.gov/28712537/) · [Seguimento](https://pubmed.ncbi.nlm.nih.gov/33798654/)
+We simulated ten hypotheses and five combinations at three stages. **None demonstrated a cure.** Among the ten, H05 ranks first for investigating the molecular cause in the eligible USH2A subgroup. H01 examines cone preservation across genotypes. For advanced loss, H10 targets assisted function and H09 explores cell replacement. Rankings depend on assumptions about duration and safety.
 
-**Hipótese priorizada para investigação.** Enquanto houver cones funcionais, em formas iniciadas nos bastonetes, será possível diminuir a perda de visão central protegendo os cones do estresse metabólico e oxidativo além de tratar a causa primária? A evidência em animais justifica a pergunta. O benefício adicional e a segurança dessa combinação em seres humanos não foram demonstrados. [Fundamentos e critérios para refutar a hipótese](docs/analise.md)
+Of **96 genes** examined, 73 had RP variants under the strict filter, 46 contributed to 480 matched pairs and eight had enough data for spatial tests. Four showed clustering. None showed confirmed regular periodicity. A [rhodopsin analysis](findings/README.md) separates the contributions of protein position and amino acid substitution to cellular trafficking.
 
-## O que mudou com o cruzamento dos estudos?
+In the [offline dashboard](Dashboard.html), expand **Phase 3** and choose **Priorities**, **Simulations**, **Variants** or **Patterns**. In Simulations, compare H01 in the intermediate stage under persistent or transient effects or with an additional cost. In Variants, choose RHO and select a protein range to open ClinVar records.
 
-**Um sinal que não se generalizou.** Em organoides de RP2 e PRPF31, CLRN1 e STAT3 foram os dois genes que mantiveram o sentido da mudança em oito comparações com diferentes referências e um piso de expressão de 1 CPM. Aumentar o piso excluiu CLRN1. Em RDH12 dominante, CLRN1 caiu e STAT3 variou entre subgrupos. A [análise dos dados](expressao-genica/README.md) mostra por que estudar o tipo celular e o estágio antes de sugerir uma intervenção. As réplicas de culturas não correspondem a pacientes independentes.
+## Earlier collections and cross-study analyses
 
-**Uma pergunta prioritária.** A [H01](hipoteses/README.md#h01) investiga se o uso de glicose e lactato pode ajudar a identificar os cones ainda recuperáveis. A [H09](hipoteses/README.md#h09) exige integração funcional de células novas em estágios avançados. A [H10](hipoteses/README.md#h10) avalia o que um circuito que sobreviveu à degeneração ainda pode fazer. São objetivos e medidas de sucesso diferentes.
+[Five-page report](reports/Cross-study-analysis.pdf) · [Ten research questions](hypotheses/README.md) · [Organoid analysis](gene-expression/README.md) · [Limits and negative results](negative-results/README.md) · [Reproduction](validation/README.md)
 
-| Para investigar | Conteúdo |
+[Download dashboard](Dashboard.html) · [Initial summary](Summary.pdf) · [Mechanisms](docs/mechanisms.md) · [Analysis and hypotheses](docs/analysis.md) · [Method and sources](docs/method.md)
+
+## What's the conclusion?
+
+There is no proven cure for all forms of retinitis pigmentosa (RP). RP encompasses several genetic conditions. In people with inherited retinal dystrophy, confirmed mutations in both copies of **RPE65** and enough viable retinal cells, voretigene neparvovec (Luxturna) improved mobility in dim light. The indication applies to this specific dystrophy. The evidence does not establish that degeneration has stopped permanently. [Letter from Anvisa](https://www.gov.br/anvisa/pt-br/assuntos/sangue/terapias-avancadas/ensaios-clinicos-autorizados/cartas-de-aprovacao/carta-de-aprovacao-luxturna.pdf/@@download/file) · [Randomized trial](https://pubmed.ncbi.nlm.nih.gov/28712537/) · [Follow-up](https://pubmed.ncbi.nlm.nih.gov/33798654/)
+
+**Hypothesis prioritized for investigation.** When RP begins in rods and functional cones remain, is it possible to reduce the loss of central vision by protecting the cones from metabolic and oxidative stress and treating the primary cause? The evidence in animals justifies the question. The additional benefit and safety of this combination in humans have not been demonstrated. [Grounds and criteria for disproving the hypothesis](docs/analysis.md)
+
+## What changed with the cross-study?
+
+**A signal that did not generalize.** In RP2 and PRPF31 organoids, only CLRN1 and STAT3 showed consistent directions of change across eight comparisons with different references and a minimum expression of 1 CPM. Raising the minimum excluded CLRN1. In dominant RDH12 disease, CLRN1 decreased and STAT3 varied across subgroups. The [analysis](gene-expression/README.md) illustrates why cell type and stage matter before proposing an intervention. Culture replicates do not represent independent patients.
+
+**Research priorities.** [H01](hypotheses/README.md#h01) asks whether glucose and lactate use can identify cones that could still recover. [H09](hypotheses/README.md#h09) requires functional integration of new cells in advanced disease. [H10](hypotheses/README.md#h10) examines the remaining capabilities of a circuit that survived degeneration. Each requires a different measure of success.
+
+| To investigate | Content |
 |---|---|
-| [Literatura](literatura/README.md) | 26.169 registros PubMed distintos após união por PMID, 20 com marca de retratação. Veja a [expansão](literatura/indice.csv) e os [filtros](literatura/consultas.tsv). |
-| [Mecanismos](mecanismos/README.md) | 184 genes entre atlas inicial, componentes de vias e comparadores. [Catálogo com HGNC, Ensembl e ClinVar](mecanismos/genes.csv). |
-| [Outras doenças](outras-doencas/README.md) | 18 comparações entre áreas. Os [36 ensaios selecionados](outras-doencas/ensaios.csv) acrescentam 11 NCTs aos 330 iniciais, totalizando 341. |
-| [Terapia gênica e RNA](terapia-genica/README.md) | Como interpretar resultados de RPE65, RPGR, PDE6A, USH2A e o precedente de outras doenças. |
-| [Regeneração celular](regeneracao-celular/README.md) | Glia de Müller, animais regenerativos, organoides, integração e visão assistida. |
-| [Substâncias](substancias/README.md) | 27 fichas com modelo, desfecho, riscos, evidências desfavoráveis e referências. |
-| [Expressão gênica](expressao-genica/README.md) | 105.073 células de entrada em dois atlas saudáveis e cinco séries de modelos humanos. |
-| [Cruzamentos](cruzamentos/README.md) | Sobreposições em 12 condições, 2.837 testes de vias e rede com 253 nós e 393 ligações. |
-| [Hipóteses](hipoteses/README.md) | Perguntas com evidência, explicações rivais, originalidade e critérios de refutação. |
-| [Controles](resultados-negativos/README.md) | 11 exemplos para separar efeito demonstrado, incerteza, dano e resultado pendente. |
+| [Literature](literature/README.md) | 26,169 unique PubMed records after deduplication by PMID, 20 flagged as retracted. See [expansion](literature/index.csv) and [filters](literature/queries.tsv). |
+| [Mechanisms](mechanisms/README.md) | 184 genes across the initial atlas, pathway components and comparators. [Catalogue with HGNC, Ensembl and ClinVar](mechanisms/genes.csv). |
+| [Other diseases](other-diseases/README.md) | 18 comparisons between areas. The [36 selected trials](other-diseases/trials.csv) add 11 NCTs to the initial 330, totaling 341. |
+| [Gene therapy and RNA](gene-therapy/README.md) | How to interpret results of RPE65, RPGR, PDE6A, USH2A and the precedent of other diseases. |
+| [Cell regeneration](cell-regeneration/README.md) | Müller glia, regenerative animals, organoids, integration and assisted vision. |
+| [Substances](compounds/README.md) | 27 charts with model, outcome, risks, unfavorable evidence and references. |
+| [Gene expression](gene-expression/README.md) | 105,073 input cells in two healthy atlases and five series of human models. |
+| [Cross-study analysis](cross-study-analysis/README.md) | Overlaps across 12 conditions, 2,837 pathway tests and a network with 253 nodes and 393 connections. |
+| [Hypothesis](hypotheses/README.md) | Questions with evidence, rival explanations, originality and falsification criteria. |
+| [Controls](negative-results/README.md) | 11 examples distinguishing demonstrated effects, uncertainty, harm and pending results. |
 
-## Como explorar
+## How to explore
 
-Baixe e abra [Painel.html](Painel.html) em um navegador com JavaScript. Em **Mapa**, pesquise H02, escolha CLRN1 e clique em **Abrir em Expressão**. Abra os detalhes da retina saudável e dos organoides para comparar os sinais. Em **Controles**, pesquise RPGR para conferir o resultado primário. A busca funciona localmente. Só é preciso internet para consultar as fontes originais. Use **A+**, **A−** e **Modo escuro** para ajustar a leitura. Caso o visualizador não execute o painel, abra o arquivo baixado diretamente. Também é possível ler os textos em Markdown e as tabelas em CSV.
+Download and open [Dashboard.html](Dashboard.html) in a JavaScript browser. In **Map**, search H02, choose CLRN1 and click **Open expression**. Open the details of the healthy retina and organoids to compare signals. In **Controls**, search RPGR to check the primary result. The search works locally. Internet access is needed only to consult the original sources. Use **A+**, **A−** and **Dark mode** to adjust the reading. If the viewer does not execute the panel, open the downloaded file directly. You can also read Markdown texts and CSV tables.
 
-### Coleção inicial preservada
+### Preserved initial collection
 
-| Para explorar | Arquivo | Cobertura |
+| To explore | File | Coverage |
 |---|---|---|
-| O que cada estudo permite concluir | [Fichas de evidência](dados/evidencias.csv) | 38 sínteses selecionadas com limites e fontes |
-| Gene e processo biológico | [Atlas](dados/atlas.csv) e [mecanismos](dados/mecanismos.csv) | 98 entradas de ORPHA 791 em 13 grupos editoriais, incluindo dois candidatos |
-| Outras síndromes e funções | [Associações Orphanet](dados/genes_orphanet.csv) e [Gene Ontology](dados/funcoes_go.csv) | 151 associações, 140 símbolos e 131 registros de proteínas |
-| Localizar uma publicação | [Índice PubMed](dados/publicacoes.csv) | 18.829 PMIDs distintos, com nove marcas de retratação |
-| Conferir um ensaio e seus artigos | [Estudos](dados/estudos.csv) e [vínculos](dados/vinculos.csv) | 330 NCTs e 672 pares NCT–PMID |
-| Auditar os resultados | [Primários](dados/desfechos_primarios.csv) e [valores por grupo](dados/valores_por_grupo.csv) | 91 desfechos primários em 41 registros com resultados depositados |
-| Conferir a seleção | [Triagem de randomizados concluídos](dados/triagem_randomizados.csv) e [contagens](dados/contagens.json) | 36 registros, 28 com foco retiniano |
+| What each study supports | [Evidence sheets](data/evidence.csv) | 38 selected syntheses with limits and sources |
+| Gene and biological process | [Atlas](data/atlas.csv) and [mechanisms](data/mechanisms.csv) | 98 entries of ORPHA 791 in 13 editorial groups, including two candidates |
+| Other syndromes and functions | [Orphanet associations](data/genes_orphanet.csv) and [Gene Ontology](data/functions_go.csv) | 151 associations, 140 symbols and 131 protein records |
+| Find a paper | [PubMed Index](data/publications.csv) | 18,829 distinct PMIDs with nine retraction marks |
+| Check a trial and its articles | [Studies](data/studies.csv) and [links](data/links.csv) | 330 NCTs and 672 NCT-PMID pairs |
+| Audit results | [Primary](data/primary_outcomes.csv) and [values per group](data/values_by_group.csv) | 91 primary outcomes in 41 records with deposited results |
+| Check selection | [Screening of completed randomized trials](data/screening_randomized.csv) and [counts](data/counts.json) | 36 records, 28 with retinal focus |
 
-**Exemplo de leitura.** Consulte a ficha E18 sobre RdCVF. O [artigo ligado](https://pubmed.ncbi.nlm.nih.gov/41769936/) mediu cones em camundongos. O [ensaio PRODYGY](https://clinicaltrials.gov/study/NCT05748873) mede inicialmente segurança em pessoas. A ligação entre os dois explica a hipótese, mas ainda não demonstra melhora visual em humanos.
+**How to read the evidence.** See entry E18 on RdCVF. The [linked study](https://pubmed.ncbi.nlm.nih.gov/41769936/) measured cones in mice. The [PRODYGY trial](https://clinicaltrials.gov/study/NCT05748873) initially assesses safety in humans. The connection explains the hypothesis. It does not demonstrate improved vision in humans.
 
-## Limites e privacidade
+## Limits and privacy
 
-O índice não é uma revisão sistemática exaustiva nem contém todos os textos integrais. As fichas usam fontes selecionadas, principalmente resumos científicos, dados de registro e documentos oficiais. Não há dados individuais, prescrição, estimativa de prognóstico pessoal ou validação clínica da hipótese. Status de estudos mudam. O repositório não se atualiza sozinho.
+This index is a selected collection. It does not cover every study or include every full text. The summaries draw mainly on abstracts, registry data and official documents. The project contains no individual patient data, prescriptions, personal prognoses or clinical validation of the hypothesis. Study status can change, and the repository does not update automatically.
 
-Este repositório é público e contém apenas informações públicas de pesquisa. Não inclua laudos, sequências pessoais, nomes ou prontuários no histórico Git. Consulte o [método inicial](docs/metodo.md) e a [validação da expansão](validacao/README.md).
+This repository is public and contains only public research information. Do not include reports, personal sequences, names or medical records in Git history. See [initial method](docs/method.md) and [expansion validation](validation/README.md).

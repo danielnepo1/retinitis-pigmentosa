@@ -1,4 +1,4 @@
-"""A família do teste é pré-especificada. Campos livres não podem trocar a análise."""
+"""The family of the test is pre-specified, free fields cannot change the analysis."""
 
 import json
 from pathlib import Path
@@ -11,28 +11,28 @@ from retina_lab.equipment.registry import CATALOG
 
 def template(key):
     if key not in CHANNELS:
-        raise ValueError("Modelo indisponível")
+        raise ValueError("Template unavailable")
     return json.loads((ROOT / f"protocols/lab/{key}.json").read_bytes())
 
 
 def load(path):
     path = Path(path)
     if path.stat().st_size > 65536:
-        raise ValueError("Protocolo muito grande")
+        raise ValueError("Very large protocol")
     if path.suffix.lower() in (".yaml", ".yml"):
         try:
             import yaml
         except ImportError as e:
-            raise ValueError("Instale retina_lab/requirements.txt para YAML") from e
+            raise ValueError("Install retina_lab/requirements.txt for YAML") from e
         try:
             return validate(yaml.safe_load(path.read_text(encoding="utf8")))
         except yaml.YAMLError as e:
-            raise ValueError("YAML inválido") from e
+            raise ValueError("Invalid YAML") from e
     return validate(json.loads(path.read_bytes()))
 
 
 def normalized_json(value):
-    # O navegador serializa 0.0 como 0. Só normalizar números exatos e finitos.
+    # The browser serializes 0.0 as 0. Just normalize exact and finite numbers.
     if type(value) is float and value.is_integer():
         return int(value)
     if isinstance(value, dict):
@@ -44,7 +44,7 @@ def normalized_json(value):
 
 def validate(p):
     if not isinstance(p, dict) or not isinstance(p.get("model_id"), str):
-        raise ValueError("Protocolo inválido")
+        raise ValueError("Invalid protocol")
     key = p["model_id"]
     expected = template(key)
     for name, low, high in (
@@ -76,7 +76,7 @@ def validate(p):
         or schedule[0] != 0
         or schedule[-1] != 4
     ):
-        raise ValueError("Agenda exige basal 0, final 4 e etapas inteiras crescentes")
+        raise ValueError("Agenda requires basal 0, final 4 and increasing whole steps")
     expected["observation_schedule"] = schedule.copy()
     if key == "B" and p.get("mechanism") in ("M0", "M1", "M2", "M3", "M4"):
         expected["mechanism"] = p["mechanism"]
@@ -90,7 +90,7 @@ def validate(p):
         or set(units) != set(p["initial_state"])
         or any(unit not in ("adimensional", "u.a.") for unit in units.values())
     ):
-        raise ValueError("Plano, controles, parâmetros ou dependências fora do protocolo congelado")
+        raise ValueError("Plan, controls, parameters or dependencies outside the frozen protocol")
     for code in p["instrument_ids"]:
         inst = CATALOG[code]
         inst.validate_setup(

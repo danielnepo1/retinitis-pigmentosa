@@ -1,6 +1,0 @@
-arquivo,url,bytes,sha256
-variant_summary.txt.gz,https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz,460328007,7b4da8d74cd17ae08ea0d03d145b98116afdb540c48df309022e7392c58fe9b2
-submission_summary.txt.gz,https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/submission_summary.txt.gz,409808593,46bdd696dba9dfa66673b9f517258f771f2038eb7a5d54b31ac4917c0ed76680
-MANE.GRCh38.v1.5.summary.txt.gz,https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/current/MANE.GRCh38.v1.5.summary.txt.gz,1115288,d10ace2720681a3b2e0eefd9da4f551274a6b4141ac9bfd6a2565dfb6e9ad55c
-MANE.GRCh38.v1.5.refseq_rna.fna.gz,https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/current/MANE.GRCh38.v1.5.refseq_rna.fna.gz,22401437,7280512e57fd8599ab4e3a4a2e809b7f1780c3b9e30a8ca78ca937a7d8dee98c
-MANE.GRCh38.v1.5.refseq_genomic.gff.gz,https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/current/MANE.GRCh38.v1.5.refseq_genomic.gff.gz,8271212,040f0d4056de2e9a416cd52bc20ff07ef403baadf5f5968faf188907893f6002

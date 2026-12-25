@@ -1,0 +1,9 @@
+dashboard,lineage,n_columns,equal_na_same_column,difference_whole_includes_zero
+4a,RDY,8,0,8
+4a,RCS,8,0,0
+4c,RDY,10,3,3
+4c,RCS,10,0,0
+4d,RDY,10,6,10
+4d,RCS,10,0,0
+4r,RDY,12,0,3
+4r,RCS,12,0,0

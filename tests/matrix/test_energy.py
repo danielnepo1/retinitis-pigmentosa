@@ -1,4 +1,4 @@
-"""Ajuste de médias de gráficos e invariantes físicas do modelo em minutos."""
+"""Adjust the averages of the physical graphs and invariants of the model in minutes."""
 
 import json
 import unittest

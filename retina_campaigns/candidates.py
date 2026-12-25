@@ -1,4 +1,4 @@
-"""Descoberta restrita de trajetórias sintéticas. Nenhuma equação é promovida aqui."""
+"""No equation is promoted here."""
 
 from collections import defaultdict
 import hashlib
@@ -16,7 +16,7 @@ WORKER = Path(__file__).with_name("isolated.py").resolve()
 
 
 class IsolationError(ValueError):
-    """Falha fechada. Não repetir a operação no processo principal."""
+    """Closed failure. Do not repeat operation in the main process."""
 
 
 def _encode(obj):
@@ -30,7 +30,7 @@ def _hash(obj):
 def _sandbox(payload):
     data = _encode(payload)
     if len(data) > 131072:
-        raise ValueError("Entrada excede o limite de isolamento")
+        raise ValueError("Input exceeds the isolation limit")
     try:
         child = subprocess.run(
             [sys.executable, "-I", "-B", "-S", "-X", "utf8", str(WORKER)],
@@ -43,41 +43,41 @@ def _sandbox(payload):
             timeout=4,
         )
     except (OSError, subprocess.TimeoutExpired) as error:
-        raise IsolationError("Executor indisponível ou sem recursos") from error
+        raise IsolationError("Unavailable or resourceless Executor") from error
     if child.returncode == 71:
-        raise ValueError("Avaliação fora do domínio do modelo")
+        raise ValueError("Assessment outside the domain of the model")
     if child.returncode or not child.stdout:
-        raise IsolationError("Execução bloqueada por falha de isolamento ou limite de recursos")
+        raise IsolationError("Execution blocked by isolation failure or resource limit")
     return json.loads(child.stdout)
 
 
 def _num(value, limit):
     if type(value) not in (float, int) or not 0 <= value <= limit or not math.isfinite(value):
-        raise ValueError("Valor fora da faixa do experimento")
+        raise ValueError("Value outside the range of the experiment")
     return float(value)
 
 
 def _point(row, key):
     if not isinstance(row, dict) or type(row.get("time")) is not int or not 0 <= row["time"] <= 4:
-        raise ValueError("Instante fora da agenda")
+        raise ValueError("Instant off the agenda")
     return _num(row.get("strength"), DOMAIN[key]), row["time"]
 
 
 def _dataset(key, rows):
     if type(key) is not str or key not in DOMAIN or type(rows) is not list or len(rows) > 500:
-        raise ValueError("Conjunto de entrada inválido")
+        raise ValueError("Invalid input set")
     measurements = defaultdict(list)
     mechanism = None
     for row in rows:
         x, t = _point(row, key)
         if set(row) != {"strength", "time", "mechanism", "value"}:
-            raise ValueError("Somente as quatro colunas de observação são permitidas")
+            raise ValueError("Only the four observation columns are allowed")
         allowed = ("M0", "M1", "M2", "M3", "M4") if key == "B" else ("linear",)
         if row["mechanism"] not in allowed or mechanism not in (None, row["mechanism"]):
-            raise ValueError("Mecanismo incompatível ou misturado")
+            raise ValueError("Incompatible or mixed mechanism")
         mechanism = row["mechanism"]
         measurements[x, t].append(_num(row["value"], 1))
-    # Uma média por coordenada e pesos iguais. Ausências nunca viram zeros.
+    # A mean by co-ordinate and equal weights.
     data = [(x, t, math.fsum(v) / len(v)) for (x, t), v in sorted(measurements.items())]
     levels = sorted({x for x, _, _ in data})
     times = sorted(t for t in range(5) if levels and all((x, t) in measurements for x in levels))
@@ -94,9 +94,9 @@ def _id(row):
 
 
 def predict(candidate, rows):
-    """Predições congeladas. Só as coordenadas são enviadas ao subprocesso."""
+    """Only coordinates are sent to the subprocess."""
     if not isinstance(candidate, dict) or type(rows) is not list or len(rows) > 500:
-        raise ValueError("Pedido de previsão inválido")
+        raise ValueError("Invalid forecast request")
     model, key = candidate.get("dsl"), candidate.get("key")
     if (
         not isinstance(model, dict)
@@ -104,7 +104,7 @@ def predict(candidate, rows):
         or key not in DOMAIN
         or set(model) != {"intercept", "shape", "slope", "xmax"}
     ):
-        raise ValueError("Modelo sem expressão executável")
+        raise ValueError("Template without executable expression")
     shape, b = model["shape"], model["intercept"]
     if (
         not isinstance(shape, list)
@@ -119,16 +119,16 @@ def predict(candidate, rows):
         or not math.isfinite(model["slope"])
         or any(type(y) not in (int, float) or not math.isfinite(y) for y in b.values())
     ):
-        raise ValueError("Expressão fora da gramática")
+        raise ValueError("Expression out of grammar")
     if (
         not {"mechanism", "train_sha256", "id"} <= candidate.keys()
         or candidate["id"] != _id(candidate)
         or candidate.get("formula") != _formula(model)
     ):
-        raise ValueError("Identidade da equação divergente")
+        raise ValueError("Identity of the divergent equation")
     points = [_point(row, key) for row in rows]
     if any(str(t) not in b for _, t in points):
-        raise ValueError("Instante sem cobertura no treino")
+        raise ValueError("Instant without coverage in training")
     return _sandbox(dict(action="predict", model=model, points=points))
 
 
@@ -141,7 +141,7 @@ def _score(row, test, baseline, parent_mae):
     mae = math.fsum(map(abs, residues)) / len(residues)
     reference = math.fsum(errors) / len(errors)
     margin = 0.001 * (1 + sum(op != "linear" for op in row["dsl"]["shape"]))
-    # A mutação deve superar ambas as referências no teste. Conservar os dois contrastes.
+    # The mutation should overcome both references in the test. Store both contrasts.
     delta = min(reference, parent_mae if parent_mae is not None else reference) - mae
     if delta > margin:
         status, decision = "EXPLORATÓRIO", "Erro menor no teste sintético. Exige revisão independente."
@@ -165,11 +165,11 @@ def _score(row, test, baseline, parent_mae):
 
 
 def propose(key, rows, seed):
-    """Propõe e avalia uma família e uma mutação a partir de observações do cenário."""
+    """It proposes and evaluates a family and a mutation from observations of the scenario."""
     mechanism, levels, times, data = _dataset(key, rows)
     if type(seed) is not int or not 0 <= seed < 2**31:
-        raise ValueError("Semente inválida")
-    n_test = 1  # Reservar apenas o maior nível, por inteiro.
+        raise ValueError("Invalid seed")
+    n_test = 1  # Book only the highest level, in full.
     held = levels[-n_test:]
     train = [s for s in data if s[0] not in held]
     test = [s for s in data if s[0] in held]

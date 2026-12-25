@@ -1,4 +1,4 @@
-"""Totais agregados de tecido e limites das omissões."""
+"""All tissue aggregates and omission limits."""
 
 import json
 from pathlib import Path

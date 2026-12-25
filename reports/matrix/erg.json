@@ -1,0 +1,33 @@
+{
+  "calibrated": false,
+  "clinical_n": 0,
+  "dt_ms": 0.5,
+  "fidelity": "F2",
+  "independent_files": 1,
+  "limitations": [
+    "An animal example file. Species, conditions of adaptation and independence not established for inference.",
+    "The minimums of 5 to 40 ms are a technical rule. Software markings are not an independent clinical reference.",
+    "The repetitions come from the same channels in the first two stimuli. There is no generalization demonstrated to the other unit.",
+    "The total field does not locate activity. The connection to geometry requires local measurements corrected."
+  ],
+  "mae_ms": 2.225,
+  "mae_uv": 10.84643,
+  "markers": 20,
+  "p95_ms": 6.775,
+  "repeat_mae_uv": {
+    "first": 5.74274,
+    "mean": 4.96602,
+    "zero": 3.54171
+  },
+  "repeats": 6,
+  "sha256": "071fabe4e8110e91a7101c87bba0e66a7b9c7a035a9cf4aec07fd1bd6d51825f",
+  "source": "https://github.com/afeola2/ERGAssist/blob/509d1f129c83d9d06df55cf3115c0ef9297d9130/Example%205%20Loading%20Celeris/PRAC1.TXT",
+  "steps": 7,
+  "summary": "Audit of a-wave readings in the ERGAssist Celeris animal example.",
+  "title": "Electroretinography",
+  "unit": "µV and ms",
+  "window_ms": [
+    5,
+    40
+  ]
+}

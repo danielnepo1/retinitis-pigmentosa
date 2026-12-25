@@ -1,0 +1,5 @@
+substitution,context,reading,observed,reference,unit,limit,source
+R135G,purified human pigment / bovine gt,photoactivation k,4.4,3.5,10^-3 s^-1,partial/constant amplitude does not represent amplitude,PMID 35850308 Fig.5B
+D190N,murine rod D190/REY and WT/WT both null Gcaps,spontaneous events per cell,0.007,0.008,s^-1 cell^-1,12 and 17 rods / these counts do not establish independent animals,PMID 32873651 Fig.2H
+D190N,pigmento murino D190N versus WT,isomerisation estimate per molecule,1.5e-9,9.1e-11,s^-1,derived from events and functional content / same experience,PMID 32873651 Fig.2I
+P23H,roedores P23H,degeneration and trafficking,discordantes,control of the study,direction,exposure of the study / mechanism and species distinct,PMID 28065882

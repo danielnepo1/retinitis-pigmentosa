@@ -1,4 +1,4 @@
-"""Bancada local de um pesquisador. Sem URLs externas ou edição direta de resultados."""
+"""Local researcher Bench. No external URLs or direct editing of results."""
 
 import json
 import mimetypes
@@ -31,6 +31,12 @@ def catalog():
 
 class Handler(BaseHTTPRequestHandler):
     def send(self, data, mime="application/json", status=200):
+        edition = self.headers.get("X-Retina-English")
+        if edition in ("1", "schema-1") and mime == "application/json":
+            from retina_english import english
+            if isinstance(data, bytes):
+                data = json.loads(data)
+            data = english(data, schema=edition == "schema-1")
         if not isinstance(data, bytes):
             data = encode(data)
         self.send_response(status)
@@ -73,7 +79,7 @@ class Handler(BaseHTTPRequestHandler):
                 or not 0 < length <= 65536
                 or self.headers.get("Sec-Fetch-Site") == "cross-site"
             ):
-                raise ValueError("Solicitação inválida")
+                raise ValueError("Invalid Request")
             data = json.loads(self.rfile.read(length))
             if self.path == "/api/run":
                 return self.send(s.run(data))

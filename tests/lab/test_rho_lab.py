@@ -1,4 +1,4 @@
-"""RHO • contratos da reanálise local."""
+"""RHO • contracts of local reanalysis."""
 
 import json
 import unittest
@@ -6,7 +6,8 @@ from pathlib import Path
 
 from retina_lab.adapters import rho
 
-ROOT = Path(__file__).resolve().parents[2]
+from retina_english import source
+ROOT = source()
 
 
 class RhoTest(unittest.TestCase):

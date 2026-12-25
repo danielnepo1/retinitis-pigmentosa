@@ -4,36 +4,37 @@ const $ = (s) => document.querySelector(s),
   $$ = (s) => [...document.querySelectorAll(s)];
 const main = $("main"),
   tabs = {
-    anatomia: "Anatomia",
+    anatomy: "Anatomy",
     rho: "RHO",
-    energia: "Energia",
-    funcao: "Função",
-    tecidos: "Tecidos",
-    progressao: "Progressão",
-    validacao: "Validação",
-    cientista: "Estudos do Cientista",
+    energy: "Energy",
+    function: "Retinal Function",
+    tissues: "Tissues",
+    progression: "Disease Progression",
+    validation: "Validation",
+    scientist: "Scientist Studies",
+    origins: "Causal Investigation",
   };
 const names = {
-  oct: "Contornos manuais",
-  oct_auto: "Segmentação automática",
-  rho: "Rodopsina",
-  energy: "Metabolismo",
-  erg: "Eletrorretinograma",
-  tissue: "Tecidos e organoides",
-  progression: "Progressão sintética",
+  oct: "Manual contours",
+  oct_auto: "Automatic segmentation",
+  rho: "Rhodopsin",
+  energy: "Metabolism",
+  erg: "Electroretinogram",
+  tissue: "Tissues and organoids",
+  progression: "Synthetic progression",
 };
 const ico = (id) =>
   `<svg class="icon" aria-hidden="true"><use href="/studio/ui.svg#${id}"/></svg>`;
 const dot = (color) => `<i class="dot" style="--c:${color}"></i>`;
 const fmt = (v, d = 2) =>
   Number.isFinite(v)
-    ? v.toLocaleString("pt-BR", {
+    ? v.toLocaleString("en-US", {
         minimumFractionDigits: d,
         maximumFractionDigits: d,
       })
     : "—";
 
-const interval = ([a, b], d = 3) => `${fmt(a, d)} a ${fmt(b, d)}`;
+const interval = ([a, b], d = 3) => `${fmt(a, d)} to ${fmt(b, d)}`;
 const table = (heads, rows) =>
   `<div class="scroll"><table><thead><tr>${heads.map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.map((row) => "<tr>" + row.map((v) => `<td>${v}</td>`).join("") + "</tr>").join("")}</tbody></table></div>`;
 const card = (title, html) =>
@@ -47,7 +48,7 @@ const section = (title, right = "") =>
   `<div class="sectionhead"><h2>${title}</h2>${right}</div>`;
 const limits = (items, sources = "") =>
   card(
-    "Alcance e limitações",
+    "Scope and limitations",
     `<ul>${items.map((v) => `<li>${v}</li>`).join("")}</ul><p class="caption">${sources}</p>`,
   );
 const select = (id, name, items) =>
@@ -56,7 +57,7 @@ const link = (url, title) =>
   `<a class="link" target="_blank" rel="noopener noreferrer" href="${url}">${title}</a>`;
 const src = (name, label) =>
   link(
-    "https://github.com/danielnepo1/retinose-pigmentar/blob/main/docs/matrix/" +
+    "/matrix/guide/" +
       name +
       ".md",
     label,
@@ -90,16 +91,19 @@ async function api(route, write = false, version = 3) {
   const resp = await fetch(
     `/v${version}/${route}`,
     write
-      ? { method: "POST", headers: { "X-Retina": "3" } }
-      : { cache: "no-store" },
+      ? { method: "POST", headers: { "X-Retina-English": "1", "X-Retina": "3" } }
+      : {
+          cache: "no-store",
+          headers: { "X-Retina-English": route === "origins" ? "schema-1" : "1" },
+        },
   );
   if (!resp.ok)
-    throw new Error((await resp.json()).error || "Pedido indisponível.");
+    throw new Error((await resp.json()).error || "Request unavailable.");
   return resp.json();
 }
 function actions(key) {
   const active = state.available.includes(key);
-  return `<div class="actions">${active ? `<button class="btn white" data-run="${key}">${ico("rotate-ccw")} Recalcular</button>` : chip("Original ausente", "gray")}<a class="btn" href="/v3/report/${key}" download="matrix-${key}.json">${ico("download")} Exportar JSON</a></div>`;
+  return `<div class="actions">${active ? `<button class="btn white" data-run="${key}">${ico("rotate-ccw")} Recalculate</button>` : chip("Original unavailable", "gray")}<a class="btn" href="/v3/report/${key}" download="matrix-${key}.json">${ico("download")} Export JSON</a></div>`;
 }
 const top = (key, title, message) =>
   `<div class="top"><div><h1>${title}</h1><p>${message}</p></div><div id="actions">${key ? actions(key) : ""}</div></div>`;
@@ -110,16 +114,16 @@ function sync() {
     const status = state.jobs[b.dataset.run];
     b.innerHTML =
       status === "RUNNING"
-        ? ico("clock-3") + " Calculando…"
-        : ico("rotate-ccw") + " Recalcular";
+        ? ico("clock-3") + " Calculating…"
+        : ico("rotate-ccw") + " Recalculate";
   }
   for (const b of $$("[data-job]"))
     b.textContent =
       {
-        PASS: "Reproduzido",
-        FAIL: "Divergência ou falha",
-        RUNNING: "Calculando…",
-      }[state.jobs[b.dataset.job]] || "Sem recálculo nesta sessão";
+        PASS: "Reproduced",
+        FAIL: "Mismatch or failure",
+        RUNNING: "Calculating…",
+      }[state.jobs[b.dataset.job]] || "No recalculation in this session";
   clearTimeout(poll);
   if (busy)
     poll = setTimeout(async () => {
@@ -132,15 +136,34 @@ function sync() {
             toast(
               names[k] +
                 (state.jobs[k] === "PASS"
-                  ? " · Resultado idêntico ao publicado"
-                  : " · Falha no recálculo"),
+                  ? " · Identical to the published result"
+                  : " · Recalculation failed"),
             );
       } catch {
-        toast("Conexão interrompida. Atualize a página.");
+        toast("Connection lost. Refresh the page.");
       }
     }, 900);
 }
 document.addEventListener("click", async (e) => {
+  const download = e.target.closest('a[download][href^="/v3/report/"], a[download][href="/v4/studies"]');
+  if (download) {
+    e.preventDefault();
+    try {
+      const response = await fetch(download.href, {
+        cache: "no-store",
+        headers: { "X-Retina-English": "1" },
+      });
+      if (!response.ok) throw new Error("Report unavailable.");
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(await response.blob());
+      link.download = download.download;
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+    } catch (error) {
+      toast(error.message);
+    }
+    return;
+  }
   const b = e.target.closest("[data-run]");
   if (!b) return;
   b.disabled = true;
@@ -158,44 +181,44 @@ function anatomy(d, a, ticket) {
     x,
     "Volume " + String(i + 1).padStart(2, "0"),
   ]);
-  options.push(["avg", "Média de 12"]);
+  options.push(["avg", "Mean of 12"]);
   const origins = [
-    ["manual", "Contornos manuais"],
-    ["auto", "Automática · inicial"],
-    ["paired", "Automática · exploratória"],
+    ["manual", "Manual contours"],
+    ["auto", "Automatic · initial"],
+    ["paired", "Automatic · exploratory"],
   ];
   const controls = [
-    ["out", "zoom-out", "Afastar"],
-    ["in", "zoom-in", "Aproximar"],
-    ["reset", "rotate-ccw", "Restaurar vista"],
+    ["out", "zoom-out", "Zoom out"],
+    ["in", "zoom-in", "Zoom in"],
+    ["reset", "rotate-ccw", "Reset view"],
   ];
-  const tiles = ["Observação", "Reconstrução", "Erro absoluto"];
+  const tiles = ["Observation", "Reconstruction", "Absolute error"];
   main.innerHTML =
     top(
       "oct",
-      "Reconstrução retiniana",
-      `OCT5k · ${d.volumes} volumes saudáveis, ${d.scans} cortes e ${d.hidden} cortes ocultos para avaliação.`,
+      "Retinal reconstruction",
+      `OCT5k · ${d.volumes} healthy volumes, ${d.scans} scans and ${d.hidden} scans held out for evaluation.`,
     ) +
     `<div class="grid">
- <section class="scene"><div class="scenehead"><div class="flex"><h3>Volume OCT em 3D</h3>${chip("F2 · Reanálise")}</div>
+ <section class="scene"><div class="scenehead"><div class="flex"><h3>3D OCT volume</h3>${chip("F2 · Reanalysis")}</div>
  <div class="controls">${controls.map(([id, icon, title]) => `<button id="${id}" class="reset" title="${title}" aria-label="${title}">${ico(icon)}</button>`).join("")}</div></div>
  <div id="mesh"></div><div class="legend" id="layers"></div></section>
- <aside class="card pad panel"><div class="cardtop"><h3>Controles de análise</h3>${ico("settings-2")}</div>
- <div class="fields">${select("volume", "Amostra", options)}${select(
+ <aside class="card pad panel"><div class="cardtop"><h3>Analysis controls</h3>${ico("settings-2")}</div>
+ <div class="fields">${select("volume", "Sample", options)}${select(
    "method",
-   "Interpolação",
+   "Interpolation",
    [
-     ["spline", "Spline cúbica"],
+     ["spline", "Cubic spline"],
      ["linear", "Linear"],
    ],
  )}</div>
- ${select("origin", "Origem das âncoras", origins)}
- <label><span class="rangeSteps">Corte oculto <b id="cutLabel"></b></span><input id="cut" type="range" min="0" value="0" max="0"></label>
- <label><span class="rangeSteps">Separação visual <b id="spreadLabel">70%</b></span><input id="spread" type="range" min="0" max="150" value="70"></label>
- <div class="call">${ico("move-3d")}<span id="guide">Arraste para girar e selecione uma fronteira para isolá-la. A profundidade indica a ordem dos cortes.</span></div></aside></div>
- ${section("Comparação do corte", segments("display", ["Fronteiras", "Mapa de erro"]) + '<button id="reveal" class="btn white">Ocultar referência</button>')}
- <div class="thirds" id="cutPanels">${tiles.map((s, i) => `<section class="card"><div class="cardtop chartbox"><h3>${s}</h3><small class="letter" id="tag${i}"></small></div><canvas id="graph${i}" width="768" height="336" tabindex="0" aria-label="${s}. Use as setas para mudar a coluna."></canvas><div class="footline" id="read${i}"></div></section>`).join("")}</div>
- <div id="cutNote" class="note"></div><details id="slices" class="card pad"><summary>Ver todos os cortes ocultos desta amostra</summary><div id="sliceScores"></div></details><div id="summary"></div>`;
+ ${select("origin", "Anchor source", origins)}
+ <label><span class="rangeSteps">Held-out scan <b id="cutLabel"></b></span><input id="cut" type="range" min="0" value="0" max="0"></label>
+ <label><span class="rangeSteps">Visual separation <b id="spreadLabel">70%</b></span><input id="spread" type="range" min="0" max="150" value="70"></label>
+ <div class="call">${ico("move-3d")}<span id="guide">Drag to rotate. Select a boundary to isolate it. Depth indicates scan order.</span></div></aside></div>
+ ${section("Scan comparison", segments("display", ["Boundaries", "Error map"]) + '<button id="reveal" class="btn white">Hide reference</button>')}
+ <div class="thirds" id="cutPanels">${tiles.map((s, i) => `<section class="card"><div class="cardtop chartbox"><h3>${s}</h3><small class="letter" id="tag${i}"></small></div><canvas id="graph${i}" width="768" height="336" tabindex="0" aria-label="${s}. Use arrow keys to change columns."></canvas><div class="footline" id="read${i}"></div></section>`).join("")}</div>
+ <div id="cutNote" class="note"></div><details id="slices" class="card pad"><summary>View all held-out scans for this sample</summary><div id="sliceScores"></div></details><div id="summary"></div>`;
   const controls3d = createVolume($("#mesh"), (i) => choose(i));
   let view,
     truth,
@@ -227,10 +250,10 @@ function anatomy(d, a, ticket) {
     const m = method();
     const spread = Number($("#spread").value) / 100;
     $("#spreadLabel").textContent = Math.round(spread * 100) + "%";
-    $("#cutLabel").textContent = `${cut + 1} de ${view.cuts}`;
+    $("#cutLabel").textContent = `${cut + 1} of ${view.cuts}`;
     $("#layers").innerHTML =
       heat && show
-        ? `<span>${dot("#218e99")}0 px</span><span>${dot("#ffe27f")}3 px</span><span>${dot("#fe6143")}≥ 7 px</span><span>Erro de espessura</span>`
+        ? `<span>${dot("#218e99")}0 px</span><span>${dot("#ffe27f")}3 px</span><span>${dot("#fe6143")}≥ 7 px</span><span>Thickness error</span>`
         : view.layers
             .map(
               (s, i) =>
@@ -258,7 +281,7 @@ function anatomy(d, a, ticket) {
       const lin = cutScore("linear", j),
         spl = cutScore("spline", j);
       return [
-        `<button class="link" data-index="${index}">Corte ${j + 1}</button>`,
+        `<button class="link" data-index="${index}">Scan ${j + 1}</button>`,
         fmt(lin, 3),
         fmt(spl, 3),
         fmt(lin - spl, 3),
@@ -268,15 +291,15 @@ function anatomy(d, a, ticket) {
     $("#sliceScores").innerHTML =
       table(
         [
-          "Corte",
-          "MAE linear",
-          "MAE spline",
-          "Ganho da spline",
-          "Diferença entre leitores",
+          "Scan",
+          "Linear MAE",
+          "Spline MAE",
+          "Spline gain",
+          "Intergrader difference",
         ],
         rows,
       ) +
-      "<p class='caption'>Valores em pixels para a origem de âncoras selecionada. Um ganho positivo favorece a spline. A diferença absoluta média entre pares de leitores descreve a variação da referência. Ela não é um intervalo preditivo.</p>";
+      "<p class='caption'>Values in pixels for the selected anchor source. Positive gain favors the spline. The mean absolute difference between pairs of graders describes reference variability. It is not a prediction interval.</p>";
     for (const button of $$("#sliceScores button"))
       button.onclick = () => {
         const input = $("#cut");
@@ -313,9 +336,9 @@ function anatomy(d, a, ticket) {
     const band = `x ${4 * x + 1}–${4 * x + 4}`;
     const thickness = (rows) => rows.at(-1)[x] - rows[0][x];
     const names = [
-      frame ? "OCT + CONSENSO" : "CONSENSO",
+      frame ? "OCT + CONSENSUS" : "CONSENSUS",
       m === "spline" ? "SPLINE" : "LINEAR",
-      "ESPESSURA",
+      "THICKNESS",
     ];
     for (let i = 0; i < 3; i++) {
       const c = $("#graph" + i).getContext("2d");
@@ -327,9 +350,9 @@ function anatomy(d, a, ticket) {
         c.fillStyle = i === 2 ? "#476274" : "#acc1cc";
         c.font = "500 23px Inter";
         c.textAlign = "center";
-        c.fillText("Referência oculta", 384, 172);
+        c.fillText("Hidden reference", 384, 172);
         c.textAlign = "left";
-        read.textContent = "Revele após inspecionar a previsão";
+        read.textContent = "Reveal after inspecting the prediction";
         continue;
       }
       if (i === 2) {
@@ -395,11 +418,11 @@ function anatomy(d, a, ticket) {
     const gap = missing.find(([row]) => row === cut);
     const warning =
       gap && show
-        ? " Coluna " + (gap[1] + 1) + " sem consenso, excluída da referência."
+        ? " Column " + (gap[1] + 1) + " without consensus, excluded from the reference."
         : "";
     $("#cutNote").innerHTML =
       ico("scan-line") +
-      `<div>${id === "avg" ? "Média sem alinhamento de 12 volumes. " : ""}${show ? `<b>Erro médio no corte ${cut + 1} · ${fmt(mae)} px</b> com ${m === "spline" ? "spline" : "interpolação linear"}. ${m === "spline" ? `A referência linear marcou ${fmt(baseline)} px. ` : ""}` : "O erro será exibido quando a referência for revelada. "}${show ? "Diferença entre leitores no bloco selecionado · " + fmt(view.disagreement[cut][x]) + " px. " : ""}A espessura vai da ILM à OBRPE. Cada ponto resume quatro colunas da grade de 512 px. Calculamos o erro antes de tirar a média. A separação 3D é ilustrativa.${warning}</div>`;
+      `<div>${id === "avg" ? "Unaligned mean of 12 volumes. " : ""}${show ? `<b>Mean scan error ${cut + 1} · ${fmt(mae)} px</b> with ${m === "spline" ? "spline" : "linear interpolation"}. ${m === "spline" ? `The linear baseline scored ${fmt(baseline)} px. ` : ""}` : "Error will appear when you reveal the reference. "}${show ? "Intergrader difference in the selected block · " + fmt(view.disagreement[cut][x]) + " px. " : ""}Thickness extends from the ILM to the OBRPE. Each point represents four columns of the 512 px grid. We calculate error before averaging. The 3D spacing is illustrative.${warning}</div>`;
   }
   function loadImage() {
     frame = null;
@@ -415,7 +438,7 @@ function anatomy(d, a, ticket) {
     };
     img.onerror = () => {
       if (!stop() && current === request && at === cut)
-        toast("Imagem indisponível. Exibindo o consenso manual.");
+        toast("Image unavailable. Showing manual consensus.");
     };
     img.src = `/v3/scan/${id}/${cut}.png`;
   }
@@ -430,8 +453,8 @@ function anatomy(d, a, ticket) {
     $("#mesh").classList.add("pending");
     $("#cutPanels").style.visibility = "hidden";
     $("#cut").disabled = true;
-    $("#cutLabel").textContent = "Carregando…";
-    $("#cutNote").textContent = "Conferindo os dados…";
+    $("#cutLabel").textContent = "Loading…";
+    $("#cutNote").textContent = "Checking data…";
     $("#summary").innerHTML = "";
     $("#slices").hidden = true;
     $("#actions").innerHTML = actions(mode === "manual" ? "oct" : "oct_auto");
@@ -457,10 +480,10 @@ function anatomy(d, a, ticket) {
       $("#cutPanels").style.visibility = "visible";
       $("#guide").textContent =
         mode === "paired"
-          ? "Ajuste exploratório após inspecionar os erros. Falta uma nova amostra para testá-lo."
+          ? "Exploratory fit after inspecting errors. A new sample is needed to test it."
           : id === "avg"
-            ? "Média de 12 volumes de 19 cortes, sem registro foveal. Selecione uma camada para isolá-la."
-            : "Arraste para girar e selecione uma fronteira para isolá-la. A profundidade indica a ordem dos cortes.";
+            ? "Mean of 12 volumes with 19 scans each, without foveal registration. Select a layer to isolate it."
+            : "Drag to rotate. Select a boundary to isolate it. Depth indicates scan order.";
       loadImage();
       render();
       summarize();
@@ -468,7 +491,7 @@ function anatomy(d, a, ticket) {
     } catch (err) {
       if (!stop() && stamp === request) {
         $("#cutNote").textContent = err.message;
-        $("#cutLabel").textContent = "Indisponível";
+        $("#cutLabel").textContent = "Unavailable";
         toast(err.message);
       }
     }
@@ -479,52 +502,52 @@ function anatomy(d, a, ticket) {
       gain = d.gain;
     const rows = [
       ["Manual", d.metrics],
-      ["Automática · inicial", a.metrics],
-      ["Automática · exploratória", a.exploratory.metrics],
+      ["Automatic · initial", a.metrics],
+      ["Automatic · exploratory", a.exploratory.metrics],
     ];
     $("#summary").innerHTML =
-      section("Avaliação dos 20 volumes", chip("F2 · Reanálise")) +
+      section("Evaluation of 20 volumes", chip("F2 · Reanalysis")) +
       stats([
         [
-          "Erro com âncoras manuais",
+          "Error with manual anchors",
           fmt(f.mae, 3),
           "px",
-          m === "spline" ? "Spline cúbica" : "Interpolação linear",
+          m === "spline" ? "Cubic spline" : "Linear interpolation",
         ],
         [
-          "Ganho da spline",
+          "Spline gain",
           fmt(gain.mean, 3),
           "px",
-          `IC 95% de ${interval([gain.low, gain.high])}`,
+          `95% CI for ${interval([gain.low, gain.high])}`,
         ],
         [
-          "Erro automático inicial",
+          "Initial automatic error",
           fmt(a.metrics[m].mae, 3),
           "px",
-          "Duas fronteiras externas",
+          "Two outer boundaries",
         ],
         [
-          "Discordância manual",
+          "Manual disagreement",
           fmt(d.disagreement, 3),
           "px",
-          "Entre pares de avaliadores",
+          "Between pairs of graders",
         ],
       ]) +
       note(
-        "A spline reduziu o erro médio de espessura, mas aumentou o erro médio de posição nas cinco fronteiras. Deslocamentos na mesma direção podem se cancelar na subtração. O intervalo do ganho considera volumes independentes e previsões fixas.",
+        "The spline reduced mean thickness error but increased mean position error across the five boundaries. Shifts in the same direction can cancel out during subtraction. The gain interval assumes independent volumes and fixed predictions.",
       ) +
       `<div class="pair">${card(
-        "Erro médio de espessura em px",
+        "Mean thickness error in px",
         table(
-          ["Âncoras", "Linear", "Spline"],
+          ["Anchors", "Linear", "Spline"],
           rows.map(([s, v]) => [s, fmt(v.linear.mae, 3), fmt(v.spline.mae, 3)]),
         ) +
-          `<p class="caption">Nas âncoras, o erro inicial da segmentação foi de ${fmt(a.metrics.anchors.mae)} px. A revisão exploratória usou os erros conhecidos. A primeira versão continua como comparação automática principal.</p>`,
+          `<p class="caption">At the anchors, the initial segmentation error was ${fmt(a.metrics.anchors.mae)} px. The exploratory revision used known errors. The first version remains the primary automatic comparator.</p>`,
       )}
   ${card(
-    "Erro de localização em px",
+    "Localization error in px",
     table(
-      ["Fronteira", "Linear", "Spline", "P95 linear", "P95 spline"],
+      ["Boundary", "Linear", "Spline", "Linear P95", "Spline P95"],
       d.view.layers.map((s, i) => [
         s,
         fmt(d.metrics.linear.border_mae[i], 3),
@@ -537,9 +560,9 @@ function anatomy(d, a, ticket) {
       limits(
         [
           ...d.limits.slice(0, 3),
-          "A análise usa 275 cortes de apoio e 255 ocultos em cinco divisões. Uma coluna oculta sem consenso foi excluída. O visor resume os pontos válidos em blocos.",
+          "The analysis uses 275 anchor scans and 255 held-out scans across five splits. One held-out column without consensus was excluded. The viewer groups valid points into blocks.",
         ],
-        src("OCT", "Método e fontes") +
+        src("OCT", "Method and sources") +
           " · " +
           link("https://doi.org/10.5522/04/22128671.v4", "OCT5k") +
           " · " +
@@ -560,8 +583,8 @@ function anatomy(d, a, ticket) {
   $("#reveal").onclick = (e) => {
     show = !show;
     e.currentTarget.textContent = show
-      ? "Ocultar referência"
-      : "Revelar referência";
+      ? "Hide reference"
+      : "Reveal reference";
     if (!loading) {
       focus = -1;
       cutTable();
@@ -604,54 +627,128 @@ function validation(d) {
   main.innerHTML =
     top(
       null,
-      "Validação e reprodução",
-      "Cada recálculo compara o resultado integral ao hash da edição. Os dados individuais ficam fora do pacote.",
+      "Validation and reproduction",
+      "Each recalculation checks the full result against the release hash. Individual data are excluded from the package.",
     ) +
     `<div class="jobs">${Object.entries(names)
       .map(
         ([key, name]) =>
-          `<section class="card pad job"><div class="cardtop"><h3>${name}</h3>${key === "progression" ? chip("F1 · Sintético", "ochre") : chip("F2 · Reanálise")}</div><code>SHA-256 · ${d.reports[key]}</code><div data-job="${key}"></div>${actions(key)}</section>`,
+          `<section class="card pad job"><div class="cardtop"><h3>${name}</h3>${key === "progression" ? chip("F1 · Synthetic", "ochre") : chip("F2 · Reanalysis")}</div><code>SHA-256 · ${d.reports[key]}</code><div data-job="${key}"></div>${actions(key)}</section>`,
       )
       .join("")}</div>` +
     note(
-      "O recálculo confirma a reprodução numérica desta edição. A validação externa exige uma fonte independente com previsões congeladas antes da abertura. O agente de campanhas não tem acesso ao avaliador pela interface.",
+      "Recalculation confirms numerical reproducibility for this release. External validation requires an independent source and predictions frozen before unblinding. The campaign agent cannot access the evaluator through the interface.",
     ) +
     card(
-      "Critérios de liberação",
+      "Release criteria",
       table(
-        ["Nível", "Evidência mínima", "Nesta edição"],
+        ["Level", "Minimum evidence", "In this release"],
         [
-          ["F1 · Sintético", "Teste numérico", "Progressão"],
+          ["F1 · Synthetic", "Numerical test", "Disease Progression"],
           [
-            "F2 · Reanálise",
-            "Reprodução de dados publicados",
-            "Seis relatórios",
+            "F2 · Reanalysis",
+            "Reproduction of published data",
+            "Six reports",
           ],
           [
-            "F3 · Calibrado internamente",
-            "Grupos reservados e critérios aprovados",
-            "Nenhum",
+            "F3 · Internally calibrated",
+            "Held-out groups and approved criteria",
+            "None",
           ],
           [
-            "F4 · Validação externa",
-            "Fonte independente e dois pareceres",
-            "Nenhum",
+            "F4 · External validation",
+            "Independent source and two reviews",
+            "None",
           ],
         ],
       ) +
-        `<p>${src("VALIDACAO", "Procedimento de avaliação")} · ${src("CATALOGO", "Catálogo de dados")} · ${src("AUDITORIA", "Auditoria científica")} · <a class="link" href="/v3/manifest" download="matrix-release.json">Baixar manifesto</a></p>`,
+        `<p>${src("VALIDATION", "Evaluation procedure")} · ${src("CATALOG", "Data catalog")} · ${src("AUDIT", "Scientific audit")} · <a class="link" href="/v3/manifest" download="matrix-release.json">Download manifest</a></p>`,
     );
 }
+function renderOrigins({ campaigns }) {
+  main.innerHTML = top(
+    null,
+    tabs.origins,
+    "Computational research · Not for clinical use. The causal hypotheses remain open.",
+  );
+  const element = (tag, text = "", classes = "") => {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    node.className = classes;
+    return node;
+  };
+  const guide = element(
+    "p",
+    "F2 denotes retrospective reanalyses. Literature denotes findings from published studies. F1 denotes synthetic tests limited to model assumptions.",
+    "note",
+  );
+  const section = element("section");
+  section.setAttribute("aria-labelledby", "origins-title");
+  const heading = element("h2", "Research campaigns", "sectionhead");
+  heading.id = "origins-title";
+  const grid = element("div", "", "origins-grid");
+  for (const campaign of campaigns) {
+    const article = element("article", "", "card pad");
+    const title = element("h3", campaign.question ?? campaign.pergunta);
+    const identifiers = element("small", `${campaign.id} · ${campaign.qid}`);
+    const hypotheses = element("ol");
+    for (const hypothesis of campaign.hypotheses ?? campaign.hipoteses) {
+      hypotheses.append(element("li", hypothesis));
+    }
+    const evidence = element("dl");
+    for (const [label, value] of [
+      ["Evidence level", campaign.level ?? campaign.nivel],
+      ["Supporting evidence", campaign.supporting_evidence ?? campaign.favor],
+      ["Contrary evidence", campaign.contrary_evidence ?? campaign.contra],
+      ["Missing data", campaign.missing_evidence ?? campaign.falta],
+      ["Result", campaign.result ?? campaign.resultado],
+      ["Next observation", campaign.next_observation ?? campaign.proxima],
+    ]) {
+      evidence.append(element("dt", label), element("dd", value));
+    }
+    article.append(
+      identifiers,
+      title,
+      element("h4", "Competing hypotheses"),
+      hypotheses,
+      evidence,
+    );
+    const sources = element("p", "", "origins-sources");
+    for (const pmid of campaign.pmids) {
+      if (typeof pmid !== "string" || !/^[0-9]+$/.test(pmid)) continue;
+      const source = element("a", `PMID ${pmid}`, "link");
+      source.href = `https://pubmed.ncbi.nlm.nih.gov/${pmid}/`;
+      sources.append(source);
+    }
+    if (sources.childElementCount) article.append(sources);
+    grid.append(article);
+  }
+  section.append(heading, grid);
+  main.append(guide, section);
+}
+
+const oldRoutes = {
+  anatomia: "anatomy",
+  energia: "energy",
+  funcao: "function",
+  tecidos: "tissues",
+  progressao: "progression",
+  validacao: "validation",
+  cientista: "scientist",
+  origens: "origins",
+};
 async function navigate() {
   const ticket = ++seq;
   dispose?.();
   dispose = null;
-  const name = location.hash.slice(1) || "anatomia";
+  const route = location.hash.slice(1) || "anatomy";
+  const name = Object.hasOwn(oldRoutes, route) ? oldRoutes[route] : route;
+  if (route !== name) history.replaceState(null, "", "#" + name);
   if (!Object.hasOwn(tabs, name)) {
     location.replace("/v2" + location.hash);
     return;
   }
-  const version = name === "cientista" ? "4.0" : "3.0";
+  const version = name === "scientist" || name === "origins" ? "4.0" : "3.0";
   $(".lab b").textContent = version;
   $(".edition").textContent = "Retina Lab · Matrix " + version;
   document.title = `Matrix ${version} · Retina Lab`;
@@ -664,38 +761,43 @@ async function navigate() {
   const nav = $("#topnav"),
     active = $("#topnav .current");
   nav.scrollLeft = active.offsetLeft - nav.offsetLeft - nav.clientWidth / 2;
-  main.innerHTML = '<div class="waiting">Verificando os dados da edição…</div>';
+  main.innerHTML = '<div class="waiting">Checking release data…</div>';
   window.scrollTo(0, 0);
   try {
+    if (name === "origins") {
+      const origins = await api("origins", false, 4);
+      if (ticket === seq) renderOrigins(origins);
+      return;
+    }
     state = await api("status");
     if (ticket !== seq) return;
-    if (name === "anatomia") {
+    if (name === "anatomy") {
       const data = await Promise.all([
         api("report/oct"),
         api("report/oct_auto"),
       ]);
       if (ticket !== seq) return;
       await anatomy(...data, ticket);
-    } else if (name === "cientista") {
+    } else if (name === "scientist") {
       const studies = await api("studies", false, 4);
       if (ticket !== seq) return;
       main.innerHTML = top(
         null,
-        tabs.cientista,
-        "Pesquisa computacional · Sem uso clínico<br>Evidência F1 sintética. A validação biológica exige dados independentes.",
+        tabs.scientist,
+        "Computational research · Not for clinical use<br>Synthetic F1 evidence. Biological validation requires independent data.",
       );
       $("#actions").innerHTML =
-        `<div class="actions">${src("CIENTISTA_V4", "Guia de auditoria")}
-         <a class="btn" href="/v4/studies" download="matrix-estudos.json">${ico("download")} Exportar resumos</a></div>`;
+        `<div class="actions">${src("SCIENTIST_V4", "Audit guide")}
+         <a class="btn" href="/v4/studies" download="matrix-studies.json">${ico("download")} Export summaries</a></div>`;
       renderStudies(main, studies);
     } else {
       const pages = {
         rho: ["rho", rho],
-        energia: ["energy", energy],
-        funcao: ["erg", erg],
-        tecidos: ["tissue", tissue],
-        progressao: ["progression", progression],
-        validacao: [null, validation],
+        energy: ["energy", energy],
+        function: ["erg", erg],
+        tissues: ["tissue", tissue],
+        progression: ["progression", progression],
+        validation: [null, validation],
       };
       const [key, fn] = pages[name],
         d = await api(key ? "report/" + key : "manifest");
@@ -706,7 +808,7 @@ async function navigate() {
   } catch (e) {
     if (ticket === seq) {
       main.innerHTML =
-        '<div class="waiting">Não foi possível conferir esta edição. <button class="link">Tentar novamente</button></div>';
+        '<div class="waiting">Could not verify this release. <button class="link">Try again</button></div>';
       $(".waiting button").onclick = navigate;
       console.error(e);
     }
@@ -729,56 +831,56 @@ function graph(series, xlabel, ylabel, scatter = false) {
       x = a + (i * (b - a)) / 4;
     grid += `<path stroke="#dce5e9" d="M62 ${Y(y)}H524"/><text x="52" text-anchor="end" y="${Y(y) + 4}">${fmt(y)}</text><text x="${X(x)}" text-anchor="middle" y="292">${fmt(x, scatter ? 2 : 1)}</text>`;
   }
-  return `<svg class="graph" viewBox="0 0 560 330" role="img" aria-label="${ylabel} por ${xlabel}"><text x="12" y="25">${ylabel}</text><text x="298" y="322" text-anchor="middle">${xlabel}</text>${grid}
+  return `<svg class="graph" viewBox="0 0 560 330" role="img" aria-label="${ylabel} vs. ${xlabel}"><text x="12" y="25">${ylabel}</text><text x="298" y="322" text-anchor="middle">${xlabel}</text>${grid}
  ${scatter ? '<path stroke="#90a5b0" stroke-dasharray="7 5" stroke-width="2" d="M62 269L524 54"/>' : ""}
  ${series.map((s) => `${scatter ? "" : `<polyline points="${s.x.map((x, j) => X(x) + "," + Y(s.y[j])).join(" ")}" fill="none" stroke="${s.color}" stroke-width="2.5" stroke-dasharray="${s.dash || ""}"/>`}${s.x.map((x, j) => `<circle cx="${X(x)}" cy="${Y(s.y[j])}" r="${scatter ? 4.7 : 2.6}" fill="${s.color}" opacity=".79"><title>${s.titles?.[j] || s.label} · ${fmt(x)} / ${fmt(s.y[j], 4)}</title></circle>`).join("")}`).join("")}</svg><div class="legend">${series.map((s) => `<span>${dot(s.color)}${s.label}</span>`).join("")}</div>`;
 }
 function rho(d) {
   const tr = d.panels.find(
-      (p) => p.name === "Transporte" && p.setup === "dois_basais",
+      (p) => ["Trafficking", "Transporte", "Transport"].includes(p.name) && p.setup === "dois_basais",
     ),
     points = d.transfer_points;
   const [m0, b, a] = tr.models;
   main.innerHTML =
     top(
       "rho",
-      "Transferência da rodopsina",
-      "F2 · Expressão de superfície em células HEK293T. Transferência retrospectiva de McKee para Roushar.",
+      "Rhodopsin model transfer",
+      "F2 · Surface expression in HEK293T cells. Retrospective transfer from McKee to Roushar.",
     ) +
     stats([
       [
-        "Trocas em teste",
+        "Test substitutions",
         tr.n,
-        "variantes",
-        tr.positions + " posições fora do treino",
+        "variants",
+        tr.positions + " positions outside training",
       ],
-      ["Erro de B", fmt(b.mae, 4), "log₂", "Basais MEE e veículo"],
-      ["Erro de A", fmt(a.mae, 4), "log₂", "Com resposta a YC-001"],
+      ["Error for B", fmt(b.mae, 4), "log₂", "MEE and vehicle baselines"],
+      ["Error for A", fmt(a.mae, 4), "log₂", "With response to YC-001"],
       [
-        "Ganho B − A",
+        "Gain B − A",
         fmt(tr.gain, 4),
         "log₂",
-        "IC 95% de " + interval(tr.ci95),
+        "95% CI for " + interval(tr.ci95),
       ],
     ]) +
     note(d.summary) +
-    `<div class="pair"><div class="card pad"><div class="cardtop"><h3>Resposta média por posição</h3>${segments("models", ["B", "A", "M0"])}</div><div id="points"></div><p class="caption">A diagonal indica coincidência. Cada ponto mostra a média entre trocas da mesma posição. O erro é calculado por troca antes da média por posição.</p></div>
+    `<div class="pair"><div class="card pad"><div class="cardtop"><h3>Mean response by position</h3>${segments("models", ["B", "A", "M0"])}</div><div id="points"></div><p class="caption">The diagonal indicates agreement. Each point shows the mean across substitutions at the same position. Error is calculated for each substitution before averaging by position.</p></div>
  ${card(
-   "Teste de transferência",
-   `<p>${d.unit} · Intensidade relativa</p>${table(
-     ["Modelo", "MAE", "IC 95%", "Spearman"],
+   "Transfer test",
+   `<p>${d.unit} · Relative intensity</p>${table(
+     ["Model", "MAE", "95% CI", "Spearman"],
      tr.models.map((m) => [
        m.name,
        fmt(m.mae, 3),
        interval(m.ci95),
        fmt(m.spearman, 3),
      ]),
-   )}<p>M0 usa a média do treino. B usa os basais e A inclui a resposta adicional.</p><p>O alvo ficou abaixo de zero em ${d.shift.train_negative} de ${d.shift.train_n} trocas no treino e em apenas ${d.shift.test_negative} de ${d.shift.test_n} no teste.</p><p>Ao refazer os ajustes, o intervalo do ganho foi de ${interval([tr.refit[0], tr.refit[2]], 4)}.</p>`,
+   )}<p>M0 uses the training mean. B uses the baselines and A includes the additional response.</p><p>The target was below zero for ${d.shift.train_negative} of ${d.shift.train_n} substitutions in training and only ${d.shift.test_negative} of ${d.shift.test_n} in testing.</p><p>After refitting, the gain interval was ${interval([tr.refit[0], tr.refit[2]], 4)}.</p>`,
  )}</div>` +
     card(
-      "Intervalos de previsão de 90% em ajuste separado",
+      "90% prediction intervals in a separate fit",
       table(
-        ["Modelo", "Posições cobertas", "Cobertura", "IC 95%", "Largura log₂"],
+        ["Model", "Positions covered", "Coverage", "95% CI", "Width in log₂"],
         d.intervals.map((v) => [
           v.name,
           v.covered + " / " + v.positions,
@@ -790,25 +892,25 @@ function rho(d) {
           fmt(v.width, 3),
         ]),
       ) +
-        "<p>Uma posição conta como coberta se todas as trocas da posição estiverem dentro do intervalo. Maior largura pode facilitar essa cobertura.</p>",
+        "<p>A position counts as covered if the interval contains all substitutions at that position. Wider intervals can improve coverage.</p>",
     ) +
     card(
-      "Todos os recortes",
+      "All subsets",
       table(
         [
-          "Painel",
-          "Basais",
-          "Trocas",
-          "Posições",
+          "Panel",
+          "Baselines",
+          "Substitutions",
+          "Positions",
           "MAE M0",
           "MAE B",
           "MAE A",
-          "Ganho",
-          "IC 95%",
+          "Gain",
+          "95% CI",
         ],
         d.panels.map((p) => [
-          p.name.replace("_", " · "),
-          p.setup === "dois_basais" ? "MEE e veículo" : "MEE",
+          (p.name === "Transporte" ? "Trafficking" : p.name).replace("_", " · "),
+          p.setup === "dois_basais" ? "MEE and vehicle" : "MEE",
           p.n,
           p.positions,
           ...p.models.map((m) => fmt(m.mae, 3)),
@@ -816,23 +918,23 @@ function rho(d) {
           interval(p.ci95),
         ]),
       ) +
-        '<p class="caption">O painel de temperatura usa um desfecho distinto. Somente o recorte de transporte compara os dois estudos.</p>',
+        '<p class="caption">The temperature panel uses a different outcome. Only the trafficking subset compares the two studies.</p>',
     ) +
-    limits(d.limitations, src("RHO", "Protocolo de RHO e fontes"));
+    limits(d.limitations, src("RHO", "RHO protocol and sources"));
   const draw = (i) => {
     const model = [b, a, m0][i].name;
     $("#points").innerHTML = graph(
       [
         {
-          label: "Modelo " + model,
+          label: "Model " + model,
           x: points.map((p) => p.observed),
           y: points.map((p) => p[model]),
-          titles: points.map((p) => "Posição " + p.position),
+          titles: points.map((p) => "Position " + p.position),
           color: "#008578",
         },
       ],
-      "Observado em log₂",
-      "Previsto em log₂",
+      "Observed in log₂",
+      "Predicted in log₂",
       true,
     );
   };
@@ -844,28 +946,28 @@ function energy(d) {
   main.innerHTML =
     top(
       "energy",
-      "Dinâmica metabólica",
-      "F2 · Fluorescência do sensor ATeam1.03 em bastonetes de camundongo. Médias digitalizadas.",
+      "Metabolic dynamics",
+      "F2 · ATeam1.03 sensor fluorescence in mouse rods. Digitized means.",
     ) +
-    `<div class="grid"><div class="card pad"><div class="cardtop"><h3>Transferência de WT para P23H/+</h3>${segments(
+    `<div class="grid"><div class="card pad"><div class="cardtop"><h3>Transfer from WT to P23H/+</h3>${segments(
       "conditions",
       d.curves.map((c) => c.condition),
     )}</div>
- <div id="curves"></div><label><span class="rangeSteps">Tempo após o início <b id="time"></b></span><input id="timeRange" type="range" min="0" value="10"></label></div>
- <div class="card pad"><h3>Leitura no instante selecionado</h3><div id="sample"></div><p>A curva laranja aplica o ajuste de WT ao basal de P23H/+. A referência azul desloca a média de WT para o mesmo basal.</p><p class="caption">Tempo de vida maior indica queda de ATP. Faltam os dados por animal para calcular a incerteza entre indivíduos.</p></div></div>` +
+ <div id="curves"></div><label><span class="rangeSteps">Time from onset <b id="time"></b></span><input id="timeRange" type="range" min="0" value="10"></label></div>
+ <div class="card pad"><h3>Reading at the selected time</h3><div id="sample"></div><p>The orange curve applies the WT fit to the P23H/+ baseline. The blue reference shifts the WT mean to the same baseline.</p><p class="caption">A longer fluorescence lifetime indicates lower ATP. Data per animal are needed to calculate between-subject uncertainty.</p></div></div>` +
     section(
-      "Erro médio após a troca de solução",
-      chip("Médias de grupos", "gray"),
+      "Mean error after the solution change",
+      chip("Group means", "gray"),
     ) +
     card(
-      "Comparação em nanossegundos",
+      "Comparison in nanoseconds",
       table(
         [
-          "Condição",
-          "Ajuste",
-          "Basal constante",
-          "WT sem ajuste",
-          "WT alinhado",
+          "Condition",
+          "Fit",
+          "Constant baseline",
+          "Unadjusted WT",
+          "Aligned WT",
         ],
         d.curves.map((c) => [
           c.condition,
@@ -875,15 +977,15 @@ function energy(d) {
           fmt(c.aligned_wt_mae_ns, 5),
         ]),
       ) +
-        "<p>O ajuste melhora em relação ao basal constante. A diferença para o WT alinhado é pequena e muda de direção entre condições.</p>",
+        "<p>The fit improves on the constant baseline. The difference from aligned WT is small and changes direction across conditions.</p>",
     ) +
     card(
-      "Recuperação no suplemento",
-      `<p>Após o retorno da solução em ${fmt(r.return_min, 1)} min, a média do sinal atingiu metade da recuperação em <b>${fmt(r.half_recovery_min)} min</b>. O painel ${r.panel} reúne ${r.slices} cortes de ${r.animals} animais.</p>`,
+      "Recovery in the supplement",
+      `<p>After the solution was restored at ${fmt(r.return_min, 1)} min, the mean signal reached half recovery in <b>${fmt(r.half_recovery_min)} min</b>. Panel ${r.panel} combines ${r.slices} slices from ${r.animals} animals.</p>`,
     ) +
     limits(
       d.limitations,
-      src("ENERGIA", "Método de extração") +
+      src("ENERGY", "Extraction method") +
         " · " +
         link("https://doi.org/" + d.doi, "Wögenstein et al."),
     );
@@ -891,10 +993,10 @@ function energy(d) {
     const c = d.curves[i],
       range = $("#timeRange");
     const series = [
-      ["P23H/+ observado", "observed_ns", "#008474"],
-      ["Previsão", "predicted_ns", "#cb6520", "7 3"],
-      ["WT alinhado", "aligned_wt_ns", "#476fce", "3 5"],
-      ["Basal", "control_ns", "#738797", "4 3"],
+      ["Observed P23H/+", "observed_ns", "#008474"],
+      ["Prediction", "predicted_ns", "#cb6520", "7 3"],
+      ["Aligned WT", "aligned_wt_ns", "#476fce", "3 5"],
+      ["Baseline", "control_ns", "#738797", "4 3"],
     ].map(([label, key, color, dash]) => ({
       label,
       color,
@@ -904,20 +1006,20 @@ function energy(d) {
     }));
     $("#curves").innerHTML = graph(
       series,
-      "Tempo em minutos",
-      "Tempo de vida em ns",
+      "Time in minutes",
+      "Fluorescence lifetime in ns",
     );
     range.max = c.time_min.length - 1;
     range.oninput = () => {
       let j = +range.value;
       $("#time").textContent = fmt(c.time_min[j]) + " min";
       $("#sample").innerHTML = table(
-        ["Sinal", "ns"],
+        ["Signal", "ns"],
         series
           .map((s) => [dot(s.color) + " " + s.label, fmt(s.y[j], 5)])
           .concat([
             [
-              "Erro absoluto",
+              "Absolute error",
               fmt(Math.abs(c.predicted_ns[j] - c.observed_ns[j]), 5),
             ],
           ]),
@@ -933,41 +1035,41 @@ function energy(d) {
 }
 function erg(d) {
   main.innerHTML =
-    top("erg", "Eletrorretinograma", "F2 · " + d.summary) +
+    top("erg", "Electroretinogram", "F2 · " + d.summary) +
     stats([
       [
-        "Marcações da onda a",
+        "a-wave annotations",
         d.markers,
-        "marcas",
-        d.steps + " etapas de estímulo",
+        "annotations",
+        d.steps + " stimulus steps",
       ],
-      ["Erro de amplitude", fmt(d.mae_uv), "µV", "Média absoluta"],
+      ["Amplitude error", fmt(d.mae_uv), "µV", "Absolute mean"],
       [
-        "Erro temporal",
+        "Timing error",
         fmt(d.mae_ms, 3),
         "ms",
-        "P95 de " + fmt(d.p95_ms, 3) + " ms",
+        "P95 of " + fmt(d.p95_ms, 3) + " ms",
       ],
-      ["Resolução temporal", fmt(d.dt_ms, 1), "ms", "Intervalo entre amostras"],
+      ["Temporal resolution", fmt(d.dt_ms, 1), "ms", "Sampling interval"],
     ]) +
     note(
-      "Um arquivo animal com dois canais. O resultado testa a leitura do sinal. Falta uma coorte independente e registro espacial para localizar função na retina 3D.",
+      "One animal recording with two channels. This result tests signal extraction. Localizing function in the 3D retina requires an independent cohort and spatial registration.",
     ) +
     card(
-      "Repetições nos mesmos canais",
+      "Repeats on the same channels",
       table(
-        ["Referência", "MAE em µV"],
+        ["Reference", "MAE in µV"],
         [
-          ["Primeira repetição", fmt(d.repeat_mae_uv.first, 3)],
-          ["Média anterior", fmt(d.repeat_mae_uv.mean, 3)],
+          ["First repeat", fmt(d.repeat_mae_uv.first, 3)],
+          ["Previous mean", fmt(d.repeat_mae_uv.mean, 3)],
           ["Zero", fmt(d.repeat_mae_uv.zero, 3)],
         ],
       ) +
-        `<p>Em ${d.repeats} repetições, a referência constante em zero teve o menor erro. O ensaio usa o mínimo entre 5 e 40 ms após o estímulo.</p>`,
+        `<p>In ${d.repeats} repeats, the constant zero baseline had the lowest error. This assay uses the minimum 5–40 ms after stimulation.</p>`,
     ) +
     limits(
       d.limitations,
-      src("ERG", "Método e arquivo de exemplo") +
+      src("ERG", "Method and sample file") +
         " · " +
         link(d.source, "ERGAssist"),
     );
@@ -976,20 +1078,20 @@ function tissue(d) {
   main.innerHTML =
     top(
       "tissue",
-      "Tecidos e organoides",
-      "F2 · Estabilidade de contrastes de RNA em tecido humano e organoides retinianos.",
+      "Tissues and organoids",
+      "F2 · Stability of RNA contrasts in human tissue and retinal organoids.",
     ) +
     card(
-      "IDUA no epitélio pigmentar",
+      "IDUA in the retinal pigment epithelium",
       table(
         [
-          "Mínimo de núcleos",
-          "Pseudocontagem",
-          "Pares",
-          "Bilateral",
-          "Log₂ pareado",
-          "Omissões positivas",
-          "Negativas",
+          "Minimum nuclei",
+          "Pseudocount",
+          "Pairs",
+          "Two-sided",
+          "Paired log₂",
+          "Positive omissions",
+          "Negative",
         ],
         d.idua.map((v) => [
           v.minimum_nuclei,
@@ -1001,20 +1103,20 @@ function tissue(d) {
           v.omission_negative,
         ]),
       ) +
-        "<p>Contraste entre mácula e região temporal. As omissões repetem a análise retirando um doador por vez quando ainda há pares suficientes.</p>",
+        "<p>Contrast between the macula and temporal region. When enough pairs remain, the analysis is repeated with one donor omitted at a time.</p>",
     ) +
     note(d.summary) +
     card(
-      "Sensibilidade à retirada de organoides",
+      "Sensitivity to organoid exclusion",
       table(
         [
-          "Estudo",
-          "Estágio",
-          "Grupo",
+          "Study",
+          "Stage",
+          "Group",
           "Gene",
-          "Seleção",
+          "Selection",
           "Log₂",
-          "Faixa após omissão",
+          "Range after omission",
         ],
         d.omissions.map((o) => [
           o.study,
@@ -1026,40 +1128,40 @@ function tissue(d) {
           interval([o.low, o.high]),
         ]),
       ) +
-        '<p class="caption">Os extremos descrevem sensibilidade à retirada de uma unidade. Não estimam um intervalo de confiança.</p>',
+        '<p class="caption">The extremes describe sensitivity to removing one unit. They do not estimate a confidence interval.</p>',
     ) +
     card(
-      "Glia putativa por estágio",
+      "Putative glia by stage",
       table(
-        ["Estudo", "Estágio", "Gene", "Seleção", "Células nos grupos", "Log₂"],
+        ["Study", "Stage", "Gene", "Selection", "Cells in groups", "Log₂"],
         d.glia.map((v) => [
           v.study,
           v.stage,
           v.gene,
           v.annotation,
           v.cells.join(" / "),
-          v.eligible ? fmt(v.log2_ratio, 3) : "Insuficiente",
+          v.eligible ? fmt(v.log2_ratio, 3) : "Insufficient",
         ]),
       ),
     ) +
-    limits(d.limitations, src("TECIDO", "Critérios, dados e análises"));
+    limits(d.limitations, src("TISSUE", "Criteria, data and analyses"));
 }
 function progression(d) {
   main.innerHTML =
-    top("progression", "Progressão em USH2A", "F1 · " + d.summary) +
+    top("progression", "Progression in USH2A", "F1 · " + d.summary) +
     stats([
-      ["Participantes reais", d.clinical_n, "", "Acesso pendente"],
-      ["Registros artificiais", d.primary.n, "completos", "Teste de software"],
+      ["Real participants", d.clinical_n, "", "Access pending"],
+      ["Artificial records", d.primary.n, "complete", "Software test"],
       [
-        "Divisões",
+        "Splits",
         d.primary.folds.length,
-        "grupos",
+        "groups",
         d.primary.folds.join(" / "),
       ],
-      ["Horizonte", 48, "meses", "Grade simulada"],
+      ["Horizon", 48, "months", "Simulated grid"],
     ]) +
     note(
-      "Avaliação clínica bloqueada. O protocolo RUSH2A requer acesso autorizado, revisão ética e conferência da grade de pontos. A Matrix não gera prognóstico individual.",
+      "Clinical evaluation blocked. The RUSH2A protocol requires authorized access, ethics review and verification of the point grid. Matrix does not provide individual prognoses.",
     ) +
-    limits(d.limitations, src("PROGRESSAO", "Critérios para dados reais"));
+    limits(d.limitations, src("PROGRESSION", "Criteria for real data"));
 }

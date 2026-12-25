@@ -1,4 +1,4 @@
-"""Registro persistente. Uma única transação por decisão e por resultado."""
+"""Persistent registration, a single transaction by decision and result."""
 
 from contextlib import contextmanager
 import json
@@ -45,12 +45,12 @@ LOADED = code_hashes()
 def identity(p):
     require_current_source()
     if LOADED != code_hashes():
-        raise ValueError("Código atualizado. Reinicie o serviço.")
+        raise ValueError('Code updated. Restart service.')
     sources = {}
-    from .evidence import PINNED
+    from .evidence import PINNED, ROOT as inputs_root
 
-    if hashes(PINNED) != PINNED:
-        raise ValueError("Biblioteca ou evidência alterada.")
+    if hashes(PINNED, inputs_root) != PINNED:
+        raise ValueError("Library or evidence altered.")
     sources.update(PINNED)
     for k in keys(p["mission"]):
         sources.update(check_inputs(k))
@@ -93,26 +93,26 @@ class Store:
         )
 
     def create(self, plan, parent=None, *, cycles=1, hours=0):
-        """Congelar uma série inteira em uma transação. Só um ciclo fica elegível de cada vez."""
+        """Freeze an entire series in one transaction. Only one cycle is eligible at a time."""
         if (
             type(cycles) is not int
             or not 1 <= cycles <= 30
             or type(hours) is not int
             or not 0 <= hours <= 168
         ):
-            raise ValueError("Use de 1 a 30 campanhas e intervalo de 0 a 168 horas.")
+            raise ValueError("Use 1 to 30 campaigns and range from 0 to 168 hours.")
         if (cycles == 1 and hours != 0) or (parent and cycles != 1):
-            raise ValueError("Cadência incompatível com o pedido.")
+            raise ValueError("The applicant shall be informed of the reasons for the request.")
         p = settings(plan)
         if p["seed"] + cycles - 1 > 2147483647:
-            raise ValueError("Semente inicial muito alta para a série.")
+            raise ValueError("Early seed too high for the series.")
         snapshot = identity(p)
         uid = uuid.uuid4().hex
         with self.session(True) as db:
             if parent:
                 prev = self.get(parent, db)
                 if prev["identity"] != snapshot or prev["plan"] != p or not prev["report"]:
-                    raise ValueError("Versão ou plano incompatível para reprodução.")
+                    raise ValueError("Uncompatible version or plan for reproduction.")
                 approved = prev["approved"]
             else:
                 approved = []
@@ -134,16 +134,16 @@ class Store:
                         None,
                     )
                     if not review or review["actor"].casefold() == decision["actor"].casefold():
-                        raise ValueError("Revisão independente ausente.")
+                        raise ValueError("Independent review absent.")
                     m = next(
                         (m for m in prior["report"]["proposals"] if m["proposal"] == selected), None
                     )
                     if not m or m["status"] != "EXPLORATÓRIO" or m["blocked"]:
-                        raise ValueError("Candidato aprovado divergente.")
+                        raise ValueError("Approved divergent candidate.")
                     if m["line"] in keys(p["mission"]) and m not in approved:
                         approved.append(m)
                 if len(approved) > 100:
-                    raise ValueError("Limite de comparadores ativos excedido.")
+                    raise ValueError("Limit of active comparators exceeded.")
             previous = None
             for i in range(cycles):
                 key = uid if i == 0 else uuid.uuid4().hex
@@ -185,7 +185,7 @@ class Store:
                 return self.get(uid, db)
         row = db.execute("SELECT * FROM campaigns WHERE id=?", (uid,)).fetchone()
         if not row:
-            raise ValueError("Campanha inexistente.")
+            raise ValueError("Missing campaign.")
         d = dict(row)
         cadence = db.execute("SELECT * FROM cadence WHERE campaign=?", (uid,)).fetchone()
         d["cadence"] = dict(cadence) if cadence else None
@@ -194,7 +194,7 @@ class Store:
                 d[k] = json.loads(d[k])
         chain = fingerprint([d["plan"], d["identity"], d["approved"]])
         if chain != d["seal"]:
-            raise ValueError("Plano corrompido.")
+            raise ValueError("- Corrupt plan.")
         d["trials"] = []
         for i, r in enumerate(
             db.execute("SELECT * FROM trials WHERE campaign=? ORDER BY ordinal", (uid,))
@@ -202,14 +202,14 @@ class Store:
             t = json.loads(r["payload"])
             chain = fingerprint([chain, t])
             if r["ordinal"] != i or chain != r["checksum"]:
-                raise ValueError("Divergência no histórico científico.")
+                raise ValueError("Divergence in scientific history.")
             d["trials"].append(t)
         if d["count"] != len(d["trials"]):
-            raise ValueError("Histórico incompleto.")
+            raise ValueError("History incomplete.")
         if (d["state"] == "done") != (d["report"] is not None and d["checksum"] is not None):
-            raise ValueError("Estado e relatório divergentes.")
+            raise ValueError("State and report divergent.")
         if d["report"] is not None and fingerprint([chain, d["report"]]) != d["checksum"]:
-            raise ValueError("Relatório corrompido.")
+            raise ValueError("Report corrupted.")
         d["chain"] = chain
         for key in ("events", "reviews"):
             d[key] = [
@@ -229,7 +229,7 @@ class Store:
 
     @staticmethod
     def advance(db):
-        # O relógio de parede agenda a próxima campanha, nunca o tempo virtual.
+        # The wall clock schedules the next campaign, never virtual time.
         waiting = db.execute("""SELECT cadence.campaign,previous,hours,prev.state,cadence.series
           FROM cadence JOIN campaigns prev ON prev.id=previous JOIN campaigns c ON c.id=cadence.campaign
           WHERE c.state='scheduled' AND prev.state IN ('done','cancelled','exhausted','failed','blocked')
@@ -264,7 +264,7 @@ class Store:
                 (uid,),
             ).fetchall()
             if not targets:
-                raise ValueError("Série desconhecida ou encerrada.")
+                raise ValueError("Unknown or terminated series.")
             for row in targets:
                 db.execute("UPDATE campaigns SET state='cancelled' WHERE id=?", (row[0],))
                 self.event(db, row[0], "cancelled", "Cancelamento da série.")
@@ -282,12 +282,12 @@ class Store:
             "cancel": (("queued", "running", "paused"), "cancelled"),
         }
         if action not in states:
-            raise ValueError("Ação desconhecida.")
+            raise ValueError("Unknown action.")
         with self.session(True) as db:
             old = self.get(uid, db)
             valid, state = states[action]
             if old["state"] not in valid:
-                raise ValueError("Ação incompatível com a etapa atual.")
+                raise ValueError("Action incompatible with the current stage.")
             db.execute("UPDATE campaigns SET state=? WHERE id=?", (state, uid))
             self.event(db, uid, state)
 
@@ -295,25 +295,25 @@ class Store:
         if stage not in ("technical", "approved", "rejected") or not all(
             isinstance(s, str) and 2 <= len(s.strip()) <= 800 for s in (actor, note)
         ):
-            raise ValueError("Registre responsável e justificativa.")
+            raise ValueError("Register responsible and justified.")
         with self.session(True) as db:
             d = self.get(uid, db)
             model = next(
                 (m for m in (d["report"] or {}).get("proposals", []) if m["proposal"] == proposal), None
             )
             if not model:
-                raise ValueError("Candidato desconhecido.")
+                raise ValueError("Unknown candidate.")
             if stage != "rejected" and d["identity"] != identity(d["plan"]):
-                raise ValueError("Revisão exige o ambiente original.")
+                raise ValueError("Review requires the original environment.")
             prior = [r for r in d["reviews"] if r["proposal"] == proposal]
             if any(r["stage"] in ("approved", "rejected", stage) for r in prior):
-                raise ValueError("Decisão já registrada.")
+                raise ValueError("Decision already registered.")
             if stage != "rejected" and (model["status"] != "EXPLORATÓRIO" or model.get("blocked")):
-                raise ValueError("Modelo inelegível para adoção.")
+                raise ValueError("Ineligible model for adoption.")
             if stage == "approved" and (
                 not prior or actor.strip().casefold() == prior[0]["actor"].casefold()
             ):
-                raise ValueError("Exige parecer técnico prévio e responsável diferente.")
+                raise ValueError("It requires a different prior and responsible technical opinion.")
             db.execute(
                 "INSERT INTO reviews VALUES(?,?,?,?,?,?)",
                 (uid, proposal, stage, actor.strip(), note.strip(), time.time()),

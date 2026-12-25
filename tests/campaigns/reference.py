@@ -1,4 +1,4 @@
-"""Reproduzir um painel de seis campanhas em armazenamento limpo."""
+"""Play a six-camp panel in clean storage."""
 
 import argparse
 import json
@@ -15,7 +15,7 @@ def benchmark(store):
     from retina_campaigns.worker import loop
 
     if store.listing():
-        raise ValueError("Use um diretório novo.")
+        raise ValueError("Use a new directory.")
     plans = [(k, "adaptive") for k in "ACD"] + [("B", p) for p in ("random", "fixed", "adaptive")]
     ids = [store.create(dict(mission=k, policy=p)) for k, p in plans]
     loop(store, once=True)
@@ -52,7 +52,7 @@ if __name__ == "__main__":
     from retina_campaigns.store import Store
 
     parser = argparse.ArgumentParser()
-    parser.add_argument("--populate", type=Path, help="Guardar as campanhas em uma pasta nova")
+    parser.add_argument("--populate", type=Path, help="Save campaigns in a new folder")
     parser.add_argument("--print-json", action="store_true")
     args = parser.parse_args()
     with TemporaryDirectory() as tmp:
@@ -62,7 +62,7 @@ if __name__ == "__main__":
     else:
         saved = json.loads((ROOT / "manifests/campaigns/reference.json").read_bytes())
         if saved != result:
-            raise ValueError("Divergência no ambiente, hashes ou resultados.")
+            raise ValueError("Divergence in the environment, hashes or results.")
         print(
             "PASS · 6 campanhas e comparação de energia ·",
             sum(x["count"] for x in result["campaigns"]),

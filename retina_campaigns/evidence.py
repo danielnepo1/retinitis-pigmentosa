@@ -1,4 +1,4 @@
-"""Auditoria retrospectiva. Não permite ajustar modelos nem revelar estados virtuais."""
+"""Retrospective audit. It does not allow adjusting templates or revealing virtual states."""
 
 from collections import defaultdict
 import csv
@@ -10,7 +10,8 @@ import re
 from statistics import fmean
 import unicodedata
 
-from retina_lab import ROOT
+from retina_english import source
+ROOT = source()
 from retina_lab.evidence.registry import analyze, check_inputs
 
 _SURFACE = "resultados/fase4/rho/predicoes.csv"
@@ -20,7 +21,7 @@ _MARKERS = "resultados/fase5_ext/energia/marcadores.csv"
 _MAE = "resultados/fase5_ext/energia/arr3_mae.csv"
 _BASE = "dados/publicacoes.csv"
 _EXT = "literatura/indice.csv"
-# Entradas adicionais à seleção de manifests/lab/inputs.json, fixadas no SHA 855a66f.
+# Additional entries for the selection of manifests/lab/inputs.json, as set out in SHA 855a66f.
 PINNED = {
     _SURFACE: "f85630eda31dc6bd2ead5023fb434222c44fb774b3891753c83372d8fe925eff",
     _REGIONS: "409058f039387c96b27f2b141dbffb16a755ce4e162e0de310dd9f8fbef50cea",
@@ -35,13 +36,13 @@ PINNED = {
 def _rows(path, hashes=PINNED):
     data = (ROOT / path).read_bytes()
     if hashlib.sha256(data).hexdigest() != hashes[path]:
-        raise ValueError(f"Fonte divergente da edição congelada: {path}")
+        raise ValueError(f"Diverging source in the frozen edition: {path}")
     return csv.DictReader(io.StringIO(data.decode("utf-8-sig"), newline=""))
 
 
 def _equal(actual, expected):
     if not math.isclose(actual, float(expected), rel_tol=0, abs_tol=1e-8):
-        raise ValueError("Reprodução divergente dos derivados de referência")
+        raise ValueError("Diverging reproduction of reference derivatives")
 
 
 def _metric(label, value, unit):
@@ -49,7 +50,7 @@ def _metric(label, value, unit):
 
 
 def _position_mae(records):
-    """Uma troca contribui dentro de uma posição. Cada posição tem o mesmo peso."""
+    """A trade contributes within a position. Each position has the same weight."""
     errors = defaultdict(list)
     for pos, actual, predicted in records:
         errors[pos].append(abs(float(actual) - float(predicted)))
@@ -64,7 +65,7 @@ def _rho(data):
         or len({r["posicao"] for r in rows}) != 86
         or any(r["posicao"] != r["fold"] for r in rows)
     ):
-        raise ValueError("Partição de superfície divergente")
+        raise ValueError("Diverging surface partition")
     historical = data["details"]["Referências históricas"]["Fase 4 • superfície Apo, MAE log10"]
     for model in ("M0", "M3", "S"):
         mae = _position_mae((r["posicao"], r["observado"], r[model]) for r in rows)
@@ -76,7 +77,7 @@ def _rho(data):
     high = [r for r in directed if float(manian[r["troca"]]["T"]) >= 0.7]
     low = [r for r in high if float(r["resposta"]) < 0.7]
     if (len(high), len(low)) != (23, 9):
-        raise ValueError("Discordâncias de Scott divergentes")
+        raise ValueError("Disagreements of Scott Diversified")
     reserved = [
         r
         for r in _rows("resultados/fase5_ext/rho/predicoes.csv", hashes)
@@ -85,7 +86,7 @@ def _rho(data):
     training = {r["troca"][1:-1] for r in directed}
     testing = {r["posicao"] for r in reserved}
     if training & testing or (len(training), len(testing)) != (33, 20):
-        raise ValueError("Posição em comum ou partição incompatível")
+        raise ValueError("Common position or incompatible partition")
     for model in ("M0", "M3"):
         mae = _position_mae(
             (r["posicao"], r["observado"], r["previsto"]) for r in reserved if r["modelo"] == model
@@ -109,7 +110,7 @@ def _energy(data):
         _equal(abs(atp - prediction), scores[name]["erro_absoluto"])
     interval = data["details"]["Sokolov · retina P4"]["intervalo_ganho_proporcional_F5"]
     if not interval[0] <= 0 <= interval[1]:
-        raise ValueError("Incerteza em P4 divergente")
+        raise ValueError("Miscellaneous P4 uncertainty")
     return [
         "Feng · erro proporcional de NAD+ para ATP maior que o da persistência em retina de rato.",
         "Wögenstein · para o sensor de ATP em P23H, a referência de bastonetes superou a média WT.",
@@ -143,7 +144,7 @@ def _glia(data):
 
 
 def regions():
-    """Medianas regionais de RNA em EPR saudável. Não são uma imagem por célula."""
+    """Regional RNA media in healthy RPE. They are not a cell image."""
     rows = [r for r in _rows(_REGIONS) if r["gene"] == "IDUA" and r["minimo_nucleos"] == "20"]
     names = {"macula": "macula", "periferia_temporal": "temporal"}
     if (
@@ -151,12 +152,12 @@ def regions():
         or {r["regiao"] for r in rows} != names.keys()
         or any(r["doadores"] != "4" for r in rows)
     ):
-        raise ValueError("Cobertura regional de IDUA insuficiente")
+        raise ValueError("Insufficient regional IDUA coverage")
     return {names[r["regiao"]]: float(r["mediana_cpm"]) for r in rows}
 
 
 def _integration():
-    """Testa a ponte energia–marcador na única escala comum, a condição experimental."""
+    """Tests the energy–marker bridge on the only common scale, the experimental condition."""
     hashes = check_inputs("B")
     rows = list(_rows(_MARKERS))
     (control,) = [r for r in rows if r["grupo"] == "Control"]
@@ -186,7 +187,7 @@ def _integration():
         )
     limits = list(_rows("resultados/fase5_ext/clinica/limites.csv", hashes))
     if not all(float(r["diferenca_min_pp"]) < 0 < float(r["diferenca_max_pp"]) for r in limits):
-        raise ValueError("Revisar intervalo de concordância funcional")
+        raise ValueError("Review functional agreement interval")
     return dict(
         title="Integração multiescala",
         summary="Os contrastes entre energia e marcação podem ser comparados por grupo. Faltam vínculos para prever função por célula.",
@@ -240,7 +241,7 @@ _SOURCES = {
 
 def assess(key: str):
     if not isinstance(key, str) or key not in _SOURCES:
-        raise ValueError("Linha de evidência desconhecida")
+        raise ValueError("Unknown line of evidence")
     if key == "D":
         data = _integration()
     else:
@@ -328,9 +329,9 @@ _SYNONYMS = {
 
 
 def library(query=""):
-    """Busca local, por interseção de palavras. Um registro por PMID, sem retratados."""
+    """Local search, by intersection of words, a record by PMID, unrepresented."""
     if not isinstance(query, str) or len(query) > 120:
-        raise ValueError("Use até 120 caracteres na busca")
+        raise ValueError("Use up to 120 characters in search")
     terms = []
     for part in _fold(query).split():
         if part in ("de", "a", "do", "da", "e", "em", "dos", "das"):

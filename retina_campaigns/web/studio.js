@@ -16,13 +16,22 @@ const tool = (o, label, action) =>
   `<button class="icon" data-action="${action}" aria-label="${label}" title="${label}">${icon(o)}</button>`;
 const go = (text, path, c = "link") =>
   `<a class="${c}" href="#${path}">${text} ${icon("arrow-right")}</a>`;
-const tag = (t, c = "") => `<span class="tag ${c}">${esc(t)}</span>`;
+const displayStatus = (value) =>
+  ({
+    "EXPLORATÓRIO": "EXPLORATORY",
+    "SINTÉTICO": "SYNTHETIC",
+    "REANÁLISE": "REANALYSIS",
+    BLOQUEADO: "BLOCKED",
+    REFUTADO: "REFUTED",
+    INCONCLUSIVO: "INCONCLUSIVE",
+  })[value] ?? value;
+const tag = (t, c = "") => `<span class="tag ${c}">${esc(displayStatus(t))}</span>`;
 const summary = (title, data) =>
   `<details><summary>${title}</summary><pre>${esc(JSON.stringify(data, null, 2))}</pre></details>`;
 const fmt = (n, d = 4) =>
-  n == null ? "—" : n.toLocaleString("pt-BR", { maximumFractionDigits: d });
+  n == null ? "—" : n.toLocaleString("en-US", { maximumFractionDigits: d });
 const date = (t) =>
-  new Date(t * 1000).toLocaleString("pt-BR", {
+  new Date(t * 1000).toLocaleString("en-US", {
     dateStyle: "short",
     timeStyle: "short",
   });
@@ -33,7 +42,7 @@ const top = (title, text, right = "") =>
 const panel = (html) => `<section class="panel pad">${html}</section>`;
 const bullet = (items) =>
   `<ul>${items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
-const newButton = (k) => btn("Nova campanha", "new", "plus", k || "B");
+const newButton = (k) => btn("New campaign", "new", "plus", k || "B");
 const opts = (entries, current) =>
   entries
     .map(
@@ -44,49 +53,49 @@ const opts = (entries, current) =>
 const table = (head, rows) =>
   `<div class="scroll"><table><thead><tr>${head.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((t) => `<td>${esc(t)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 const nav = {
-  pesquisador: ["Pesquisador", "layout-dashboard"],
+  researcher: ["Researcher", "layout-dashboard"],
   matrix: ["Matrix 3D", "box"],
-  campanhas: ["Campanhas", "workflow"],
-  descobertas: ["Descobertas", "lightbulb"],
-  revisao: ["Revisão", "clipboard-check"],
-  biblioteca: ["Biblioteca", "library-big"],
-  instrumentos: ["Instrumentos", "microscope"],
+  campaigns: ["Campaigns", "workflow"],
+  findings: ["Findings", "lightbulb"],
+  review: ["Review", "clipboard-check"],
+  library: ["Library", "library-big"],
+  instruments: ["Instruments", "microscope"],
 };
 const states = {
-  scheduled: ["Agendada", "gray"],
-  running: ["Executando", "blue"],
-  queued: ["Na fila", "ochre"],
-  paused: ["Pausada", "ochre"],
-  done: ["Concluída", ""],
-  cancelled: ["Cancelada", "gray"],
-  blocked: ["Bloqueada", "ochre"],
-  exhausted: ["Sem recursos", "ochre"],
-  failed: ["Falha", "red"],
+  scheduled: ["Scheduled", "gray"],
+  running: ["Running", "blue"],
+  queued: ["Queued", "ochre"],
+  paused: ["Paused", "ochre"],
+  done: ["Completed", ""],
+  cancelled: ["Canceled", "gray"],
+  blocked: ["Blocked", "ochre"],
+  exhausted: ["Out of resources", "ochre"],
+  failed: ["Failed", "red"],
 };
 const state = (s) => tag(...states[s]);
 const human = {
-  scheduled: "Agendamento",
-  cycle: "Ciclo",
-  queued: "Na fila",
-  design: "Desenho congelado",
-  measured: "Medição",
-  paused: "Pausa",
-  cancelled: "Cancelamento",
-  done: "Conclusão",
-  blocked: "Bloqueio",
-  failed: "Falha",
-  exhausted: "Orçamento",
-  approved: "Aprovação",
-  technical: "Parecer",
-  rejected: "Rejeição",
+  scheduled: "Scheduling",
+  cycle: "Cycle",
+  queued: "Queued",
+  design: "Frozen design",
+  measured: "Measurement",
+  paused: "Pause",
+  cancelled: "Cancellation",
+  done: "Completion",
+  blocked: "Blocked",
+  failed: "Failed",
+  exhausted: "Budget",
+  approved: "Approval",
+  technical: "Assessment",
+  rejected: "Rejection",
 };
 const layerNames = {
-  all: "Todas",
-  rods: "Bastonetes",
+  all: "All",
+  rods: "Rods",
   cones: "Cones",
-  glia: "Glia de Müller",
-  neural: "Circuito neural",
-  rpe: "EPR",
+  glia: "Müller glia",
+  neural: "Neural circuit",
+  rpe: "RPE",
 };
 const tint = {
   all: "#d8e6f2",
@@ -97,14 +106,14 @@ const tint = {
   rpe: "#6bbaef",
 };
 const context = {
-  all: "Anatomia esquemática em corte. Selecione uma camada para consultar seu papel no modelo.",
-  rods: "A rodopsina está associada aos bastonetes. O repórter de RHO não é uma medição elétrica dessas células.",
+  all: "Schematic cross-section. Select a layer to see its role in the model.",
+  rods: "Rhodopsin is associated with rods. The RHO reporter does not measure electrical activity in these cells.",
   cones:
-    "O cenário energético representa um compartimento abstrato. ATP tecidual não mede a função de um cone.",
-  glia: "A expressão de um marcador não determina o destino da célula nem sua integração.",
+    "The energy scenario represents an abstract compartment. Tissue ATP does not measure cone function.",
+  glia: "Marker expression does not determine cell fate or integration.",
   neural:
-    "Circuito representado para orientação anatômica. A atividade elétrica permanece sem validação.",
-  rpe: "Epitélio pigmentar da retina. IDUA resume RNA de quatro doadores saudáveis em duas regiões.",
+    "Circuit shown for anatomical orientation. Electrical activity remains unvalidated.",
+  rpe: "Retinal pigment epithelium. IDUA summarizes RNA from four healthy donors in two regions.",
 };
 const order = ["A", "B", "C", "D"],
   art = (k) => "/" + (k === "D" ? "retina" : k) + ".webp";
@@ -118,7 +127,13 @@ let cfg,
   timer,
   active,
   pausePoll = false;
-const title = (k) => cfg.missions[k].title;
+const title = (k) =>
+  ({
+    A: "RHO trafficking and function",
+    B: "Photoreceptor energy",
+    C: "Glia and regeneration",
+    D: "Multiscale integration",
+  })[k] ?? cfg.missions[k].title;
 const latest = () => list.find((c) => c.state === "done");
 const brief = (c) =>
   `${title(c.plan.mission)} · ${cfg.policies[c.plan.policy]} · ${c.id.slice(0, 7)}`;
@@ -127,13 +142,13 @@ async function api(path, body) {
   const opts = body
     ? {
         method: "POST",
-        headers: { "Content-Type": "application/json", "X-Retina": "2" },
+        headers: { "X-Retina-English": "1", "Content-Type": "application/json", "X-Retina": "2" },
         body: JSON.stringify(body),
       }
-    : {};
+    : { headers: { "X-Retina-English": "1" } };
   const response = await fetch("/v2/" + path, opts),
     data = await response.json();
-  if (!response.ok) throw new Error(data.error || "Falha de comunicação");
+  if (!response.ok) throw new Error(data.error || "Communication failed");
   return data;
 }
 function toast(msg) {
@@ -146,14 +161,14 @@ function fail(e) {
   else toast(e.message);
 }
 function dialog(t, html) {
-  modal.innerHTML = `<div class="headRow"><h2 id="dialogTitle">${esc(t)}</h2>${tool("x", "Fechar", "close")}</div>${html}<p id="modalerror" class="error" role="alert"></p>`;
+  modal.innerHTML = `<div class="headRow"><h2 id="dialogTitle">${esc(t)}</h2>${tool("x", "Close", "close")}</div>${html}<p id="modalerror" class="error" role="alert"></p>`;
   if (!modal.open) modal.showModal();
 }
 async function refresh() {
   const d = await api("status");
   list = d.campaigns;
   $("#server").innerHTML =
-    "<i></i>" + (d.online ? "Motor ativo" : "Motor em espera");
+    "<i></i>" + (d.online ? "Engine active" : "Engine idle");
   $("#server").className = d.online ? "online" : "";
 }
 function navigation() {
@@ -161,11 +176,11 @@ function navigation() {
     .map(
       ([k, [label, i]], index) =>
         (index === 0
-          ? '<div class="groupTitle">Laboratório</div>'
+          ? '<div class="groupTitle">Lab</div>'
           : index === 5
-            ? '<div class="groupTitle">Recursos</div>'
+            ? '<div class="groupTitle">Resources</div>'
             : "") +
-        `<a href="#${k}" ${page === k ? 'class="selected" aria-current="page"' : ""}>${icon(i)}${label}${k === "campanhas" && list.length ? `<b>${list.length}</b>` : ""}</a>`,
+        `<a href="#${k}" ${page === k ? 'class="selected" aria-current="page"' : ""}>${icon(i)}${label}${k === "campaigns" && list.length ? `<b>${list.length}</b>` : ""}</a>`,
     )
     .join("");
   $("#location").textContent = nav[page][0];
@@ -174,49 +189,49 @@ function navigation() {
 function create(k = "B") {
   let p = cfg.missions[k].defaults;
   dialog(
-    "Nova campanha",
+    "New campaign",
     `<form id="mission">
- <label>Missão científica<select id="key">${opts(
+ <label>Scientific mission<select id="key">${opts(
    order.map((k) => [k, k + " · " + title(k)]),
    k,
  )}</select></label>
  <div class="tip" id="aim">${esc(cfg.missions[k].question)}</div>
- <label>Seleção de experimentos<select id="policy">${opts(Object.entries(cfg.policies), p.policy)}</select></label>
- <div class="two"><label>Limite de simulações<input type="number" id="limit" min="1" max="100" value="${p.limit}" required></label>
- <label>Réplicas virtuais<input type="number" id="replicas" min="2" max="32" value="${p.replicas}" required></label></div>
- <details><summary>Semente e limites de recursos</summary><div class="two">
+ <label>Experiment selection<select id="policy">${opts(Object.entries(cfg.policies), p.policy)}</select></label>
+ <div class="two"><label>Simulation limit<input type="number" id="limit" min="1" max="100" value="${p.limit}" required></label>
+ <label>Virtual replicates<input type="number" id="replicas" min="2" max="32" value="${p.replicas}" required></label></div>
+ <details><summary>Seed and resource limits</summary><div class="two">
  ${[
-   ["seed", "Semente", 0, 2147483647],
+   ["seed", "Seed", 0, 2147483647],
    ["cpu", "CPU (s)", 1, 3600],
-   ["disk_mb", "Disco (MiB)", 1, 512],
-   ["memory_mb", "Memória (MiB)", 128, 2048],
+   ["disk_mb", "Disk (MiB)", 1, 512],
+   ["memory_mb", "Memory (MiB)", 128, 2048],
  ]
    .map(
      ([field, label, min, max]) =>
        `<label>${label}<input type="number" id="${field}" value="${p[field]}" min="${min}" max="${max}" required></label>`,
    )
    .join("")}</div></details>
- <details><summary>Execução contínua</summary><div class="two">
- <label>Campanhas na série<input type="number" id="cycles" min="1" max="30" value="1" required></label>
- <label>Intervalo em horas<input type="number" id="hours" min="0" max="168" value="0" disabled required></label>
+ <details><summary>Continuous operation</summary><div class="two">
+ <label>Campaigns in series<input type="number" id="cycles" min="1" max="30" value="1" required></label>
+ <label>Interval in hours<input type="number" id="hours" min="0" max="168" value="0" disabled required></label>
  </div><p id="seriesInfo"></p></details>
  <p><small id="cover"></small></p>
- <p><small>O agente executará simulações sintéticas, testará equações isoladas e comparará evidências publicadas. Nenhum candidato será incorporado sem revisão.</small></p>
- <button type="submit" class="btn">${icon("play")} Iniciar campanha</button></form>`,
+ <p><small>The agent runs synthetic simulations, tests individual equations and compares published evidence. No candidate will be incorporated without review.</small></p>
+ <button type="submit" class="btn">${icon("play")} Start campaign</button></form>`,
   );
   const cover = () => {
     $("#cover").textContent =
-      "Para testar modelos candidatos, planeje pelo menos " +
+      "To test candidate models, plan at least " +
       { A: 3, B: 15, C: 3, D: 21 }[$("#key").value] +
-      " simulações.";
+      " simulations.";
   };
   function cost() {
     const n = +$("#cycles").value;
     $("#hours").disabled = n <= 1;
     $("#seriesInfo").textContent =
       n > 1
-        ? `Até ${n * +$("#limit").value} simulações e ${n * +$("#disk_mb").value} MiB. Cada ciclo começa após o anterior e o intervalo, com a semente acrescida de 1. O serviço precisa permanecer ativo. A série para se um ciclo falhar.`
-        : "Uma campanha. Aumente a quantidade para programar uma série.";
+        ? `Up to ${n * +$("#limit").value} simulations and ${n * +$("#disk_mb").value} MiB. Each cycle starts after the previous cycle and the waiting interval, with the seed increased by 1. Keep the service running. The series stops if a cycle fails.`
+        : "One campaign. Increase the number to schedule a series.";
   }
   $("#mission").oninput = cost;
   cover();
@@ -253,7 +268,7 @@ function create(k = "B") {
             })
           : await api("campaigns", data);
       modal.close();
-      location.hash = "campanhas/" + d.id;
+      location.hash = "campaigns/" + d.id;
     } catch (e) {
       fail(e);
     } finally {
@@ -262,13 +277,13 @@ function create(k = "B") {
   };
 }
 function row(c) {
-  return `<a class="row" href="#campanhas/${c.id}"><img src="${art(c.plan.mission)}" alt=""><div><strong>${title(c.plan.mission)}</strong><small>${c.series ? "Ciclo " + c.cycle + "/" + c.total + " · " : ""}${date(c.created)} · ${cfg.policies[c.plan.policy]} · ${c.count}/${c.plan.limit} simulações</small></div>${state(c.state)}${icon("chevron-right")}</a>`;
+  return `<a class="row" href="#campaigns/${c.id}"><img src="${art(c.plan.mission)}" alt=""><div><strong>${title(c.plan.mission)}</strong><small>${c.series ? "Cycle " + c.cycle + "/" + c.total + " · " : ""}${date(c.created)} · ${cfg.policies[c.plan.policy]} · ${c.count}/${c.plan.limit} simulations</small></div>${state(c.state)}${icon("chevron-right")}</a>`;
 }
 function rows(data) {
-  return `<div class="panel">${data.map(row).join("") || '<div class="pad"><h3>Sem campanhas no histórico</h3><p>Escolha uma missão para iniciar uma investigação autônoma.</p></div>'}</div>`;
+  return `<div class="panel">${data.map(row).join("") || '<div class="pad"><h3>No campaign history</h3><p>Choose a mission to start an autonomous investigation.</p></div>'}</div>`;
 }
 function scene(full = false) {
-  return `<section class="scene ${full ? "full" : ""}"><div class="herohead"><div class="line"><h3>Retina em corte</h3><span class="badge">Matrix 3D</span></div><div class="line">${tool("rotate-ccw", "Restaurar câmera", "reset")}${full ? "" : '<a class="icon" href="#matrix" aria-label="Explorar Matrix 3D">' + icon("maximize-2") + "</a>"}</div></div>
+  return `<section class="scene ${full ? "full" : ""}"><div class="herohead"><div class="line"><h3>Retinal cross-section</h3><span class="badge">Matrix 3D</span></div><div class="line">${tool("rotate-ccw", "Reset camera", "reset")}${full ? "" : '<a class="icon" href="#matrix" aria-label="Explore Matrix 3D">' + icon("maximize-2") + "</a>"}</div></div>
  <div id="retina"></div>${full ? '<div id="liveRead" hidden></div>' : ""}
  <div class="legend">${Object.entries(layerNames)
    .map(
@@ -292,19 +307,19 @@ function mount() {
 }
 function plot(trial, key) {
   const groups = [
-    ["cenario", "Cenário", "#008f81"],
-    ["controle", "Controle", "#6879bd"],
+    ["cenario", "Scenario", "#008f81"],
+    ["controle", "Control", "#6879bd"],
     ["rival", "Rival", "#c06725"],
   ].filter(([id]) => trial.analysis.series.some((r) => r.group === id));
   const all = trial.analysis.series.filter((r) => r.observable === key);
-  if (!all.length) return "<p>Canal sem leituras válidas neste modelo.</p>";
+  if (!all.length) return "<p>No valid readings for this channel in the current model.</p>";
   const yMax = Math.min(
     1,
     Math.ceil((Math.max(...all.map((a) => a.high)) + 0.05) * 10) / 10,
   );
   const X = (t) => 37 + t * 60,
     Y = (v) => 143 - (127 * v) / yMax;
-  return `<svg class="chart" viewBox="0 0 292 170" role="img" aria-label="Média e faixa empírica de 95% de ${cfg.names[key]}">
+  return `<svg class="chart" viewBox="0 0 292 170" role="img" aria-label="Mean and empirical 95% range for ${cfg.names[key]}">
  ${[0, 1, 2, 3, 4]
    .map(
      (i) => `<path d="M37 ${Y((i * yMax) / 4)}H277" stroke="#dfe8ec"/>
@@ -337,14 +352,14 @@ const exemplar = (d) =>
   d.trials.at(-1);
 function snapshot(d) {
   if (!d?.count)
-    return `<div class="panel pad reading"><span class="kicker">Primeira investigação</span><h2>Energia dos fotorreceptores</h2><p>Investigue como cinco modelos de energia respondem quando a capacidade de utilização varia.</p><div class="tip">O agente cria hipóteses e testa equações com uma reserva sintética para avaliação.</div><div class="actions">${btn("Configurar missão", "new", "settings-2", "B")}</div></div>`;
+    return `<div class="panel pad reading"><span class="kicker">First investigation</span><h2>Photoreceptor energy</h2><p>Investigate how five energy models respond to changes in utilization capacity.</p><div class="tip">The agent generates hypotheses and tests equations on a synthetic holdout set.</div><div class="actions">${btn("Configure mission", "new", "settings-2", "B")}</div></div>`;
   const trial = exemplar(d),
     key = channel(trial),
     design = trial.design;
-  return `<article class="panel pad reading"><div class="headRow"><div class="kicker">Última campanha</div>${state(d.state)}</div>
- <div><h3>${cfg.names[key]} ao longo do tempo</h3><p>${design.mechanism === "linear" ? title(design.key) : "Modelo " + design.mechanism} · Incremento ${fmt(design.strength)} · u.a.</p></div>
- <div>${plot(trial, key)}</div><small>F1 · Simulação sintética · ${d.plan.replicas} réplicas</small>
- <div class="actions">${go("Ver campanha", "campanhas/" + d.id, "btn white")}</div></article>`;
+  return `<article class="panel pad reading"><div class="headRow"><div class="kicker">Latest campaign</div>${state(d.state)}</div>
+ <div><h3>${cfg.names[key]} over time</h3><p>${design.mechanism === "linear" ? title(design.key) : "Model " + design.mechanism} · Increment ${fmt(design.strength)} · a.u.</p></div>
+ <div>${plot(trial, key)}</div><small>F1 · Synthetic simulation · ${d.plan.replicas} replicates</small>
+ <div class="actions">${go("View campaign", "campaigns/" + d.id, "btn white")}</div></article>`;
 }
 async function home(token) {
   const d = list.find((c) => live(c) && c.count) || latest();
@@ -352,29 +367,29 @@ async function home(token) {
   if (token !== gen) return;
   main.innerHTML =
     top(
-      "Pesquisador autônomo",
-      "Acompanhe as simulações e explore os resultados da retina virtual.",
+      "Autonomous researcher",
+      "Monitor simulations and explore virtual retina results.",
       newButton(),
     ) +
     `<div class="split">${scene()}${snapshot(data)}</div>` +
-    section("Linhas de pesquisa", go("Todas as campanhas", "campanhas")) +
+    section("Research areas", go("All campaigns", "campaigns")) +
     `<div class="cards">${order
       .map((k) => {
         const n = list.filter(
           (c) => c.plan.mission === k && c.state === "done",
         ).length;
-        return `<button data-action="mission" data-key="${k}" class="tile"><div class="art"><img src="${art(k)}" alt=""><b>Missão ${k}</b></div><div class="copy"><div class="headRow"><h3>${title(k)}</h3>${icon("arrow-up-right")}</div><small>${n ? n + " campanha" + (n === 1 ? " concluída" : "s concluídas") : "Configurar missão"}</small></div></button>`;
+        return `<button data-action="mission" data-key="${k}" class="tile"><div class="art"><img src="${art(k)}" alt=""><b>Mission ${k}</b></div><div class="copy"><div class="headRow"><h3>${title(k)}</h3>${icon("arrow-up-right")}</div><small>${n ? n + " campaign" + (n === 1 ? " completed" : "s completed") : "Configure mission"}</small></div></button>`;
       })
       .join("")}</div>` +
-    section("Atividade recente", go("Ver descobertas", "descobertas")) +
+    section("Recent activity", go("View findings", "findings")) +
     rows(list.slice(0, 4));
   mount();
 }
 function detail(k) {
   dialog(
     title(k),
-    `<p>${cfg.missions[k].question}</p><div class="tip">${{ A: "Tráfego e sinal são independentes por construção. O ensaio Light permanece bloqueado até obter a tabela S02 de Chen.", B: "M0 a M4 comparam premissas sobre carbono e estado redox. A capacidade varia em escala sintética.", C: "Dois cenários compartilham o marcador e diferem na geração de novas células. O agente deve reconhecer a ambiguidade.", D: "As três famílias são executadas em separado. O agente verifica os vínculos que têm suporte nos dados publicados." }[k]}</div>
- <div class="actions">${newButton(k)}${go("Consultar evidência", "descobertas/" + k)}</div>`,
+    `<p>${cfg.missions[k].question}</p><div class="tip">${{ A: "Trafficking and signaling are independent by design. The Light assay remains blocked pending the Chen S02 table.", B: "M0 to M4 compare assumptions about carbon and redox state. Capacity varies on a synthetic scale.", C: "Two scenarios share a marker but differ in new cell production. The agent must recognize the ambiguity.", D: "The three families run separately. The agent checks which links the published data support." }[k]}</div>
+ <div class="actions">${newButton(k)}${go("View evidence", "findings/" + k)}</div>`,
   );
 }
 const trialName = (t, i) =>
@@ -384,12 +399,12 @@ function readout(d, id, obs, time) {
   const points = t.analysis.series.filter(
     (r) => r.observable === obs && r.time === time,
   );
-  const name = { cenario: "Cenário", controle: "Controle", rival: "Rival" };
+  const name = { cenario: "Scenario", controle: "Control", rival: "Rival" };
   return `<h3>${cfg.names[obs]} · τ = ${time}</h3>
  ${
    points.length
      ? table(
-         ["Grupo", "Média", "2,5%", "97,5%", "n"],
+         ["Group", "Mean", "2.5%", "97.5%", "n"],
          points.map((r) => [
            name[r.group],
            fmt(r.mean),
@@ -398,19 +413,19 @@ function readout(d, id, obs, time) {
            r.n,
          ]),
        )
-     : "<p>Sem leitura válida nesta etapa. Consulte a qualidade.</p>"
+     : "<p>No valid reading for this step. Check quality.</p>"
  }
  ${plot(t, obs)}
- <small>Unidades arbitrárias · Faixa empírica de 95% entre réplicas virtuais.</small>
- ${summary("Qualidade das leituras da simulação", t.qc)}`;
+ <small>Arbitrary units · Empirical 95% range across virtual replicates.</small>
+ ${summary("Simulation reading quality", t.qc)}`;
 }
 function selectors(d, side, init) {
   const ts = d.trials[init];
-  return `<div class="controls"><label>Simulação ${side}<select id="sim${side}">${opts(
+  return `<div class="controls"><label>Simulation ${side}<select id="sim${side}">${opts(
     d.trials.map((t, i) => [i, trialName(t, i)]),
     init,
   )}</select></label>
- <label>Canal<select id="obs${side}">${opts(
+ <label>Channel<select id="obs${side}">${opts(
    Object.keys(ts.analysis.contrasts).map((k) => [k, cfg.names[k]]),
    channel(ts),
  )}</select></label></div>
@@ -440,22 +455,22 @@ async function matrix(uid, token) {
   main.innerHTML =
     top(
       "Matrix 3D",
-      "Arraste para girar. Use a roda, a pinça ou as teclas + e − para ampliar.",
+      "Drag to rotate. Use the mouse wheel, pinch gesture or + and − keys to zoom.",
       newButton(),
     ) +
     scene(true) +
-    panel(`<div class="controls"><label>Profundidade de corte<input id="cut" type="range" min="0" max="5" value="0"></label>
- <label><input id="regions" type="checkbox">IDUA no EPR · CPM por região</label></div>
- <p id="annotation"></p><p id="region-note" hidden>Medianas de quatro doadores saudáveis com pelo menos 20 núcleos por região. São dados estáticos. A direção do contraste muda ao exigir 50 núcleos.</p>`) +
-    section("Comparar cenários", tag("F1 · Sintético", "purple")) +
+    panel(`<div class="controls"><label>Section depth<input id="cut" type="range" min="0" max="5" value="0"></label>
+ <label><input id="regions" type="checkbox">RPE IDUA · CPM by region</label></div>
+ <p id="annotation"></p><p id="region-note" hidden>Medians for four healthy donors with at least 20 nuclei per region. These are static data. The direction of the contrast changes when 50 nuclei are required.</p>`) +
+    section("Compare scenarios", tag("F1 · Synthetic", "purple")) +
     (d
-      ? `<div class="controls"><label>Campanha<select id="data">${opts(
+      ? `<div class="controls"><label>Campaign<select id="data">${opts(
           options.map((c) => [c.id, brief(c)]),
           d.id,
-        )}</select></label><label>Tempo virtual · <span id="time-val">4</span> τ<input id="time" type="range" min="0" max="4" value="4"></label></div>
+        )}</select></label><label>Virtual time · <span id="time-val">4</span> τ<input id="time" type="range" min="0" max="4" value="4"></label></div>
  <div class="two">${panel(selectors(d, "A", n))}${panel(selectors(d, "B", other))}</div>`
-      : panel("Inicie uma campanha para observar as trajetórias sintéticas.")) +
-    `<div class="note">A anatomia é esquemática. As leituras são agregadas por grupo e não atribuem valores a células individuais. τ não tem conversão para horas.</div>`;
+      : panel("Start a campaign to view synthetic trajectories.")) +
+    `<div class="note">The anatomy is schematic. Readings are aggregated by group and do not assign values to individual cells. τ has no conversion to hours.</div>`;
   mount();
   $("#cut").oninput = (e) => view.set({ cut: e.target.value / 5 });
   $("#regions").onchange = (e) => {
@@ -486,7 +501,7 @@ async function matrix(uid, token) {
         time +
         "   /   " +
         measures.join("   /   ") +
-        "   ·   Médias sintéticas (u.a.)";
+        "   ·   Synthetic means (a.u.)";
     }
     $("#time").oninput = render;
     for (const side of ["A", "B"]) wire(d, side, render);
@@ -496,23 +511,23 @@ async function matrix(uid, token) {
 function queue() {
   main.innerHTML =
     top(
-      "Campanhas",
-      "A fila continua em execução com a aba fechada enquanto o serviço estiver ativo.",
+      "Campaigns",
+      "The queue keeps running after the tab closes while the service is active.",
       newButton(),
     ) +
     rows(list) +
-    section("Comparar estratégias") +
-    panel(`<p>Compare estratégias com a mesma missão, semente, número de simulações e recursos. Os indicadores descrevem a exploração numérica.</p>
- <div class="actions" style="margin-top:16px">${btn("Comparar campanhas", "compare", "git-compare-arrows", "", "btn white")}${btn("Testar três estratégias", "benchmark", "workflow", "", "btn white")}</div>`);
+    section("Compare strategies") +
+    panel(`<p>Compare strategies with the same mission, seed, number of simulations and resources. The metrics describe numerical exploration.</p>
+ <div class="actions" style="margin-top:16px">${btn("Compare campaigns", "compare", "git-compare-arrows", "", "btn white")}${btn("Test three strategies", "benchmark", "workflow", "", "btn white")}</div>`);
 }
 function compareDialog() {
   const data = list
     .filter((c) => c.state === "done")
     .map((c) => [c.id, brief(c)]);
-  if (data.length < 2) return toast("Conclua ao menos duas campanhas.");
+  if (data.length < 2) return toast("Complete at least two campaigns.");
   dialog(
-    "Comparar estratégias",
-    `<form id="compare">${[0, 1, 2].map((i) => `<label>Campanha ${i + 1}<select id="cmp${i}">${opts(i === 2 ? [["", "Opcional"], ...data] : data, i < 2 ? data[i][0] : "")}</select></label>`).join("")}<button class="btn">Comparar</button></form><div id="diff"></div>`,
+    "Compare strategies",
+    `<form id="compare">${[0, 1, 2].map((i) => `<label>Campaign ${i + 1}<select id="cmp${i}">${opts(i === 2 ? [["", "Optional"], ...data] : data, i < 2 ? data[i][0] : "")}</select></label>`).join("")}<button class="btn">Compare</button></form><div id="diff"></div>`,
   );
   $("#compare").onsubmit = async (e) => {
     e.preventDefault();
@@ -525,13 +540,13 @@ function compareDialog() {
       $("#diff").innerHTML =
         table(
           [
-            "Política",
-            "Desenhos",
-            "Leituras válidas",
-            "Desafios",
-            "Separados",
-            "Pares",
-            "MAE linear",
+            "Policy",
+            "Designs",
+            "Valid readings",
+            "Challenges",
+            "Separated",
+            "Pairs",
+            "Linear MAE",
           ],
           data.map((x) => [
             cfg.policies[x.policy],
@@ -543,27 +558,27 @@ function compareDialog() {
             fmt(x.linear_mae, 6),
           ]),
         ) +
-        "<p>O MAE compara a família linear nas mesmas reservas, com peso igual por mecanismo. Os desafios diferem entre desenhos. A contagem é descritiva e não promove a estratégia vencedora.</p>";
+        "<p>MAE compares the linear family on the same holdouts with equal weight per mechanism. Challenges differ across designs. The count is descriptive and does not establish the superiority of the winning strategy.</p>";
     } catch (e) {
       fail(e);
     }
   };
 }
 function evidence(data) {
-  return panel(`<div class="headRow"><h3>${esc(data.title)}</h3>${tag(data.fidelity + " · Reanálise", "blue")}</div><p>${esc(data.summary)}</p>${bullet(data.findings)}
+  return panel(`<div class="headRow"><h3>${esc(data.title)}</h3>${tag(data.fidelity + " · Reanalysis", "blue")}</div><p>${esc(data.summary)}</p>${bullet(data.findings)}
  ${table(
-   ["Métrica", "Valor", "Unidade"],
+   ["Metric", "Value", "Unit"],
    data.metrics.map((m) => [m.label, fmt(m.value, 5), m.unit]),
  )}
  ${
    data.connections?.length
      ? table(
-         ["Ligação", "Estado", "Escopo"],
-         data.connections.map((c) => [c.link, c.status, c.scope]),
+         ["Link", "Status", "Scope"],
+         data.connections.map((c) => [c.link, displayStatus(c.status), c.scope]),
        )
      : ""
  }
- <div class="note"><strong>Limites da evidência</strong>${bullet(data.limitations)}</div>${summary("Fontes e integridade", { fontes: data.sources, sha256: data.dataset_hashes })}`);
+ <div class="note"><strong>Evidence limits</strong>${bullet(data.limitations)}</div>${summary("Sources and integrity", { sources: data.sources, sha256: data.dataset_hashes })}`);
 }
 function proposals(d) {
   if (!d.report) return "";
@@ -572,23 +587,23 @@ function proposals(d) {
       .map((m, i) => {
         const reviews = d.reviews.filter((r) => r.proposal === m.proposal);
         const final = reviews.find((r) => r.stage !== "technical");
-        return `<div class="panel pad"><div class="headRow"><strong>${m.line} · ${cfg.names[m.observable]} · ${m.mechanism}</strong>${tag(m.status, m.status === "REFUTADO" ? "red" : m.status === "INCONCLUSIVO" ? "gray" : "blue")}</div>
+        return `<div class="panel pad"><div class="headRow"><strong>${m.line} · ${cfg.names[m.observable]} · ${m.mechanism}</strong>${tag(m.status, displayStatus(m.status) === "REFUTED" ? "red" : displayStatus(m.status) === "INCONCLUSIVE" ? "gray" : "blue")}</div>
   <p><code>${esc(m.formula)}</code></p><p>${esc(m.decision)}</p>
-  <p><small>MAE do candidato ${fmt(m.mae, 6)} · MAE de referência ${fmt(m.baseline_mae, 6)} · Teste sintético</small></p>
+  <p><small>Candidate MAE ${fmt(m.mae, 6)} · Reference MAE ${fmt(m.baseline_mae, 6)} · Synthetic test</small></p>
   ${reviews.map((r) => `<p><strong>${human[r.stage]}</strong> · ${esc(r.actor)} · ${esc(r.note)}</p>`).join("")}
-  ${summary("Equação, reserva e resíduos", m)}
-  ${final ? "" : `<div class="actions" style="margin-top:15px">${m.status === "EXPLORATÓRIO" ? (reviews.length ? btn("Aprovar como comparador", "approve", "check", i) : btn("Como revisar", "technical", "clipboard-check", i, "btn white")) : ""}${btn("Rejeitar", "reject", "x", i, "btn danger")}</div>`}</div>`;
+  ${summary("Equation, holdout and residuals", m)}
+  ${final ? "" : `<div class="actions" style="margin-top:15px">${["EXPLORATORY", "EXPLORATÓRIO"].includes(m.status) ? (reviews.length ? btn("Approve as comparator", "approve", "check", i) : btn("How to review", "technical", "clipboard-check", i, "btn white")) : ""}${btn("Reject", "reject", "x", i, "btn danger")}</div>`}</div>`;
       })
       .join("") ||
-    panel("A campanha não reuniu níveis suficientes para ajustar um candidato.")
+    panel("The campaign did not reach enough levels to fit a candidate.")
   );
 }
 function selectCampaign(current, where) {
   const completed = list.filter((c) => c.state === "done");
-  return `<div class="controls"><label>Campanha<select id="choose">${opts(
+  return `<div class="controls"><label>Campaign<select id="choose">${opts(
     completed.map((c) => [c.id, brief(c)]),
     current,
-  )}</select></label>${go("Ver registro", where + "/" + current)}</div>`;
+  )}</select></label>${go("View record", where + "/" + current)}</div>`;
 }
 async function review(uid, token) {
   const c = list.find((c) => c.id === uid && c.state === "done") || latest();
@@ -597,34 +612,34 @@ async function review(uid, token) {
   active = d;
   main.innerHTML =
     top(
-      "Revisão de modelos",
-      "Equações candidatas geradas em processo isolado.",
+      "Model review",
+      "Candidate equations generated in an isolated process.",
     ) +
     (d
-      ? selectCampaign(d.id, "campanhas") +
-        `<div class="note">As equações aproximam respostas sintéticas. A adoção como comparador exige um parecer técnico independente e uma decisão humana separada.</div>` +
+      ? selectCampaign(d.id, "campaigns") +
+        `<div class="note">The equations approximate synthetic responses. Adoption as a comparator requires an independent technical assessment and a separate human decision.</div>` +
         proposals(d)
-      : panel("Conclua uma campanha para revisar seus candidatos."));
+      : panel("Complete a campaign to review its candidates."));
   if (d)
     $("#choose").onchange = (e) =>
-      (location.hash = "revisao/" + e.target.value);
+      (location.hash = "review/" + e.target.value);
 }
 function decide(action, i) {
   const m = active.report.proposals[i];
   if (action === "technical") {
     dialog(
-      "Parecer técnico",
-      `<p>O revisor independente deve conferir a equação, a separação de dados e os resíduos. Registre o parecer pela CLI no ambiente autorizado.</p><pre>python -m retina_campaigns review ${active.id} ${m.proposal} technical --actor "Nome do revisor" --note "Parecer fundamentado"</pre><p>Após o registro, recarregue a campanha. Uma pessoa diferente poderá aprovar o uso como comparador.</p>`,
+      "Technical assessment",
+      `<p>The independent reviewer must check the equation, data split and residuals. Record the assessment using the CLI in the authorized environment.</p><pre>python -m retina_campaigns review ${active.id} ${m.proposal} technical --actor "Reviewer name" --note "Reasoned assessment"</pre><p>After recording the assessment, reload the campaign. A different person may approve its use as a comparator.</p>`,
     );
     return;
   }
   const stage = action === "approve" ? "approved" : "rejected";
   dialog(
     human[stage],
-    `<form id="decision"><p>${esc(m.formula)}</p><div class="tip">Decisão definitiva neste registro. A aprovação se aplica somente a comparações em campanhas futuras.</div>
-  <label>Responsável<input name="actor" required minlength="2" maxlength="120"></label>
-  <label>Justificativa<textarea name="note" required minlength="2" maxlength="800"></textarea></label>
-  <button class="btn">Registrar decisão</button></form>`,
+    `<form id="decision"><p>${esc(m.formula)}</p><div class="tip">The decision is final for this record. Approval applies only to comparisons in future campaigns.</div>
+  <label>Decision maker<input name="actor" required minlength="2" maxlength="120"></label>
+  <label>Rationale<textarea name="note" required minlength="2" maxlength="800"></textarea></label>
+  <button class="btn">Record decision</button></form>`,
   );
   $("#decision").onsubmit = async (e) => {
     e.preventDefault();
@@ -648,10 +663,10 @@ async function campaign(id, token) {
   const p = d.plan,
     r = d.report;
   let tools = [];
-  if (live(d)) tools.push(btn("Pausar", "pause", "pause", id));
-  if (d.state === "paused") tools.push(btn("Retomar", "resume", "play", id));
+  if (live(d)) tools.push(btn("Pause", "pause", "pause", id));
+  if (d.state === "paused") tools.push(btn("Resume", "resume", "play", id));
   if (live(d) || d.state === "paused")
-    tools.push(btn("Cancelar", "cancel", "square", id, "btn danger"));
+    tools.push(btn("Cancel", "cancel", "square", id, "btn danger"));
   if (
     d.cadence &&
     list.some(
@@ -662,7 +677,7 @@ async function campaign(id, token) {
   )
     tools.push(
       btn(
-        "Cancelar série",
+        "Cancel series",
         "cancel-series",
         "square",
         d.cadence.series,
@@ -671,13 +686,13 @@ async function campaign(id, token) {
     );
   if (r)
     tools.push(
-      btn("Reexecutar", "replay", "rotate-ccw", id, "btn white"),
-      `<a class="btn" download="campanha-${id.slice(0, 8)}.zip" href="/v2/export/${id}.zip">${icon("download")} Exportar ZIP</a>`,
+      btn("Replay", "replay", "rotate-ccw", id, "btn white"),
+      `<a class="btn" download="campaign-${id.slice(0, 8)}.zip" href="/v2/export/${id}.zip">${icon("download")} Export ZIP</a>`,
     );
   const trialRows = d.trials
     .map(
       (t, i) =>
-        `<button class="row" data-action="trial" data-key="${i}"><div><strong>${trialName(t, i)}</strong><small>${esc(t.analysis.decision)} · ${t.n} leituras</small></div>${icon("chevron-right")}</button>`,
+        `<button class="row" data-action="trial" data-key="${i}"><div><strong>${trialName(t, i)}</strong><small>${esc(t.analysis.decision)} · ${t.n} readings</small></div>${icon("chevron-right")}</button>`,
     )
     .join("");
   main.innerHTML =
@@ -686,52 +701,52 @@ async function campaign(id, token) {
       cfg.missions[p.mission].question,
       `<div class="actions">${tools.join("")}</div>`,
     ) +
-    panel(`<div class="headRow"><div class="line">${state(d.state)}<strong>${d.count} de ${p.limit} simulações</strong></div><code>${d.id.slice(0, 12)}</code></div>
- ${d.cadence ? `<p>Série ${d.cadence.series.slice(0, 7)} · Ciclo ${d.cadence.cycle} de ${d.cadence.total} · Intervalo de ${d.cadence.hours} h após a conclusão de cada campanha.</p>` : ""}
+    panel(`<div class="headRow"><div class="line">${state(d.state)}<strong>${d.count} of ${p.limit} simulations</strong></div><code>${d.id.slice(0, 12)}</code></div>
+ ${d.cadence ? `<p>Series ${d.cadence.series.slice(0, 7)} · Cycle ${d.cadence.cycle} of ${d.cadence.total} · Interval of ${d.cadence.hours} h after each campaign ends.</p>` : ""}
  <div class="progress"><i style="width:${(100 * d.count) / p.limit}%"></i></div>
- <small>${cfg.policies[p.policy]} · Semente ${p.seed} · ${p.replicas} réplicas · CPU ${fmt(d.cpu, 2)} / ${p.cpu} s · ${fmt(d.bytes / 1048576, 2)} / ${p.disk_mb} MiB</small>
- <p>${esc(d.reason || d.planned?.reason || "Aguardando o executor.")}</p>${r && d.parent ? "<p>Reprodução idêntica ao relatório original.</p>" : ""}`) +
+ <small>${cfg.policies[p.policy]} · Seed ${p.seed} · ${p.replicas} replicates · CPU ${fmt(d.cpu, 2)} / ${p.cpu} s · ${fmt(d.bytes / 1048576, 2)} / ${p.disk_mb} MiB</small>
+ <p>${esc(d.reason || d.planned?.reason || "Waiting for worker.")}</p>${r && d.parent ? "<p>Replay identical to the original report.</p>" : ""}`) +
     (r
-      ? section("Conclusões do agente", tag("F1 · Sintético", "purple")) +
+      ? section("Agent conclusions", tag("F1 · Synthetic", "purple")) +
         panel(
-          `${bullet(r.synthetic)}<div class="tip">${esc(r.caution)}</div><div class="actions">${go("Explorar na Matrix", "matrix/" + id, "btn white")}${go("Revisar " + r.proposals.length + " candidatos", "revisao/" + id)}</div>${summary("Sensibilidade e comparadores", { sensibilidade: r.sensitivity, comparadores: r.prior_comparison })}`,
+          `${bullet(r.synthetic)}<div class="tip">${esc(r.caution)}</div><div class="actions">${go("Explore in Matrix", "matrix/" + id, "btn white")}${go("Review " + r.proposals.length + " candidates", "review/" + id)}</div>${summary("Sensitivity and comparators", { sensitivity: r.sensitivity, comparators: r.prior_comparison })}`,
         ) +
-        section("Próximas investigações") +
+        section("Next investigations") +
         panel(bullet(r.next)) +
         (r.reading
           ? section(
-              "Leituras sugeridas",
-              go("Abrir biblioteca", "biblioteca"),
+              "Suggested reading",
+              go("Open library", "library"),
             ) +
-            '<div class="note">Busca automática por “' +
+            '<div class="note">Automatic search for “' +
             esc(r.reading.query) +
-            "”. Os artigos ainda não foram avaliados pelo laboratório.</div>" +
+            "”. The lab has not yet reviewed these articles.</div>" +
             papers(r.reading.papers)
           : "")
       : "") +
-    section("Simulações e decisões") +
-    `<div class="panel">${trialRows || '<p class="pad">Nenhuma medição concluída.</p>'}</div>` +
+    section("Simulations and decisions") +
+    `<div class="panel">${trialRows || '<p class="pad">No completed measurements.</p>'}</div>` +
     (r
-      ? section("Confronto com dados publicados") + evidence(r.evidence)
+      ? section("Comparison with published data") + evidence(r.evidence)
       : "") +
-    section("Caderno da campanha") +
-    panel(`<p>Plano <code>${d.seal}</code></p><p>Resultado <code>${d.checksum || "Pendente"}</code></p>${summary("Protocolo, modelos e ambiente", { plano: d.plan, identidade: d.identity, comparadores: d.approved })}
- <details><summary>Histórico e justificativas</summary>${d.events.map((v) => `<p><small>${date(v.at)} · ${human[v.action] || v.action}</small><br>${esc(v.note)}</p>`).join("")}</details>`);
+    section("Campaign notebook") +
+    panel(`<p>Plan <code>${d.seal}</code></p><p>Result <code>${d.checksum || "Pending"}</code></p>${summary("Protocol, models and environment", { plano: d.plan, identidade: d.identity, comparators: d.approved })}
+ <details><summary>History and rationale</summary>${d.events.map((v) => `<p><small>${date(v.at)} · ${human[v.action] || v.action}</small><br>${esc(v.note)}</p>`).join("")}</details>`);
 }
 function trial(i) {
   const t = active.trials[i],
     h = t.design.challenge;
   dialog(
     trialName(t, +i),
-    `<p>${esc(t.design.reason)}</p><div class="tip">${esc(t.analysis.decision)} Simulação sintética.</div>
+    `<p>${esc(t.design.reason)}</p><div class="tip">${esc(t.analysis.decision)} Synthetic simulation.</div>
  ${
    h
-     ? `<h3>Previsão congelada</h3><p>${esc(h.question)}</p>
- <p>Constante ${fmt(h.constant)} · Interpolada ${fmt(h.linear)} · Leitura ${fmt(t.test.value)}</p>
- <p><strong>${esc(t.test.decision)}</strong> · Ganho ${fmt(t.test.gain)} u.a.</p><small>${esc(h.rule)}</small>`
+     ? `<h3>Frozen prediction</h3><p>${esc(h.question)}</p>
+ <p>Constant ${fmt(h.constant)} · Interpolated ${fmt(h.linear)} · Reading ${fmt(t.test.value)}</p>
+ <p><strong>${esc(t.test.decision)}</strong> · Gain ${fmt(t.test.gain)} a.u.</p><small>${esc(h.rule)}</small>`
      : ""
  }
- ${readout(active, i, channel(t), 4)}${summary("Médias, intervalos e identidade", t)}`,
+ ${readout(active, i, channel(t), 4)}${summary("Means, intervals and identity", t)}`,
   );
 }
 async function discoveries(k, token) {
@@ -744,29 +759,29 @@ async function discoveries(k, token) {
   if (token !== gen) return;
   main.innerHTML =
     top(
-      "Descobertas",
-      "Consulte também hipóteses refutadas, resultados negativos e limites das medições.",
+      "Findings",
+      "See also refuted hypotheses, negative results and measurement limitations.",
       newButton(k),
     ) +
     '<div class="segment">' +
     order
       .map((id) =>
-        btn("Missão " + id, "evidence", "", id, k === id ? "active" : ""),
+        btn("Mission " + id, "evidence", "", id, k === id ? "active" : ""),
       )
       .join("") +
     "</div>" +
     section(title(k)) +
     evidence(data) +
     (d
-      ? section("Última campanha", go("Ver relatório", "campanhas/" + d.id)) +
+      ? section("Latest campaign", go("View report", "campaigns/" + d.id)) +
         panel(
-          tag("F1 · Simulação sintética", "purple") +
+          tag("F1 · Synthetic simulation", "purple") +
             bullet(d.report.synthetic) +
             (d.report.proposals.length
               ? "<p>" +
                 Object.entries(d.report.candidate_counts)
                   .map(([k, v]) =>
-                    tag(k + " · " + v, k === "REFUTADO" ? "red" : "gray"),
+                    tag(displayStatus(k) + " · " + v, displayStatus(k) === "REFUTED" ? "red" : "gray"),
                   )
                   .join(" ") +
                 "</p>"
@@ -774,10 +789,10 @@ async function discoveries(k, token) {
             '<div class="tip">' +
             esc(d.report.caution) +
             "</div>" +
-            go("Ver equações e resíduos", "revisao/" + d.id),
+            go("View equations and residuals", "review/" + d.id),
         )
       : "") +
-    '<div class="note">F1 registra simulações. F2 identifica reanálises de observações publicadas. A concordância com o próprio simulador não valida uma previsão em pacientes.</div>';
+    '<div class="note">F1 records simulations. F2 identifies reanalyses of published observations. Agreement with the simulator itself does not validate a prediction in patients.</div>';
 }
 function papers(matches) {
   return (
@@ -786,25 +801,25 @@ function papers(matches) {
         (
           m,
         ) => `<article class="article"><a href="${esc(m.url)}" target="_blank" rel="noopener noreferrer"><strong>${esc(m.title)}</strong> ${icon("external-link")}</a>
- <p>${esc(m.author)} · ${esc(m.journal)} · ${m.year}</p><small>PMID ${esc(m.pmid)} ${m.preprint ? " · Pré-publicação" : ""} · ${esc(m.topics)}</small></article>`,
+ <p>${esc(m.author)} · ${esc(m.journal)} · ${m.year}</p><small>PMID ${esc(m.pmid)} ${m.preprint ? " · Preprint" : ""} · ${esc(m.topics)}</small></article>`,
       )
-      .join("") || panel("Nenhum título encontrado. Experimente menos termos.")
+      .join("") || panel("No titles found. Try fewer terms.")
   );
 }
 function library(token) {
   main.innerHTML =
     top(
-      "Biblioteca",
-      "Busque no acervo local por título, autor, tema ou PMID.",
+      "Library",
+      "Search the local library by title, author, topic or PMID.",
     ) +
-    `<form id="search"><div class="controls"><label>Termos de busca<input id="query" placeholder="Ex. rodopsina, energia, cones" maxlength="120" type="search"></label>
- <button class="btn">${icon("search")} Buscar</button></div></form>
- <div class="note">Até 30 registros por consulta. Abrir no PubMed requer conexão. As referências sugerem leituras e não integram automaticamente a evidência do motor.</div><div id="results"></div>`;
+    `<form id="search"><div class="controls"><label>Search terms<input id="query" placeholder="e.g., rhodopsin, energy, cones" maxlength="120" type="search"></label>
+ <button class="btn">${icon("search")} Search</button></div></form>
+ <div class="note">Up to 30 records per search. PubMed access requires an internet connection. References are suggested reading and do not automatically become part of the evidence used by the engine.</div><div id="results"></div>`;
   let searchId = 0;
   async function search(e) {
     e?.preventDefault();
     const mine = ++searchId;
-    $("#results").textContent = "Consultando o acervo…";
+    $("#results").textContent = "Searching the library…";
     try {
       const matches = await api(
         "library?q=" + encodeURIComponent($("#query").value),
@@ -828,7 +843,7 @@ function instruments() {
       )
       .join("");
     return (
-      section(enabled ? "Disponíveis" : "Aguardando dados ou validação") +
+      section(enabled ? "Available" : "Awaiting data or validation") +
       '<div class="panel">' +
       rows +
       "</div>"
@@ -836,35 +851,35 @@ function instruments() {
   });
   main.innerHTML =
     top(
-      "Instrumentos",
-      "Abra uma ficha para conferir o que o equipamento mede e onde se aplicam os limites.",
-      btn("Controles de RHO", "audit", "activity", "", "btn white"),
+      "Instruments",
+      "Open an instrument card to check what it measures and where its limits apply.",
+      btn("RHO controls", "audit", "activity", "", "btn white"),
     ) + blocks.join("");
 }
 function guide() {
   dialog(
-    "Guia do laboratório",
-    `<h3>1. Escolha a missão</h3><p>Comece com energia para comparar cinco modelos. A estratégia adaptativa seleciona novos ensaios a partir das leituras anteriores. O limite de simulações vale por campanha.</p>
- <h3>2. Acompanhe as decisões</h3><p>Abra a campanha para consultar o desenho, a previsão e as medições de cada ensaio. O serviço pode continuar com a aba fechada. Você pode pausar e retomar pela mesma tela.</p>
- <h3>3. Compare as leituras</h3><p>Na Matrix 3D, gire o corte e altere o tempo virtual. A curva mostra a média entre réplicas. A faixa sombreada representa a dispersão das leituras.</p>
- <h3>4. Revise os limites</h3><p>Consulte Descobertas para ver evidências externas e Revisão para conferir as equações propostas. Use Exportar ZIP para reproduzir a campanha. As conclusões são computacionais e não orientam tratamentos.</p>
- <div class="actions">${go("Ver campanhas", "campanhas")}${go("Abrir Matrix", "matrix")}</div>`,
+    "Lab guide",
+    `<h3>1. Choose a mission</h3><p>Start with energy to compare five models. The adaptive strategy selects new assays based on earlier readings. The simulation limit applies to each campaign.</p>
+ <h3>2. Follow the decisions</h3><p>Open the campaign to view each assay design, prediction and measurements. The service can continue after the tab closes. You can pause and resume from the same screen.</p>
+ <h3>3. Compare readings</h3><p>In Matrix 3D, rotate the cross-section and adjust virtual time. The curve shows the mean across replicates. The shaded band represents the spread of readings.</p>
+ <h3>4. Review limitations</h3><p>Open Findings for external evidence and Review to inspect the proposed equations. Use Export ZIP to reproduce the campaign. Computational conclusions do not guide treatment.</p>
+ <div class="actions">${go("View campaigns", "campaigns")}${go("Open Matrix", "matrix")}</div>`,
   );
 }
 function benchmark() {
   dialog(
-    "Testar três estratégias",
-    `<form id="benchmark"><label>Missão<select id="benchkey">${opts(
+    "Test three strategies",
+    `<form id="benchmark"><label>Mission<select id="benchkey">${opts(
       order.map((k) => [k, k + " · " + title(k)]),
       "B",
     )}</select></label>
- <p>O agente executará três campanhas com os mesmos parâmetros iniciais. A seleção dos experimentos seguirá as estratégias adaptativa, grade fixa e aleatória.</p><div class="tip" id="cost"></div>
- <button class="btn">Iniciar três campanhas</button></form>`,
+ <p>The agent runs three campaigns with identical initial parameters. Experiments follow adaptive, fixed-grid and random selection strategies.</p><div class="tip" id="cost"></div>
+ <button class="btn">Start three campaigns</button></form>`,
   );
   function cost() {
     const p = cfg.missions[$("#benchkey").value].defaults;
     $("#cost").textContent =
-      `Até ${p.limit * 3} simulações · ${p.replicas} réplicas · Semente ${p.seed} · Até ${3 * p.disk_mb} MiB.`;
+      `Up to ${p.limit * 3} simulations · ${p.replicas} replicates · Seed ${p.seed} · Up to ${3 * p.disk_mb} MiB.`;
   }
   $("#benchkey").onchange = cost;
   cost();
@@ -881,11 +896,11 @@ function benchmark() {
       }
       modal.close();
       await route(false);
-      toast("Três campanhas na fila. Compare os resultados quando terminarem.");
+      toast("Three campaigns queued. Compare the results once all three finish.");
     } catch (e) {
       modal.close();
       await route(false);
-      toast(n + " de 3 campanhas criadas. " + e.message);
+      toast(n + " of 3 campaigns created. " + e.message);
     }
   };
 }
@@ -907,7 +922,7 @@ async function action(b) {
     case "reset":
       return view.reset();
     case "evidence":
-      return (location.hash = "descobertas/" + k);
+      return (location.hash = "findings/" + k);
     case "trial":
       return trial(k);
     case "benchmark":
@@ -926,36 +941,36 @@ async function action(b) {
    ${
      x.operational
        ? table(
-           ["Grandeza", "Especificação"],
+           ["Quantity", "Specification"],
            [
-             ["Leitura", cfg.names[x.observable] || x.observable],
-             ["Unidade", x.unit],
-             ["Resolução", fmt(x.resolution)],
-             ["Faixa", x.dynamic_range?.join(" – ") || "—"],
-             ["Limite de detecção", fmt(x.lod)],
-             ["Incerteza", fmt(x.uncertainty)],
-             ["Capacidade", fmt(x.capacity)],
+             ["Reading", cfg.names[x.observable] || x.observable],
+             ["Unit", x.unit],
+             ["Resolution", fmt(x.resolution)],
+             ["Range", x.dynamic_range?.join(" – ") || "—"],
+             ["Limit of detection", fmt(x.lod)],
+             ["Uncertainty", fmt(x.uncertainty)],
+             ["Capacity", fmt(x.capacity)],
            ],
          )
        : ""
    }
-   ${summary("Contrato do instrumento", x)}`,
+   ${summary("Instrument contract", x)}`,
       );
     }
     case "audit": {
       const token = gen,
         data = await api("instruments/rho");
-      if (token === gen) dialog("Controles de RHO", evidence(data));
+      if (token === gen) dialog("RHO controls", evidence(data));
       return;
     }
     case "cancel-series": {
       if (
-        !confirm("Cancelar todos os ciclos ainda não concluídos desta série?")
+        !confirm("Cancel all unfinished cycles in this series?")
       )
         return;
       const result = await api("series/" + k + "/cancel", {});
       await route(false);
-      toast(result.cancelled + " ciclos cancelados.");
+      toast(result.cancelled + " cycles canceled.");
       return;
     }
     case "pause":
@@ -965,9 +980,9 @@ async function action(b) {
       if (
         a === "cancel" &&
         !confirm(
-          "Cancelar de forma definitiva? As medições concluídas continuarão no histórico." +
+          "Cancel permanently? Completed measurements will remain in the history." +
             (active?.cadence
-              ? " Os próximos ciclos desta série serão bloqueados."
+              ? " Subsequent cycles in this series will be blocked."
               : ""),
         )
       )
@@ -976,7 +991,7 @@ async function action(b) {
       b.disabled = true;
       try {
         const d = await api("campaigns/" + k + "/" + a, {});
-        if (a === "replay") location.hash = "campanhas/" + d.id;
+        if (a === "replay") location.hash = "campaigns/" + d.id;
         else await route(false);
       } finally {
         pausePoll = false;
@@ -999,6 +1014,14 @@ document.addEventListener("click", (e) => {
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") document.body.classList.remove("show-menu");
 });
+const oldRoutes = {
+  pesquisador: "researcher",
+  campanhas: "campaigns",
+  descobertas: "findings",
+  revisao: "review",
+  biblioteca: "library",
+  instrumentos: "instruments",
+};
 async function route(reset = true) {
   const token = ++gen;
   view?.dispose();
@@ -1009,33 +1032,52 @@ async function route(reset = true) {
     window.scrollTo(0, 0);
   }
   [page, item = ""] = location.hash.slice(1).split("/");
-  if (!Object.hasOwn(nav, page)) page = "pesquisador";
+  if (Object.hasOwn(oldRoutes, page)) {
+    page = oldRoutes[page];
+    window.history.replaceState(null, "", "#" + page + (item ? "/" + item : ""));
+  }
+  if (!Object.hasOwn(nav, page)) page = "researcher";
   if (!/^(?:[a-f0-9]{32}|[ABCD])$/.test(item)) item = "";
   try {
-    if (!cfg) cfg = await api("config");
+    if (!cfg) {
+      cfg = await api("config");
+      Object.assign(cfg.names, {
+        N: "NAD+ fraction",
+        trafego: "Trafficking",
+        sinal: "Signaling",
+        abundancia: "Abundance",
+        marcador: "Marker",
+        sobrevivencia: "Survival",
+      });
+      Object.assign(cfg.policies, {
+        adaptive: "Adaptive",
+        fixed: "Fixed grid",
+        random: "Random",
+      });
+    }
     await refresh();
     if (gen !== token) return;
     navigation();
     switch (page) {
-      case "pesquisador":
+      case "researcher":
         return await home(token);
       case "matrix":
         return await matrix(item, token);
-      case "campanhas":
+      case "campaigns":
         return item ? await campaign(item, token) : queue();
-      case "descobertas":
+      case "findings":
         return await discoveries(item, token);
-      case "revisao":
+      case "review":
         return await review(item, token);
-      case "biblioteca":
+      case "library":
         return library(token);
-      case "instrumentos":
+      case "instruments":
         return instruments();
     }
   } catch (e) {
     if (token === gen)
       main.innerHTML = panel(
-        `<h3>Não foi possível abrir a página</h3><p>${esc(e.message)}</p>${go("Voltar ao início", "pesquisador")}`,
+        `<h3>Could not open this page</h3><p>${esc(e.message)}</p>${go("Back to home", "researcher")}`,
       );
   }
 }
@@ -1048,7 +1090,7 @@ async function poll() {
       await refresh();
       if (token === gen && !pausePoll && !modal.open) {
         if (before.length !== list.length) navigation();
-        if (page === "campanhas") {
+        if (page === "campaigns") {
           if (!item && JSON.stringify(before) !== JSON.stringify(list)) queue();
           const now = list.find((c) => c.id === item);
           if (
@@ -1059,14 +1101,14 @@ async function poll() {
           )
             await campaign(item, token);
         } else if (
-          page === "pesquisador" &&
+          page === "researcher" &&
           before.find((c) => c.state === "done")?.id !== latest()?.id
         )
           await route(false);
       }
     }
   } catch (e) {
-    $("#server").textContent = "Sem conexão";
+    $("#server").textContent = "Offline";
     $("#server").className = "";
   } finally {
     setTimeout(poll, list.some(live) ? 900 : 5000);

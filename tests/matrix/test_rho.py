@@ -1,4 +1,4 @@
-"""Calibração de RHO e separação das informações por posição da proteína."""
+"""RHO calibration and separation of information by protein position."""
 
 from copy import deepcopy
 import json
@@ -54,10 +54,10 @@ class RhoTests(unittest.TestCase):
         np.testing.assert_allclose(rho._position([1, 3, 2, 7], [1, 1, 1, 2]), [2, 7])
 
     def test_transfer_seal_does_not_see_holdout(self):
-        # Alterar somente as respostas externas de Roushar em cópia na memória.
+        # Only change the external responses of Roushar in copy in memory.
         local = deepcopy(rho._load())
         local[6][local[-1]] += 10
-        # A auditoria histórica rejeitaria o teste perturbado. Conferir aqui só o canal da previsão.
+        # The historical audit would reject the disturbed test, check here only the forecast channel.
         with (
             patch.object(rho, "_load", return_value=local),
             patch.object(rho, "_audit", return_value={}),

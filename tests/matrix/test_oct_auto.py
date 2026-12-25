@@ -1,4 +1,4 @@
-"""Contornos extraídos sem rótulos e propagação de erro entre cortes."""
+"""Extracted contours without labels and spread error between cuts."""
 
 from hashlib import sha256
 from io import BytesIO
@@ -20,7 +20,7 @@ MANIFEST = ROOT / "manifests/matrix/oct_auto.json"
 
 class AutomaticTest(unittest.TestCase):
     def test_contrast_and_bounds(self):
-        with self.assertRaisesRegex(ValueError, "sem contraste"):
+        with self.assertRaisesRegex(ValueError, "no contrast"):
             auto.segment(np.zeros((512, 512)))
         image = np.zeros((512, 512))
         image[155:225] = 0.45
@@ -65,7 +65,7 @@ class AutomaticTest(unittest.TestCase):
                 selected = auto._verified_anchors("unused", folder)
                 self.assertEqual(selected["v"], contents[::2])
                 (root / auto.ORIGINAL / "frame1.TIFF").write_bytes(b"tamper")
-                with self.assertRaisesRegex(ValueError, "Divergência"):
+                with self.assertRaisesRegex(ValueError, "Divergence"):
                     auto._verified_anchors("unused", folder)
 
     def test_printed_benchmark(self):

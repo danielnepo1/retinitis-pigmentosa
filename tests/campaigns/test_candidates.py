@@ -108,7 +108,7 @@ class Candidates(TestCase):
             self.assertIn("Executor", candidate["decision"])
 
     def test_process_boundary(self):
-        # Mesmo o avaliador recebe somente as coordenadas de teste.
+        # Even the evaluator receives only the test coordinates.
         with patch.object(c.subprocess, "run", wraps=c.subprocess.run) as runner:
             candidate = c.propose("B", samples(), 8)[0]
             c.predict(candidate, [dict(time=1, strength=0.3, private="NÃO ENVIAR")])

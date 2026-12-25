@@ -1,4 +1,4 @@
-"""O Cientista manipula protocolos e observações. A bancada vive em outro processo."""
+"""The Scientist handles protocols and observations. The bench runs in a separate process."""
 
 import subprocess
 import sys
@@ -7,7 +7,7 @@ from tempfile import TemporaryDirectory
 
 from retina_lab.core.identity import digest, encode, environment
 
-from .. import ROOT
+from .. import ROOT, DATA
 from ..bench import cost
 from .analysis import PLAN, analyze
 from .design import assay, select_next
@@ -27,7 +27,7 @@ def _registration(spec):
         units=UNITS,
         cost=cost(p),
         wet_assay=assay(p["primary"]),
-        stopping="Uma corrida de tamanho fixo. Sem reposição. QC reprovado bloqueia a abertura.",
+        stopping="One fixed-size run without replacement. Failed QC prevents unblinding.",
     )
 
 
@@ -35,25 +35,25 @@ def preregister(root, spec):
     record = _registration(spec)
     path = folder(root, record["protocol"]["id"])
     path.mkdir(parents=True, exist_ok=True, mode=0o700)
-    require(not any(path.iterdir()), "Pré-registro imutável. Use um novo ID.")
+    require(not any(path.iterdir()), "Preregistration is immutable. Use a new ID.")
     return publish(path, record)
 
 
 def _load(path, current=True):
     reg = read(path, "preregistration", None)
     p = reg["protocol"]
-    require(p["id"] == path.name, "ID de estudo divergente.")
+    require(p["id"] == path.name, "Study ID mismatch.")
     if current:
         require(
             encode(_registration(ProtocolSpec(p))) == encode(reg),
-            "Plano ou motor divergente do registro.",
+            "Analysis plan or engine differs from the preregistration.",
         )
     return reg, p
 
 
 def _bench(p, action, **receipt):
-    # A bancada não lê a tese nem a regra de decisão. Um contrato diferente, mesmo
-    # em outro diretório, não pode rebatizar os dados já inspecionados de um estudo.
+    # The bench cannot read the hypothesis or decision rule. Even in another directory,
+    # a different protocol cannot relabel previously inspected data.
     design = {
         k: v for k, v in p.items() if k not in ("hypothesis", "primary", "rivals", "bootstrap")
     }
@@ -66,7 +66,7 @@ def _bench(p, action, **receipt):
         capture_output=True,
         env={"PYTHONUTF8": "1", "PYTHONDONTWRITEBYTECODE": "1"},
     )
-    require(child.returncode == 0, "Bancada recusou a corrida ou a abertura.")
+    require(child.returncode == 0, "Bench rejected the run or unblinding request.")
     return parse(child.stdout)
 
 
@@ -77,11 +77,11 @@ def _passed(p, raw):
 def run_study(root, study_id):
     path = folder(root, study_id)
     reg, p = _load(path)
-    require(not (path / "run.json").exists(), "Corrida já realizada. Use audit para reproduzir.")
+    require(not (path / "run.json").exists(), "Study already run. Use audit for replay.")
     raw = _bench(p, "run")
     require(
         raw.keys() == {"readings", "qc", "cost"} and raw["cost"] == reg["cost"],
-        "Contrato de observação divergente.",
+        "Observation contract mismatch.",
     )
     return publish(
         path,
@@ -101,15 +101,15 @@ def evaluate_study(root, study_id, *, explore=None):
     path = folder(root, study_id)
     reg, p = _load(path)
     run = read(path, "run", reg["sha256"])
-    require(run["environment"] == environment(), "Restaure o ambiente registrado antes de avaliar.")
+    require(run["environment"] == environment(), "Restore the registered environment before evaluation.")
     previous = run["sha256"]
     classification = "PRÉ-REGISTRADA"
     if explore is not None:
-        # Nunca substituir ou antecipar a análise primária. Cada desvio abre um ramo.
+        # Never replace or preempt the primary analysis. Each deviation starts a new branch.
         main = read(path, "evaluation", previous)
         require(
             isinstance(explore, dict) and explore.keys() == {"primary", "hypothesis"},
-            "Especifique hipótese e desfecho exploratórios.",
+            "Specify exploratory hypothesis and outcome.",
         )
         validate_primary(explore["primary"], p)
         p = ProtocolSpec(p | explore | {"rivals": None}).as_dict()
@@ -123,12 +123,12 @@ def evaluate_study(root, study_id, *, explore=None):
             plan=PLAN,
         )
         path = path / ("explore-" + amendment["sha256"])
-        require(not path.is_symlink(), "Diretório inválido.")
+        require(not path.is_symlink(), "Invalid directory.")
         path.mkdir(exist_ok=True)
         previous = publish(path, amendment)["sha256"]
     raw = {k: run[k] for k in ("readings", "qc", "cost")}
     passed = _passed(p, raw)
-    require(run["qc_passed"] == passed, "QC divergente.")
+    require(run["qc_passed"] == passed, "QC status mismatch.")
     key = _bench(reg["protocol"], "open", receipt=digest(encode(raw))) if passed else None
     analysis = analyze(p, raw, key)
     result = event(
@@ -148,13 +148,28 @@ def evaluate_study(root, study_id, *, explore=None):
     return result
 
 
+def _published(path, command, expected=None):
+    # A translation would change the protocol digest, random seed and every receipt.
+    from retina_english import historical, source
+    original = source() / "manifests/matrix/studies" / path.name
+    require(original.is_dir() and not path.is_symlink(), "Unknown published study.")
+    require({f.name for f in path.iterdir()} == {f.name for f in original.iterdir()}
+            and all(not f.is_symlink() and f.is_file()
+                    and f.read_bytes() == (original / f.name).read_bytes()
+                    for f in path.iterdir()), "Published study changed.")
+    args = ["--expected", expected] if expected is not None else []
+    return historical("retina_matrix", "scientist", command, path.name, "--published", *args)
+
+
 def propose_next(root, study_id):
     path = folder(root, study_id)
+    if path.parent.resolve() == (DATA / "studies").resolve():
+        return _published(path, "propose")
     reg, p = _load(path)
     run = read(path, "run", reg["sha256"])
     result = read(path, "evaluation", run["sha256"])
     proposal = read(path, "proposal", result["sha256"])
-    require(proposal == _proposal(p, result), "Proposta divergente.")
+    require(proposal == _proposal(p, result), "Proposal mismatch.")
     return proposal
 
 
@@ -175,7 +190,7 @@ def list_studies(root):
         path = folder(root, entry.name)
         require(
             not (path / "evaluation.json").exists() or (path / "run.json").is_file(),
-            "Avaliação sem corrida.",
+            "Evaluation without a run.",
         )
         reg, p = _load(path, current=False)
         summary = dict(
@@ -206,16 +221,18 @@ def list_studies(root):
 
 
 def audit_study(root, study_id, expected=None):
-    """Recriar inclusive os ramos exploratórios em diretório limpo e comparar os bytes."""
+    """Replay all events, including exploratory branches, in a clean directory and compare bytes."""
     path = folder(root, study_id)
+    if path.parent.resolve() == (DATA / "studies").resolve():
+        return _published(path, "audit", expected)
     reg, p = _load(path)
-    require(expected is None or expected == reg["sha256"], "Hash do custodiante divergente.")
+    require(expected is None or expected == reg["sha256"], "Custodian hash mismatch.")
     with TemporaryDirectory() as tmp:
         preregister(tmp, ProtocolSpec(p))
         run_study(tmp, study_id)
         result = evaluate_study(tmp, study_id)
         for branch in sorted(path.glob("explore-*")):
-            require(branch.is_dir() and not branch.is_symlink(), "Ramo inválido.")
+            require(branch.is_dir() and not branch.is_symlink(), "Invalid branch.")
             amendment = read(branch, "amendment", result["sha256"])
             evaluate_study(
                 tmp, study_id, explore={k: amendment[k] for k in ("primary", "hypothesis")}
@@ -228,7 +245,7 @@ def audit_study(root, study_id, expected=None):
                 not (path / f).is_symlink() and (path / f).read_bytes() == (copy / f).read_bytes()
                 for f in files
             ),
-            "Replay divergente. Confira o ambiente e a integridade dos arquivos.",
+            "Replay mismatch. Check the environment and file integrity.",
         )
     return dict(
         **SCOPE,

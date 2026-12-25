@@ -1,4 +1,4 @@
-"""Estudos F1 independentes com diretórios particulares e replay em processo limpo."""
+"""Independent F1 studies with private directories and clean process replay."""
 
 import json
 import math
@@ -90,7 +90,7 @@ class ScientistTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             preregister(self.root, self.spec)
         file = self.path / "preregistration.json"
-        # Recalcular o primeiro hash ainda quebra o vínculo com a corrida.
+        # Recomputing the first hash still breaks the link to the run.
         changed = json.loads(file.read_bytes())
         changed["protocol"]["primary"]["margin"] = 0.9
         del changed["sha256"]
@@ -110,14 +110,14 @@ class ScientistTest(unittest.TestCase):
         file.chmod(0o600)
         file.write_bytes(encode(raw) + b"\n")
         with patch("retina_matrix.scientist.workflow._bench") as worker:
-            with self.assertRaisesRegex(ValueError, "Integridade"):
+            with self.assertRaisesRegex(ValueError, "Integrity check failed for run"):
                 evaluate_study(self.root, self.uid)
             worker.assert_not_called()
-        # O recibo do processo também verifica o conteúdo integral após novo hash local.
+        # The receipt also checks all content after recomputing the local hash.
         del raw["sha256"]
         raw["sha256"] = digest(encode(raw))
         file.write_bytes(encode(raw) + b"\n")
-        with self.assertRaisesRegex(ValueError, "Bancada"):
+        with self.assertRaisesRegex(ValueError, "Bench rejected the run or unblinding request"):
             evaluate_study(self.root, self.uid)
         self.assertFalse((self.path / "evaluation.json").exists())
 
@@ -141,7 +141,7 @@ class ScientistTest(unittest.TestCase):
         self.assertEqual(sum(result["analysis"]["n"].values()), raw["cost"]["animals"])
         item = next(r for r in raw["readings"] if r["time"] == self.p["primary"]["time"])
         raw["readings"].append(item.copy())
-        with self.assertRaisesRegex(ValueError, "Pseudorreplicação"):
+        with self.assertRaisesRegex(ValueError, "Pseudoreplication"):
             analyze(self.p, raw, result["allocation"])
 
     def test_every_deviation_is_frozen_separately(self):
@@ -150,7 +150,7 @@ class ScientistTest(unittest.TestCase):
         run_study(self.root, self.uid)
         alternative = {
             "primary": self.p["primary"] | {"model": "tissue"},
-            "hypothesis": "O marcador glial aumenta frente ao veículo.",
+            "hypothesis": "The glial marker increases compared with vehicle.",
         }
         with self.assertRaises(ValueError):
             evaluate_study(self.root, self.uid, explore=alternative)
@@ -163,7 +163,7 @@ class ScientistTest(unittest.TestCase):
         self.assertEqual(
             json.loads((branch / "amendment.json").read_bytes())["previous"], main["sha256"]
         )
-        self.assertIn("EXPLORATÓRIA", (branch / "report.md").read_text())
+        self.assertIn("EXPLORATORY", (branch / "report.md").read_text())
         self.assertEqual(before, {f: f.read_bytes() for f in before})
         self.assertEqual(list_studies(self.root)[0]["analysis"], main["analysis"])
         self.assertEqual(audit_study(self.root, self.uid)["files"], 8)
@@ -236,11 +236,11 @@ assert not any(k.startswith(('retina_lab.biology', 'retina_lab.adapters', 'retin
             )
         report = self.path / "report.md"
         self.assertIn(
-            "Próximo experimento real de bancada necessário para validar ou derrubar",
+            "Next biological experiment to test or refute this prediction",
             report.read_text(),
         )
         report.chmod(0o600)
-        report.write_text("alterado")
+        report.write_text("tampered")
         with self.assertRaisesRegex(ValueError, "Replay"):
             audit_study(self.root, self.uid)
 

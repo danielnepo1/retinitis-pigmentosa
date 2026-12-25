@@ -1,4 +1,4 @@
-"""Matrix v4 · Pesquisa computacional · Sem uso clínico."""
+"""Matrix v4 · Computational research · Not for clinical use."""
 
 from .design import design_study
 from .protocol import ProtocolSpec

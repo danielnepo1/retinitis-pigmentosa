@@ -1,4 +1,4 @@
-"""Agendamento serial por barreiras virtuais, checkpoints atômicos e replay."""
+"""Serial scheduling by virtual barriers, atomic checkpoints and replay."""
 
 import fcntl
 import io
@@ -17,7 +17,7 @@ from retina_lab.core.identity import digest, encode, manifest, stream
 from retina_lab.equipment.registry import CATALOG
 from retina_lab.evidence.registry import check_inputs
 
-DEFAULT = ROOT / "resultados/lab/runs"
+DEFAULT = ROOT / "results/lab/runs"
 
 
 def freeze(protocol):
@@ -25,7 +25,7 @@ def freeze(protocol):
     hashes = check_inputs(p["model_id"])
     m = manifest(p, hashes)
     if hashes != m["dataset_hashes"]:
-        raise ValueError("Fontes alteradas durante o congelamento")
+        raise ValueError("Sources changed during freezing")
     return m
 
 
@@ -67,7 +67,7 @@ def tick(job):
             replica, group = unit.split(":")
             rng = stream(seed, key, code, replica, group, t)
             if code == "nad" and p["mechanism"] in ("M0", "M1"):
-                x = {}  # Redox não representado.
+                x = {}  # Redox not represented.
             result = device.execute(x, rng, job["calibration"][code])
             job["readings"].append(
                 dict(result, time=t, replica=int(replica), group=group, virtual_ready=job["clock"])
@@ -76,7 +76,7 @@ def tick(job):
     if not i:
         event["operations"].append("ativação após basal")
     if len(job["readings"]) > p["resource_budget"]["max_readings"]:
-        raise ValueError("Orçamento excedido")
+        raise ValueError("Budget exceeded")
     job["events"].append(dict(event, virtual_end=job["clock"]))
     if t == times[-1]:
         job["analysis"] = summarize(p, job["readings"])
@@ -86,13 +86,13 @@ def tick(job):
 def verify(job, uid):
     payload = {k: v for k, v in job.items() if k != "sha256"}
     if job["manifest"]["id"] != uid or digest(encode(payload)) != job["sha256"]:
-        raise ValueError("Checkpoint corrompido")
+        raise ValueError("Corrupt Checkpoint")
     return job
 
 
 def location(uid, store):
     if not re.fullmatch("[0-9a-f]{64}", uid):
-        raise ValueError("Identificador inválido")
+        raise ValueError("Invalid identifier")
     return Path(store) / (uid + ".json")
 
 
@@ -102,7 +102,7 @@ def read(uid, store=DEFAULT):
 
 def run(protocol, store=DEFAULT, until=4):
     if type(until) is not int or not 0 <= until <= 4:
-        raise ValueError("Tempo de parada inválido")
+        raise ValueError("Invalid break time")
     m = freeze(protocol)
     uid = m["id"]
     path = location(uid, store)
@@ -113,9 +113,9 @@ def run(protocol, store=DEFAULT, until=4):
         if path.exists():
             job = read(uid, store)
             if job["events"][-1]["time"] > until:
-                raise ValueError("Checkpoint já ultrapassou a parada pedida. Histórico preservado.")
+                raise ValueError('Checkpoint has already exceeded the requested stop.')
             if job["manifest"] != m:
-                raise ValueError("Identidade incompatível")
+                raise ValueError("Impatible identity")
         else:
             job = start(m)
         previous = len(job["events"])
@@ -150,25 +150,25 @@ def replay(uid, store=DEFAULT):
     old = read(uid, store)
     m = freeze(old["manifest"]["protocol"])
     if m != old["manifest"]:
-        raise ValueError("Versões, ambiente ou entradas divergentes")
+        raise ValueError("Versions, environment or diverging entries")
     job = start(m)
     for _ in old["events"]:
         tick(job)
     if digest(encode(job)) != old["sha256"]:
-        raise ValueError("Replay divergente")
+        raise ValueError("Diverging Replay")
     log(store, uid, "replay", begin, 0, len(job["events"]))
     return old
 
 
 def compare(a, b):
     if not (a["completed"] and b["completed"]):
-        raise ValueError("Aguardando conclusão")
+        raise ValueError("Waiting for conclusion")
     ma, mb = a["manifest"], b["manifest"]
     pa, pb = ma["protocol"], mb["protocol"]
     if pa["model_id"] != pb["model_id"] or any(
         ma[k] != mb[k] for k in ("engine_version", "dataset_hashes", "code", "environment_lock")
     ):
-        raise ValueError("Compare configurações da mesma família, versão e ambiente")
+        raise ValueError("Compare settings from the same family, version and environment")
 
     def delta(k):
         x, y = [job["analysis"]["contrasts"][k]["mean"] for job in (a, b)]
@@ -203,9 +203,9 @@ def package(uid, store=DEFAULT):
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("protocol.json", encode(m["protocol"]))
         z.writestr("manifest.json", encode(m))
-        z.writestr(f"resultados/lab/runs/{uid}.json", encode(job))
+        z.writestr(f"results/lab/runs/{uid}.json", encode(job))
         z.writestr(
-            "LEIA-ME.txt",
+            "README.txt",
             "Extraia na raiz de uma cópia da base "
             + m["base"]
             + " em ambiente compatível. Execute python -m retina_lab replay "
@@ -217,4 +217,6 @@ def package(uid, store=DEFAULT):
             *[f"protocols/lab/{k}.json" for k in "ABC"],
         ]:
             z.write(ROOT / name, name)
+        from retina_english import english
+        z.writestr("report.en.json", encode(english(job, schema=True)))
     return buf.getvalue()

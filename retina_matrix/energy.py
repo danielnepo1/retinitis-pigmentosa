@@ -1,4 +1,4 @@
-"""Matrix 3 · reanálise das curvas de Wögenstein e ingestão de séries por animal."""
+"""Matrix 3 · reanalysis of Wögenstein curves and series intake per animal."""
 
 from __future__ import annotations
 
@@ -14,7 +14,8 @@ import numpy as np
 from .energy_model import fit, metrics
 from .energy_series import evaluate_csv as evaluate_csv
 
-ROOT = Path(__file__).resolve().parents[1]
+from retina_english import source
+ROOT = source()
 TRACE = "manifests/matrix/energy_traces.json"
 SUPPLEMENT = "manifests/matrix/energy_supplement.json"
 POINTS = "manifests/fase5/metab_leituras.csv"
@@ -39,7 +40,7 @@ def _points(panel, source=2):
     y14, y24 = panel["y_1p4_2p4ns"]
     points = np.asarray(panel["points"], dtype=float)
     if points.shape != (54, 5) or not np.all(points[:, 0] == np.arange(3, 57) * 25):
-        raise ValueError("Grade temporal incompatível com a edição.")
+        raise ValueError("Time grid incompatible with editing.")
     t = points[:, 0] / 60
     y = 1.4 + (points[:, source] - y14) / (y24 - y14)
     return t, y
@@ -51,7 +52,7 @@ def _slopes():
     for i in range(0, len(records), 2):
         a, b = records[i : i + 2]
         if a["painel"] != b["painel"] or a["y_zero"] != b["y_zero"]:
-            raise ValueError("Origem de escala incompatível.")
+            raise ValueError("Origin of incompatible scale.")
         y0 = float(a["y_zero"])
         mult = float(a["escala_topo"]) / (y0 - float(a["y_topo"]))
         s, t = float(a["y_media"]), float(b["y_media"])
@@ -75,9 +76,9 @@ def _slopes():
 
 
 def _forecast(t, wt, baseline):
-    """O ajuste e as previsões não recebem valores pós-basais do grupo de teste."""
+    """Adjustment and predictions of not receive post-base values from the test group."""
     if not np.isfinite(baseline).all() or len(baseline) != np.sum(t < SWITCH_MIN):
-        raise ValueError("Basal incompleto ou contaminado.")
+        raise ValueError("Baseball incomplete or contaminated.")
     train = wt[t >= SWITCH_MIN]
     time = t[t >= SWITCH_MIN] - SWITCH_MIN
     wt_baseline = wt[t < SWITCH_MIN].mean()
@@ -100,7 +101,7 @@ def _curve(panels, train, test, condition):
     t, wt = _points(panels[train])
     tt, disease = _points(panels[test])
     if not np.array_equal(t, tt):
-        raise ValueError("Tempos incompatíveis.")
+        raise ValueError("Incompatible times.")
     pre = t < SWITCH_MIN
     prediction = _forecast(t, wt, disease[pre])
     pred = prediction["predicted"]
@@ -110,7 +111,7 @@ def _curve(panels, train, test, condition):
         key: metrics(time, actual, prediction[key])
         for key in ("predicted", "persistence", "raw", "aligned")
     }
-    # Leitura alternativa pelo centro da faixa de desvio padrão. Reajuste de todo o pipeline.
+    # Alternative reading by the center of the standard deviation range. Refit the entire pipeline.
     _, wt_alt = _points(panels[train], 3)
     _, alt = _points(panels[test], 3)
     alternative = _forecast(t, wt_alt, alt[pre])
@@ -149,8 +150,8 @@ def _vector(panel):
     x, y = np.asarray(panel["points"], float).T
     t = 30 * (x - x0) / (x30 - x0)
     if abs(t[0]) > 0.001 or np.max(abs(np.diff(t) * 60 - 25)) > 2:
-        raise ValueError("Instantes do suplemento incompatíveis.")
-    # Descartar os três primeiros vértices para compatibilidade com a janela principal.
+        raise ValueError("Instants of the incompatible supplement.")
+    # Discard the first three vertices for compatibility with the main window.
     return t[3:], 1.4 + (y[3:] - y14) / (y24 - y14)
 
 
@@ -171,8 +172,8 @@ def _supplement(wt_panel):
     if amplitude > 0 and len(crossings):
         i = crossings[0]
         half = float(t[i] - 21.5 + (t[i + 1] - t[i]) * (threshold - y[i]) / (y[i + 1] - y[i]))
-    # Outro painel da mesma publicação, sem garantia de independência dos animais.
-    # Avaliar sem reajustar a cinética, usando só o próprio basal.
+    # Another panel of the same publication, without guarantee of independence of the animals.
+    # Evaluate without resetting kinetics using only the basal itself.
     u, wt = _points(wt_panel)
     post = u >= SWITCH_MIN
     model = fit(u[post] - SWITCH_MIN, wt[post] - wt[~post].mean())

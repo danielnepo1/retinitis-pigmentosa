@@ -1,4 +1,4 @@
-"""Retina Lab. Pesquisa computacional sem uso clínico."""
+"""Retina Lab. Computer research without clinical use."""
 
 from pathlib import Path
 

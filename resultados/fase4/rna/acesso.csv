@@ -1,4 +1,0 @@
-id,acesso,licenca,bytes,decisao,unidade
-PRPF31_sc,publico,artigo CC BY 4.0; GEO sem licenca propria explicita,150046720,piloto e 4 matrizes; sem FASTQ,4 pools; 1 linhagem por condicao
-RPGR,publico,Creative Commons Attribution 4.0 International,1480060578,metadados; RDS 1.48 GB e FASTQ excluidos por custo,8 bibliotecas; 2 BioSamples; 1 linhagem por condicao
-atlas_saudaveis,publico,artigos CC BY 4.0; conferir termos CELLxGENE,842685743,resumos publicados; sem baixar H5AD,doadores x classe; 3 e 7 doadores

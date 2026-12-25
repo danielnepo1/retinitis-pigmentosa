@@ -1,0 +1,801 @@
+dashboard,split,model,substitution,position,segment,observed,predicted
+directed,position,M0,T4K,4,1,0.4,0.6
+directed,position,M0,N15S,15,1,0.04,0.610909091
+directed,position,M0,T17M,17,1,0.15,0.607575758
+directed,position,M0,V20G,20,1,0.17,0.606969697
+directed,position,M0,P23H,23,1,0.02,0.611515152
+directed,position,M0,Q28H,28,1,0.14,0.607878788
+directed,position,M0,M39R,39,2,0.2,0.606060606
+directed,position,M0,M44T,44,2,1.64,0.562424242
+directed,position,M0,F45L,45,2,0.93,0.583939394
+directed,position,M0,G51A,51,2,0.95,0.583333333
+directed,position,M0,N55K,55,2,0.06,0.61030303
+directed,position,M0,G89D,89,4,0.34,0.601818182
+directed,position,M0,G90D,90,4,0.44,0.598787879
+directed,position,M0,T94I,94,4,1.15,0.577272727
+directed,position,M0,V104I,104,5,1.39,0.57
+directed,position,M0,G106W,106,5,0.14,0.607878788
+directed,position,M0,C110Y,110,5,0.08,0.60969697
+directed,position,M0,G114D,114,6,0.06,0.61030303
+directed,position,M0,L125R,125,6,0.42,0.599393939
+directed,position,M0,R135G,135,7,0.01,0.611818182
+directed,position,M0,V137M,137,7,0.76,0.589090909
+directed,position,M0,E150K,150,7,1.32,0.572121212
+directed,position,M0,A164E,164,8,0.05,0.629375
+directed,position,M0,A164V,164,8,0.01,0.629375
+directed,position,M0,P171L,171,8,0.08,0.60969697
+directed,position,M0,S186W,186,9,1.2,0.575757576
+directed,position,M0,D190N,190,9,0.78,0.588484848
+directed,position,M0,V209M,209,10,0.8,0.587878788
+directed,position,M0,F220L,220,10,1.51,0.566363636
+directed,position,M0,A292E,292,14,2.15,0.546969697
+directed,position,M0,A299S,299,14,0.79,0.588181818
+directed,position,M0,L328P,328,15,0.89,0.585151515
+directed,position,M0,V345M,345,15,0.39,0.60030303
+directed,position,M0,P347L,347,15,0.74,0.58969697
+directed,position,T,T4K,4,1,0.4,0.701231332
+directed,position,T,N15S,15,1,0.04,0.085407898
+directed,position,T,T17M,17,1,0.15,0.242631805
+directed,position,T,V20G,20,1,0.17,0.131752424
+directed,position,T,P23H,23,1,0.02,0.088255732
+directed,position,T,Q28H,28,1,0.14,0.031196117
+directed,position,T,M39R,39,2,0.2,0.743226207
+directed,position,T,M44T,44,2,1.64,0.914371626
+directed,position,T,F45L,45,2,0.93,0.93693311
+directed,position,T,G51A,51,2,0.95,0.928347307
+directed,position,T,N55K,55,2,0.06,0.843488532
+directed,position,T,G89D,89,4,0.34,0.62633664
+directed,position,T,G90D,90,4,0.44,0.749438594
+directed,position,T,T94I,94,4,1.15,0.895612808
+directed,position,T,V104I,104,5,1.39,0.868996525
+directed,position,T,G106W,106,5,0.14,0.058856343
+directed,position,T,C110Y,110,5,0.08,0.083988759
+directed,position,T,G114D,114,6,0.06,0.043777533
+directed,position,T,L125R,125,6,0.42,1.037009932
+directed,position,T,R135G,135,7,0.01,0.630428245
+directed,position,T,V137M,137,7,0.76,0.659337101
+directed,position,T,E150K,150,7,1.32,0.915969399
+directed,position,T,A164E,164,8,0.05,0.051300401
+directed,position,T,A164V,164,8,0.01,0.866048215
+directed,position,T,P171L,171,8,0.08,0.119404248
+directed,position,T,S186W,186,9,1.2,0.681229914
+directed,position,T,D190N,190,9,0.78,0.383416049
+directed,position,T,V209M,209,10,0.8,0.810843003
+directed,position,T,F220L,220,10,1.51,0.795534364
+directed,position,T,A292E,292,14,2.15,0.746329374
+directed,position,T,A299S,299,14,0.79,0.938966206
+directed,position,T,L328P,328,15,0.89,0.892685431
+directed,position,T,V345M,345,15,0.39,0.822856717
+directed,position,T,P347L,347,15,0.74,0.839781053
+directed,position,B,T4K,4,1,0.4,0.329493817
+directed,position,B,N15S,15,1,0.04,-0.256947396
+directed,position,B,T17M,17,1,0.15,0.206895916
+directed,position,B,V20G,20,1,0.17,0.080513778
+directed,position,B,P23H,23,1,0.02,-0.216240752
+directed,position,B,Q28H,28,1,0.14,0.538509201
+directed,position,B,M39R,39,2,0.2,0.903460858
+directed,position,B,M44T,44,2,1.64,0.250751674
+directed,position,B,F45L,45,2,0.93,1.025595621
+directed,position,B,G51A,51,2,0.95,0.184225555
+directed,position,B,N55K,55,2,0.06,0.455653357
+directed,position,B,G89D,89,4,0.34,0.217366354
+directed,position,B,G90D,90,4,0.44,0.172324573
+directed,position,B,T94I,94,4,1.15,1.070012722
+directed,position,B,V104I,104,5,1.39,1.224469309
+directed,position,B,G106W,106,5,0.14,0.700128881
+directed,position,B,C110Y,110,5,0.08,0.343521667
+directed,position,B,G114D,114,6,0.06,0.459962315
+directed,position,B,L125R,125,6,0.42,0.056958284
+directed,position,B,R135G,135,7,0.01,0.327869448
+directed,position,B,V137M,137,7,0.76,-0.306019448
+directed,position,B,E150K,150,7,1.32,0.536638685
+directed,position,B,A164E,164,8,0.05,1.998916368
+directed,position,B,A164V,164,8,0.01,0.928493874
+directed,position,B,P171L,171,8,0.08,0.574383476
+directed,position,B,S186W,186,9,1.2,0.41325463
+directed,position,B,D190N,190,9,0.78,1.043079518
+directed,position,B,V209M,209,10,0.8,0.435504911
+directed,position,B,F220L,220,10,1.51,1.370510707
+directed,position,B,A292E,292,14,2.15,0.178575877
+directed,position,B,A299S,299,14,0.79,1.065605776
+directed,position,B,L328P,328,15,0.89,1.154983622
+directed,position,B,V345M,345,15,0.39,1.545632948
+directed,position,B,P347L,347,15,0.74,0.312826421
+directed,position,M3,T4K,4,1,0.4,0.389698391
+directed,position,M3,N15S,15,1,0.04,-0.822775926
+directed,position,M3,T17M,17,1,0.15,0.212848991
+directed,position,M3,V20G,20,1,0.17,-0.035139019
+directed,position,M3,P23H,23,1,0.02,-0.033227696
+directed,position,M3,Q28H,28,1,0.14,0.169787627
+directed,position,M3,M39R,39,2,0.2,0.597228388
+directed,position,M3,M44T,44,2,1.64,0.720040163
+directed,position,M3,F45L,45,2,0.93,1.544322346
+directed,position,M3,G51A,51,2,0.95,0.766407988
+directed,position,M3,N55K,55,2,0.06,0.854037631
+directed,position,M3,G89D,89,4,0.34,0.474554846
+directed,position,M3,G90D,90,4,0.44,0.637102002
+directed,position,M3,T94I,94,4,1.15,0.95843001
+directed,position,M3,V104I,104,5,1.39,1.470677997
+directed,position,M3,G106W,106,5,0.14,0.208043975
+directed,position,M3,C110Y,110,5,0.08,0.078101707
+directed,position,M3,G114D,114,6,0.06,-0.398323492
+directed,position,M3,L125R,125,6,0.42,0.516390444
+directed,position,M3,R135G,135,7,0.01,0.371275309
+directed,position,M3,V137M,137,7,0.76,-0.345309619
+directed,position,M3,E150K,150,7,1.32,0.201559403
+directed,position,M3,A164E,164,8,0.05,1.657609941
+directed,position,M3,A164V,164,8,0.01,0.861684709
+directed,position,M3,P171L,171,8,0.08,-0.144684186
+directed,position,M3,S186W,186,9,1.2,0.9020111
+directed,position,M3,D190N,190,9,0.78,0.745005735
+directed,position,M3,V209M,209,10,0.8,0.851389483
+directed,position,M3,F220L,220,10,1.51,0.883574056
+directed,position,M3,A292E,292,14,2.15,0.508145296
+directed,position,M3,A299S,299,14,0.79,1.587040399
+directed,position,M3,L328P,328,15,0.89,0.77220977
+directed,position,M3,V345M,345,15,0.39,1.278869471
+directed,position,M3,P347L,347,15,0.74,1.017687021
+directed,segment,M0,T4K,4,1,0.4,0.688571429
+directed,segment,M0,N15S,15,1,0.04,0.688571429
+directed,segment,M0,T17M,17,1,0.15,0.688571429
+directed,segment,M0,V20G,20,1,0.17,0.688571429
+directed,segment,M0,P23H,23,1,0.02,0.688571429
+directed,segment,M0,Q28H,28,1,0.14,0.688571429
+directed,segment,M0,M39R,39,2,0.2,0.566206897
+directed,segment,M0,M44T,44,2,1.64,0.566206897
+directed,segment,M0,F45L,45,2,0.93,0.566206897
+directed,segment,M0,G51A,51,2,0.95,0.566206897
+directed,segment,M0,N55K,55,2,0.06,0.566206897
+directed,segment,M0,G89D,89,4,0.34,0.589354839
+directed,segment,M0,G90D,90,4,0.44,0.589354839
+directed,segment,M0,T94I,94,4,1.15,0.589354839
+directed,segment,M0,V104I,104,5,1.39,0.599677419
+directed,segment,M0,G106W,106,5,0.14,0.599677419
+directed,segment,M0,C110Y,110,5,0.08,0.599677419
+directed,segment,M0,G114D,114,6,0.06,0.61625
+directed,segment,M0,L125R,125,6,0.42,0.61625
+directed,segment,M0,R135G,135,7,0.01,0.584193548
+directed,segment,M0,V137M,137,7,0.76,0.584193548
+directed,segment,M0,E150K,150,7,1.32,0.584193548
+directed,segment,M0,A164E,164,8,0.05,0.647096774
+directed,segment,M0,A164V,164,8,0.01,0.647096774
+directed,segment,M0,P171L,171,8,0.08,0.647096774
+directed,segment,M0,S186W,186,9,1.2,0.569375
+directed,segment,M0,D190N,190,9,0.78,0.569375
+directed,segment,M0,V209M,209,10,0.8,0.5590625
+directed,segment,M0,F220L,220,10,1.51,0.5590625
+directed,segment,M0,A292E,292,14,2.15,0.539375
+directed,segment,M0,A299S,299,14,0.79,0.539375
+directed,segment,M0,L328P,328,15,0.89,0.586451613
+directed,segment,M0,V345M,345,15,0.39,0.586451613
+directed,segment,M0,P347L,347,15,0.74,0.586451613
+directed,segment,T,T4K,4,1,0.4,0.704351269
+directed,segment,T,N15S,15,1,0.04,0.092580984
+directed,segment,T,T17M,17,1,0.15,0.248358513
+directed,segment,T,V20G,20,1,0.17,0.146142852
+directed,segment,T,P23H,23,1,0.02,0.09331367
+directed,segment,T,Q28H,28,1,0.14,0.053904718
+directed,segment,T,M39R,39,2,0.2,0.74533672
+directed,segment,T,M44T,44,2,1.64,0.979551796
+directed,segment,T,F45L,45,2,0.93,0.956986918
+directed,segment,T,G51A,51,2,0.95,0.950033722
+directed,segment,T,N55K,55,2,0.06,0.83192184
+directed,segment,T,G89D,89,4,0.34,0.628460063
+directed,segment,T,G90D,90,4,0.44,0.748588702
+directed,segment,T,T94I,94,4,1.15,0.91777376
+directed,segment,T,V104I,104,5,1.39,0.870490485
+directed,segment,T,G106W,106,5,0.14,0.063495046
+directed,segment,T,C110Y,110,5,0.08,0.079888216
+directed,segment,T,G114D,114,6,0.06,0.027176044
+directed,segment,T,L125R,125,6,0.42,1.038469666
+directed,segment,T,R135G,135,7,0.01,0.615092681
+directed,segment,T,V137M,137,7,0.76,0.663747048
+directed,segment,T,E150K,150,7,1.32,0.931614008
+directed,segment,T,A164E,164,8,0.05,0.054893539
+directed,segment,T,A164V,164,8,0.01,0.866400136
+directed,segment,T,P171L,171,8,0.08,0.121390432
+directed,segment,T,S186W,186,9,1.2,0.670786577
+directed,segment,T,D190N,190,9,0.78,0.370099032
+directed,segment,T,V209M,209,10,0.8,0.779750013
+directed,segment,T,F220L,220,10,1.51,0.794535631
+directed,segment,T,A292E,292,14,2.15,0.750192732
+directed,segment,T,A299S,299,14,0.79,0.869954649
+directed,segment,T,L328P,328,15,0.89,0.91900651
+directed,segment,T,V345M,345,15,0.39,0.829303149
+directed,segment,T,P347L,347,15,0.74,0.860203808
+directed,segment,B,T4K,4,1,0.4,0.517310748
+directed,segment,B,N15S,15,1,0.04,-0.262483333
+directed,segment,B,T17M,17,1,0.15,0.185189116
+directed,segment,B,V20G,20,1,0.17,0.066417307
+directed,segment,B,P23H,23,1,0.02,0.016415988
+directed,segment,B,Q28H,28,1,0.14,0.574486782
+directed,segment,B,M39R,39,2,0.2,0.23547899
+directed,segment,B,M44T,44,2,1.64,0.273858966
+directed,segment,B,F45L,45,2,0.93,1.009134215
+directed,segment,B,G51A,51,2,0.95,0.118419421
+directed,segment,B,N55K,55,2,0.06,0.406695637
+directed,segment,B,G89D,89,4,0.34,-0.001581459
+directed,segment,B,G90D,90,4,0.44,0.001246799
+directed,segment,B,T94I,94,4,1.15,1.058705779
+directed,segment,B,V104I,104,5,1.39,1.299903955
+directed,segment,B,G106W,106,5,0.14,0.680286161
+directed,segment,B,C110Y,110,5,0.08,0.366256667
+directed,segment,B,G114D,114,6,0.06,0.459501185
+directed,segment,B,L125R,125,6,0.42,0.061313173
+directed,segment,B,R135G,135,7,0.01,-0.097558393
+directed,segment,B,V137M,137,7,0.76,-0.350270255
+directed,segment,B,E150K,150,7,1.32,0.061931466
+directed,segment,B,A164E,164,8,0.05,2.060341531
+directed,segment,B,A164V,164,8,0.01,0.953625181
+directed,segment,B,P171L,171,8,0.08,0.816917808
+directed,segment,B,S186W,186,9,1.2,0.417901197
+directed,segment,B,D190N,190,9,0.78,1.020986909
+directed,segment,B,V209M,209,10,0.8,0.401968094
+directed,segment,B,F220L,220,10,1.51,1.316891178
+directed,segment,B,A292E,292,14,2.15,0.167915721
+directed,segment,B,A299S,299,14,0.79,0.438419884
+directed,segment,B,L328P,328,15,0.89,2.009884128
+directed,segment,B,V345M,345,15,0.39,1.862553402
+directed,segment,B,P347L,347,15,0.74,1.370060552
+directed,segment,M3,T4K,4,1,0.4,0.624771157
+directed,segment,M3,N15S,15,1,0.04,-1.049486189
+directed,segment,M3,T17M,17,1,0.15,0.035459334
+directed,segment,M3,V20G,20,1,0.17,-0.163934388
+directed,segment,M3,P23H,23,1,0.02,-0.103815644
+directed,segment,M3,Q28H,28,1,0.14,-0.000139572
+directed,segment,M3,M39R,39,2,0.2,0.235868198
+directed,segment,M3,M44T,44,2,1.64,0.990923488
+directed,segment,M3,F45L,45,2,0.93,1.537706543
+directed,segment,M3,G51A,51,2,0.95,0.877007688
+directed,segment,M3,N55K,55,2,0.06,0.816370925
+directed,segment,M3,G89D,89,4,0.34,0.751823367
+directed,segment,M3,G90D,90,4,0.44,0.90578286
+directed,segment,M3,T94I,94,4,1.15,0.947441546
+directed,segment,M3,V104I,104,5,1.39,1.487586135
+directed,segment,M3,G106W,106,5,0.14,0.212851475
+directed,segment,M3,C110Y,110,5,0.08,0.060537973
+directed,segment,M3,G114D,114,6,0.06,-0.409231644
+directed,segment,M3,L125R,125,6,0.42,0.623328993
+directed,segment,M3,R135G,135,7,0.01,-0.112513131
+directed,segment,M3,V137M,137,7,0.76,-0.415294072
+directed,segment,M3,E150K,150,7,1.32,-0.305720271
+directed,segment,M3,A164E,164,8,0.05,1.813004511
+directed,segment,M3,A164V,164,8,0.01,0.901972838
+directed,segment,M3,P171L,171,8,0.08,0.569227806
+directed,segment,M3,S186W,186,9,1.2,0.898581752
+directed,segment,M3,D190N,190,9,0.78,0.739967401
+directed,segment,M3,V209M,209,10,0.8,0.794883311
+directed,segment,M3,F220L,220,10,1.51,0.885130978
+directed,segment,M3,A292E,292,14,2.15,0.508569449
+directed,segment,M3,A299S,299,14,0.79,0.764668599
+directed,segment,M3,L328P,328,15,0.89,1.840570918
+directed,segment,M3,V345M,345,15,0.39,1.788463382
+directed,segment,M3,P347L,347,15,0.74,1.979004421
+colonies,position,M0,N2S,2,1,0.830923248,0.71693203
+colonies,position,M0,N15S,15,1,0.149156939,0.747921407
+colonies,position,M0,E25K,25,1,1.242009132,0.698246308
+colonies,position,M0,F56L,56,2,0.898630137,0.713854444
+colonies,position,M0,K67T,67,3,0.665183537,0.724465653
+colonies,position,M0,R69L,69,3,0.76347032,0.719998072
+colonies,position,M0,I75T,75,4,0.263626251,0.742718257
+colonies,position,M0,A82T,82,4,0.280254777,0.741962415
+colonies,position,M0,F91Y,91,4,0.971078977,0.710561315
+colonies,position,M0,T92I,92,4,1.506849315,0.686208118
+colonies,position,M0,G101E,101,5,0.542153048,0.730057948
+colonies,position,M0,N111I,111,6,0.578420467,0.728409429
+colonies,position,M0,F115L,115,6,0.917197452,0.713010475
+colonies,position,M0,T118I,118,6,0.687898089,0.723433173
+colonies,position,M0,V130G,130,6,0.675799087,0.723983128
+colonies,position,M0,I133M,133,6,0.777070064,0.719379902
+colonies,position,M0,V138M,138,7,0.549935149,0.729704216
+colonies,position,M0,A164V,164,8,0.21656051,0.744857609
+colonies,position,M0,G188E,188,9,0.738975357,0.721111479
+colonies,position,M0,M216T,216,10,1.270802431,0.696937521
+colonies,position,M0,K248N,248,11,0.40913242,0.73610434
+colonies,position,M0,A299T,299,14,0.865753425,0.71534884
+colonies,position,M0,T336I,336,15,0.802547771,0.718221824
+colonies,position,T,N2S,2,1,0.830923248,0.747181996
+colonies,position,T,N15S,15,1,0.149156939,0.49491546
+colonies,position,T,E25K,25,1,1.242009132,0.732672369
+colonies,position,T,F56L,56,2,0.898630137,0.76857234
+colonies,position,T,K67T,67,3,0.665183537,0.848578354
+colonies,position,T,R69L,69,3,0.76347032,0.704515337
+colonies,position,T,I75T,75,4,0.263626251,0.75083743
+colonies,position,T,A82T,82,4,0.280254777,0.75244928
+colonies,position,T,F91Y,91,4,0.971078977,0.710731779
+colonies,position,T,T92I,92,4,1.506849315,0.737291998
+colonies,position,T,G101E,101,5,0.542153048,0.748914795
+colonies,position,T,N111I,111,6,0.578420467,0.808052506
+colonies,position,T,F115L,115,6,0.917197452,0.77461206
+colonies,position,T,T118I,118,6,0.687898089,0.822515988
+colonies,position,T,V130G,130,6,0.675799087,0.726726179
+colonies,position,T,I133M,133,6,0.777070064,0.839178154
+colonies,position,T,V138M,138,7,0.549935149,0.743145474
+colonies,position,T,A164V,164,8,0.21656051,0.754724015
+colonies,position,T,G188E,188,9,0.738975357,0.146250041
+colonies,position,T,M216T,216,10,1.270802431,0.8200985
+colonies,position,T,K248N,248,11,0.40913242,0.691959383
+colonies,position,T,A299T,299,14,0.865753425,0.733068882
+colonies,position,T,T336I,336,15,0.802547771,0.64803016
+colonies,position,B,N2S,2,1,0.830923248,0.140672131
+colonies,position,B,N15S,15,1,0.149156939,0.833857895
+colonies,position,B,E25K,25,1,1.242009132,0.848215078
+colonies,position,B,F56L,56,2,0.898630137,0.861567161
+colonies,position,B,K67T,67,3,0.665183537,0.149723327
+colonies,position,B,R69L,69,3,0.76347032,0.272995871
+colonies,position,B,I75T,75,4,0.263626251,0.678382277
+colonies,position,B,A82T,82,4,0.280254777,0.848805812
+colonies,position,B,F91Y,91,4,0.971078977,0.816789611
+colonies,position,B,T92I,92,4,1.506849315,0.62444744
+colonies,position,B,G101E,101,5,0.542153048,0.65823537
+colonies,position,B,N111I,111,6,0.578420467,0.81662294
+colonies,position,B,F115L,115,6,0.917197452,0.967023602
+colonies,position,B,T118I,118,6,0.687898089,1.371132217
+colonies,position,B,V130G,130,6,0.675799087,0.611093619
+colonies,position,B,I133M,133,6,0.777070064,0.497734102
+colonies,position,B,V138M,138,7,0.549935149,0.689520593
+colonies,position,B,A164V,164,8,0.21656051,0.630242864
+colonies,position,B,G188E,188,9,0.738975357,0.629617327
+colonies,position,B,M216T,216,10,1.270802431,0.757611719
+colonies,position,B,K248N,248,11,0.40913242,0.970789962
+colonies,position,B,A299T,299,14,0.865753425,0.20895704
+colonies,position,B,T336I,336,15,0.802547771,1.312543151
+colonies,position,M3,N2S,2,1,0.830923248,0.106834837
+colonies,position,M3,N15S,15,1,0.149156939,0.893628293
+colonies,position,M3,E25K,25,1,1.242009132,0.897047892
+colonies,position,M3,F56L,56,2,0.898630137,0.838097247
+colonies,position,M3,K67T,67,3,0.665183537,0.240399545
+colonies,position,M3,R69L,69,3,0.76347032,0.22786847
+colonies,position,M3,I75T,75,4,0.263626251,0.566121391
+colonies,position,M3,A82T,82,4,0.280254777,0.751991882
+colonies,position,M3,F91Y,91,4,0.971078977,0.770295346
+colonies,position,M3,T92I,92,4,1.506849315,0.581622039
+colonies,position,M3,G101E,101,5,0.542153048,1.132011413
+colonies,position,M3,N111I,111,6,0.578420467,0.935010515
+colonies,position,M3,F115L,115,6,0.917197452,0.99360181
+colonies,position,M3,T118I,118,6,0.687898089,1.406525958
+colonies,position,M3,V130G,130,6,0.675799087,0.650827117
+colonies,position,M3,I133M,133,6,0.777070064,0.611108441
+colonies,position,M3,V138M,138,7,0.549935149,0.616245193
+colonies,position,M3,A164V,164,8,0.21656051,0.619433311
+colonies,position,M3,G188E,188,9,0.738975357,0.115912324
+colonies,position,M3,M216T,216,10,1.270802431,0.889085399
+colonies,position,M3,K248N,248,11,0.40913242,0.898500792
+colonies,position,M3,A299T,299,14,0.865753425,0.329834354
+colonies,position,M3,T336I,336,15,0.802547771,1.324633051
+colonies,segment,M0,N2S,2,1,0.830923248,0.719066929
+colonies,segment,M0,N15S,15,1,0.149156939,0.719066929
+colonies,segment,M0,E25K,25,1,1.242009132,0.719066929
+colonies,segment,M0,F56L,56,2,0.898630137,0.713854444
+colonies,segment,M0,K67T,67,3,0.665183537,0.722608288
+colonies,segment,M0,R69L,69,3,0.76347032,0.722608288
+colonies,segment,M0,I75T,75,4,0.263626251,0.714822031
+colonies,segment,M0,A82T,82,4,0.280254777,0.714822031
+colonies,segment,M0,F91Y,91,4,0.971078977,0.714822031
+colonies,segment,M0,T92I,92,4,1.506849315,0.714822031
+colonies,segment,M0,G101E,101,5,0.542153048,0.730057948
+colonies,segment,M0,N111I,111,6,0.578420467,0.720391264
+colonies,segment,M0,F115L,115,6,0.917197452,0.720391264
+colonies,segment,M0,T118I,118,6,0.687898089,0.720391264
+colonies,segment,M0,V130G,130,6,0.675799087,0.720391264
+colonies,segment,M0,I133M,133,6,0.777070064,0.720391264
+colonies,segment,M0,V138M,138,7,0.549935149,0.729704216
+colonies,segment,M0,A164V,164,8,0.21656051,0.744857609
+colonies,segment,M0,G188E,188,9,0.738975357,0.721111479
+colonies,segment,M0,M216T,216,10,1.270802431,0.696937521
+colonies,segment,M0,K248N,248,11,0.40913242,0.73610434
+colonies,segment,M0,A299T,299,14,0.865753425,0.71534884
+colonies,segment,M0,T336I,336,15,0.802547771,0.718221824
+colonies,segment,T,N2S,2,1,0.830923248,0.727052962
+colonies,segment,T,N15S,15,1,0.149156939,0.488184169
+colonies,segment,T,E25K,25,1,1.242009132,0.730312587
+colonies,segment,T,F56L,56,2,0.898630137,0.76857234
+colonies,segment,T,K67T,67,3,0.665183537,0.846150018
+colonies,segment,T,R69L,69,3,0.76347032,0.711863947
+colonies,segment,T,I75T,75,4,0.263626251,0.725216689
+colonies,segment,T,A82T,82,4,0.280254777,0.727211247
+colonies,segment,T,F91Y,91,4,0.971078977,0.718443961
+colonies,segment,T,T92I,92,4,1.506849315,0.76834334
+colonies,segment,T,G101E,101,5,0.542153048,0.748914795
+colonies,segment,T,N111I,111,6,0.578420467,0.820584643
+colonies,segment,T,F115L,115,6,0.917197452,0.807098813
+colonies,segment,T,T118I,118,6,0.687898089,0.841148678
+colonies,segment,T,V130G,130,6,0.675799087,0.743896019
+colonies,segment,T,I133M,133,6,0.777070064,0.863810631
+colonies,segment,T,V138M,138,7,0.549935149,0.743145474
+colonies,segment,T,A164V,164,8,0.21656051,0.754724015
+colonies,segment,T,G188E,188,9,0.738975357,0.146250041
+colonies,segment,T,M216T,216,10,1.270802431,0.8200985
+colonies,segment,T,K248N,248,11,0.40913242,0.691959383
+colonies,segment,T,A299T,299,14,0.865753425,0.733068882
+colonies,segment,T,T336I,336,15,0.802547771,0.64803016
+colonies,segment,B,N2S,2,1,0.830923248,0.246079394
+colonies,segment,B,N15S,15,1,0.149156939,0.261660563
+colonies,segment,B,E25K,25,1,1.242009132,0.774981001
+colonies,segment,B,F56L,56,2,0.898630137,0.861567161
+colonies,segment,B,K67T,67,3,0.665183537,0.090743439
+colonies,segment,B,R69L,69,3,0.76347032,0.119518806
+colonies,segment,B,I75T,75,4,0.263626251,0.915820051
+colonies,segment,B,A82T,82,4,0.280254777,0.728318274
+colonies,segment,B,F91Y,91,4,0.971078977,0.81024998
+colonies,segment,B,T92I,92,4,1.506849315,0.687060334
+colonies,segment,B,G101E,101,5,0.542153048,0.65823537
+colonies,segment,B,N111I,111,6,0.578420467,1.214639641
+colonies,segment,B,F115L,115,6,0.917197452,0.953191082
+colonies,segment,B,T118I,118,6,0.687898089,1.390166231
+colonies,segment,B,V130G,130,6,0.675799087,1.106690574
+colonies,segment,B,I133M,133,6,0.777070064,0.45449351
+colonies,segment,B,V138M,138,7,0.549935149,0.689520593
+colonies,segment,B,A164V,164,8,0.21656051,0.630242864
+colonies,segment,B,G188E,188,9,0.738975357,0.629617327
+colonies,segment,B,M216T,216,10,1.270802431,0.757611719
+colonies,segment,B,K248N,248,11,0.40913242,0.970789962
+colonies,segment,B,A299T,299,14,0.865753425,0.20895704
+colonies,segment,B,T336I,336,15,0.802547771,1.312543151
+colonies,segment,M3,N2S,2,1,0.830923248,0.249801636
+colonies,segment,M3,N15S,15,1,0.149156939,0.315034708
+colonies,segment,M3,E25K,25,1,1.242009132,0.773824403
+colonies,segment,M3,F56L,56,2,0.898630137,0.838097247
+colonies,segment,M3,K67T,67,3,0.665183537,0.180352332
+colonies,segment,M3,R69L,69,3,0.76347032,0.101722386
+colonies,segment,M3,I75T,75,4,0.263626251,0.752138987
+colonies,segment,M3,A82T,82,4,0.280254777,0.58749853
+colonies,segment,M3,F91Y,91,4,0.971078977,0.759640352
+colonies,segment,M3,T92I,92,4,1.506849315,0.632641371
+colonies,segment,M3,G101E,101,5,0.542153048,1.132011413
+colonies,segment,M3,N111I,111,6,0.578420467,1.333425865
+colonies,segment,M3,F115L,115,6,0.917197452,0.985652283
+colonies,segment,M3,T118I,118,6,0.687898089,1.43491573
+colonies,segment,M3,V130G,130,6,0.675799087,1.102639463
+colonies,segment,M3,I133M,133,6,0.777070064,0.593097513
+colonies,segment,M3,V138M,138,7,0.549935149,0.616245193
+colonies,segment,M3,A164V,164,8,0.21656051,0.619433311
+colonies,segment,M3,G188E,188,9,0.738975357,0.115912324
+colonies,segment,M3,M216T,216,10,1.270802431,0.889085399
+colonies,segment,M3,K248N,248,11,0.40913242,0.898500792
+colonies,segment,M3,A299T,299,14,0.865753425,0.329834354
+colonies,segment,M3,T336I,336,15,0.802547771,1.324633051
+colonies,transfer,M0,N2S,2,1,0.830923248,0.594117647
+colonies,transfer,M0,E25K,25,1,1.242009132,0.594117647
+colonies,transfer,M0,F56L,56,2,0.898630137,0.594117647
+colonies,transfer,M0,K67T,67,3,0.665183537,0.594117647
+colonies,transfer,M0,R69L,69,3,0.76347032,0.594117647
+colonies,transfer,M0,I75T,75,4,0.263626251,0.594117647
+colonies,transfer,M0,A82T,82,4,0.280254777,0.594117647
+colonies,transfer,M0,F91Y,91,4,0.971078977,0.594117647
+colonies,transfer,M0,T92I,92,4,1.506849315,0.594117647
+colonies,transfer,M0,G101E,101,5,0.542153048,0.594117647
+colonies,transfer,M0,N111I,111,6,0.578420467,0.594117647
+colonies,transfer,M0,F115L,115,6,0.917197452,0.594117647
+colonies,transfer,M0,T118I,118,6,0.687898089,0.594117647
+colonies,transfer,M0,V130G,130,6,0.675799087,0.594117647
+colonies,transfer,M0,I133M,133,6,0.777070064,0.594117647
+colonies,transfer,M0,V138M,138,7,0.549935149,0.594117647
+colonies,transfer,M0,G188E,188,9,0.738975357,0.594117647
+colonies,transfer,M0,M216T,216,10,1.270802431,0.594117647
+colonies,transfer,M0,K248N,248,11,0.40913242,0.594117647
+colonies,transfer,M0,T336I,336,15,0.802547771,0.594117647
+colonies,transfer,T,N2S,2,1,0.830923248,0.867691466
+colonies,transfer,T,E25K,25,1,1.242009132,0.878416403
+colonies,transfer,T,F56L,56,2,0.898630137,0.914738361
+colonies,transfer,T,K67T,67,3,0.665183537,1.028549389
+colonies,transfer,T,R69L,69,3,0.76347032,0.78246096
+colonies,transfer,T,I75T,75,4,0.263626251,0.826055526
+colonies,transfer,T,A82T,82,4,0.280254777,0.830355475
+colonies,transfer,T,F91Y,91,4,0.971078977,0.811454606
+colonies,transfer,T,T92I,92,4,1.506849315,0.919029696
+colonies,transfer,T,G101E,101,5,0.542153048,0.845787993
+colonies,transfer,T,N111I,111,6,0.578420467,0.952241588
+colonies,transfer,T,F115L,115,6,0.917197452,0.928323617
+colonies,transfer,T,T118I,118,6,0.687898089,0.988713201
+colonies,transfer,T,V130G,130,6,0.675799087,0.816229477
+colonies,transfer,T,I133M,133,6,0.777070064,1.028905604
+colonies,transfer,T,V138M,138,7,0.549935149,0.835922291
+colonies,transfer,T,G188E,188,9,0.738975357,0.144821939
+colonies,transfer,T,M216T,216,10,1.270802431,1.090558254
+colonies,transfer,T,K248N,248,11,0.40913242,0.726211897
+colonies,transfer,T,T336I,336,15,0.802547771,0.684496889
+colonies,transfer,B,N2S,2,1,0.830923248,-0.00951833
+colonies,transfer,B,E25K,25,1,1.242009132,1.136154737
+colonies,transfer,B,F56L,56,2,0.898630137,0.99342271
+colonies,transfer,B,K67T,67,3,0.665183537,1.442922657
+colonies,transfer,B,R69L,69,3,0.76347032,-0.132813455
+colonies,transfer,B,I75T,75,4,0.263626251,1.486308356
+colonies,transfer,B,A82T,82,4,0.280254777,1.505249441
+colonies,transfer,B,F91Y,91,4,0.971078977,0.952686218
+colonies,transfer,B,T92I,92,4,1.506849315,1.132037605
+colonies,transfer,B,G101E,101,5,0.542153048,0.861296786
+colonies,transfer,B,N111I,111,6,0.578420467,0.612892545
+colonies,transfer,B,F115L,115,6,0.917197452,1.157313327
+colonies,transfer,B,T118I,118,6,0.687898089,1.204260589
+colonies,transfer,B,V130G,130,6,0.675799087,0.404370066
+colonies,transfer,B,I133M,133,6,0.777070064,0.453625925
+colonies,transfer,B,V138M,138,7,0.549935149,0.362525301
+colonies,transfer,B,G188E,188,9,0.738975357,1.102966001
+colonies,transfer,B,M216T,216,10,1.270802431,2.085876651
+colonies,transfer,B,K248N,248,11,0.40913242,0.726522305
+colonies,transfer,B,T336I,336,15,0.802547771,1.697172075
+colonies,transfer,M3,N2S,2,1,0.830923248,0.79961021
+colonies,transfer,M3,E25K,25,1,1.242009132,1.533089606
+colonies,transfer,M3,F56L,56,2,0.898630137,1.139597796
+colonies,transfer,M3,K67T,67,3,0.665183537,1.446604181
+colonies,transfer,M3,R69L,69,3,0.76347032,0.220672909
+colonies,transfer,M3,I75T,75,4,0.263626251,1.463690092
+colonies,transfer,M3,A82T,82,4,0.280254777,1.264990419
+colonies,transfer,M3,F91Y,91,4,0.971078977,1.083061865
+colonies,transfer,M3,T92I,92,4,1.506849315,1.141302084
+colonies,transfer,M3,G101E,101,5,0.542153048,1.799009546
+colonies,transfer,M3,N111I,111,6,0.578420467,0.989340209
+colonies,transfer,M3,F115L,115,6,0.917197452,1.237289033
+colonies,transfer,M3,T118I,118,6,0.687898089,1.251248712
+colonies,transfer,M3,V130G,130,6,0.675799087,0.76599202
+colonies,transfer,M3,I133M,133,6,0.777070064,0.956634726
+colonies,transfer,M3,V138M,138,7,0.549935149,0.530154376
+colonies,transfer,M3,G188E,188,9,0.738975357,1.185848614
+colonies,transfer,M3,M216T,216,10,1.270802431,2.00034418
+colonies,transfer,M3,K248N,248,11,0.40913242,0.608283399
+colonies,transfer,M3,T336I,336,15,0.802547771,1.025393481
+colonies without background,position,M0,N2S,2,1,0.807351077,0.655931203
+colonies without background,position,M0,N15S,15,1,-0.078947368,0.696217496
+colonies without background,position,M0,E25K,25,1,1.276185513,0.634620547
+colonies without background,position,M0,F56L,56,2,0.884314747,0.652432854
+colonies without background,position,M0,K67T,67,3,0.618504436,0.664515141
+colonies without background,position,M0,R69L,69,3,0.730067744,0.659444082
+colonies without background,position,M0,I75T,75,4,0.160963245,0.685312468
+colonies without background,position,M0,A82T,82,4,0.11023622,0.687618242
+colonies without background,position,M0,F91Y,91,4,0.967046895,0.648672302
+colonies without background,position,M0,T92I,92,4,1.578426264,0.620882331
+colonies without background,position,M0,G101E,101,5,0.419407895,0.673564984
+colonies without background,position,M0,N111I,111,6,0.51964512,0.669008747
+colonies without background,position,M0,F115L,115,6,0.897637795,0.651827261
+colonies without background,position,M0,T118I,118,6,0.614173228,0.664712014
+colonies without background,position,M0,V130G,130,6,0.630015633,0.663991905
+colonies without background,position,M0,I133M,133,6,0.724409449,0.659701277
+colonies without background,position,M0,V138M,138,7,0.429276316,0.673116419
+colonies without background,position,M0,A164V,164,8,0.031496063,0.69119734
+colonies without background,position,M0,G188E,188,9,0.668996711,0.662220038
+colonies without background,position,M0,M216T,216,10,1.32023938,0.632618098
+colonies without background,position,M0,K248N,248,11,0.325690464,0.677824867
+colonies without background,position,M0,A299T,299,14,0.846795206,0.654138288
+colonies without background,position,M0,T336I,336,15,0.755905512,0.658269638
+colonies without background,position,T,N2S,2,1,0.807351077,0.694397859
+colonies without background,position,T,N15S,15,1,-0.078947368,0.384343178
+colonies without background,position,T,E25K,25,1,1.276185513,0.678595281
+colonies without background,position,T,F56L,56,2,0.884314747,0.722069877
+colonies without background,position,T,K67T,67,3,0.618504436,0.821269443
+colonies without background,position,T,R69L,69,3,0.730067744,0.639737651
+colonies without background,position,T,I75T,75,4,0.160963245,0.69562646
+colonies without background,position,T,A82T,82,4,0.11023622,0.700956315
+colonies without background,position,T,F91Y,91,4,0.967046895,0.648889161
+colonies without background,position,T,T92I,92,4,1.578426264,0.686667967
+colonies without background,position,T,G101E,101,5,0.419407895,0.697568194
+colonies without background,position,T,N111I,111,6,0.51964512,0.769667931
+colonies without background,position,T,F115L,115,6,0.897637795,0.730346655
+colonies without background,position,T,T118I,118,6,0.614173228,0.790896944
+colonies without background,position,T,V130G,130,6,0.630015633,0.667480948
+colonies without background,position,T,I133M,133,6,0.724409449,0.812440711
+colonies without background,position,T,V138M,138,7,0.429276316,0.690223171
+colonies without background,position,T,A164V,164,8,0.031496063,0.703745814
+colonies without background,position,T,G188E,188,9,0.668996711,-0.060329852
+colonies without background,position,T,M216T,216,10,1.32023938,0.792081466
+colonies without background,position,T,K248N,248,11,0.325690464,0.62130133
+colonies without background,position,T,A299T,299,14,0.846795206,0.676679884
+colonies without background,position,T,T336I,336,15,0.755905512,0.569097773
+colonies without background,position,B,N2S,2,1,0.807351077,-0.089202034
+colonies without background,position,B,N15S,15,1,-0.078947368,0.81136651
+colonies without background,position,B,E25K,25,1,1.276185513,0.791619724
+colonies without background,position,B,F56L,56,2,0.884314747,0.824984869
+colonies without background,position,B,K67T,67,3,0.618504436,-0.003537582
+colonies without background,position,B,R69L,69,3,0.730067744,0.150101693
+colonies without background,position,B,I75T,75,4,0.160963245,0.625693634
+colonies without background,position,B,A82T,82,4,0.11023622,0.819368598
+colonies without background,position,B,F91Y,91,4,0.967046895,0.780030914
+colonies without background,position,B,T92I,92,4,1.578426264,0.5352695
+colonies without background,position,B,G101E,101,5,0.419407895,0.565810755
+colonies without background,position,B,N111I,111,6,0.51964512,0.785069055
+colonies without background,position,B,F115L,115,6,0.897637795,0.970532143
+colonies without background,position,B,T118I,118,6,0.614173228,1.419612217
+colonies without background,position,B,V130G,130,6,0.630015633,0.547110611
+colonies without background,position,B,I133M,133,6,0.724409449,0.409949354
+colonies without background,position,B,V138M,138,7,0.429276316,0.592387222
+colonies without background,position,B,A164V,164,8,0.031496063,0.535370138
+colonies without background,position,B,G188E,188,9,0.668996711,0.53173303
+colonies without background,position,B,M216T,216,10,1.32023938,0.730577413
+colonies without background,position,B,K248N,248,11,0.325690464,0.982795443
+colonies without background,position,B,A299T,299,14,0.846795206,0.032656418
+colonies without background,position,B,T336I,336,15,0.755905512,1.379462226
+colonies without background,position,M3,N2S,2,1,0.807351077,-0.130199519
+colonies without background,position,M3,N15S,15,1,-0.078947368,0.886537086
+colonies without background,position,M3,E25K,25,1,1.276185513,0.855333901
+colonies without background,position,M3,F56L,56,2,0.884314747,0.79434089
+colonies without background,position,M3,K67T,67,3,0.618504436,0.115041798
+colonies without background,position,M3,R69L,69,3,0.730067744,0.091264768
+colonies without background,position,M3,I75T,75,4,0.160963245,0.478069441
+colonies without background,position,M3,A82T,82,4,0.11023622,0.69159345
+colonies without background,position,M3,F91Y,91,4,0.967046895,0.71939258
+colonies without background,position,M3,T92I,92,4,1.578426264,0.480165042
+colonies without background,position,M3,G101E,101,5,0.419407895,1.181113353
+colonies without background,position,M3,N111I,111,6,0.51964512,0.93919569
+colonies without background,position,M3,F115L,115,6,0.897637795,1.005228645
+colonies without background,position,M3,T118I,118,6,0.614173228,1.465310671
+colonies without background,position,M3,V130G,130,6,0.630015633,0.598954043
+colonies without background,position,M3,I133M,133,6,0.724409449,0.558649425
+colonies without background,position,M3,V138M,138,7,0.429276316,0.496613116
+colonies without background,position,M3,A164V,164,8,0.031496063,0.521268554
+colonies without background,position,M3,G188E,188,9,0.668996711,-0.135158683
+colonies without background,position,M3,M216T,216,10,1.32023938,0.902587597
+colonies without background,position,M3,K248N,248,11,0.325690464,0.888343237
+colonies without background,position,M3,A299T,299,14,0.846795206,0.193005337
+colonies without background,position,M3,T336I,336,15,0.755905512,1.395222847
+colonies without background,segment,M0,N2S,2,1,0.807351077,0.661662416
+colonies without background,segment,M0,N15S,15,1,-0.078947368,0.661662416
+colonies without background,segment,M0,E25K,25,1,1.276185513,0.661662416
+colonies without background,segment,M0,F56L,56,2,0.884314747,0.652432854
+colonies without background,segment,M0,K67T,67,3,0.618504436,0.661393589
+colonies without background,segment,M0,R69L,69,3,0.730067744,0.661393589
+colonies without background,segment,M0,I75T,75,4,0.160963245,0.653745522
+colonies without background,segment,M0,A82T,82,4,0.11023622,0.653745522
+colonies without background,segment,M0,F91Y,91,4,0.967046895,0.653745522
+colonies without background,segment,M0,T92I,92,4,1.578426264,0.653745522
+colonies without background,segment,M0,G101E,101,5,0.419407895,0.673564984
+colonies without background,segment,M0,N111I,111,6,0.51964512,0.658442018
+colonies without background,segment,M0,F115L,115,6,0.897637795,0.658442018
+colonies without background,segment,M0,T118I,118,6,0.614173228,0.658442018
+colonies without background,segment,M0,V130G,130,6,0.630015633,0.658442018
+colonies without background,segment,M0,I133M,133,6,0.724409449,0.658442018
+colonies without background,segment,M0,V138M,138,7,0.429276316,0.673116419
+colonies without background,segment,M0,A164V,164,8,0.031496063,0.69119734
+colonies without background,segment,M0,G188E,188,9,0.668996711,0.662220038
+colonies without background,segment,M0,M216T,216,10,1.32023938,0.632618098
+colonies without background,segment,M0,K248N,248,11,0.325690464,0.677824867
+colonies without background,segment,M0,A299T,299,14,0.846795206,0.654138288
+colonies without background,segment,M0,T336I,336,15,0.755905512,0.658269638
+colonies without background,segment,T,N2S,2,1,0.807351077,0.671536203
+colonies without background,segment,T,N15S,15,1,-0.078947368,0.376203139
+colonies without background,segment,T,E25K,25,1,1.276185513,0.675566344
+colonies without background,segment,T,F56L,56,2,0.884314747,0.722069877
+colonies without background,segment,T,K67T,67,3,0.618504436,0.81748347
+colonies without background,segment,T,R69L,69,3,0.730067744,0.647818557
+colonies without background,segment,T,I75T,75,4,0.160963245,0.667097029
+colonies without background,segment,T,A82T,82,4,0.11023622,0.669658956
+colonies without background,segment,T,F91Y,91,4,0.967046895,0.658397741
+colonies without background,segment,T,T92I,92,4,1.578426264,0.722491423
+colonies without background,segment,T,G101E,101,5,0.419407895,0.697568194
+colonies without background,segment,T,N111I,111,6,0.51964512,0.785477326
+colonies without background,segment,T,F115L,115,6,0.897637795,0.768378625
+colonies without background,segment,T,T118I,118,6,0.614173228,0.811550491
+colonies without background,segment,T,V130G,130,6,0.630015633,0.688243726
+colonies without background,segment,T,I133M,133,6,0.724409449,0.840283609
+colonies without background,segment,T,V138M,138,7,0.429276316,0.690223171
+colonies without background,segment,T,A164V,164,8,0.031496063,0.703745814
+colonies without background,segment,T,G188E,188,9,0.668996711,-0.060329852
+colonies without background,segment,T,M216T,216,10,1.32023938,0.792081466
+colonies without background,segment,T,K248N,248,11,0.325690464,0.62130133
+colonies without background,segment,T,A299T,299,14,0.846795206,0.676679884
+colonies without background,segment,T,T336I,336,15,0.755905512,0.569097773
+colonies without background,segment,B,N2S,2,1,0.807351077,0.078214918
+colonies without background,segment,B,N15S,15,1,-0.078947368,0.098112048
+colonies without background,segment,B,E25K,25,1,1.276185513,0.704139143
+colonies without background,segment,B,F56L,56,2,0.884314747,0.824984869
+colonies without background,segment,B,K67T,67,3,0.618504436,-0.07350602
+colonies without background,segment,B,R69L,69,3,0.730067744,-0.036832526
+colonies without background,segment,B,I75T,75,4,0.160963245,0.92113189
+colonies without background,segment,B,A82T,82,4,0.11023622,0.676702197
+colonies without background,segment,B,F91Y,91,4,0.967046895,0.771802172
+colonies without background,segment,B,T92I,92,4,1.578426264,0.614797515
+colonies without background,segment,B,G101E,101,5,0.419407895,0.565810755
+colonies without background,segment,B,N111I,111,6,0.51964512,1.244838353
+colonies without background,segment,B,F115L,115,6,0.897637795,0.954183461
+colonies without background,segment,B,T118I,118,6,0.614173228,1.441007634
+colonies without background,segment,B,V130G,130,6,0.630015633,1.112436901
+colonies without background,segment,B,I133M,133,6,0.724409449,0.369010841
+colonies without background,segment,B,V138M,138,7,0.429276316,0.592387222
+colonies without background,segment,B,A164V,164,8,0.031496063,0.535370138
+colonies without background,segment,B,G188E,188,9,0.668996711,0.53173303
+colonies without background,segment,B,M216T,216,10,1.32023938,0.730577413
+colonies without background,segment,B,K248N,248,11,0.325690464,0.982795443
+colonies without background,segment,B,A299T,299,14,0.846795206,0.032656418
+colonies without background,segment,B,T336I,336,15,0.755905512,1.379462226
+colonies without background,segment,M3,N2S,2,1,0.807351077,0.082939159
+colonies without background,segment,M3,N15S,15,1,-0.078947368,0.165854084
+colonies without background,segment,M3,E25K,25,1,1.276185513,0.702671199
+colonies without background,segment,M3,F56L,56,2,0.884314747,0.79434089
+colonies without background,segment,M3,K67T,67,3,0.618504436,0.043630608
+colonies without background,segment,M3,R69L,69,3,0.730067744,-0.060095983
+colonies without background,segment,M3,I75T,75,4,0.160963245,0.708047002
+colonies without background,segment,M3,A82T,82,4,0.11023622,0.493378856
+colonies without background,segment,M3,F91Y,91,4,0.967046895,0.705917051
+colonies without background,segment,M3,T92I,92,4,1.578426264,0.543953287
+colonies without background,segment,M3,G101E,101,5,0.419407895,1.181113353
+colonies without background,segment,M3,N111I,111,6,0.51964512,1.398338501
+colonies without background,segment,M3,F115L,115,6,0.897637795,0.996131078
+colonies without background,segment,M3,T118I,118,6,0.614173228,1.498834665
+colonies without background,segment,M3,V130G,130,6,0.630015633,1.107201899
+colonies without background,segment,M3,I133M,133,6,0.724409449,0.548120288
+colonies without background,segment,M3,V138M,138,7,0.429276316,0.496613116
+colonies without background,segment,M3,A164V,164,8,0.031496063,0.521268554
+colonies without background,segment,M3,G188E,188,9,0.668996711,-0.135158683
+colonies without background,segment,M3,M216T,216,10,1.32023938,0.902587597
+colonies without background,segment,M3,K248N,248,11,0.325690464,0.888343237
+colonies without background,segment,M3,A299T,299,14,0.846795206,0.193005337
+colonies without background,segment,M3,T336I,336,15,0.755905512,1.395222847
+colonies without background,transfer,M0,N2S,2,1,0.807351077,0.594117647
+colonies without background,transfer,M0,E25K,25,1,1.276185513,0.594117647
+colonies without background,transfer,M0,F56L,56,2,0.884314747,0.594117647
+colonies without background,transfer,M0,K67T,67,3,0.618504436,0.594117647
+colonies without background,transfer,M0,R69L,69,3,0.730067744,0.594117647
+colonies without background,transfer,M0,I75T,75,4,0.160963245,0.594117647
+colonies without background,transfer,M0,A82T,82,4,0.11023622,0.594117647
+colonies without background,transfer,M0,F91Y,91,4,0.967046895,0.594117647
+colonies without background,transfer,M0,T92I,92,4,1.578426264,0.594117647
+colonies without background,transfer,M0,G101E,101,5,0.419407895,0.594117647
+colonies without background,transfer,M0,N111I,111,6,0.51964512,0.594117647
+colonies without background,transfer,M0,F115L,115,6,0.897637795,0.594117647
+colonies without background,transfer,M0,T118I,118,6,0.614173228,0.594117647
+colonies without background,transfer,M0,V130G,130,6,0.630015633,0.594117647
+colonies without background,transfer,M0,I133M,133,6,0.724409449,0.594117647
+colonies without background,transfer,M0,V138M,138,7,0.429276316,0.594117647
+colonies without background,transfer,M0,G188E,188,9,0.668996711,0.594117647
+colonies without background,transfer,M0,M216T,216,10,1.32023938,0.594117647
+colonies without background,transfer,M0,K248N,248,11,0.325690464,0.594117647
+colonies without background,transfer,M0,T336I,336,15,0.755905512,0.594117647
+colonies without background,transfer,T,N2S,2,1,0.807351077,0.867691466
+colonies without background,transfer,T,E25K,25,1,1.276185513,0.878416403
+colonies without background,transfer,T,F56L,56,2,0.884314747,0.914738361
+colonies without background,transfer,T,K67T,67,3,0.618504436,1.028549389
+colonies without background,transfer,T,R69L,69,3,0.730067744,0.78246096
+colonies without background,transfer,T,I75T,75,4,0.160963245,0.826055526
+colonies without background,transfer,T,A82T,82,4,0.11023622,0.830355475
+colonies without background,transfer,T,F91Y,91,4,0.967046895,0.811454606
+colonies without background,transfer,T,T92I,92,4,1.578426264,0.919029696
+colonies without background,transfer,T,G101E,101,5,0.419407895,0.845787993
+colonies without background,transfer,T,N111I,111,6,0.51964512,0.952241588
+colonies without background,transfer,T,F115L,115,6,0.897637795,0.928323617
+colonies without background,transfer,T,T118I,118,6,0.614173228,0.988713201
+colonies without background,transfer,T,V130G,130,6,0.630015633,0.816229477
+colonies without background,transfer,T,I133M,133,6,0.724409449,1.028905604
+colonies without background,transfer,T,V138M,138,7,0.429276316,0.835922291
+colonies without background,transfer,T,G188E,188,9,0.668996711,0.144821939
+colonies without background,transfer,T,M216T,216,10,1.32023938,1.090558254
+colonies without background,transfer,T,K248N,248,11,0.325690464,0.726211897
+colonies without background,transfer,T,T336I,336,15,0.755905512,0.684496889
+colonies without background,transfer,B,N2S,2,1,0.807351077,-0.00951833
+colonies without background,transfer,B,E25K,25,1,1.276185513,1.136154737
+colonies without background,transfer,B,F56L,56,2,0.884314747,0.99342271
+colonies without background,transfer,B,K67T,67,3,0.618504436,1.442922657
+colonies without background,transfer,B,R69L,69,3,0.730067744,-0.132813455
+colonies without background,transfer,B,I75T,75,4,0.160963245,1.486308356
+colonies without background,transfer,B,A82T,82,4,0.11023622,1.505249441
+colonies without background,transfer,B,F91Y,91,4,0.967046895,0.952686218
+colonies without background,transfer,B,T92I,92,4,1.578426264,1.132037605
+colonies without background,transfer,B,G101E,101,5,0.419407895,0.861296786
+colonies without background,transfer,B,N111I,111,6,0.51964512,0.612892545
+colonies without background,transfer,B,F115L,115,6,0.897637795,1.157313327
+colonies without background,transfer,B,T118I,118,6,0.614173228,1.204260589
+colonies without background,transfer,B,V130G,130,6,0.630015633,0.404370066
+colonies without background,transfer,B,I133M,133,6,0.724409449,0.453625925
+colonies without background,transfer,B,V138M,138,7,0.429276316,0.362525301
+colonies without background,transfer,B,G188E,188,9,0.668996711,1.102966001
+colonies without background,transfer,B,M216T,216,10,1.32023938,2.085876651
+colonies without background,transfer,B,K248N,248,11,0.325690464,0.726522305
+colonies without background,transfer,B,T336I,336,15,0.755905512,1.697172075
+colonies without background,transfer,M3,N2S,2,1,0.807351077,0.79961021
+colonies without background,transfer,M3,E25K,25,1,1.276185513,1.533089606
+colonies without background,transfer,M3,F56L,56,2,0.884314747,1.139597796
+colonies without background,transfer,M3,K67T,67,3,0.618504436,1.446604181
+colonies without background,transfer,M3,R69L,69,3,0.730067744,0.220672909
+colonies without background,transfer,M3,I75T,75,4,0.160963245,1.463690092
+colonies without background,transfer,M3,A82T,82,4,0.11023622,1.264990419
+colonies without background,transfer,M3,F91Y,91,4,0.967046895,1.083061865
+colonies without background,transfer,M3,T92I,92,4,1.578426264,1.141302084
+colonies without background,transfer,M3,G101E,101,5,0.419407895,1.799009546
+colonies without background,transfer,M3,N111I,111,6,0.51964512,0.989340209
+colonies without background,transfer,M3,F115L,115,6,0.897637795,1.237289033
+colonies without background,transfer,M3,T118I,118,6,0.614173228,1.251248712
+colonies without background,transfer,M3,V130G,130,6,0.630015633,0.76599202
+colonies without background,transfer,M3,I133M,133,6,0.724409449,0.956634726
+colonies without background,transfer,M3,V138M,138,7,0.429276316,0.530154376
+colonies without background,transfer,M3,G188E,188,9,0.668996711,1.185848614
+colonies without background,transfer,M3,M216T,216,10,1.32023938,2.00034418
+colonies without background,transfer,M3,K248N,248,11,0.325690464,0.608283399
+colonies without background,transfer,M3,T336I,336,15,0.755905512,1.025393481

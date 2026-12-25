@@ -1,13 +1,13 @@
-"""Processo descartável. Recebe protocolo e devolve leituras ou a chave dos grupos."""
+"""Single-use process. Receive a protocol and return readings or the allocation key."""
 
 import json
 import math
 import sys
 
 if __name__ != "__main__":
-    raise ImportError("A bancada só opera em processo separado via python -m retina_matrix.bench.")
+    raise ImportError("Run the bench separately with python -m retina_matrix.bench.")
 
-from retina_lab.adapters import energia
+from retina_lab.adapters import energy
 from retina_lab.biology import state
 from retina_lab.core.identity import digest, encode, stream
 
@@ -28,18 +28,18 @@ def _tissue(group, t, elapsed):
 
 
 def _energy(group, t, elapsed):
-    # H01/M3. Demanda no intervalo ativo. O índice não é ATP absoluto.
-    x = energia.initial()
+    # H01/M3. Demand during the active interval. The index does not measure absolute ATP.
+    x = energy.initial()
     if elapsed == 0 or group["stress"] == 0:
-        return energia.advance(x, t)["A"]
-    elevated = {"demand": energia.CENTER["demand"] * (1 + 2 * group["stress"])}
-    x = energia.advance(x, group["start"])
-    x = energia.advance(x, elapsed, params=elevated)
-    return energia.advance(x, max(0, t - group["end"]))["A"]
+        return energy.advance(x, t)["A"]
+    elevated = {"demand": energy.CENTER["demand"] * (1 + 2 * group["stress"])}
+    x = energy.advance(x, group["start"])
+    x = energy.advance(x, elapsed, params=elevated)
+    return energy.advance(x, max(0, t - group["end"]))["A"]
 
 
 def _progression(group, t, elapsed):
-    # Cenário F1 de decaimento em τ. Nenhum dado ou escala de participantes RUSH2A.
+    # F1 decay in τ. No RUSH2A participant data or scales.
     rate = 0.025 if group["genotype"] == "WT" else 0.10
     return 0.82 * math.exp(-rate * t - 0.10 * group["stress"] * elapsed)
 
@@ -60,7 +60,7 @@ def _digitize(instrument, analog):
 
 
 def _calibration(p, batch, model):
-    """Dois padrões de referência independentes no início e no fim da corrida."""
+    """Two independent standards at the start and end of the run."""
     c = p["instrument"]
     rng = stream(p["seed"], "calibration", p["id"], batch, model)
     span = c["saturation"] - c["lod"]
@@ -96,7 +96,7 @@ def _calibration(p, batch, model):
 
 
 def _allocation(p, batch):
-    # Blocos completos dentro de cada lote. A ordem dos IDs não codifica os braços.
+    # Complete blocks within batches. ID order does not encode study arm.
     groups = p["groups"] * (p["n_per_group"] // p["batches"])
     stream(p["seed"], "randomization", p["id"], batch).shuffle(groups)
     for n, group in enumerate(groups):
@@ -110,7 +110,7 @@ def _measure(p, animal, batch, group, model, offset):
         group["role"] == "treatment"
         and stream(seed, "loss", animal).random() < c["systematic_loss"]
     )
-    # Mesmo indivíduo em todas as visitas, canais e réplicas técnicas.
+    # Same individual in all visits, channels and technical replicates.
     individual = stream(seed, "animal", animal).gauss(0, c["animal_sd"])
     for t in p["times"]:
         elapsed = max(0.0, min(group["end"], t) - group["start"])
@@ -150,7 +150,7 @@ def _execute(request):
         or total["animals"] * p["technical"] * len(p["times"]) * len(p["models"]) > 50_000
         or any(amount > p["budget"][k] for k, amount in total.items())
     ):
-        raise ValueError("Pedido fora dos limites da bancada.")
+        raise ValueError("Request exceeds bench limits.")
     readings, qc, key = [], [], {}
     for batch in range(1, p["batches"] + 1):
         assignments = list(_allocation(p, batch))
@@ -165,14 +165,14 @@ def _execute(request):
     run = {"readings": readings, "qc": qc, "cost": total}
     if request["action"] == "run":
         return run
-    # A abertura exige replay integral, inclusive dos controles e falhas.
+    # Unblinding requires full replay, including controls and failures.
     if request.get("receipt") != digest(encode(run)) or not all(item["passed"] for item in qc):
-        raise ValueError("Recibo inválido ou controle de qualidade reprovado.")
+        raise ValueError("Invalid receipt or failed quality control.")
     return key
 
 
 try:
     sys.stdout.buffer.write(encode(_execute(json.load(sys.stdin.buffer))))
 except (ValueError, TypeError, KeyError, IndexError, ArithmeticError):
-    # Não transportar valores internos nem tracebacks ao processo Cientista.
-    sys.exit("Solicitação de bancada recusada.")
+    # Never send internal values or tracebacks to the Scientist process.
+    sys.exit("Bench request denied.")

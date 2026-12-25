@@ -1,4 +1,4 @@
-"""Julgamentos ordinais de prioridade, nunca probabilidade ou eficácia."""
+"""Ordinal trials of priority, never probability or efficacy."""
 
 WEIGHTS = dict(lacuna=3, discriminacao=3, dados=2, economia=1, reproducao=1)
 OPTIONS = [

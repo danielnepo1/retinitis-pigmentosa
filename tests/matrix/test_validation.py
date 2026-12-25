@@ -1,4 +1,4 @@
-"""A avaliação privada nunca usa dados pessoais nestes testes."""
+"""Private evaluation never uses personal data in these tests."""
 
 from copy import deepcopy
 from pathlib import Path
@@ -71,7 +71,7 @@ class GateTest(TestCase):
             v.freeze(self.db, self.plan | dict(model_hash="3" * 64))
 
     def test_decisions(self):
-        # Etiqueta externa somente para exercitar o fluxo em uma pasta efêmera.
+        # External label only to exercise the flow in an ephemeral folder.
         with patch.object(v.os, "getuid", return_value=13):
             uid = v.freeze(self.db, self.plan | dict(scope="external"))["id"]
             self.assertTrue(v.score(self.db, uid, self.file)["eligible"])

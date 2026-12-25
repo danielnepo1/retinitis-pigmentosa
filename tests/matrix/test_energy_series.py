@@ -1,4 +1,4 @@
-"""Dados estritamente sintéticos para testar o contrato de futuras séries por animal."""
+"""Strictly synthetic data to test the contract of future series per animal."""
 
 import csv
 import json

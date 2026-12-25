@@ -1,4 +1,4 @@
-"""Construção e seleção de desenhos sem importar respostas dos adaptadores."""
+"""Construct and select designs without importing adapter responses."""
 
 from math import erf, log2, sqrt
 from statistics import variance
@@ -9,32 +9,33 @@ from ..bench import MODELS, cost
 from .protocol import UNITS, ProtocolSpec, require
 
 ASSAYS = {
-    "rho": "Citometria de fluxo para comparar RHO de superfície com RHO total em amostras independentes. "
-    "Medir função em paralelo para distinguir transporte de atividade.",
-    "energy": "Comparação longitudinal do sinal relativo de ATeam1.03 com leitura ortogonal "
-    "de estado energético e controle de deriva. A fluorescência não fornece ATP absoluto.",
-    "tissue": "Imunofluorescência quantitativa de marcador glial em organoides independentes "
-    "com anotação cega de tipos celulares e um desfecho funcional separado.",
-    "progression": "Morfometria longitudinal da camada nuclear externa em modelos retinianos "
-    "independentes com histologia terminal cega para conferir o sinal estrutural.",
+    "rho": "Compare surface and total RHO by flow cytometry in independent samples. "
+    "Measure function in parallel to distinguish trafficking from activity.",
+    "energy": "Track relative ATeam1.03 signal over time alongside an independent measure "
+    "of energy status and a drift control. Fluorescence does not measure absolute ATP.",
+    "tissue": "Quantify glial marker immunofluorescence in independent organoids with "
+    "blinded cell type annotation and a separate functional outcome.",
+    "progression": "Track outer nuclear layer thickness over time in independent retinal "
+    "models and verify the structural signal with blinded terminal histology.",
 }
 
 
 def assay(primary):
-    predicted = "aumento" if primary["direction"] == "increase" else "redução"
+    direction = primary["direction"]
     return (
-        ASSAYS[primary["model"]] + " Pré-registrar escala, janela real e margem próprias. "
-        f"Comparar intervenção e controle em novos lotes. O IC integralmente além da margem "
-        f"no sentido de {predicted} sustentaria a previsão. Um IC que exclua tal efeito a derrubaria."
+        ASSAYS[primary["model"]] + " Preregister the scale, biological time window and "
+        "assay-specific margin. Compare intervention and control in new batches. "
+        f"A CI entirely beyond the margin in the direction of the predicted {direction} "
+        "would support the prediction. A CI excluding that effect would refute it."
     )
 
 
 def _claim(primary):
     endpoint = MODELS[primary["model"]]
-    change = "aumenta" if primary["direction"] == "increase" else "diminui"
+    change = "increases" if primary["direction"] == "increase" else "decreases"
     return (
-        f"o desfecho «{endpoint}» {change} mais de {primary['margin']:g} u.a. frente ao controle "
-        f"em {primary['time']:g} τ."
+        f"the outcome “{endpoint}” {change} by more than {primary['margin']:g} a.u. "
+        f"relative to control at {primary['time']:g} τ."
     )
 
 
@@ -50,13 +51,13 @@ def design_study(
     time=2,
     budget=None,
 ):
-    """Gerar uma conjectura testável cruzando qualquer canal com uma perturbação."""
+    """Generate a testable hypothesis pairing an intervention with a channel."""
     factors = {
-        "chaperone": "chaperona",
-        "glia": "intervenção glial",
-        "stress": "estresse metabólico",
+        "chaperone": "a chaperone",
+        "glia": "a glial intervention",
+        "stress": "metabolic stress",
     }
-    # Buscar também relações entre canais, sem consultar a implementação dos modelos.
+    # Also seek relationships between channels, without consulting the implementation of the models.
     if factor is None:
         factor = stream(seed, "design", "factor").choice(sorted(factors))
     if model is None:
@@ -64,10 +65,10 @@ def design_study(
     if direction is None:
         direction = "decrease" if factor == "stress" else "increase"
     require(
-        model in MODELS and factor in factors and 0 < intensity <= 1, "Canal ou fator inválido."
+        model in MODELS and factor in factors and 0 < intensity <= 1, "Invalid channel or factor."
     )
     control = {
-        "name": "veiculo",
+        "name": "vehicle",
         "role": "negative",
         "genotype": "mutant",
         "chaperone": 0,
@@ -76,7 +77,7 @@ def design_study(
         "start": 0,
         "end": 4,
     }
-    treatment = control | {"name": "teste", "role": "treatment"} | {factor: intensity}
+    treatment = control | {"name": "test", "role": "treatment"} | {factor: intensity}
     primary = {"model": model, "time": time, "direction": direction, "margin": margin}
     return ProtocolSpec(
         {
@@ -85,7 +86,7 @@ def design_study(
             "models": [model],
             "times": [0, time] if time else [0],
             "primary": primary,
-            "hypothesis": f"Com {factors[factor]} em intensidade {intensity:g} adimensional, "
+            "hypothesis": f"With {factors[factor]} at dimensionless intensity {intensity:g}, "
             + _claim(primary),
             "groups": [control, treatment],
             "batches": 4,
@@ -100,7 +101,7 @@ def design_study(
 
 
 def _information(means, sd):
-    """I(modelo; faixa do contraste) em bits, priors iguais e erro normal comum."""
+    """I(model; contrast range) in bits, equal priors and common normal error."""
     a, b, c = sorted(means)
     cuts = [(a + b) / 2, (b + c) / 2]
     likelihoods = []
@@ -111,7 +112,7 @@ def _information(means, sd):
 
 
 def _retention(k, probability):
-    """Probabilidade binomial de preservar ao menos dois animais na célula."""
+    """Binomial probability of retaining at least two animals per arm and batch."""
     q = 1 - probability
     return max(0, 1 - q**k - k * probability * q ** (k - 1))
 
@@ -122,12 +123,12 @@ def _options(p, analysis, remaining):
     between = variance(effects) if effects else 0
     sign = 1 if primary["direction"] == "increase" else -1
     constant = sign * primary["margin"]
-    # O rival proporcional pode até ter direção oposta à tese pré-registrada.
+    # The proportional rival may predict the opposite of the preregistered direction.
     amplitude = analysis["effect"]
     ref = next(g for g in p["groups"] if g["role"] == "negative")
     test = next(g for g in p["groups"] if g["role"] == "treatment")
     changes = {k: test[k] - ref[k] for k in ("stress", "chaperone", "glia") if test[k] != ref[k]}
-    # Sem gradiente de intensidade, comparar persistência com acúmulo temporal.
+    # When intensity does not vary, compare persistence with accumulation over time.
     for fraction in (0.25, 0.5, 0.75, 1.0):
         if not changes and primary["time"] == 0 and fraction != 1:
             continue
@@ -144,7 +145,7 @@ def _options(p, analysis, remaining):
         }
         for batches in (3, 4, 6, 8, 12, 16, 20):
             for tech in (1, 2, 4):
-                # O custo é afim em n. Para estes b e r, procurar o maior n balanceado.
+                # Cost is affine in n. Find the largest balanced sample for this design.
                 candidate = plan | {"batches": batches, "technical": tech, "n_per_group": 0}
                 fixed = cost(candidate)
                 one = cost(candidate | {"n_per_group": 1})
@@ -182,7 +183,7 @@ def select_next(p, analysis):
             "remaining": remaining,
             "candidates": 0,
             "protocol": None,
-            "reason": "Corrigir QC, perdas ou controles antes de estimar informação.",
+            "reason": "Fix QC, losses or controls before estimating information.",
         }
     ranked = sorted(
         _options(p, analysis, remaining),
@@ -193,26 +194,26 @@ def select_next(p, analysis):
         "remaining": remaining,
         "candidates": len(ranked),
         "protocol": None,
-        "criterion": "Informação mútua aproximada em bits entre três previsões equiprováveis "
-        "em u.a. e três faixas do contraste, ponderada por retenção e QC.",
+        "criterion": "Approximate mutual information in bits between three equally likely predictions "
+        "in a.u. and three contrast bands, with retention and QC.",
     }
     if not ranked or ranked[0]["expected_bits"] <= 0:
         return result | {
-            "reason": "Sem desenho informativo viável. Rever orçamento, perdas ou calibração."
+            "reason": "No informative design is feasible. Review budget, attrition or calibration."
         }
     best = ranked[0]
     q = best["protocol"]
     suffix = digest(encode(p))[:10]
-    q["id"] = p["id"][:47] + "-prox-" + suffix
+    q["id"] = p["id"][:47] + "-next-" + suffix
     q["seed"] = (p["seed"] + 1) % 2**53
-    q["hypothesis"] = "Em lotes independentes, " + _claim(q["primary"])
+    q["hypothesis"] = "In independent batches, " + _claim(q["primary"])
     q["rivals"] = best["predictions"]
     return (
         result
         | best
         | {
             "protocol": ProtocolSpec(q).as_dict(),
-            "reason": "Confrontar efeito nulo, constante e proporcional com novas unidades. "
-            "Pré-registrar antes de medir. Ganho estimado sob premissas sintéticas.",
+            "reason": "Compare zero, constant and proportional effects in new experimental units. "
+            "Preregister before measuring. Estimated gain assumes a synthetic model.",
         }
     )

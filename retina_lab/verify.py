@@ -55,20 +55,20 @@ def match(actual, expected):
 def main():
     pinned = json.loads((ROOT / "manifests/lab/release.json").read_bytes())
     if hashes(pinned) != pinned:
-        raise ValueError("Arquivos divergentes da distribuição")
-    expected = json.loads((ROOT / "resultados/lab/reference.json").read_bytes())
+        raise ValueError("Distinguished distribution files")
+    expected = json.loads((ROOT / "results/lab/reference.json").read_bytes())
     current = report()
     same = expected["environment"] == current["environment"]
     if not same:
-        # Entre ambientes, comparar somente as métricas e decisões publicadas.
+        # Between environments, only compare the published metrics and decisions.
         for row in (expected, current):
             del row["environment"]
             for data in row["experiments"].values():
                 del data["synthetic"]["id"], data["synthetic"]["sha256"], data["reanalysis"]["sha256"]
     equivalent = encode(current) == encode(expected) if same else match(current, expected)
     if not equivalent:
-        raise ValueError("Reprodução divergente")
-    print("PASS · A/B/C ·", "hashes idênticos" if same else "resumos equivalentes (atol 1e-10)")
+        raise ValueError("Diversifying reproduction")
+    print("PASS · A/B/C ·", "identical hashes" if same else "equivalent summaries (atol 1e-10)")
 
 
 if __name__ == "__main__":

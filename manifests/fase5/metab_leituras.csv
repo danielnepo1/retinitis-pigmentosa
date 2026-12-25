@@ -1,7 +1,0 @@
-painel,pagina,genotipo,classe,semanas,aglicemia_min,lactato_mM,cortes,animais,x_centro,y_media,y_zero,y_topo,escala_topo
-2D(c),4,WT 129S6,bastonetes,8–12,20,0,6,6,1920,1215.5,1435,1039,0.08
-2D(c),4,WT 129S6,bastonetes,8–12,20,12,8,5,2033,1324.5,1435,1039,0.08
-2E(c),4,WT 129S6,neurônios internos,8–12,40,0,8,6,1941,2008,2109.5,1794.5,0.02
-2E(c),4,WT 129S6,neurônios internos,8–12,40,12,9,5,2054,2108.5,2109.5,1794.5,0.02
-5E,8,Rho P23H/+ C57B6/J,bastonetes,8,20,0,7,5,1294,1100,1352.5,888.5,0.08
-5E,8,Rho P23H/+ C57B6/J,bastonetes,8,20,12,6,5,1427,1182,1352.5,888.5,0.08

@@ -1,12 +1,12 @@
-// Anatomia esquemática. Nenhuma coordenada indica uma amostra ou célula observada.
+// Schematic anatomy. Coordinates do not represent observed samples or cells.
 import * as THREE from "./three.module.min.js";
 
 const layers = {
-  rpe: ["EPR", "#6bbaef"],
-  rods: ["Bastonetes", "#59e4e3"],
+  rpe: ["RPE", "#6bbaef"],
+  rods: ["Rods", "#59e4e3"],
   cones: ["Cones", "#ffc07d"],
-  glia: ["Glia de Müller", "#8ee6b3"],
-  neural: ["Circuito neural", "#b9b0ff"],
+  glia: ["Müller glia", "#8ee6b3"],
+  neural: ["Neural circuit", "#b9b0ff"],
 };
 const clamp = (n, a, b) => Math.max(a, Math.min(b, n));
 const TAU = 2 * Math.PI;
@@ -17,13 +17,13 @@ const rows = 6,
 const curvature = (x, z) => 0.013 * x * x + 0.019 * z * z;
 const xyz = (x, y, z) => [x, y + curvature(x, z), z];
 function seededRandom() {
-  // Fluxo exclusivo do desenho, sem vínculo com o RNG dos experimentos.
+  // Rendering uses a random stream independent of the experimental RNG.
   let seed = 71932;
   return () => (seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296;
 }
 
-// Um objeto por camada e fileira anatômica. Cada parte descreve as seções de um
-// corpo de revolução ou de uma fibra, tanto no WebGL como no corte de reserva.
+// One object per layer and anatomical row. Each part describes a surface
+// of revolution or fiber for both WebGL and the fallback section.
 function anatomy() {
   const rand = seededRandom(),
     jitter = (a) => (rand() * 2 - 1) * a;
@@ -104,7 +104,7 @@ function anatomy() {
       const cone = (i + row * 2) % 5 === 2;
       const key = cone ? "cones" : "rods";
       const t = cone ? 0xffa458 : rand() > 0.5 ? 0x37cad4 : 0x1aabbc;
-      // Segmentos externo e interno, cílio de conexão e corpo celular.
+      // Outer and inner segments, connecting cilium and cell body.
       const y = -2.22 + (cone ? 0.17 : 0) + jitter(0.055);
       const h = (cone ? 0.84 : 1.02) + jitter(0.039);
       mark(key, [x, y + h * 0.5, z]);
@@ -158,7 +158,7 @@ function anatomy() {
       ]);
     }
 
-    // Silhuetas distintas de células de suporte, bipolares e ganglionares.
+    // Distinct profiles for supporting, bipolar and ganglion cells.
     for (let i = 0; i < 6; i++) {
       const x = (i - 2.5) * 1.79 + jitter(0.22),
         z = Z + jitter(0.1),
@@ -277,8 +277,8 @@ function anatomy() {
   return batches;
 }
 
-// Transporte paralelo do referencial de cada fibra. A malha compartilhada
-// reduz o número de chamadas ao WebGL em dispositivos móveis.
+// Parallel transport of each fiber frame. Sharing a mesh
+// reduces the number of WebGL calls on mobile devices.
 function geometry(batch) {
   const points = [],
     normals = [],
@@ -476,10 +476,10 @@ function showStats(el, values) {
   );
   caption.textContent = "IDUA";
   const source = mount(caption, "span", "font-size:10px");
-  source.textContent = "EPR";
+  source.textContent = "RPE";
   for (const [region, label] of [
-    ["macula", "Mácula"],
-    ["temporal", "Periferia temporal"],
+    ["macula", "Macula"],
+    ["temporal", "Temporal periphery"],
   ]) {
     const value = values[region];
     const cell = mount(
@@ -491,12 +491,12 @@ function showStats(el, values) {
     text.textContent = label;
     const v = mount(cell, "strong", "font-weight:600;color:#9aeee7");
     v.textContent = Number.isFinite(value)
-      ? value.toLocaleString("pt-BR", { maximumFractionDigits: 3 }) + " CPM"
-      : "Ausente";
+      ? value.toLocaleString("en-US", { maximumFractionDigits: 3 }) + " CPM"
+      : "Missing";
   }
 }
 
-// Corte vetorial usando os mesmos perfis de geometria. Funciona sem aceleração 3D.
+// Vector cross-section with the same geometry, without 3D acceleration.
 function draw2D(ctx, width, height, batches, project, scale, layer, screen) {
   ctx.clearRect(0, 0, width, height);
   const parts = [];
@@ -518,7 +518,7 @@ function draw2D(ctx, width, height, batches, project, scale, layer, screen) {
   for (const { line, color, key } of parts) {
     ctx.globalAlpha = key === layer || layer === "all" ? 0.95 : layer === "rpe" ? 0.06 : 0.13;
     const radius = Math.max(...line.map((p) => p.radius * scale));
-    // Seções de largura variável. Os pés gliais são mais largos que a haste.
+    // Variable widths. Glial endfeet are wider than the shaft.
     if (radius < 2) {
       ctx.strokeStyle = color;
       ctx.lineWidth = Math.max(0.6, radius);
@@ -580,7 +580,7 @@ export function createRetina(container, onSelect = () => {}) {
   canvas.tabIndex = 0;
   canvas.setAttribute(
     "aria-label",
-    "Retina em corte esquemático. Arraste para girar, use a roda, a pinça ou as teclas + e − para aproximar. Use as setas para girar. Home restaura a câmera.",
+    "Schematic retinal cross-section. Drag or use arrow keys to rotate. Use the mouse wheel, pinch gesture or + and − keys to zoom. Home resets the camera.",
   );
   const caption = mount(
     host,
@@ -619,7 +619,7 @@ export function createRetina(container, onSelect = () => {}) {
     });
     if (gl) renderer = new THREE.WebGLRenderer({ canvas, context: gl, alpha: true, antialias: true });
   } catch {
-    // Um canvas que já recebeu contexto GL não permite mudar para 2D.
+    // A canvas with a GL context cannot switch to 2D.
     const fresh = canvas.cloneNode(false);
     canvas.replaceWith(fresh);
     canvas = fresh;
@@ -641,7 +641,7 @@ export function createRetina(container, onSelect = () => {}) {
       host,
       "span",
       "position:absolute;right:12px;top:12px;color:#ddebfa;font:11px system-ui;pointer-events:none;",
-    ).textContent = "Corte 2D";
+    ).textContent = "2D cross-section";
   }
   const project = ([x, y, z, radius]) => {
     const v = new THREE.Vector3(...xyz(x, y, z)).applyMatrix4(group.matrixWorld).project(camera);
@@ -802,7 +802,7 @@ export function createRetina(container, onSelect = () => {}) {
         values = change.values;
         showStats(caption, values);
       }
-      // A figura de anatomia não é uma série temporal, o tempo seleciona dados medidos.
+      // The static anatomy is separate from the time-dependent readings.
       request();
     },
     reset,

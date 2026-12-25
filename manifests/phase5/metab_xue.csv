@@ -1,0 +1,6 @@
+dashboard,medium,images_by_arm,x_control,x_test,y_control,y_test,y_zero,y_top,scale_top
+4B,glucose,45,443,477,126,151.5,195.5,21.5,2.5
+4B,lactate,27,533,567,126,110,195.5,21.5,2.5
+4B,pyruvate,24,623,658,126,111.5,195.5,21.5,2.5
+4C,lactate,36,443,478,336,360,422.5,249.5,2
+4C,pyruvate,36,535,570,336,338.5,422.5,249.5,2

@@ -1,4 +1,4 @@
-"""Regressão do leitor de ERG. O arquivo original é opcional e permanece fora do projeto."""
+"""Return from the ERG player. The original file is optional and remains out of the project."""
 
 from hashlib import sha256
 import json
@@ -19,7 +19,7 @@ def wave(level=0.0):
 
 
 def table():
-    """Uma etapa fictícia, vinte resultados e marcadores em ordem inversa."""
+    """One fictional step, twenty results and markers in reverse order."""
     rows = [[""] * 63 for _ in range(23)]
     rows[1][19:21] = ["uV", "ms"]
     rows[1][34] = "cd.s/m²"
@@ -80,7 +80,7 @@ class WaveTest(unittest.TestCase):
             with self.subTest(minimum_ms=t):
                 pts = wave()
                 pts[:, 1] += 9
-                pts[0, 1] = 1000  # artefato isolado no basal
+                pts[0, 1] = 1000  # artifact isolated at baseline
                 pts[np.isin(pts[:, 0], [4.5, 40.5]), 1] = -100
                 pts[pts[:, 0] == t, 1] = -3
                 signal, mark = erg.extract(pts)
@@ -120,8 +120,8 @@ class WaveTest(unittest.TestCase):
             result = erg.report(None)
         self.assertEqual((result["markers"], result["repeats"]), (20, 6))
         self.assertEqual((result["mae_uv"], result["mae_ms"], result["p95_ms"]), (2, 1, 1))
-        # Cada canal tem três alvos de módulo 3, 6 e 12. No terceiro,
-        # a referência inicial vale 2 e a média de 2 e 6 vale 4.
+        # Each channel has three targets for module 3, 6 and 12.
+        # the initial reference is worth 2 and the mean of 2 and 6 is worth 4.
         self.assertEqual(result["repeat_mae_uv"], {"zero": 7, "first": 5.33333, "mean": 4.66667})
 
 

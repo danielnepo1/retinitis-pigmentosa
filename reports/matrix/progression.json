@@ -1,0 +1,938 @@
+{
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 4702
+  },
+  "clinical_n": 0,
+  "dataset_hashes": {
+    "docs/fase4/PROTOCOLOS/RUSH2A.md": "33e9159f7fa3e8baad1cde932b4206ced943b250abb35c8fba5f095af55f0b5b",
+    "scripts/fase4/rush_contract.py": "5aebdcc929dd19dc472dccc3c1001f825696312f07eb35c20b0d98f6b0158e4d"
+  },
+  "eligible": false,
+  "fidelity": "F1",
+  "fixture_seed": 3048,
+  "limitations": [
+    "The values, the grid with 19 locations and the relationship between predictors and response are artificial.",
+    "Real use requires authorization, governance, ethical determination, dictionary and verification of the grid and original denominators.",
+    "The structural area is not equal to vision, the test is internal and does not authorize clinical decisions."
+  ],
+  "primary": {
+    "baseline_zero": 4,
+    "censored": 3,
+    "censored_fraction": 0.00061728,
+    "comparison": {
+      "complete": {
+        "ez": {
+          "mean": 3.97403631,
+          "n": 74
+        },
+        "ftp": {
+          "mean": 1.0,
+          "n": 74
+        },
+        "quality": {
+          "mean": 2.90540541,
+          "n": 74
+        },
+        "sp": {
+          "mean": 4.66300849,
+          "n": 74
+        }
+      },
+      "excluded": {
+        "ez": {
+          "mean": 4.57528895,
+          "n": 6
+        },
+        "ftp": {
+          "mean": 0.8,
+          "n": 5
+        },
+        "quality": {
+          "mean": 3.0,
+          "n": 5
+        },
+        "sp": {
+          "mean": 6.14094529,
+          "n": 5
+        }
+      }
+    },
+    "contrasts": [
+      {
+        "ci95": [
+          -0.08110693,
+          -0.01708754
+        ],
+        "conditional": true,
+        "delta_mae": -0.0493544,
+        "name": "A−B"
+      },
+      {
+        "ci95": [
+          -1.46634947,
+          -1.03446551
+        ],
+        "conditional": true,
+        "delta_mae": -1.25348881,
+        "name": "A−P"
+      }
+    ],
+    "exclusions": {
+      "baseline": 1,
+      "eligibility": 2,
+      "eye": 1,
+      "followup": 2,
+      "quality": 2,
+      "transition": 1,
+      "window": 1
+    },
+    "floor_zero": {
+      "contrasts": [
+        {
+          "ci95": [
+            -0.07954713,
+            -0.01634706
+          ],
+          "conditional": true,
+          "delta_mae": -0.04819762,
+          "name": "A−B"
+        },
+        {
+          "ci95": [
+            -1.47237323,
+            -1.04451763
+          ],
+          "conditional": true,
+          "delta_mae": -1.26115784,
+          "name": "A−P"
+        }
+      ],
+      "models": [
+        {
+          "bias": -1.38959053,
+          "intercept": 0.05264941,
+          "mae": 1.42709972,
+          "name": "P",
+          "negative": 0,
+          "sd": 2.53928136,
+          "slope": 0.63708436
+        },
+        {
+          "bias": -0.01057971,
+          "intercept": -0.03633158,
+          "mae": 0.2141395,
+          "name": "B",
+          "negative": 0,
+          "sd": 1.61720864,
+          "slope": 1.00992355
+        },
+        {
+          "bias": -0.00721353,
+          "intercept": -0.03129938,
+          "mae": 0.16594188,
+          "name": "A",
+          "negative": 0,
+          "sd": 1.62630011,
+          "slope": 1.0092936
+        }
+      ]
+    },
+    "flow": {
+      "baseline": 77,
+      "complete": 74,
+      "eligible": 82,
+      "eye": 81,
+      "followup": 75,
+      "quality": 79,
+      "total": 84,
+      "transition": 78,
+      "window": 74
+    },
+    "folds": [
+      15,
+      15,
+      15,
+      15,
+      14
+    ],
+    "followup_zero": 6,
+    "models": [
+      {
+        "bias": -1.38959053,
+        "intercept": 0.05264941,
+        "mae": 1.42709972,
+        "name": "P",
+        "negative": 0,
+        "sd": 2.53928136,
+        "slope": 0.63708436
+      },
+      {
+        "bias": -0.0017539,
+        "intercept": -0.00173037,
+        "mae": 0.22296531,
+        "name": "B",
+        "negative": 3,
+        "sd": 1.6319909,
+        "slope": 0.9999909
+      },
+      {
+        "bias": 0.0004555,
+        "intercept": -0.00240645,
+        "mae": 0.1736109,
+        "name": "A",
+        "negative": 4,
+        "sd": 1.63885611,
+        "slope": 1.00110757
+      }
+    ],
+    "months": {
+      "44": 8,
+      "45": 9,
+      "46": 9,
+      "47": 8,
+      "48": 8,
+      "49": 8,
+      "50": 8,
+      "51": 8,
+      "52": 8
+    },
+    "n": 74,
+    "readings": 4860,
+    "state": "synthetic",
+    "subgroups": [
+      {
+        "label": "Q1",
+        "models": [
+          {
+            "bias": -0.18906491,
+            "intercept": 0.09392355,
+            "mae": 0.34326935,
+            "name": "P",
+            "negative": 0,
+            "sd": 0.62679834,
+            "slope": 0.44282392
+          },
+          {
+            "bias": -0.00131791,
+            "intercept": 0.0899784,
+            "mae": 0.19989364,
+            "name": "B",
+            "negative": 3,
+            "sd": 0.39871043,
+            "slope": 0.71483334
+          },
+          {
+            "bias": -0.02203965,
+            "intercept": 0.04932583,
+            "mae": 0.16116377,
+            "name": "A",
+            "negative": 4,
+            "sd": 0.38739189,
+            "slope": 0.79063877
+          }
+        ],
+        "n": 18
+      },
+      {
+        "label": "Q2",
+        "models": [
+          {
+            "bias": -1.00094566,
+            "intercept": 0.50353587,
+            "mae": 1.00094566,
+            "name": "P",
+            "negative": 0,
+            "sd": 0.47800548,
+            "slope": 0.50671168
+          },
+          {
+            "bias": -0.04692838,
+            "intercept": 0.42367484,
+            "mae": 0.26475643,
+            "name": "B",
+            "negative": 0,
+            "sd": 0.33261099,
+            "slope": 0.77546332
+          },
+          {
+            "bias": -0.00926,
+            "intercept": 0.05887229,
+            "mae": 0.1938398,
+            "name": "A",
+            "negative": 0,
+            "sd": 0.33326625,
+            "slope": 0.96689743
+          }
+        ],
+        "n": 19
+      },
+      {
+        "label": "Q3",
+        "models": [
+          {
+            "bias": -1.74599651,
+            "intercept": -0.37054925,
+            "mae": 1.74599651,
+            "name": "P",
+            "negative": 0,
+            "sd": 0.70439026,
+            "slope": 0.72361535
+          },
+          {
+            "bias": 0.05078703,
+            "intercept": -0.26149622,
+            "mae": 0.23277516,
+            "name": "B",
+            "negative": 0,
+            "sd": 0.53563884,
+            "slope": 1.09820891
+          },
+          {
+            "bias": 0.06428308,
+            "intercept": -0.04396769,
+            "mae": 0.1600332,
+            "name": "A",
+            "negative": 0,
+            "sd": 0.6005142,
+            "slope": 1.03418853
+          }
+        ],
+        "n": 17
+      },
+      {
+        "label": "Q4",
+        "models": [
+          {
+            "bias": -2.53633112,
+            "intercept": 0.93487932,
+            "mae": 2.53633112,
+            "name": "P",
+            "negative": 0,
+            "sd": 0.70269447,
+            "slope": 0.5124249
+          },
+          {
+            "bias": -0.00389033,
+            "intercept": 0.0403721,
+            "mae": 0.19568988,
+            "name": "B",
+            "negative": 0,
+            "sd": 0.45866805,
+            "slope": 0.99035024
+          },
+          {
+            "bias": -0.02432259,
+            "intercept": -0.03648212,
+            "mae": 0.17713691,
+            "name": "A",
+            "negative": 0,
+            "sd": 0.46626595,
+            "slope": 1.00263917
+          }
+        ],
+        "n": 20
+      },
+      {
+        "label": "EZ>3",
+        "models": [
+          {
+            "bias": -1.93756564,
+            "intercept": 0.12660601,
+            "mae": 1.93756564,
+            "name": "P",
+            "negative": 0,
+            "sd": 1.62359231,
+            "slope": 0.6247017
+          },
+          {
+            "bias": 0.01641061,
+            "intercept": 0.02571661,
+            "mae": 0.22460188,
+            "name": "B",
+            "negative": 0,
+            "sd": 1.05287125,
+            "slope": 0.99737571
+          },
+          {
+            "bias": 0.01628214,
+            "intercept": 0.06866018,
+            "mae": 0.17384452,
+            "name": "A",
+            "negative": 0,
+            "sd": 1.08090316,
+            "slope": 0.98522996
+          }
+        ],
+        "n": 48
+      },
+      {
+        "label": "EZ≤3",
+        "models": [
+          {
+            "bias": -0.37794417,
+            "intercept": 0.02948539,
+            "mae": 0.48470109,
+            "name": "P",
+            "negative": 0,
+            "sd": 1.11744101,
+            "slope": 0.64777171
+          },
+          {
+            "bias": -0.03528837,
+            "intercept": 0.06620169,
+            "mae": 0.21994395,
+            "name": "B",
+            "negative": 3,
+            "sd": 0.83207587,
+            "slope": 0.8753292
+          },
+          {
+            "bias": -0.02876292,
+            "intercept": 0.02275487,
+            "mae": 0.17317961,
+            "name": "A",
+            "negative": 4,
+            "sd": 0.78881138,
+            "slope": 0.93620395
+          }
+        ],
+        "n": 26
+      },
+      {
+        "label": "SP>4",
+        "models": [
+          {
+            "bias": -1.20433214,
+            "intercept": 0.0241543,
+            "mae": 1.24983509,
+            "name": "P",
+            "negative": 0,
+            "sd": 2.45776799,
+            "slope": 0.66151194
+          },
+          {
+            "bias": -0.0078788,
+            "intercept": -0.02903859,
+            "mae": 0.22651551,
+            "name": "B",
+            "negative": 2,
+            "sd": 1.62088217,
+            "slope": 1.00869742
+          },
+          {
+            "bias": 0.00311105,
+            "intercept": -0.04197816,
+            "mae": 0.17481612,
+            "name": "A",
+            "negative": 3,
+            "sd": 1.61490903,
+            "slope": 1.01861735
+          }
+        ],
+        "n": 61
+      },
+      {
+        "label": "SP≤4",
+        "models": [
+          {
+            "bias": -2.25887988,
+            "intercept": -0.08031688,
+            "mae": 2.25887988,
+            "name": "P",
+            "negative": 0,
+            "sd": 2.27718733,
+            "slope": 0.61037828
+          },
+          {
+            "bias": 0.026986,
+            "intercept": 0.2255265,
+            "mae": 0.20630666,
+            "name": "B",
+            "negative": 1,
+            "sd": 1.48495513,
+            "slope": 0.93993844
+          },
+          {
+            "bias": -0.01200516,
+            "intercept": 0.2718238,
+            "mae": 0.16795567,
+            "name": "A",
+            "negative": 1,
+            "sd": 1.5328507,
+            "slope": 0.91513834
+          }
+        ],
+        "n": 13
+      }
+    ],
+    "transition_loci": [
+      6,
+      6
+    ]
+  },
+  "sensitivity": {
+    "baseline_zero": 4,
+    "censored": 3,
+    "censored_fraction": 0.00061728,
+    "comparison": {
+      "complete": {
+        "ez": {
+          "mean": 3.90496694,
+          "n": 61
+        },
+        "ftp": {
+          "mean": 1.0,
+          "n": 61
+        },
+        "quality": {
+          "mean": 3.0,
+          "n": 61
+        },
+        "sp": {
+          "mean": 4.6780261,
+          "n": 61
+        }
+      },
+      "excluded": {
+        "ez": {
+          "mean": 4.38565461,
+          "n": 19
+        },
+        "ftp": {
+          "mean": 0.8,
+          "n": 5
+        },
+        "quality": {
+          "mean": 3.0,
+          "n": 5
+        },
+        "sp": {
+          "mean": 6.14094529,
+          "n": 5
+        }
+      }
+    },
+    "contrasts": [
+      {
+        "ci95": [
+          -0.0614735,
+          0.00355569
+        ],
+        "conditional": true,
+        "delta_mae": -0.02900988,
+        "name": "A−B"
+      },
+      {
+        "ci95": [
+          -1.47124164,
+          -0.97412217
+        ],
+        "conditional": true,
+        "delta_mae": -1.22877238,
+        "name": "A−P"
+      }
+    ],
+    "exclusions": {
+      "baseline": 1,
+      "eligibility": 2,
+      "eye": 1,
+      "followup": 2,
+      "quality": 15,
+      "transition": 1,
+      "window": 1
+    },
+    "floor_zero": {
+      "contrasts": [
+        {
+          "ci95": [
+            -0.06133154,
+            0.00305132
+          ],
+          "conditional": true,
+          "delta_mae": -0.02866521,
+          "name": "A−B"
+        },
+        {
+          "ci95": [
+            -1.47990034,
+            -0.98782566
+          ],
+          "conditional": true,
+          "delta_mae": -1.23782097,
+          "name": "A−P"
+        }
+      ],
+      "models": [
+        {
+          "bias": -1.37291987,
+          "intercept": 0.04195411,
+          "mae": 1.41842281,
+          "name": "P",
+          "negative": 0,
+          "sd": 2.66206698,
+          "slope": 0.63767325
+        },
+        {
+          "bias": -0.01468119,
+          "intercept": -0.02469081,
+          "mae": 0.20926706,
+          "name": "B",
+          "negative": 0,
+          "sd": 1.70722448,
+          "slope": 1.00393039
+        },
+        {
+          "bias": -0.0114242,
+          "intercept": -0.03179225,
+          "mae": 0.18060184,
+          "name": "A",
+          "negative": 0,
+          "sd": 1.70658062,
+          "slope": 1.00800798
+        }
+      ]
+    },
+    "flow": {
+      "baseline": 64,
+      "complete": 61,
+      "eligible": 82,
+      "eye": 81,
+      "followup": 62,
+      "quality": 66,
+      "total": 84,
+      "transition": 65,
+      "window": 61
+    },
+    "folds": [
+      13,
+      12,
+      12,
+      12,
+      12
+    ],
+    "followup_zero": 5,
+    "models": [
+      {
+        "bias": -1.37291987,
+        "intercept": 0.04195411,
+        "mae": 1.41842281,
+        "name": "P",
+        "negative": 0,
+        "sd": 2.66206698,
+        "slope": 0.63767325
+      },
+      {
+        "bias": -0.00528793,
+        "intercept": 0.00837674,
+        "mae": 0.21866032,
+        "name": "B",
+        "negative": 3,
+        "sd": 1.72189676,
+        "slope": 0.99461456
+      },
+      {
+        "bias": -0.00237561,
+        "intercept": -0.00056643,
+        "mae": 0.18965044,
+        "name": "A",
+        "negative": 3,
+        "sd": 1.72051443,
+        "slope": 0.99928616
+      }
+    ],
+    "months": {
+      "44": 8,
+      "45": 8,
+      "46": 7,
+      "47": 6,
+      "48": 6,
+      "49": 7,
+      "50": 6,
+      "51": 7,
+      "52": 6
+    },
+    "n": 61,
+    "readings": 4860,
+    "state": "synthetic",
+    "subgroups": [
+      {
+        "label": "Q1",
+        "models": [
+          {
+            "bias": -0.10826078,
+            "intercept": 0.08079844,
+            "mae": 0.28174077,
+            "name": "P",
+            "negative": 0,
+            "sd": 0.4661525,
+            "slope": 0.53605822
+          },
+          {
+            "bias": 0.03819133,
+            "intercept": 0.0923819,
+            "mae": 0.17698386,
+            "name": "B",
+            "negative": 3,
+            "sd": 0.32199099,
+            "slope": 0.79241644
+          },
+          {
+            "bias": -0.00937313,
+            "intercept": 0.06126818,
+            "mae": 0.17415551,
+            "name": "A",
+            "negative": 3,
+            "sd": 0.35132491,
+            "slope": 0.77110488
+          }
+        ],
+        "n": 16
+      },
+      {
+        "label": "Q2",
+        "models": [
+          {
+            "bias": -0.99298842,
+            "intercept": -0.33860443,
+            "mae": 0.99298842,
+            "name": "P",
+            "negative": 0,
+            "sd": 0.45935977,
+            "slope": 0.77680153
+          },
+          {
+            "bias": -0.03771083,
+            "intercept": -0.15301367,
+            "mae": 0.25371146,
+            "name": "B",
+            "negative": 0,
+            "sd": 0.36735082,
+            "slope": 1.0583348
+          },
+          {
+            "bias": -0.01696114,
+            "intercept": -0.06193662,
+            "mae": 0.20936016,
+            "name": "A",
+            "negative": 0,
+            "sd": 0.42230766,
+            "slope": 1.02299571
+          }
+        ],
+        "n": 15
+      },
+      {
+        "label": "Q3",
+        "models": [
+          {
+            "bias": -1.82151126,
+            "intercept": -0.85123303,
+            "mae": 1.82151126,
+            "name": "P",
+            "negative": 0,
+            "sd": 0.7473057,
+            "slope": 0.80650433
+          },
+          {
+            "bias": -0.01857349,
+            "intercept": -0.47185296,
+            "mae": 0.22872899,
+            "name": "B",
+            "negative": 0,
+            "sd": 0.5769256,
+            "slope": 1.14114118
+          },
+          {
+            "bias": 0.0461361,
+            "intercept": 0.00388488,
+            "mae": 0.18995849,
+            "name": "A",
+            "negative": 0,
+            "sd": 0.67004052,
+            "slope": 1.01342663
+          }
+        ],
+        "n": 13
+      },
+      {
+        "label": "Q4",
+        "models": [
+          {
+            "bias": -2.55538038,
+            "intercept": 1.23752769,
+            "mae": 2.55538038,
+            "name": "P",
+            "negative": 0,
+            "sd": 0.64681463,
+            "slope": 0.4737105
+          },
+          {
+            "bias": -0.00744159,
+            "intercept": -0.25112002,
+            "mae": 0.21925816,
+            "name": "B",
+            "negative": 0,
+            "sd": 0.4058727,
+            "slope": 1.05230333
+          },
+          {
+            "bias": -0.02001731,
+            "intercept": -0.10866899,
+            "mae": 0.1866074,
+            "name": "A",
+            "negative": 0,
+            "sd": 0.43906515,
+            "slope": 1.01897704
+          }
+        ],
+        "n": 17
+      },
+      {
+        "label": "EZ>3",
+        "models": [
+          {
+            "bias": -1.99703522,
+            "intercept": 0.04202172,
+            "mae": 1.99703522,
+            "name": "P",
+            "negative": 0,
+            "sd": 1.6727049,
+            "slope": 0.63779182
+          },
+          {
+            "bias": -0.00139011,
+            "intercept": -0.02862103,
+            "mae": 0.22191716,
+            "name": "B",
+            "negative": 0,
+            "sd": 1.09732208,
+            "slope": 1.00749364
+          },
+          {
+            "bias": 0.01027836,
+            "intercept": 0.05161903,
+            "mae": 0.18651953,
+            "name": "A",
+            "negative": 0,
+            "sd": 1.1308895,
+            "slope": 0.98858687
+          }
+        ],
+        "n": 38
+      },
+      {
+        "label": "EZ≤3",
+        "models": [
+          {
+            "bias": -0.34177277,
+            "intercept": 0.0463901,
+            "mae": 0.4624545,
+            "name": "P",
+            "negative": 0,
+            "sd": 1.06783369,
+            "slope": 0.63232092
+          },
+          {
+            "bias": -0.01172779,
+            "intercept": 0.07935303,
+            "mae": 0.21327944,
+            "name": "B",
+            "negative": 3,
+            "sd": 0.77806938,
+            "slope": 0.8744866
+          },
+          {
+            "bias": -0.02328216,
+            "intercept": 0.03244693,
+            "mae": 0.19482324,
+            "name": "A",
+            "negative": 3,
+            "sd": 0.74364295,
+            "slope": 0.92440648
+          }
+        ],
+        "n": 23
+      },
+      {
+        "label": "SP>4",
+        "models": [
+          {
+            "bias": -1.15256115,
+            "intercept": 0.01325422,
+            "mae": 1.20920768,
+            "name": "P",
+            "negative": 0,
+            "sd": 2.56100408,
+            "slope": 0.66564632
+          },
+          {
+            "bias": -0.01038431,
+            "intercept": -0.01969432,
+            "mae": 0.21797122,
+            "name": "B",
+            "negative": 2,
+            "sd": 1.70747408,
+            "slope": 1.00397084
+          },
+          {
+            "bias": -0.0022873,
+            "intercept": -0.04447049,
+            "mae": 0.19093549,
+            "name": "A",
+            "negative": 2,
+            "sd": 1.69129905,
+            "slope": 1.01805402
+          }
+        ],
+        "n": 49
+      },
+      {
+        "label": "SP≤4",
+        "models": [
+          {
+            "bias": -2.27271796,
+            "intercept": -0.08747071,
+            "mae": 2.27271796,
+            "name": "P",
+            "negative": 0,
+            "sd": 2.36894931,
+            "slope": 0.61065277
+          },
+          {
+            "bias": 0.01552233,
+            "intercept": 0.22203291,
+            "mae": 0.22147414,
+            "name": "B",
+            "negative": 1,
+            "sd": 1.54783995,
+            "slope": 0.93787945
+          },
+          {
+            "bias": -0.00273621,
+            "intercept": 0.28683121,
+            "mae": 0.18440313,
+            "name": "A",
+            "negative": 1,
+            "sd": 1.59814235,
+            "slope": 0.91337087
+          }
+        ],
+        "n": 12
+      }
+    ],
+    "transition_loci": [
+      6,
+      6
+    ]
+  },
+  "sources": [
+    "docs/fase4/PROTOCOLOS/RUSH2A.md",
+    "scripts/fase4/rush_contract.py"
+  ],
+  "status": "BLOCKED BY ACCESS",
+  "summary": "Synthetic check of ellipsoid zone area at 48 months on an artificial grid. No participants were analyzed.",
+  "synthetic": true,
+  "title": "Structural progression · synthetic RUSH2A protocol test",
+  "unit": "mm²"
+}

@@ -1,0 +1,5 @@
+# RHO · exploratory complement after results
+
+The initial version remains in RHO.md. Adjusted gain M3 versus S was small and negative and the conditional interval did not include the repetition of the adjustment. To evaluate this limit after knowing the results, repeat the contrast in Roushar with 2,000 samples of positions with replacement, PCG64 4711. In each one, remake all validation leaving out one position, including all its copies. Maintain multiplicity of positions in adjustments and errors and summarize gain per 95% percentile. Repeat the same diagnostic analysis without descriptors, by least squares with intercept (T alone against F and D). Do not use these extensions to choose the model or change the frozen test. The objective is to investigate whether the conclusion depends on the penalty and the ignored uncertainty.
+
+In addition, check the number of positions present in the first and last lines displayed on Chen's notebook. These lines appeared after freezing, do not constitute an analytical table nor provide the harmonised final score. Do not rebuild scores by scanning. Check if there is minimum coverage before any use.

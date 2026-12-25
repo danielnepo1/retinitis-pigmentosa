@@ -1,4 +1,4 @@
-"""Um executor por pasta. Persistir a pergunta antes de solicitar qualquer medida."""
+"""An executable per folder. Commit the question before requesting any measure."""
 
 import fcntl
 import os
@@ -63,14 +63,14 @@ def work(store, uid):
     if d["state"] not in ("running", "queued"):
         return
     if identity(p) != d["identity"]:
-        raise ValueError("Motor, fontes ou ambiente mudaram. Retomada bloqueada.")
+        raise ValueError('Engine, sources or environment have changed.')
     reason = stop_reason(d)
     design = None if reason else next_design(p, d["trials"])
     if not reason and not design:
         reason = "Espaço de desenhos esgotado."
     if d["planned"] and design != d["planned"]:
-        raise ValueError("Divergência no desenho pendente.")
-    # Reserva conservadora de espaço para o checkpoint, sua substituição e o relatório.
+        raise ValueError("Divergence in the pending drawing.")
+    # Conservative space reserve for checkpoint, replacement and report.
     estimate = (160 * 1024 + p["replicas"] * 28000) if design else 256 * 1024
     if d["cpu"] >= p["cpu"] or d["bytes"] + estimate > p["disk_mb"] * 1024**2:
         return end(store, uid, "exhausted", "Reserva de CPU ou armazenamento esgotada.")
@@ -104,7 +104,7 @@ def work(store, uid):
             else:
                 job = scheduler.run(plan, path)
             if not job["completed"]:
-                raise ValueError("Checkpoint parcial na reprodução.")
+                raise ValueError("Partial checkpoint on playback.")
             payload = observed(job, design)
             size = len(encode(job)) + len(encode(payload))
         else:
@@ -118,14 +118,14 @@ def work(store, uid):
     with store.session(True) as db:
         live = store.get(uid, db)
         if live["state"] in FINAL or (not design and live["state"] == "paused"):
-            # Uma pausa ao fechar a campanha vale antes de publicar o parecer.
+            # A break when closing the campaign is worth before publishing the opinion.
             db.execute(
                 "UPDATE campaigns SET cpu=cpu+?, bytes=bytes+? WHERE id=?",
                 (used, size if design else 0, uid),
             )
             return
         if live["chain"] != d["chain"]:
-            raise ValueError("Histórico concorrente.")
+            raise ValueError("Competing history.")
         db.execute(
             "UPDATE campaigns SET cpu=cpu+?, bytes=bytes+?, planned=NULL WHERE id=?", (used, size, uid)
         )
@@ -138,7 +138,7 @@ def work(store, uid):
             store.event(db, uid, "measured", payload["analysis"]["decision"])
         else:
             if d["parent"] and store.get(d["parent"], db)["checksum"] != checksum:
-                raise ValueError("Reprodução divergente da campanha original.")
+                raise ValueError("Diversifying reproduction of the original campaign.")
             db.execute(
                 "UPDATE campaigns SET report=?,checksum=?,state='done',reason=? WHERE id=?",
                 (encode(payload), checksum, reason, uid),

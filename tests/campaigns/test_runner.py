@@ -1,4 +1,4 @@
-"""Campanhas reais em armazenamento descartável. Sem conexões ou registros de produção."""
+"""Real campaigns in disposable storage, no connections or production records."""
 
 from copy import deepcopy
 import fcntl
@@ -15,7 +15,7 @@ from retina_campaigns.store import Store
 
 
 class PowerLoss(BaseException):
-    """Interromper sem passar pelo registro de falha normal do executor."""
+    """Abort without going through the executioner's normal failure log."""
 
 
 class RunnerTest(unittest.TestCase):
@@ -34,7 +34,7 @@ class RunnerTest(unittest.TestCase):
         return campaign
 
     def test_crash_after_checkpoint_before_commit(self):
-        # Interromper depois do INSERT de ensaio e antes do COMMIT. O desenho já estava congelado.
+        # Abort after the INSERT of assay and before COMMIT. The drawing was already frozen.
         uid = self.store.create(self.plan)
         write_event = self.store.event
 
@@ -54,7 +54,7 @@ class RunnerTest(unittest.TestCase):
         (path,) = (restarted.path / "checkpoints").glob("*.json")
         raw = path.read_bytes()
         self.assertTrue(json.loads(raw)["completed"])
-        with patch.object(worker.scheduler, "tick", side_effect=AssertionError("repetiu intervenção")):
+        with patch.object(worker.scheduler, "tick", side_effect=AssertionError("repeated intervention")):
             self.assertTrue(worker.step(restarted))
         self.assertEqual(path.read_bytes(), raw)
         first = restarted.get(uid)
@@ -100,8 +100,8 @@ class RunnerTest(unittest.TestCase):
             self.assertEqual(row["count"], 0)
             self.assertIsNone(row["report"])
 
-        # Estimativa de reserva para 32 réplicas excede 1 MiB.
-        with patch.object(worker.scheduler, "run", side_effect=AssertionError("reserva ignorada")):
+        # Estimated booking for 32 replicas exceeds 1 MiB.
+        with patch.object(worker.scheduler, "run", side_effect=AssertionError("reserve ignored")):
             exhausted(self.store.create(self.plan | dict(disk_mb=1, replicas=32)))
             with patch.object(worker.shutil, "disk_usage") as usage:
                 usage.return_value.free = 0
@@ -225,7 +225,7 @@ class RunnerTest(unittest.TestCase):
             self.assertNotEqual(original["mae"], altered["mae"])
 
     def test_corrupt_pending_design_or_checkpoint(self):
-        # Mesmo erro em disco não pode ser resolvido apagando o registro e repetindo a etapa.
+        # Even disk error cannot be solved by deleting the record and repeating the step.
         for change in ("planned", "checkpoint"):
             with self.subTest(change=change):
                 store = Store(self.root / change)

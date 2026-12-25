@@ -1,50 +1,50 @@
-# ERG · leitura da onda a e previsão de repetições
+# ERG · wave reading a and repeat prediction
 
-**F2 · Avaliação técnica retrospectiva.** Em um arquivo de exemplo animal, o mínimo do sinal entre 5 e 40 ms diferiu das marcações de onda a em **10,84643 µV e 2,225 ms** de erro absoluto médio. Para prever o próximo traçado, a referência constante em zero teve o menor erro das três alternativas. Estes resultados sustentam o teste de leitura. A resposta fisiológica da retina permanece sem calibração.
+**F2 · Retrospective technical evaluation.** In an animal example file, the minimum signal between 5 and 40 ms differed from wave markings a in **10.84643 μV and 2.225 ms** of average absolute error. To predict the next plot, the constant reference at zero had the lowest error of the three alternatives. These results support the reading test. The retinal physiological response remains uncalibrated.
 
-[Relatório agregado](../../manifests/matrix/erg.json) · [Leitor e métricas](../../retina_matrix/erg.py) · [Testes](../../tests/matrix/test_erg.py) · [Auditoria](AUDITORIA.md)
+[Aggregated report](../../manifests/matrix/erg.json) · [Reader and metrics](../../retina_matrix/erg.py) · [Tests](../../tests/matrix/test_erg.py) · [Audit](AUDIT.md)
 
-## Fonte e unidade de análise
+## Source and unit of analysis
 
-O projeto [ERGAssist](https://github.com/afeola2/ERGAssist/tree/509d1f129c83d9d06df55cf3115c0ef9297d9130) publicou o [arquivo Celeris PRAC1.TXT](https://github.com/afeola2/ERGAssist/blob/509d1f129c83d9d06df55cf3115c0ef9297d9130/Example%205%20Loading%20Celeris/PRAC1.TXT) no exemplo 5. A leitura exige a edição indicada, com 623.402 bytes e SHA-256 `071fabe4e8110e91a7101c87bba0e66a7b9c7a035a9cf4aec07fd1bd6d51825f`. Preserve o arquivo original em local de acesso autorizado. O laboratório distribui apenas o resumo agregado.
+The project [ERGAssist](https://github.com/afeola2/ERGAssist/tree/509d1f129c83d9d06df55cf3115c0ef9297d9130) published the [Celeris PRAC1.TXT file](https://github.com/afeola2/ERGAssist/blob/509d1f129c83d9d06df55cf3115c0ef9297d9130/Example%205%20Loading%20Celeris/PRAC1.TXT) in example 5. Reading requires the specified edition, with 623.402 bytes and SHA-256 `071fabe4e8110e91a7101c87bba0e66a7b9c7a035a9cf4aec07fd1bd6d51825f`. Preserve the original file in an authorized access location. The laboratory distributes only the aggregate summary.
 
-A chave de ligação é a combinação de etapa numérica, canal e número do resultado. Os canais 1 e 2 têm marcas de onda a em sete etapas. Há dois resultados por canal na primeira etapa, três na segunda e um em cada uma das cinco restantes. Somam-se 20 pares de traçado e marca, em **um arquivo e zero participantes clínicos**. Cada coluna de resultado pode resumir várias aquisições. Nem os pares nem as repetições representam unidades biológicas independentes.
+The connection key is the combination of numerical step, channel and result number. Channels 1 and 2 have wave marks a in seven stages. There are two results per channel in the first stage, three in the second and one in each of the remaining five. In addition, 20 pairs of strokes and markings are added in **one file and zero clinical participants**. Each result column can summarize several acquisitions. Neither pairs nor repetitions represent independent biological units.
 
-## Como a leitura foi conferida
+## How the reading was checked
 
-1. O leitor verifica o arquivo, interpreta a tabela em Latin-1 e confere as unidades. Os valores do traçado em nV são divididos por 1.000 para compará-los com as marcas em µV. Os tempos já estão em ms. O leitor rejeita duplicatas, chaves sem par e amostragem irregular.
-2. O intervalo de amostragem é 0,5 ms, equivalente a 2 kHz. A referência basal é a mediana das 40 amostras de −20 a −0,5 ms. Subtrai-se essa referência dos 81 pontos entre 0 e 40 ms, incluindo os extremos.
-3. A amplitude estimada é o menor valor com sinal na janela fechada de 5 a 40 ms. Em empate, vale o primeiro mínimo. A latência é o tempo dessa amostra. A regra dispensa ajuste aos marcadores e também produz uma estimativa quando não há uma onda a nítida.
-4. Comparam-se as estimativas com as marcas do próprio arquivo, dando o mesmo peso aos 20 pares. O percentil 95 do erro absoluto de latência foi **6,775 ms**, por interpolação linear. É uma descrição da distribuição desses erros, sem interpretação como intervalo de confiança.
+1. The reader checks the file, interprets the table in Latin-1 and checks the units. The values of the nV tracing are divided by 1.000 to compare them with μV marks. Times are already in ms. The reader rejects duplicates, pairless keys and irregular sampling.
+2. The sampling interval is 0.5 ms, equivalent to 2 kHz. The baseline reference is the median of 40 samples of −20 to −0.5 ms. This reference is subtracted from the 81 points between 0 and 40 ms, including the extremes.
+3. The estimated amplitude is the lowest value with a signal in the closed window of 5 to 40 ms. In a tie, it's worth the first minimum. The latency is the time of this sample. The rule dispenses adjustment to markers and also produces an estimate when there is no clear wave.
+4. Estimates are compared with the marks of the file itself, giving the same weight to the 20 pairs. The percentile 95 the absolute latency error was observed in the **6.775 ms**, by linear interpolation. It is a description of the distribution of these errors, without interpretation as confidence interval.
 
-## Previsão do próximo resultado
+## Forecast of the next result
 
-Ordenamos os resultados por número dentro de cada par de etapa e canal. Cada resultado depois do primeiro torna-se alvo. Isso fornece duas comparações na primeira etapa e quatro na segunda. Para cada alvo, calculamos a média dos erros absolutos nos 81 pontos de 0 a 40 ms. Cada uma das seis comparações recebe o mesmo peso na média final.
+We order the results by number within each step and channel pair. Each result after the first becomes target. This provides two comparisons in the first stage and four in the second. For each target, we calculate the mean of absolute errors at 81 points from 0 to 40 ms. Each of the six comparisons receives the same weight in the final mean.
 
-| Referência para o traçado após a correção basal | Erro absoluto médio |
+| Reference for tracing after baseline correction | Average absolute error |
 |---|---:|
-| Zero em toda a janela | 3,54171 µV |
-| Primeiro traçado do mesmo canal e etapa | 5,74274 µV |
-| Média dos traçados anteriores do mesmo canal e etapa | 4,96602 µV |
+| Zero in the whole window | 3.54171 µV |
+| First trace of the same channel and step | 5.74274 µV |
+| Mean of previous traces of the same channel and step | 4.96602 µV |
 
-A média prévia superou o primeiro traçado, mas seu erro ficou acima do obtido com zero. O contraste cobre apenas as duas etapas com repetições. O resultado não indica ausência de atividade elétrica. As métricas de previsão do traçado e de leitura da amplitude medem tarefas diferentes.
+The previous mean surpassed the first stroke, but its error was above the zero. The contrast only covers the two stages with repetitions. The result does not indicate absence of electrical activity. The metrics for tracing prediction and amplitude reading measure different tasks.
 
-## O que falta para testar fidelidade fisiológica
+## What I Need to Test Physiological Loyalty
 
-- **Referência independente.** As marcas vêm do mesmo arquivo. A espécie, a adaptação e a independência biológica não estão estabelecidas para inferência. Para validação, documentar estímulo, adaptação, eletrodos, filtros e aparelho, obter leituras independentes e medir repetibilidade. A [norma ISCEV de campo total](https://pubmed.ncbi.nlm.nih.gov/35511377/) orienta o desenho clínico. O ensaio atual não certifica conformidade.
-- **Teste fora da amostra.** Para avaliar um [modelo da resposta de bastonetes](https://pubmed.ncbi.nlm.nih.gov/37738060/), separar indivíduos inteiros antes do ajuste, definir um protocolo que permita distinguir bastonetes e cones e reservar outro grupo para testar a transferência à retinose pigmentar. Comparar com zero e com a média de treino, mantendo amplitude, latência e forma de onda como desfechos distintos.
-- **Localização.** Um ERG de campo total mede resposta global. Um mapa funcional sobre a retina 3D exige [medidas locais](https://pubmed.ncbi.nlm.nih.gov/22865472/) alinhadas ao OCT do mesmo olho e visita, com incerteza de registro documentada.
+- **Independent reference.** The marks come from the same file. Species, adaptation and biological independence are not established for inference. For validation, document stimulus, adaptation, electrodes, filters and apparatus, obtain independent readings and measure repeatability. The [ISCEV total field standard](https://pubmed.ncbi.nlm.nih.gov/35511377/) guides the clinical design. The current assay does not certify compliance.
+- **Test outside the sample.** To evaluate a [Rods response model](https://pubmed.ncbi.nlm.nih.gov/37738060/), separate whole individuals before adjustment, define a protocol that allows distinguishing rod and cones and reserve another group to test the transfer to pigmentosa retinitis. Compare with zero and the training medium, maintaining amplitude, latency and waveform as distinct outcomes.
+- **Location.** A total field ERG measures global response. A functional map on the 3D retina requires [local measures](https://pubmed.ncbi.nlm.nih.gov/22865472/) aligned with the OCT of the same eye and visit, with documented record uncertainty.
 
-## Reprodução
+## Reproduction
 
-Na raiz do projeto, o primeiro comando consulta o relatório publicado. O segundo executa os testes sintéticos e de escopo. Sem `ERG_FILE`, apenas o teste com o arquivo original é omitido.
+At the root of the project, the first command consults the published report. The second performs synthetic and scope tests. Without `ERG_FILE`, only the test with the original file is omitted.
 
 ~~~sh
 python -m retina_matrix report erg
 python -m unittest discover -s tests/matrix -p 'test_erg.py' -v
 ~~~
 
-Para reproduzir a leitura do [arquivo original](https://raw.githubusercontent.com/afeola2/ERGAssist/509d1f129c83d9d06df55cf3115c0ef9297d9130/Example%205%20Loading%20Celeris/PRAC1.TXT), indique o caminho local sem alterar a codificação nem as quebras de linha. O teste de integração compara toda a saída com o JSON publicado.
+To play the reading of [original file](https://raw.githubusercontent.com/afeola2/ERGAssist/509d1f129c83d9d06df55cf3115c0ef9297d9130/Example%205%20Loading%20Celeris/PRAC1.TXT), indicate the local path without changing the encoding or line breaks. The integration test compares all output with published JSON.
 
 ~~~sh
 export ERG_FILE=/pasta/privada/PRAC1.TXT

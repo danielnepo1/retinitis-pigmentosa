@@ -1,0 +1,40 @@
+# Functional recovery and longitudinal access
+
+**The transplant protocol measures anatomical survival and safety as primary objectives. The series of optogenetics does not inform whether improving in the sensitivity test identifies who improved in tasks.** There are two distinct limits on attribution. [Analysis protocol](PROTOCOLS/CLINICAL_RHO.md) · [Eleven domains of H08–H10](../../../results/phase5/clinical/matrix.csv) · [Revision of the first edition](../CLINICAL.md)
+
+## H09 · what Hirami's study proposed to detect
+
+We got the [official package v1 of Hirami](https://doi.org/10.17632/963bbxfx9s.1), including the two protocols, the table of amendments and two statistical plans in English. The five hashes match the catalog. The jRCTa050200027 study is open-label, with a single arm, without randomization, with two people. The final statistical plan (SAP 2.0, 06/09/2022, §§3–4, 9 and 10) includes those who received at least part of the transplant and provides individual description without tests or confidence intervals. Only the audit of definitions and already public aggregate results are published here.
+
+| Question | Verified versions and sections | Consequence |
+|---|---|---|
+| Persistence of tissue | Protocols 1.5.1 (15/05/2020) and 2.3 (05/09/2022), §6.1. Increase ≥10% in maximum thickness per OCT at the graft site at 52 weeks, excluding edema, preretinal membrane and related. Adjacent reference allowed if baseline at the site cannot be recorded. | Structural criteria. The spatial reference may vary. It does not identify synapse or electrical output. Product safety is the other primary outcome. |
+| Direction of the full-field stimulus threshold (FST) | The text of 1.5.1 and the table in 2.2 used increase of the threshold in one of the colors for improvement. Amendment 2.2 → 2.3 explicitly corrects an error. In the final version, a **decrease** in one color is enough to improve this test. There are rules for the transition from non-measurable to measurable and unviable testing. | Reading only the first version would reverse the meaning of FST. The amendment does not demonstrate manipulation or clarify the exposure to results at the date of change. |
+| Field and tasks | §6.2, pp. 17–18. The criterion for change in Humphrey mean deviation (MD) has gone from ≥3 to >3 dB. The final text refers to the change <3 dB or measurement that is not feasible to the other tests and leaves exactly 3 dB without an unequivocal rule. FST, display and letter recognition were already included in SAP 1.0 (15/06/2020). | In this secondary path, improvement on at least two of the three tests or absence of worsening in the treated eye with worsening in at least two in the other eye can count as success. The rule allows a favorable classification without absolute gain. The contralateral eye is not a randomized control. |
+| Place and duration | Microperimetry, including sensitivity in the implanted area, is exploratory (protocol §11.2 and SAP 2.0 §10). The safety of the procedure is secondary. | In [article](https://pubmed.ncbi.nlm.nih.gov/38065067/), persistence in OCT for 104 weeks and absence of unambiguous local microperimetric gain coexist. FST does not locate the origin of perception. |
+
+The visual field, acuity, spatial location and autonomy are not interchangeable. We did not readjudicate patients, we did not infer the result of the rule in each person and we did not resolve the discrepancy 52/104 weeks from the supplement's list of events. [Files and hashes](../../../manifests/phase5_ext/plans.csv) · [Checking of snippets](../../../scripts/phase5_ext/plans.py)
+
+## H10 · how much can be inferred from the overlap?
+
+In [PIONEER](https://pubmed.ncbi.nlm.nih.gov/42842903/) ten participants received treatment in the worse eye in an open-label study using stimulation glasses. Safety was the primary objective. There were 34 ocular events in nine people, including a transient occlusion of the central retinal artery, of severe intensity. The published term is not enough to classify regulatory seriousness. Seven increased sensitivity and six reached a 0.6 log threshold reduction, **retrospective cutoff**. The [registry](https://clinicaltrials.gov/study/NCT03326336) includes measures with and without device and does not provide deposited results. The [2021 case](https://pubmed.ncbi.nlm.nih.gov/34031601/) belongs to the same program. That participant's training and correct responses do not constitute a separate series.
+
+The [sponsor](https://www.gensight-biologics.com/wp-content/uploads/2026/10/GENSIGHT-BIOLOGICS-PR-NEJM-Optogenetics-vdef.pdf) described favorable changes in some tasks with glasses in four of the eight evaluated. The composite definition of tasks is less accurate than the FST cutoff. Assuming the same series of ten and without imposing temporal coincidence, between **zero and four** of these four people may be among the six who reached the FST cutoff. It is not possible to estimate the agreement by the two totals.
+
+If A ≥ 0 is the number that reached the FST cutoff and B the total with behavioral improvement, the possible intersection ranges from max (0, A+B−10) to min(A,B). The table considers all possible outcomes for the two unevaluated participants without assigning either an observed response. The difference is the fraction with improvement in tasks among the six who achieved the cut minus the fraction among the remaining four, in percentage points.
+
+| Hypothetical improvements among the two missing participants | Total with improvement in tasks | They also reached the FST cutoff | Compatible Difference (pp) |
+|---:|---:|---:|---:|
+| 0 | 4 | 0 to 4 | −100 to +66.7 |
+| 1 | 5 | 1 to 5 | −83.3 to +83.3 |
+| 2 | 6 | 2 to 6 | −66.7 to +100 |
+
+The sign of the association remains undefined in all scenarios. These limits are algebraic. They do not estimate probabilities, treatment effect or sampling intervals. The minimum input is an authorized aggregate tabulation of FST × task in the same visit and condition of the device, with denominators of losses and protection of small cells. The appendix may clarify the definitions without containing such cross-section. [Entry](../../../manifests/phase5_ext/pioneer.csv) · [Calculation](../../../results/phase5_ext/clinical/limits.csv)
+
+## H08 to H10 · neural reserve
+
+The selection by preservation of internal layers in PIONEER and residual tissue in the graft region in Hirami restricts the observable range. In [Lee](https://pmc.ncbi.nlm.nih.gov/articles/PMC11937340/), the loss of effect on late rd10 may reflect both limited reserve and differences in cell fate and survival. The analysis of [ASCL1 and YAP](RNA.md) separates neuronal expression and loss of support. None of these sources estimates the role of the residual circuit alone. To test modification, it would be necessary to compare predictions of previously specified tasks with and without baseline transmission measurement, respecting stage, training, device, visits and validation by individual. A reserve score was not estimated.
+
+## 5G · RUSH2A
+
+The current page of [JAEB](https://public.jaeb.org/ffb/view/RUSH2A) keeps the instructions and files of [request](https://s3.amazonaws.com/publicfiles.jaeb.org/FFBRUSH2448MSecondaryResearchRequestForm.docx) and [governance](https://s3.amazonaws.com/publicfiles.jaeb.org/GovDoc7.pdf) are identical by SHA-256. Reuse [draft ready for review](../DRAFT_RUSH2A.md), the [synthetic contract](../../../scripts/phase4/rush_contract.py) and [protocol v1.0.1.](../../phase4/PROTOCOLS/RUSH2A.md). The analysis would use the original study eye and only baseline predictors, comparing persistence, a baseline model and the addition of sensitivity at transition points, with partition per participant. The outcome is the area of the ellipsoid zone at 48 months in mm². The published analysis of [overlap](https://pubmed.ncbi.nlm.nih.gov/42986169/) does not answer the incremental question. Access conditions continue [pending](PENDING_ACCESS.md). Zero people analyzed in the project. No contact was made or agreement signed.

@@ -1,4 +1,4 @@
-// O texto de cada estudo é local e livre. Nunca interpretá-lo como HTML.
+// Each study contains local free text. Never interpret it as HTML.
 function element(tag, text = "", classes = "") {
   const node = document.createElement(tag);
   node.className = classes;
@@ -7,38 +7,42 @@ function element(tag, text = "", classes = "") {
 }
 
 const verdicts = {
-  CORROBORADO_IN_SILICO: "Corroborada in silico",
-  INCONCLUSIVO: "Inconclusiva",
-  REFUTADO: "Refutada",
-  BLOQUEADO_POR_DADOS: "Bloqueada por dados",
+  CORROBORATED_IN_SILICO: "Corroborated in silico",
+  INCONCLUSIVE: "Inconclusive",
+  REFUTED: "Refuted",
+  BLOCKED_BY_DATA: "Blocked by data",
+  CORROBORADO_IN_SILICO: "Corroborated in silico",
+  INCONCLUSIVO: "Inconclusive",
+  REFUTADO: "Refuted",
+  BLOQUEADO_POR_DADOS: "Blocked by data",
 };
 const stages = {
-  PREREGISTERED: "Pré-registrado",
-  BLINDED: "Medições cegadas",
-  QC_FAILED: "Reprovado no controle de qualidade",
-  EVALUATED: "Avaliado",
+  PREREGISTERED: "Preregistered",
+  BLINDED: "Blinded measurements",
+  QC_FAILED: "Quality control failed",
+  EVALUATED: "Evaluated",
 };
 const models = {
-  rho: "Rodopsina",
-  energy: "Energia",
-  tissue: "Tecido",
-  progression: "Progressão",
+  rho: "Rhodopsin",
+  energy: "Energy",
+  tissue: "Tissue",
+  progression: "Disease Progression",
 };
 
 const number = (x) =>
-  x.toLocaleString("pt-BR", {
+  x.toLocaleString("en-US", {
     maximumSignificantDigits: 4,
     notation: x !== 0 && Math.abs(x) < 1e-4 ? "scientific" : "standard",
   });
 
-// Escala independente por desfecho. As faixas de sensibilidade não são ICs.
+// Independent scales per outcome. Sensitivity ranges are not CIs.
 function uncertainty({ effect, unit, ci, sensitivity }, threshold) {
   const plot = element("figure", "", "uncertainty");
   const rows = [
-    ["IC 95%", ci],
-    ["Ruído", sensitivity?.noise],
-    ["Perdas", sensitivity?.missing],
-    ["Lotes", sensitivity?.batch],
+    ["95% CI", ci],
+    ["Noise", sensitivity?.noise],
+    ["Losses", sensitivity?.missing],
+    ["Batches", sensitivity?.batch],
   ].filter(([, span]) => span);
   const points = [0, threshold, effect, ...rows.flatMap(([, span]) => span)];
   const left = Math.min(...points);
@@ -46,8 +50,8 @@ function uncertainty({ effect, unit, ci, sensitivity }, threshold) {
   const x = (v) => `${4 + (92 * (v - left)) / width}%`;
 
   plot.append(
-    element("figcaption", `Diferença de ${number(effect)} ${unit}`),
-    element("small", "Intervenção menos controle negativo"),
+    element("figcaption", `Difference of ${number(effect)} ${unit}`),
+    element("small", "Intervention minus negative control"),
   );
   const ranges = element("div", "", "study-ranges");
   ranges.style.setProperty("--null", x(0));
@@ -60,7 +64,7 @@ function uncertainty({ effect, unit, ci, sensitivity }, threshold) {
     band.style.left = x(lo);
     band.style.right = `calc(100% - ${x(hi)})`;
     track.append(band);
-    if (name === "IC 95%") {
+    if (name === "95% CI") {
       const point = element("b");
       point.style.left = x(effect);
       track.append(point);
@@ -68,7 +72,7 @@ function uncertainty({ effect, unit, ci, sensitivity }, threshold) {
     row.append(
       element("span", name),
       track,
-      element("span", `${number(lo)} a ${number(hi)}`),
+      element("span", `${number(lo)} to ${number(hi)}`),
     );
     ranges.append(row);
   }
@@ -76,14 +80,17 @@ function uncertainty({ effect, unit, ci, sensitivity }, threshold) {
     ranges,
     element(
       "small",
-      `Linha contínua em zero · Tracejado no limiar de ${number(threshold)} ${unit}`,
+      `Solid line at zero · Dashed line at threshold ${number(threshold)} ${unit}`,
     ),
   );
   return plot;
 }
 
 function studyCard(study) {
-  const { analysis, primary, status, cost, blinded } = study;
+  const { primary, status, cost, blinded } = study;
+  const analysis = study.analysis?.unit === "u.a."
+    ? { ...study.analysis, unit: "a.u." }
+    : study.analysis;
   const card = element("article", "", "card pad study");
   const head = element("div", "", "cardtop");
   head.append(
@@ -92,10 +99,10 @@ function studyCard(study) {
   );
   const mask =
     status === "PREREGISTERED"
-      ? "Cegamento previsto"
+      ? "Planned blinding"
       : blinded
-        ? "Grupos cegados"
-        : "Grupos revelados";
+        ? "Blinded groups"
+        : "Unblinded groups";
   card.append(
     head,
     element("small", `${study.id} · ${study.evidence} · ${mask}`),
@@ -111,19 +118,19 @@ function studyCard(study) {
 
   const audit = element("details");
   audit.append(
-    element("summary", "Pré-registro e desenho experimental"),
+    element("summary", "Preregistration and experimental design"),
     element("p", `${stages[status]} · ${study.domain}`),
     element(
       "p",
-      `Desfecho em ${number(primary.time)} τ · Limiar de ${number(threshold)} u.a.`,
+      `Outcome at ${number(primary.time)} τ · Threshold of ${number(threshold)} a.u.`,
     ),
     element(
       "p",
-      `${study.n_per_group} unidades biológicas por grupo · ${study.technical} réplicas técnicas por unidade · ${study.batches} lotes`,
+      `${study.n_per_group} biological units per group · ${study.technical} technical replicates per unit · ${study.batches} batches`,
     ),
     element(
       "p",
-      `${cost.animals} animais · ${number(cost.credits)} créditos · ${number(cost.minutes)} min simulados`,
+      `${cost.animals} animals · ${number(cost.credits)} credits · ${number(cost.minutes)} simulated min`,
     ),
   );
   if (analysis?.baseline) {
@@ -131,7 +138,7 @@ function studyCard(study) {
     audit.append(
       element(
         "p",
-        `Erro absoluto médio ao omitir lotes · Contraste nulo ${number(null_mae)} ${analysis.unit} · Modelo ${number(model_mae)} ${analysis.unit}`,
+        `Mean absolute error when omitting batches · Null contrast ${number(null_mae)} ${analysis.unit} · Model ${number(model_mae)} ${analysis.unit}`,
       ),
     );
   }
@@ -139,11 +146,11 @@ function studyCard(study) {
     const observed = Object.entries(analysis.n)
       .map(([group, n]) => `${group} (${n})`)
       .join(" · ");
-    audit.append(element("p", "Animais avaliáveis por grupo · " + observed));
+    audit.append(element("p", "Evaluable animals per group · " + observed));
   }
   audit.append(element("code", `SHA-256 · ${study.sha256}`));
   card.append(
-    element("h4", "Próximo experimento real de bancada"),
+    element("h4", "Next wet lab experiment"),
     element("p", study.wet_assay),
     audit,
   );
@@ -152,26 +159,26 @@ function studyCard(study) {
 
 export function renderStudies(main, { published, local }) {
   const collections = [
-    ["Estudos locais", local],
-    ["Estudos desta edição", published],
+    ["Local studies", local],
+    ["Studies in this release", published],
   ];
   for (const [label, studies] of collections) {
     if (!studies.length) continue;
     const section = element("section");
     const header = element("div", "", "sectionhead");
-    header.append(element("h2", label), element("small", "Somente leitura"));
+    header.append(element("h2", label), element("small", "Read only"));
     const grid = element("div", "", "study-grid");
     for (const study of studies) grid.append(studyCard(study));
     section.append(header, grid);
     main.append(section);
   }
   if (!local.length && !published.length) {
-    main.append(element("p", "Nenhum pré-registro encontrado."));
+    main.append(element("p", "No preregistrations found."));
   }
   main.append(
     element(
       "p",
-      "Cada gráfico tem escala própria. O intervalo de confiança de 95% usa reamostragem de lotes e unidades biológicas. As outras faixas mostram a sensibilidade a ruído, perdas e retirada de lotes. F3 prospectivo externo e F4 clínico permanecem bloqueados.",
+      "Each chart uses its own scale. The 95% confidence interval uses resampling of batches and biological units. The other ranges show sensitivity to noise, losses and batch omission. External prospective F3 and clinical F4 remain blocked.",
       "note",
     ),
   );

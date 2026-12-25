@@ -1,19 +1,19 @@
-"""Contrato público da bancada F1. Pesquisa computacional · Sem uso clínico.
+"""Public F1 bench contract. Computational research · Not for clinical use.
 
-Apenas metadados e planejamento. A simulação roda em outro processo.
+Metadata and planning only. Simulation runs in a separate process.
 """
 
 MODELS = {
-    "rho": "Tráfego de RHO na superfície",
-    "energy": "Índice energético relativo",
-    "tissue": "Fluorescência de marcador glial",
-    "progression": "Índice de integridade estrutural",
+    "rho": "RHO trafficking to the cell surface",
+    "energy": "Relative energy index",
+    "tissue": "Glial marker fluorescence",
+    "progression": "Structural integrity index",
 }
 
-# Limites da edição sintética. Sinais e desvios em u.a., deriva em u.a./τ,
-# probabilidades adimensionais. A incerteza e a resolução têm pisos positivos.
+# Synthetic limits. Signals and deviations in a.u., drift in a.u./τ,
+# dimensionless probabilities. Uncertainty and resolution have positive lower bounds.
 _SETTINGS = {
-    # campo: (padrão, mínimo, máximo)
+    # field: (default, minimum, maximum)
     "noise": (0.01, 0.002, 0.2),
     "resolution": (0.002, 0.0001, 0.05),
     "lod": (0.015, 0.001, 0.95),
@@ -30,22 +30,22 @@ DEFAULT_INSTRUMENT = {k: params[0] for k, params in _SETTINGS.items()}
 
 def validate_instrument(config):
     if not isinstance(config, dict) or config.keys() != _SETTINGS.keys():
-        raise ValueError("Parâmetros do instrumento incompletos ou desconhecidos.")
+        raise ValueError("Incomplete or unknown instrument parameters.")
     for name, (_, low, high) in _SETTINGS.items():
         if type(config[name]) not in (int, float) or not low <= config[name] <= high:
-            raise ValueError(f"{name} fora do intervalo [{low}, {high}].")
+            raise ValueError(f"{name} is outside the interval [{low}, {high}].")
     if config["lod"] < config["resolution"] or (
         config["saturation"] < config["lod"] + 8 * config["resolution"]
     ):
-        raise ValueError("Resolução incompatível com o limite de detecção e a saturação.")
+        raise ValueError("Resolution incompatible with detection limit and saturation.")
 
 
-# Créditos e minutos operacionais fictícios por leitura.
+# Simulated credits and operating minutes per reading.
 _RATES = {"rho": (2, 1), "energy": (3, 2), "tissue": (4, 3), "progression": (5, 4)}
 
 
 def cost(p):
-    """Reserva conservadora de amostras, QC e leituras, inclusive as perdidas."""
+    """Allow for samples, QC and all scheduled readings, including missing ones."""
     animals = len(p["groups"]) * p["n_per_group"]
     checks = p["batches"] * len(p["models"])
     readings = animals * len(p["times"]) * p["technical"]

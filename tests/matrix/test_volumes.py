@@ -1,4 +1,4 @@
-"""A tabela local não grava dados por volume no projeto."""
+"""The local table does not record data by volume in the project."""
 
 from collections import Counter
 import csv
@@ -56,7 +56,7 @@ class VolumesTest(unittest.TestCase):
         pred = v.median[:1].copy()
         for invalid in (np.nan, 5):
             pred[0, 0, -1] = invalid
-            with self.assertRaisesRegex(ValueError, "Previsão inválida"):
+            with self.assertRaisesRegex(ValueError, "Invalid prediction"):
                 volumes._measure(pred, v.median[1::2], v.graders[:, 1::2])
 
     def test_partition_integrity(self):
@@ -64,10 +64,10 @@ class VolumesTest(unittest.TestCase):
         folds = volumes._partition(samples)
         self.assertEqual(folds, volumes._partition(samples[::-1]))
         self.assertEqual(Counter(folds.values()), dict.fromkeys(range(1, 6), 4))
-        with self.assertRaisesRegex(ValueError, "repetidos"):
+        with self.assertRaisesRegex(ValueError, "duplicate volumes"):
             volumes._partition(samples[:-1] + samples[:1])
         with patch.object(oct, "_folds", return_value=[set(list(folds)[:4])] * 5):
-            with self.assertRaisesRegex(ValueError, "Partição"):
+            with self.assertRaisesRegex(ValueError, "Partition"):
                 volumes._partition(samples)
 
     def test_bad_zip_no_partial_output(self):

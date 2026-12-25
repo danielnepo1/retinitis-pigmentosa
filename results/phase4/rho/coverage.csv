@@ -1,0 +1,15 @@
+assay,subset,substitutions,positions,folds,removed,status
+Manian,total,6612,348,5,0,avaliado
+Manian,segment,6612,348,15,0,avaliado
+Roushar,total,119,86,86,0,avaliado
+Roushar,segment,119,86,14,0,avaliado
+Roushar,without_window,90,66,66,29,avaliado
+Roushar,both,114,84,84,5,avaliado
+Roushar,without_pairs,48,41,41,71,avaliado
+Roushar,structure,108,81,81,11,avaliado
+McKee,total,660,47,47,0,avaliado
+McKee,segment,660,47,3,0,avaliado
+McKee,structure,660,47,47,0,avaliado
+Estresse,total,38,33,33,0,avaliado
+Estresse,segment,38,33,12,0,avaliado
+Estresse,structure,36,31,31,2,avaliado

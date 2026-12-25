@@ -1,4 +1,4 @@
-"""Processo isolado para uma gramática matemática finita, sem execução de texto."""
+"""Process isolated for a finite mathematical grammar, without text execution."""
 
 import ctypes as ct
 import errno
@@ -11,7 +11,7 @@ import sys
 
 
 def restrict():
-    # O filtro entra em vigor antes da leitura de qualquer byte da proposta.
+    # The filter will enter into force before reading any byte of the proposal.
     for limit, ceiling in (
         (resource.RLIMIT_AS, 128 << 20),
         (resource.RLIMIT_CPU, 2),
@@ -62,7 +62,7 @@ def restrict():
         raise RuntimeError
 
 
-# Cada termo retorna um número adimensional. Os três primeiros crescem em [0,1].
+# Each term returns an adimensional number. The first three grow in [0.1].
 TERMS = {
     "linear": lambda z: z,
     "square": lambda z: z * z,
@@ -82,12 +82,12 @@ def feature(shape, x, time):
 def predict(model, x, time):
     value = model["intercept"][str(time)] + model["slope"] * feature(model["shape"], x, time)
     if not -1e-12 <= value <= 1 + 1e-12:
-        raise ValueError("valor fora da escala")
+        raise ValueError("value outside the scale")
     return min(1.0, max(0.0, value))
 
 
 def fit(shape, samples, xmax):
-    """Inclinação comum com intercepto por instante. Um peso por intensidade e instante."""
+    """Common tilt with intercept for an instant, a weight per intensity and instant."""
     groups = {}
     for x, t, y in samples:
         groups.setdefault(t, []).append((feature(shape, x, t), y))
@@ -98,7 +98,7 @@ def fit(shape, samples, xmax):
         centered.extend((f - mx, v - my) for f, v in pairs)
     denom = math.fsum(u * u for u, _ in centered)
     if denom < 1e-12:
-        raise ValueError("coeficiente não identificável")
+        raise ValueError("unidentifiable coefficient")
     slope = math.fsum(u * v for u, v in centered) / denom
     model = {
         "shape": shape,
@@ -106,7 +106,7 @@ def fit(shape, samples, xmax):
         "intercept": {str(t): y - slope * x for t, (x, y) in means.items()},
         "xmax": xmax,
     }
-    # Monotonicidade em x permite certificar os extremos para toda a faixa.
+    # Monotonicity in x allows to certify the extremes for the entire track.
     for t in groups:
         predict(model, 0, t)
         predict(model, xmax, t)
@@ -114,7 +114,7 @@ def fit(shape, samples, xmax):
 
 
 def generate(samples, xmax):
-    # A árvore inicial x·t sofre todas as substituições de um único ramo.
+    # The initial tree x·t undergoes all the substitutions of a single branch.
     root = ["linear", "linear"]
     mutants = []
     for branch in (0, 1):
@@ -132,7 +132,7 @@ def generate(samples, xmax):
         try:
             model = fit(shape, samples, xmax)
             if len(levels) >= 3:
-                # Validação interna por intensidade inteira. Nenhum rótulo do teste chega aqui.
+                # Internal validation by full intensity, no test label gets here.
                 errors = []
                 for hold in levels:
                     fold = fit(shape, [s for s in samples if s[0] != hold], xmax)
@@ -142,9 +142,9 @@ def generate(samples, xmax):
             row["model"] = model
         except ValueError as exc:
             row["reason"] = str(exc)
-    # Com dois níveis de treino, a transformação é fixada antes de observar o teste.
+    # With two training levels, the transformation is fixed before observing the test.
     if len(levels) < 3:
-        chosen = catalog[2]  # saturação da intensidade
+        chosen = catalog[2]  # saturation of intensity
     else:
         chosen = min(catalog[1:], key=lambda r: math.inf if r["loss"] is None else r["loss"])
     return dict(
@@ -159,7 +159,7 @@ def run(request):
     if request["action"] == "predict":
         model = request["model"]
         return [predict(model, x, t) for x, t in request["points"]]
-    raise ValueError("ação inválida")
+    raise ValueError("invalid action")
 
 
 if __name__ == "__main__":

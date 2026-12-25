@@ -1,11 +1,12 @@
-"""Observações congeladas, zero, ausência e recusa de arquivos alterados."""
+"""Frozen observations, zero, absence and refusal of changed files."""
 
 import csv
 import json
 import unittest
 from unittest.mock import patch
 
-from retina_lab import ROOT
+from retina_english import source
+ROOT = source()
 from retina_lab.equipment.archive import Archive, CATALOG
 
 
@@ -42,7 +43,7 @@ class Archives(unittest.TestCase):
         ]:
             with self.assertRaises(ValueError):
                 device.measure(row)
-        with self.assertRaisesRegex(ValueError, "estado simulado"):
+        with self.assertRaisesRegex(ValueError, "simulated state"):
             device.execute({"synthetic": 1})
         aligned = device.calibrate(0.0, 1.0)
         self.assertEqual(device.calibrate(), aligned)

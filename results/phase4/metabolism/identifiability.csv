@@ -1,0 +1,2 @@
+observables,parameters,rank_jacobian,interpretation,confounding
+1,10,1,The isolated final does not identify parameters; synthetic local structural analysis,capacity multiplies vL/vO; exact equivalence when rescaling these rates

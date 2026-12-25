@@ -1,0 +1,684 @@
+{
+  "F1": {
+    "bench": {
+      "audit": {
+        "clinical_n": 0,
+        "domain": "Synthetic F1 · Limited to the registered scenario, time window and instruments. No biological calibration.",
+        "evaluation_sha256": "a2dc8fd9d2037fe64e29166110b496fd7771b66a1bd6880fb874e0d71e4fd987",
+        "evidence": "F1",
+        "files": 5,
+        "id": "origens-controle",
+        "notice": "Computational research · Not for clinical use",
+        "sha256": "976cd098a8acb46fefe1ae90722964de93d757e6d96c9f008e898e645a38e30a",
+        "status": "PASS"
+      },
+      "control": [
+        0.3935,
+        0.35475,
+        0.35625,
+        0.40925,
+        0.3535,
+        0.37025
+      ],
+      "cost": {
+        "animals": 96,
+        "credits": 3984,
+        "minutes": 2532
+      },
+      "engine": "5879bb4c0c0fd53f9b5aa875311c07e7a2828a15cf24e7bebf07d0aaa6632829",
+      "manipulation_passed": true,
+      "primary": {
+        "baseline": {
+          "gain": -0.0041083333,
+          "model_mae": 0.02465,
+          "null_mae": 0.0205416667
+        },
+        "batch_effects": [
+          0.01225,
+          -0.008,
+          -0.03125,
+          0.038,
+          -0.0255,
+          0.00825
+        ],
+        "ci": [
+          -0.0239604167,
+          0.0227947917
+        ],
+        "controls": {
+          "glial": 0.2412916667,
+          "positive": 0.5807083333,
+          "sham": 0.2397083333,
+          "vehicle": 0.2423333333
+        },
+        "controls_ci": {
+          "positive": [
+            0.3209979167,
+            0.3571708333
+          ],
+          "sham": [
+            -0.019084375,
+            0.02079375
+          ]
+        },
+        "controls_sensitivity": {
+          "positive": {
+            "batch": [
+              0.3366,
+              0.3422
+            ],
+            "missing": [
+              0.338375,
+              0.338375
+            ],
+            "noise": [
+              0.3249907615,
+              0.3517592385
+            ]
+          },
+          "sham": {
+            "batch": [
+              -0.00215,
+              0.0077
+            ],
+            "missing": [
+              0.0015833333,
+              0.0015833333
+            ],
+            "noise": [
+              -0.010351093,
+              0.0135177597
+            ]
+          }
+        },
+        "counts": {
+          "ausente": 0,
+          "below_ld": 0,
+          "ok": 192,
+          "saturado": 0,
+          "zero": 0
+        },
+        "effect": -0.0010416667,
+        "n": {
+          "glial": 24,
+          "positive": 24,
+          "sham": 24,
+          "vehicle": 24
+        },
+        "reason": "The confidence interval and sensitivity scenarios exclude the predicted minimum effect relative to the negative control.",
+        "sensitivity": {
+          "batch": [
+            -0.00885,
+            0.005
+          ],
+          "missing": [
+            -0.0010416667,
+            -0.0010416667
+          ],
+          "noise": [
+            -0.0129882495,
+            0.0109049161
+          ]
+        },
+        "unit": "a.u.",
+        "verdict": "REFUTED"
+      },
+      "qc": true,
+      "run_sha256": "4a2c2d7361895ef92f611e1f5259d55f1c513760e154210b74da4bc561ca87b8"
+    },
+    "clinical_n": 0,
+    "evidence": "F1",
+    "intervention": {
+      "max_difference": {
+        "G1": 0.3,
+        "G2": 0.1,
+        "WT": 0.0
+      },
+      "rank": 2,
+      "singular": [
+        1.3696901677,
+        0.4836825865
+      ],
+      "status": "SEPARABLE_IN_F1_DESIGN_ONLY"
+    },
+    "natural": {
+      "max_difference": {
+        "G1": 0.0,
+        "G2": 0.0,
+        "WT": 0.0
+      },
+      "rank": 1,
+      "singular": [
+        1.6370705544,
+        0.0
+      ],
+      "status": "INDETERMINATE"
+    }
+  },
+  "F2": {
+    "P1": {
+      "archived_transfer": {
+        "B": 0.4919724465,
+        "M0": 0.2685985814,
+        "M3": 0.4494538667,
+        "T": 0.2767988997
+      },
+      "chen": {
+        "Dark": "BLOCKED",
+        "Light": "BLOCKED",
+        "abundance": "BLOCKED"
+      },
+      "incremental_gain_supported": false,
+      "position": {
+        "blocks": 33,
+        "ci_fixed": [
+          -0.0543959521,
+          0.0573555497
+        ],
+        "gain": 0.0071922389,
+        "mae": {
+          "T": 0.3074806324,
+          "both": 0.3002883935,
+          "escuro": 0.3863803682,
+          "mean": 0.4879884068
+        },
+        "n": 34,
+        "positions": 33
+      },
+      "segment": {
+        "blocks": 11,
+        "gain": 0.0031876769,
+        "mae": {
+          "T": 0.3037833992,
+          "both": 0.3005957223,
+          "escuro": 0.396552248,
+          "mean": 0.50317204
+        },
+        "n": 34,
+        "positions": 33
+      },
+      "unit": "WT-normalized reporter signal",
+      "without_L125R": {
+        "blocks": 32,
+        "ci_fixed": [
+          -0.0435188932,
+          0.0843500053
+        ],
+        "gain": 0.0219699454,
+        "mae": {
+          "T": 0.3027198719,
+          "both": 0.2807499264,
+          "escuro": 0.350177274,
+          "mean": 0.498453251
+        },
+        "n": 33,
+        "positions": 32
+      }
+    },
+    "P2": {
+      "leave_one": [
+        0.4717795415,
+        0.5640435761
+      ],
+      "mean": [
+        0.8512821252,
+        0.4511728296
+      ],
+      "parameters": 2,
+      "ratio": 0.5299921334,
+      "sd": [
+        0.0972304915,
+        0.0862443137
+      ],
+      "stock_rank": 1,
+      "unit": "PRCD/α-tubulina"
+    },
+    "P3": {
+      "cone_uV": {
+        "4": {
+          "delta": 40.795,
+          "mean": [
+            180.1225,
+            220.9175
+          ],
+          "n": [
+            8,
+            8
+          ],
+          "review_bonferroni": [
+            -1.8456261329,
+            83.4356261329
+          ],
+          "sd": [
+            38.3714000038,
+            15.0653298849
+          ],
+          "welch95": [
+            7.8846885048,
+            73.7053114952
+          ]
+        },
+        "6": {
+          "delta": 60.36709625,
+          "mean": [
+            83.92875,
+            144.29584625
+          ],
+          "n": [
+            8,
+            8
+          ],
+          "review_bonferroni": [
+            11.8287288728,
+            108.9054636272
+          ],
+          "sd": [
+            35.7210454904,
+            35.7178655664
+          ],
+          "welch95": [
+            22.0617898251,
+            98.6724026749
+          ]
+        },
+        "8": {
+          "delta": 49.4736654167,
+          "mean": [
+            42.9391683333,
+            92.41283375
+          ],
+          "n": [
+            6,
+            8
+          ],
+          "review_bonferroni": [
+            -6.454904025,
+            105.4022348584
+          ],
+          "sd": [
+            33.4492642093,
+            41.6985061953
+          ],
+          "welch95": [
+            5.6490684773,
+            93.298262356
+          ]
+        }
+      },
+      "onl_um": {
+        "4": {
+          "delta": 8.0830583333,
+          "mean": [
+            15.0151583333,
+            23.0982166667
+          ],
+          "n": [
+            5,
+            7
+          ],
+          "sd": [
+            2.6014675435,
+            3.0818854202
+          ]
+        },
+        "6": {
+          "delta": 11.0159006944,
+          "mean": [
+            7.2625326389,
+            18.2784333333
+          ],
+          "n": [
+            6,
+            5
+          ],
+          "sd": [
+            0.98455039,
+            9.0636260775
+          ]
+        },
+        "8": {
+          "delta": 5.3638042857,
+          "mean": [
+            6.42336,
+            11.7871642857
+          ],
+          "n": [
+            5,
+            7
+          ],
+          "sd": [
+            0.6714527756,
+            4.8749123572
+          ]
+        }
+      },
+      "rod_uV": {
+        "4": {
+          "delta": 42.97125,
+          "mean": [
+            60.511875,
+            103.483125
+          ],
+          "n": [
+            8,
+            8
+          ],
+          "sd": [
+            21.427089486,
+            18.5923937861
+          ],
+          "welch95": [
+            21.4190030659,
+            64.5234969341
+          ]
+        },
+        "6": {
+          "delta": 29.18538125,
+          "mean": [
+            22.55475,
+            51.74013125
+          ],
+          "n": [
+            8,
+            8
+          ],
+          "sd": [
+            8.3513759437,
+            16.6099256807
+          ],
+          "welch95": [
+            14.6023630825,
+            43.7683994175
+          ]
+        },
+        "8": {
+          "delta": 11.9868366667,
+          "mean": [
+            13.8028333333,
+            25.78967
+          ],
+          "n": [
+            6,
+            8
+          ],
+          "sd": [
+            3.2671005749,
+            6.8388558207
+          ],
+          "welch95": [
+            5.8766839041,
+            18.0969894293
+          ]
+        }
+      }
+    },
+    "P4": {
+      "balance_rank": 1,
+      "common_direction": false,
+      "contrasts": [
+        {
+          "m3": "3PG",
+          "predicted_signs": true,
+          "retina": {
+            "delta": 0.1254963755,
+            "sensitivity": [
+              -0.0361730455,
+              0.2871657966
+            ]
+          },
+          "rpe_choroid": {
+            "delta": -1.0255537362,
+            "sensitivity": [
+              -2.0609509595,
+              0.009843487
+            ]
+          },
+          "seconds": 30,
+          "stable": false
+        },
+        {
+          "m3": "3PG",
+          "predicted_signs": true,
+          "retina": {
+            "delta": 0.0804481109,
+            "sensitivity": [
+              -0.1991457415,
+              0.3600419633
+            ]
+          },
+          "rpe_choroid": {
+            "delta": -0.8535960765,
+            "sensitivity": [
+              -2.5657697299,
+              0.8585775769
+            ]
+          },
+          "seconds": 90,
+          "stable": false
+        },
+        {
+          "m3": "Pyruvate",
+          "predicted_signs": true,
+          "retina": {
+            "delta": 0.0584383892,
+            "sensitivity": [
+              -0.7997404874,
+              0.9166172658
+            ]
+          },
+          "rpe_choroid": {
+            "delta": -1.1441488629,
+            "sensitivity": [
+              -1.7477077175,
+              -0.5405900084
+            ]
+          },
+          "seconds": 30,
+          "stable": false
+        },
+        {
+          "m3": "Pyruvate",
+          "predicted_signs": false,
+          "retina": {
+            "delta": -0.5072738015,
+            "sensitivity": [
+              -1.049532862,
+              0.034985259
+            ]
+          },
+          "rpe_choroid": {
+            "delta": -0.9505170558,
+            "sensitivity": [
+              -1.9681559343,
+              0.0671218226
+            ]
+          },
+          "seconds": 90,
+          "stable": false
+        },
+        {
+          "m3": "Lactate",
+          "predicted_signs": false,
+          "retina": {
+            "delta": 0.6271315596,
+            "sensitivity": [
+              -21.4411687413,
+              22.6954318604
+            ]
+          },
+          "rpe_choroid": {
+            "delta": 3.0382551711,
+            "sensitivity": [
+              -26.0554831591,
+              32.1319935013
+            ]
+          },
+          "seconds": 30,
+          "stable": false
+        },
+        {
+          "m3": "Lactate",
+          "predicted_signs": false,
+          "retina": {
+            "delta": -8.9699115651,
+            "sensitivity": [
+              -37.968990247,
+              20.0291671168
+            ]
+          },
+          "rpe_choroid": {
+            "delta": 3.1353972878,
+            "sensitivity": [
+              -26.4002468086,
+              32.6710413842
+            ]
+          },
+          "seconds": 90,
+          "stable": false
+        }
+      ],
+      "parameters": 2,
+      "unit": "pmol/μg protein"
+    },
+    "P5": {
+      "models": {
+        "Cnga3": {
+          "cGMP": {
+            "adverse": -2.21,
+            "adverse_minus_rounding": -2.24,
+            "gap": -1.05
+          },
+          "calpain": {
+            "adverse": 0.33,
+            "adverse_minus_rounding": 0.3,
+            "gap": 0.45
+          }
+        },
+        "Cngb1": {
+          "cGMP": {
+            "adverse": 0.01,
+            "adverse_minus_rounding": -0.02,
+            "gap": 0.89
+          },
+          "calpain": {
+            "adverse": -0.21,
+            "adverse_minus_rounding": -0.24,
+            "gap": 0.63
+          }
+        },
+        "P23H": {
+          "cGMP": {
+            "adverse": -1.19,
+            "adverse_minus_rounding": -1.22,
+            "gap": 0.85
+          },
+          "calpain": {
+            "adverse": -0.97,
+            "adverse_minus_rounding": -1.0,
+            "gap": 0.39
+          }
+        },
+        "Rho KO": {
+          "cGMP": {
+            "adverse": 1.15,
+            "adverse_minus_rounding": 1.12,
+            "gap": 1.41
+          },
+          "calpain": {
+            "adverse": -0.07,
+            "adverse_minus_rounding": -0.1,
+            "gap": 0.35
+          }
+        },
+        "Rpe65 KO": {
+          "cGMP": {
+            "adverse": 2.61,
+            "adverse_minus_rounding": 2.58,
+            "gap": 3.51
+          },
+          "calpain": {
+            "adverse": 1.27,
+            "adverse_minus_rounding": 1.24,
+            "gap": 2.51
+          }
+        },
+        "S334ter": {
+          "cGMP": {
+            "adverse": -4.71,
+            "adverse_minus_rounding": -4.74,
+            "gap": -1.81
+          },
+          "calpain": {
+            "adverse": -1.21,
+            "adverse_minus_rounding": -1.24,
+            "gap": 0.91
+          }
+        },
+        "cpfl1": {
+          "cGMP": {
+            "adverse": -1.33,
+            "adverse_minus_rounding": -1.36,
+            "gap": -1.03
+          },
+          "calpain": {
+            "adverse": 0.01,
+            "adverse_minus_rounding": -0.02,
+            "gap": 0.23
+          }
+        },
+        "rd1": {
+          "cGMP": {
+            "adverse": -12.03,
+            "adverse_minus_rounding": -12.06,
+            "gap": -6.69
+          },
+          "calpain": {
+            "adverse": -9.44,
+            "adverse_minus_rounding": -9.47,
+            "gap": -4.12
+          }
+        },
+        "rd10": {
+          "cGMP": {
+            "adverse": 2.98,
+            "adverse_minus_rounding": 2.95,
+            "gap": 6.32
+          },
+          "calpain": {
+            "adverse": -0.59,
+            "adverse_minus_rounding": -0.62,
+            "gap": 4.79
+          }
+        },
+        "rd2": {
+          "cGMP": {
+            "adverse": -0.02,
+            "adverse_minus_rounding": -0.05,
+            "gap": 0.5
+          },
+          "calpain": {
+            "adverse": -0.96,
+            "adverse_minus_rounding": -0.99,
+            "gap": -0.14
+          }
+        }
+      },
+      "unit": "percentage points of ONL"
+    }
+  },
+  "F3": "BLOCKED",
+  "F4": "BLOCKED",
+  "causal": "INDETERMINATE",
+  "clinical_n": 0,
+  "code": {
+    "retina_lab/adapters/rho.py": "30f3d89ff31ea293349c56b77c9b17c71521c18ccea974ae27d7e6057d3f1c91",
+    "retina_lab/core/identity.py": "9b24001e65c3bd3c55373da8cbe2f26d738cee56c7e63c9832ed5044bd2e02c0",
+    "retina_origins/__init__.py": "a2dcfb5f75303de03a14e700093cbb3d6e4ed19600f75031bd61dcb9cff66569",
+    "retina_origins/__main__.py": "b87d82d2e0f432d71681a6220950bd83c948f2c284cd4a7cdd5760bc1ba39e23",
+    "retina_origins/design.py": "da8c787cd0e73e402d5ba1e254126f03d942b26bda7af133a03f1fa7855c33b2",
+    "retina_origins/empirical.py": "f45ad42749b818927020948b22207ea4cfc2ed0f6e5a0a12bd0b651f7b063879",
+    "retina_origins/extract.py": "d422f030f004fa0d584aad782937358f4f5060699c7bb0bb34e47d610b32d29d",
+    "retina_origins/registry.py": "a17638afb1c22e3299a2c5fca1ddcdd56c06c4da9561a4c73f745da7028596a4"
+  },
+  "manifest": "6d67228729b5aa280d4882e5a8fa21a6816fe45aa3d09b6132ce5033279c3353"
+}

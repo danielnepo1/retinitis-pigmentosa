@@ -143,7 +143,7 @@ button:disabled {
 nav {
   height: 72px;
   margin: auto;
-  gap: clamp(12px, 1.9vw, 34px);
+  gap: clamp(12px, 1.2vw, 24px);
 }
 nav a {
   height: 100%;
@@ -379,7 +379,7 @@ small,
   cursor: grabbing;
 }
 #mesh:empty:after {
-  content: "Calculando superfícies…";
+  content: "Computing surfaces…";
   position: absolute;
   top: 48%;
   width: 100%;
@@ -710,7 +710,7 @@ details {
     --gap: 14px;
   }
 }
-@media (max-width: 1020px) {
+@media (max-width: 1260px) {
   .head {
     flex-wrap: wrap;
     padding-top: 11px;
@@ -730,6 +730,8 @@ details {
   nav a {
     font-size: 14px;
   }
+}
+@media (max-width: 1020px) {
   #mesh {
     min-height: 255px;
   }
@@ -886,7 +888,7 @@ details {
   visibility: hidden;
 }
 #mesh.pending:after {
-  content: "Calculando superfícies…";
+  content: "Computing surfaces…";
   position: absolute;
   top: 48%;
   width: 100%;
@@ -1049,4 +1051,40 @@ details {
     grid-column: 1 / -1;
     height: 22px;
   }
+}
+
+.origins-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr));
+  align-items: start;
+  gap: var(--gap);
+}
+.origins-grid .card {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.origins-grid h3 {
+  margin-top: 5px;
+  font-size: 18px;
+}
+.origins-grid h4,
+.origins-grid dl,
+.origins-grid ol {
+  margin: 16px 0 0;
+}
+.origins-grid ol {
+  margin-top: 0;
+  padding-left: 22px;
+}
+.origins-grid dt {
+  font-weight: 640;
+}
+.origins-grid dd {
+  margin: 2px 0 12px;
+  color: var(--sub);
+}
+.origins-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
 }

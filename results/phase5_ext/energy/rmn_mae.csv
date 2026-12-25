@@ -1,0 +1,4 @@
+model,n_arms,mae,slope_RCS
+Persistence,4,0.2413337513,
+Proportional to NAD+,4,0.2249242416,
+RCS line,4,0.1943471233,0.3980043788

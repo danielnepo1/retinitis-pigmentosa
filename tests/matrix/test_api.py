@@ -1,4 +1,4 @@
-"""Integração HTTP em loopback. Cada edição usa pasta, senha e porta próprias."""
+"""HTTP integration in loopback. Each edition uses its own folder, password and port."""
 
 from base64 import b64encode
 from contextlib import contextmanager
@@ -48,7 +48,7 @@ def server(originals):
                     f"{method} {route} → {reply.status}, esperado {status}. {raw[:200]!r}"
                 )
             if credentials.encode() in raw or basic.encode() in raw:
-                raise AssertionError("Credencial exposta na resposta.")
+                raise AssertionError("Credential exposed in the answer.")
             return reply.headers, raw
         finally:
             conn.close()
@@ -83,7 +83,7 @@ def server(originals):
                     time.sleep(0.1)
                 else:
                     log.seek(0)
-                    raise RuntimeError("Servidor ou executor indisponível\n" + log.read().decode())
+                    raise RuntimeError("Server or executable unavailable\n" + log.read().decode())
                 yield request
             finally:
                 if process.poll() is None:

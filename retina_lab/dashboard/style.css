@@ -1029,3 +1029,6 @@ th {
     font-size: 9px;
   }
 }
+
+/* Status feedback must not cover the compact navigation. */
+#toast { pointer-events: none; }

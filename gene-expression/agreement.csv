@@ -1,0 +1,12 @@
+region,cell,genes_common,rho_spearman,detected_em_any,rho_without_zeros_double
+Conjunto,Amacrines,174,0.7121,165,0.6717
+Conjunto,Rods,174,0.8989,168,0.8898
+Conjunto,Bipolares,174,0.8291,167,0.8081
+Conjunto,Cones,174,0.8147,147,0.7334
+Conjunto,Endothelium,174,0.8069,161,0.7653
+Conjunto,Ganglionares,174,0.4038,169,0.3662
+Conjunto,Horizontais,174,0.7809,147,0.6707
+Periferia,Amacrines,174,0.5143,172,0.5035
+Periferia,Rods,174,0.8602,164,0.844
+Periferia,Bipolares,174,0.748,170,0.7315
+Periferia,Ganglionares,174,0.218,168,0.171

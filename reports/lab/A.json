@@ -1,0 +1,68 @@
+{
+  "hypothesis_id": "LAB-A",
+  "model_id": "A",
+  "model_version": "1.0",
+  "protocol_version": "1.0",
+  "mode": "SYNTHETIC",
+  "research_question": "An isolated increase in trafficking follows the RHO signal?",
+  "biological_context": "RHO · location, abundance and independent signal",
+  "initial_state": {
+    "abundance": 0.8,
+    "folding": null,
+    "trafficking": 0.25,
+    "signal": 0.3
+  },
+  "units": {
+    "abundance": "a.u.",
+    "folding": "a.u.",
+    "trafficking": "a.u.",
+    "signal": "a.u."
+  },
+  "mechanism": "linear",
+  "intervention_or_parameter_change": {
+    "name": "Trafficking Increment",
+    "strength": 0.35,
+    "start": 0
+  },
+  "comparison_groups": [
+    "control",
+    "scenario"
+  ],
+  "experimental_unit": "Replicated virtual unit",
+  "controls": [
+    "No change",
+    "White 0",
+    "Default 1"
+  ],
+  "observation_schedule": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "time_unit": "τ",
+  "unit": "a.u.",
+  "instrument_ids": [
+    "surface",
+    "signal",
+    "protein"
+  ],
+  "primary_endpoint": "signal",
+  "analysis_plan": "Final paired differences in τ=4, mean and empirical quantis 2.5–97.5%. Reference Δ=0.",
+  "calibration_date": "Synthetic scale 0–1. No biological adjustment.",
+  "held_out_validation_date": "Scott's panel by position for reanalysis.",
+  "falsification_criterion": "If Δ trafficking > 0.04 and 0.04, reject mandatory coupling in the scenario.",
+  "uncertainty_plan": "Uniform initial variation ±0.02 per unit. Uniform independent reading error ±0.01. No imputation.",
+  "resource_budget": {
+    "replicas": 8,
+    "max_readings": 1024
+  },
+  "seed": 42,
+  "solver_config": {
+    "method": "exact match",
+    "step": 1,
+    "atol": 1e-10,
+    "rtol": 0
+  }
+}

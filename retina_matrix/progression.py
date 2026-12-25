@@ -1,4 +1,4 @@
-"""RUSH2A · ensaio de software restrito à coorte artificial gerada neste módulo."""
+"""RUSH2A · software assay restricted to the artificial cohort generated in this module."""
 
 from __future__ import annotations
 
@@ -11,22 +11,23 @@ from statistics import fmean
 
 import numpy as np
 
-from scripts.fase4 import rush_contract as contract
-from . import ROOT
+from scripts.phase4 import rush_contract as contract
+from retina_english import source
+ROOT = source()
 
 _KIND = "synthetic"
 _FILES = {
     "docs/fase4/PROTOCOLOS/RUSH2A.md": "33e9159f7fa3e8baad1cde932b4206ced943b250abb35c8fba5f095af55f0b5b",
     "scripts/fase4/rush_contract.py": "5aebdcc929dd19dc472dccc3c1001f825696312f07eb35c20b0d98f6b0158e4d",
 }
-# Grade didática com seis locais internos e dois periféricos por local.
-# O centro é medido duas vezes. Nenhuma inferência sobre a grade do RUSH2A.
+# Educational grid with six internal sites and two peripherals per site.
+# The center is measured twice. No inferences on the RUSH2A grid.
 _GRID = {f"I{i}": (f"P{i}", f"Q{i}") for i in range(6)}
 _LOCI = {"C", *_GRID, *(x for pair in _GRID.values() for x in pair)}
 
 
 def _fixtures():
-    """Gerar casos com erro, perdas, censura e empates. Valores sem origem clínica."""
+    """Generate cases with error, losses, censorship and draws."""
     rng = random.Random(3048)
     rows = []
     for index in range(84):
@@ -104,26 +105,26 @@ def _points(readings):
     groups = defaultdict(list)
     for key, value in readings:
         if key not in _LOCI or type(value) not in (float, int) or not math.isfinite(value):
-            raise ValueError("Local desconhecido ou censura sem dicionário")
+            raise ValueError("Unknown location or censorship without dictionary")
         groups[key].append(value)
     if set(groups) != _LOCI or any(
         len(values) != (2 if key == "C" else 1) for key, values in groups.items()
     ):
-        raise ValueError("Mapa sintético ou duplicação central incompatível")
+        raise ValueError("Synthetic map or incompatible central duplication")
     return {key: fmean(values) for key, values in groups.items()}
 
 
 def _perimetry(base, strict):
     if base["nominal"] != "baseline" or base["month"] != 0 or base["sp_unit"] != "dB":
-        raise ValueError("Tempo ou unidade basal incompatível")
+        raise ValueError("Time or Baseline Unincompatible")
     raw = base["repeats"]
     ids = [r["repeat_id"] for r in raw]
     if len(raw) != 3 or len(set(ids)) != 3 or not all(ids):
-        raise ValueError("Repetições basais inválidas")
+        raise ValueError("Invalid baseline repetitions")
     valid = []
     for r in raw:
         if r["month"] != 0:
-            raise ValueError("Repetição de seguimento no basal")
+            raise ValueError("Repeated baseline follow-up")
         if any(r.get(key) is not True for key in ("grid_ok", "complete", "approved")):
             continue
         if type(r.get("reliability")) not in (int, float) or not 0 <= r["reliability"] <= 30:
@@ -136,7 +137,7 @@ def _perimetry(base, strict):
         record["points"] = _points(record.pop("readings"))
         valid.append(record)
     if strict and len(valid) != 3:
-        raise ValueError("Sensibilidade exige três repetições válidas")
+        raise ValueError("Sensitivity requires three valid repetitions")
     averaged = contract.baseline_mean(valid, kind=_KIND)
     return dict(base, repeats=valid, sp_mean=fmean(averaged.values())), averaged
 
@@ -165,10 +166,10 @@ def _followup(visits, code, eye):
         or any(not v.get("visit_id") for v in pool)
         or len(set(v["visit_id"] for v in pool)) != len(pool)
     ):
-        raise ValueError("Visita ausente ou ambígua")
+        raise ValueError("Absent or ambiguous visit")
     if not all(math.isfinite(v["month"]) for v in pool):
-        raise ValueError("Mês de visita desconhecido")
-    # Escolher pela data antes de examinar a área observada.
+        raise ValueError("Unknown visit month")
+    # Choose by date before examining the observed area.
     candidate = min(pool, key=lambda v: (abs(v["month"] - 48), v["visit_id"]))
     if abs(candidate["month"] - 48) > 6:
         return None
@@ -178,7 +179,7 @@ def _followup(visits, code, eye):
 
 def _selection(rows, strict=False):
     if len({r["code"] for r in rows}) != len(rows):
-        raise ValueError("Chave sintética repetida")
+        raise ValueError("Repeated synthetic key")
     flow = dict(
         total=len(rows),
         eligible=0,
@@ -210,7 +211,7 @@ def _selection(rows, strict=False):
         try:
             eye = contract.study_eye(row["eyes"], kind=_KIND)
             if b["participant_id"] != code or b["eye_id"] != eye:
-                raise ValueError("Vínculo basal ambíguo")
+                raise ValueError("Ambiguous basal link")
             flow["eye"] += 1
             stage = "quality"
             for r in b["repeats"]:
@@ -239,7 +240,7 @@ def _selection(rows, strict=False):
             flow["followup"] += 1
             if end is None:
                 stage = "window"
-                raise ValueError("Nenhuma visita na janela")
+                raise ValueError("No visitors in the window")
             flow["window"] += 1
             flow["complete"] += 1
             complete = True
@@ -268,34 +269,34 @@ def _ols(train_x, train_y, test_x):
     mean = train_x.mean(axis=0)
     scale = train_x.std(axis=0)
     if np.any(scale == 0):
-        raise ValueError("Matriz singular")
+        raise ValueError("Singular matrix")
 
     def design(x):
         return np.column_stack((np.ones(len(x)), (x - mean) / scale))
 
     coef, _, rank, _ = np.linalg.lstsq(design(train_x), train_y, rcond=None)
     if rank != train_x.shape[1] + 1:
-        raise ValueError("Matriz singular")
+        raise ValueError("Singular matrix")
     return design(test_x) @ coef
 
 
 def _predict(cohort):
     if len(cohort) < 50:
-        raise ValueError("Menos de 50 casos completos")
+        raise ValueError("Less than 50 complete cases")
     ids, x, y, _, _ = zip(*cohort)
     if len(set(ids)) != len(cohort):
-        raise ValueError("Repetição de unidade sintética")
+        raise ValueError("Synth unit repeater")
     splits = contract.participant_folds(ids, kind=_KIND)
     groups = np.array([splits[k] for k in ids])
     x, y = np.asarray(x, float), np.asarray(y, float)
     if not np.isfinite(x).all() or not np.isfinite(y).all():
-        raise ValueError("Matriz não finita")
+        raise ValueError("Non-finite matrix")
     values = {"P": x[:, 0].copy(), "B": np.empty_like(y), "A": np.empty_like(y)}
     quartiles = np.empty(len(y), int)
     for k in range(5):
         test = groups == k
         if test.sum() < 10:
-            raise ValueError("Menos de dez casos por partição de teste")
+            raise ValueError("Less than ten cases per test partition")
         train = ~test
         cutoffs = np.quantile(x[train, 0], [0.25, 0.50, 0.75])
         quartiles[test] = np.searchsorted(cutoffs, x[test, 0])
@@ -388,10 +389,10 @@ def _round(obj):
 
 
 def report():
-    """Sem argumento, arquivo de participantes, imagem, autorização ou modo clínico."""
+    """No argument, no participant files, no image, no consent, no clinical mode."""
     for path, expected in _FILES.items():
         if sha256((ROOT / path).read_bytes()).hexdigest() != expected:
-            raise ValueError("Revisar versão do contrato RUSH2A")
+            raise ValueError("Review contract version RUSH2A")
     rows = _fixtures()
     return _round(
         dict(

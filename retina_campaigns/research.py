@@ -1,4 +1,4 @@
-"""Planejamento e síntese. Recebem apenas observações e o plano declarado."""
+"""Planning and synthesis. They receive only observations and the plan stated."""
 
 from collections import Counter
 from statistics import fmean
@@ -9,7 +9,7 @@ from .evidence import assess, library
 
 
 def policy_metrics(history):
-    # Métricas descritivas de exploração, sem eleger um mecanismo.
+    # Descriptive exploration metrics, without electing a mechanism.
     challenges = [r["test"] for r in history if r["test"] and r["test"]["gain"] is not None]
     return dict(
         designs=len(set(r["design"]["design_id"] for r in history)),
@@ -22,9 +22,9 @@ def policy_metrics(history):
 
 def compare(campaigns):
     if len(campaigns) < 2 or any(not c.get("report") for c in campaigns):
-        raise ValueError("Selecione campanhas finalizadas.")
+        raise ValueError("Select finished campaigns.")
     if len({c["id"] for c in campaigns}) != len(campaigns):
-        raise ValueError("Selecione campanhas distintas.")
+        raise ValueError("Select distinct campaigns.")
 
     def budget(c):
         return (
@@ -35,9 +35,9 @@ def compare(campaigns):
         )
 
     if any(budget(c) != budget(campaigns[0]) for c in campaigns):
-        raise ValueError("Compare na mesma missão, semente, versão, orçamento, comparadores e tamanho.")
+        raise ValueError("Compare on the same mission, seed, version, budget, comparators and size.")
 
-    # Compare a mesma família linear em observações reservadas idênticas.
+    # Compare the same linear family in identical reserved observations.
     def test_mae(c):
         return {
             (x["line"], x["mechanism"], x["test_sha256"]): x["mae"]
@@ -86,7 +86,7 @@ def diagnose(p, history, approved):
             item = {**model, "line": k, "mechanism": m, "observable": OBS[k]}
             item["proposal"] = fingerprint(item)
             models.append(item)
-        # Sensibilidade da observação entre extremos, jamais do estado oculto.
+        # Sensitivity of observation between extremes, never from the hidden state.
         end = [r for r in rows if r["time"] == 4]
         if end:
             lo = min(end, key=lambda r: r["strength"])

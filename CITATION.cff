@@ -1,8 +1,7 @@
 cff-version: 1.2.0
 message: >-
-  Se você usar este software, cite-o com os metadados deste arquivo.
   If you use this software, please cite it using the metadata from this file.
-title: "Retinose pigmentar • biblioteca de pesquisa"
+title: "Retinitis Pigmentosa Research Library"
 type: software
 authors:
   - family-names: "Nepomuceno"
@@ -12,5 +11,5 @@ url: "https://github.com/danielnepo1/retinose-pigmentar"
 license: PolyForm-Noncommercial-1.0.0
 date-released: "2026-12-25"
 abstract: >-
-  Biblioteca pública de pesquisa em português sobre retinose pigmentar,
-  preservação da visão, regeneração e recuperação funcional.
+  Research library on retinitis pigmentosa, vision preservation, retinal
+  regeneration and functional recovery. Computational research only.

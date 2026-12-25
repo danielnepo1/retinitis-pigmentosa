@@ -1,4 +1,4 @@
-"""Encerrar o executor de uma base temporária e conferir a retomada em outro processo."""
+"""Close the executioner of a temporary basis and retake in another process."""
 
 import json
 from pathlib import Path
@@ -43,7 +43,7 @@ def restart():
         cli("export", uid, str(folder / "run.zip"))
         fresh = json.loads(cli("verify", str(folder / "run.zip")))
         assert fresh["status"] == "PASS" and fresh["checksum"] == trial["checksum"]
-        print("PASS · SIGKILL após", count, "ensaios ·", fresh["checksum"])
+        print('PASS · SIGKILL after', count, 'assays ·', fresh["checksum"])
 
 
 if __name__ == "__main__":
