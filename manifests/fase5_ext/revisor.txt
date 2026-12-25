@@ -1,0 +1,22 @@
+Fontes · S2, 34 trocas e Manian, 57 entradas
+dirigido posição MAE {'M0': 0.48799, 'mediana': 0.46909, 'T': 0.30748, 'B': 0.49893, 'M3': 0.42834}
+dirigido segmento MAE {'M0': 0.50317, 'mediana': 0.52667, 'T': 0.30378, 'B': 0.54734, 'M3': 0.5169}
+colônias posição MAE {'M0': 0.2657, 'mediana': 0.27205, 'T': 0.28139, 'B': 0.39858, 'M3': 0.42124}
+colônias segmento MAE {'M0': 0.25842, 'mediana': 0.26219, 'T': 0.27952, 'B': 0.41952, 'M3': 0.43896}
+Transferência · T < 0,70 no teste ['G188E']
+colônias transferência MAE {'M0': 0.2686, 'mediana': 0.3863, 'T': 0.2768, 'B': 0.49197, 'M3': 0.44945}
+colônias sem fundo posição MAE {'M0': 0.31884, 'mediana': 0.32762, 'T': 0.33936, 'B': 0.48318, 'M3': 0.51183}
+colônias sem fundo segmento MAE {'M0': 0.30999, 'mediana': 0.31543, 'T': 0.33709, 'B': 0.50276, 'M3': 0.52762}
+colônias sem fundo transferência MAE {'M0': 0.28776, 'mediana': 0.37524, 'T': 0.32693, 'B': 0.52121, 'M3': 0.49561}
+RHO · 800 previsões, 32 linhas de desempenho e 32 contrastes com limites percentis
+PIONEER · 3 cenários, ambos os sinais possíveis
+Energia · P4, duas escalas e intervalo do ganho proporcional
+Arr3 · ganho de ATP frente a 1, omitindo um braço por vez {'no RPE': -0.079, '1,9-DDF': -0.00492, 'Shikonin': -0.11779, 'FCCP': 0.04963}
+CLRN1 · SOX9/VIM, omissões B7 1.6562 2.1029
+CLRN1 · SOX9/VIM, omissões E11 0.7599 1.2066
+CLRN1 · SOX9/VIM, omissões G8 -0.3256 0.3469
+CLRN1 · SOX9/VIM, omissões USH1C-1 0.2127 0.7588
+RNA · CLRN1 a partir de contagens agregadas e estados por arquivo
+EPR · 48 contrastes pareados a partir das matrizes de RNA
+RHO · 2.000 reajustes com pesos no painel dirigido
+RNA · 21 organoides, glia e CLRN1 a partir das matrizes

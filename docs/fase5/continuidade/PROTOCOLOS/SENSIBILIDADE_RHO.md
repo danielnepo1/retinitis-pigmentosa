@@ -1,0 +1,7 @@
+# Diagnósticos após observar os resultados de Scott
+
+24/12/2026 UTC. Conhecidos os 9/23 casos com tráfego ≥0,70 e sinal <0,70 na tabela dirigida e a falha de transferência nas 20 posições. Não alterar o teste, o desfecho, a amostra principal ou a comparação de referência. Usar apenas como análise de fragilidade.
+
+- Verificar quão dependente é a classificação de uma medida pontual. Exibir para cada troca se T ± 1,96 EP e o intervalo de Scott ficam inteiramente no mesmo lado dos respectivos cortes pontuais. É um diagnóstico de margem sem correção de multiplicidade ou validação da distribuição dos erros.
+- Verificar a influência do crescimento ruim em S5.3, removendo I75T e N111I em uma sensibilidade. Verificar a escala de S5.2 e S5.4 usando cada extremo observado dos controles de plasmídeo simultaneamente em todas as tabelas. Aplicar as mesmas regras de colapso e descrever a faixa de contagens. Sem refazer a regressão para escolher um normalizador.
+- Reter os testes por posição e por segmento do protocolo principal. No painel dirigido, quantificar a incerteza do reajuste para B, M3, média e T. Reamostrar 2.000 vezes as 33 posições com reposição, semente 5106, usar a multiplicidade de cada posição no ajuste e na avaliação, omitir todas as cópias de uma posição no mesmo teste. Informar percentis 2,5 e 97,5 de B−M3 e média−T. Este intervalo exploratório não corrige a seleção dos mutantes, a variabilidade do ensaio ou a multiplicidade.

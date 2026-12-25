@@ -1,0 +1,75 @@
+{
+  "hypothesis_id": "LAB-B",
+  "model_id": "B",
+  "model_version": "1.0",
+  "protocol_version": "1.0",
+  "mode": "SINTÉTICO",
+  "research_question": "Elevar a capacidade altera a fração de ATP frente à persistência?",
+  "biological_context": "H01 · compartimento energético abstrato",
+  "initial_state": {
+    "G": 1.05,
+    "L": 1.05,
+    "P": 0.2,
+    "C": 0.0,
+    "N": 0.6050000000000001,
+    "H": 0.495,
+    "A": 0.4,
+    "D": 0.6
+  },
+  "units": {
+    "G": "adimensional",
+    "L": "adimensional",
+    "P": "adimensional",
+    "C": "adimensional",
+    "N": "adimensional",
+    "H": "adimensional",
+    "A": "adimensional",
+    "D": "adimensional"
+  },
+  "mechanism": "M3",
+  "intervention_or_parameter_change": {
+    "name": "Incremento relativo de capacidade",
+    "strength": 0.35,
+    "start": 0
+  },
+  "comparison_groups": [
+    "controle",
+    "cenario"
+  ],
+  "experimental_unit": "Unidade virtual pareada por réplica",
+  "controls": [
+    "Sem mudança",
+    "Branco 0",
+    "Padrão 1"
+  ],
+  "observation_schedule": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "time_unit": "τ",
+  "unit": "u.a.",
+  "instrument_ids": [
+    "atp",
+    "nad"
+  ],
+  "primary_endpoint": "A",
+  "analysis_plan": "Diferenças pareadas finais em τ=4, média e quantis empíricos 2,5–97,5%. Referência Δ=0.",
+  "calibration_data": "Escala sintética 0–1. Sem ajuste biológico.",
+  "held_out_validation_data": "Feng RCS e P4 em análises distintas, com previsões congeladas.",
+  "falsification_criterion": "Se Δ ATP ≤ 0,04, ganho acima do ruído não demonstrado no cenário.",
+  "uncertainty_plan": "Variação inicial uniforme ±0,02 por unidade. Erro de leitura independente uniforme ±0,01. Sem imputação.",
+  "resource_budget": {
+    "replicas": 8,
+    "max_readings": 1024
+  },
+  "seed": 42,
+  "solver_config": {
+    "method": "balanço sequencial",
+    "step": 0.02,
+    "atol": 1e-10,
+    "rtol": 0
+  }
+}

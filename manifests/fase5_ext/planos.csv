@@ -1,0 +1,6 @@
+tipo,versao,arquivo,bytes,sha256,url
+original,1.5.1,Clinical study protocol E19-01 v1.5.1.pdf,645011,21ec8f6ee0d65ee4fa57458f61dddc07a9893dcd6829331bfa4854414051a060,https://doi.org/10.17632/963bbxfx9s.1
+final,2.3,Clinical study protocol E19-01 v2.3.pdf,658636,19195432b658c8d670e03e7f1aa2ef39b5cb4fc0eae3a1f4368d8f4dcf8ff87a,https://doi.org/10.17632/963bbxfx9s.1
+emendas,1.5.1 a 2.3,Clinical study protocol summary of changes.pdf,164257,0297e7ee6c61ee3140e344c7da622962d44d9a2cd2e453946c3e4989a9f956c8,https://doi.org/10.17632/963bbxfx9s.1
+sap2,2.0,Final_SAP_English_translated_version_including_summary_of_changes.pdf,493448,066af1dcb7bb4f92fbb7dafb6713400fa7d2c513919105c11a5b1512b5901930,https://doi.org/10.17632/963bbxfx9s.1
+sap1,1.0,Original_SAP_English_translated_version.pdf,453122,32a4467e496183b698c364df7b7c08c360fcf1407034f70b4750c757007a48bf,https://doi.org/10.17632/963bbxfx9s.1

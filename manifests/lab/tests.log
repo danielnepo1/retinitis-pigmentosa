@@ -1,0 +1,35 @@
+test_aggregate_readout (test_archive.Archives.test_aggregate_readout) ... ok
+test_quality (test_archive.Archives.test_quality) ... ok
+test_reject_new_data_and_corruption (test_archive.Archives.test_reject_new_data_and_corruption) ... ok
+test_confounded_capacity_and_null (test_energia.H01.test_confounded_capacity_and_null) ... ok
+test_conservation_and_resume (test_energia.H01.test_conservation_and_resume) ... ok
+test_invalid (test_energia.H01.test_invalid) ... ok
+test_null_and_missing_assay (test_energia.H01.test_null_and_missing_assay) ... ok
+test_parity (test_energia.H01.test_parity) ... ok
+test_study_replay (test_energia.H01.test_study_replay) ... ok
+test_budget_and_boundaries (test_engine.Engine.test_budget_and_boundaries) ... ok
+test_cache_and_concurrency (test_engine.Engine.test_cache_and_concurrency) ... ok
+test_competitors_and_comparison (test_engine.Engine.test_competitors_and_comparison) ... ok
+test_controls_and_unknowns (test_engine.Engine.test_controls_and_unknowns) ... ok
+test_files (test_engine.Engine.test_files) ... ok
+test_ledger (test_engine.Engine.test_ledger) ... ok
+test_no_future_readout_or_stale_code (test_engine.Engine.test_no_future_readout_or_stale_code) ... ok
+test_observation (test_engine.Engine.test_observation) ... ok
+test_resume_replay (test_engine.Engine.test_resume_replay) ... ok
+test_schedule_and_addressing (test_engine.Engine.test_schedule_and_addressing) ... ok
+test_duplicate_pool_rejected (test_glia_lab.GliaTest.test_duplicate_pool_rejected) ... ok
+test_equal_projection_does_not_choose_mechanism (test_glia_lab.GliaTest.test_equal_projection_does_not_choose_mechanism) ... ok
+test_inputs_and_determinism (test_glia_lab.GliaTest.test_inputs_and_determinism) ... ok
+test_invalid_design (test_glia_lab.GliaTest.test_invalid_design) ... ok
+test_pools_and_threshold (test_glia_lab.GliaTest.test_pools_and_threshold) ... ok
+test_primary_rejected_with_each_control (test_glia_lab.GliaTest.test_primary_rejected_with_each_control) ... ok
+test_constant_control (test_rho_lab.RhoTest.test_constant_control) ... ok
+test_perturbing_both_labels_at_position_164 (test_rho_lab.RhoTest.test_perturbing_both_labels_at_position_164) ... ok
+test_position_weights_and_held_out (test_rho_lab.RhoTest.test_position_weights_and_held_out) ... ok
+test_reference_and_collapse (test_rho_lab.RhoTest.test_reference_and_collapse) ... ok
+test_scott_is_not_chen (test_rho_lab.RhoTest.test_scott_is_not_chen) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.831s
+
+OK

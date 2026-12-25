@@ -1,0 +1,68 @@
+{
+  "hypothesis_id": "LAB-A",
+  "model_id": "A",
+  "model_version": "1.0",
+  "protocol_version": "1.0",
+  "mode": "SINTÉTICO",
+  "research_question": "Um aumento isolado de tráfego acompanha o sinal de RHO?",
+  "biological_context": "RHO · localização, abundância e sinal independentes",
+  "initial_state": {
+    "abundancia": 0.8,
+    "dobramento": null,
+    "trafego": 0.25,
+    "sinal": 0.3
+  },
+  "units": {
+    "abundancia": "u.a.",
+    "dobramento": "u.a.",
+    "trafego": "u.a.",
+    "sinal": "u.a."
+  },
+  "mechanism": "linear",
+  "intervention_or_parameter_change": {
+    "name": "Incremento de tráfego",
+    "strength": 0.35,
+    "start": 0
+  },
+  "comparison_groups": [
+    "controle",
+    "cenario"
+  ],
+  "experimental_unit": "Unidade virtual pareada por réplica",
+  "controls": [
+    "Sem mudança",
+    "Branco 0",
+    "Padrão 1"
+  ],
+  "observation_schedule": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "time_unit": "τ",
+  "unit": "u.a.",
+  "instrument_ids": [
+    "surface",
+    "signal",
+    "protein"
+  ],
+  "primary_endpoint": "sinal",
+  "analysis_plan": "Diferenças pareadas finais em τ=4, média e quantis empíricos 2,5–97,5%. Referência Δ=0.",
+  "calibration_data": "Escala sintética 0–1. Sem ajuste biológico.",
+  "held_out_validation_data": "Painel de Scott por posição para reanálise. Chen Light bloqueado.",
+  "falsification_criterion": "Se Δ tráfego > 0,04 e |Δ sinal| ≤ 0,04, rejeitar acoplamento obrigatório no cenário.",
+  "uncertainty_plan": "Variação inicial uniforme ±0,02 por unidade. Erro de leitura independente uniforme ±0,01. Sem imputação.",
+  "resource_budget": {
+    "replicas": 8,
+    "max_readings": 1024
+  },
+  "seed": 42,
+  "solver_config": {
+    "method": "afim exato",
+    "step": 1,
+    "atol": 1e-10,
+    "rtol": 0
+  }
+}

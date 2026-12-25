@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#06202a" />
+    <title>Retina Lab · Bancada virtual</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="iris.svg" />
+    <script defer src="lab.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a href="#bancada" class="brand"
+          ><img src="iris.svg" width="37" height="37" alt="" />Retina<span
+            >Lab</span
+          ></a
+        >
+        <nav aria-label="Laboratório"></nav>
+        <div class="connect"><span class="led"></span>Motor ativo</div>
+        <button
+          class="iconBtn"
+          aria-label="Guia do laboratório"
+          data-action="guide"
+        >
+          <svg class="ic"><use href="icons.svg#circle-help" /></svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main"><p>Carregando laboratório…</p></main>
+    <footer class="wrap">
+      <span>Retina Lab Engine · v1.0</span
+      ><span>Pesquisa computacional · Sem uso clínico</span>
+    </footer>
+    <dialog aria-labelledby="modal-title"></dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

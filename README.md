@@ -2,6 +2,14 @@
 
 **24 de dezembro de 2026** · Pesquisa em português sobre preservação da visão, regeneração e recuperação funcional.
 
+## Fase 5 · Continuidade da validação funcional
+
+[**Relatório atualizado e decisões**](docs/fase5/continuidade/RELATORIO_FINAL.md) · [Resumo em PDF](relatorios/Fase5-continuidade.pdf) · [Painel offline atualizado](Painel-fase5.html) · [Inventário dos 70 itens](docs/fase5/continuidade/ESTADO_FINAL.csv) · [Reprodução](docs/fase5/continuidade/REPRODUZIR.md) · [Parecer](docs/fase5/continuidade/PARECER.md) · [Acesso e minutas](docs/fase5/continuidade/PENDENCIAS_ACESSO.md)
+
+Em Scott, nove das 23 trocas de rodopsina com tráfego ≥0,70 tiveram sinal sob luz abaixo de 0,70 no ensaio em levedura. A previsão ampliada errou mais que a média simples em 20 posições de outro painel. O teste primário de Chen continua aguardando o Dataset S02. A continuidade acrescenta medições metabólicas conjuntas de retina, 21 organoides em dois novos estudos, EPR humano, análises de ASCL1 e YAP e uma auditoria dos desfechos de transplante e optogenética.
+
+O [registro dos resultados negativos](docs/fase5/continuidade/RESULTADOS_NEGATIVOS.md) preserva os limites de cada evidência. O novo painel contém as edições anteriores. Os arquivos históricos continuam disponíveis abaixo.
+
 ## Fase 5 · Validação funcional e mecanismos
 
 [**Relatório e decisões de pesquisa**](docs/fase5/RELATORIO_FINAL.md) · [Resumo de três páginas](relatorios/Fase5-resumo.pdf) · [Painel offline](Painel.html) · [Reproduzir](docs/fase5/REPRODUZIR.md) · [Resultados negativos](docs/fase5/RESULTADOS_NEGATIVOS.md) · [Acessos](docs/fase5/PENDENCIAS_ACESSO.md)

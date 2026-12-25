@@ -1,5 +1,7 @@
 # Fase 5 · Da expressão de superfície à função visual
 
+> **[Ler a continuidade da Fase 5](continuidade/RELATORIO_FINAL.md)** com os novos ensaios de sinalização, medições metabólicas, análises de RNA e auditoria clínica. [Painel atualizado](../../Painel-fase5.html) · [Resumo executivo](../../relatorios/Fase5-continuidade.pdf) · [Inventário consolidado](continuidade/ESTADO_FINAL.csv). Abaixo está o relatório da primeira edição.
+
 **24 de dezembro de 2026** · [Resumo executivo em PDF](../../relatorios/Fase5-resumo.pdf) · [Painel offline](../../Painel.html) · [Dados derivados](../../resultados/fase5/) · [Reproduzir](REPRODUZIR.md) · [Revisão adversarial](REVISAO.md)
 
 **Decisão principal.** Obter a tabela final de sinalização de Chen é o próximo passo com maior capacidade de mudar a interpretação dos dados de rodopsina. Na comparação executável entre dois ensaios de superfície, a resposta a YC-001 não demonstrou ganho de previsão em posições novas. Uma leitura funcional complementar encontrou uma substituição mapeável para a qual velocidade e amplitude de ativação contam histórias diferentes. Ainda falta saber se a proteína que chega à superfície responde adequadamente à luz em uma grande série de variantes.

@@ -1,0 +1,80 @@
+{
+  "hypothesis_id": "LAB-C",
+  "model_id": "C",
+  "model_version": "1.0",
+  "protocol_version": "1.0",
+  "mode": "SINTÉTICO",
+  "research_question": "O marcador distingue proliferação isolada de diferenciação?",
+  "biological_context": "Glia de Müller · reserva e integração independentes",
+  "initial_state": {
+    "sobrevivencia": 0.65,
+    "glia": 0.8,
+    "ciclo": 0.1,
+    "marcador": 0.2,
+    "novas": 0.0,
+    "diferenciacao": 0.0,
+    "integracao": 0.0,
+    "funcao": 0.35,
+    "assistida": 0.0,
+    "organizacao": null
+  },
+  "units": {
+    "sobrevivencia": "u.a.",
+    "glia": "u.a.",
+    "ciclo": "u.a.",
+    "marcador": "u.a.",
+    "novas": "u.a.",
+    "diferenciacao": "u.a.",
+    "integracao": "u.a.",
+    "funcao": "u.a.",
+    "assistida": "u.a.",
+    "organizacao": "u.a."
+  },
+  "mechanism": "linear",
+  "intervention_or_parameter_change": {
+    "name": "Incremento de marcador e ciclo",
+    "strength": 0.35,
+    "start": 0
+  },
+  "comparison_groups": [
+    "controle",
+    "cenario",
+    "rival"
+  ],
+  "experimental_unit": "Unidade virtual pareada por réplica",
+  "controls": [
+    "Sem mudança",
+    "Branco 0",
+    "Padrão 1"
+  ],
+  "observation_schedule": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "time_unit": "τ",
+  "unit": "u.a.",
+  "instrument_ids": [
+    "marker",
+    "survival"
+  ],
+  "primary_endpoint": "marcador",
+  "analysis_plan": "Diferenças pareadas finais em τ=4, média e quantis empíricos 2,5–97,5%. Referência Δ=0.",
+  "calibration_data": "Escala sintética 0–1. Sem ajuste biológico.",
+  "held_out_validation_data": "Sem validação funcional pareada. RPGR e PRPF31 separados.",
+  "falsification_criterion": "Se |Δ marcador entre rivais| ≤ 0,04, marcador insuficiente no cenário.",
+  "uncertainty_plan": "Variação inicial uniforme ±0,02 por unidade. Erro de leitura independente uniforme ±0,01. Sem imputação.",
+  "resource_budget": {
+    "replicas": 8,
+    "max_readings": 1024
+  },
+  "seed": 42,
+  "solver_config": {
+    "method": "afim exato",
+    "step": 1,
+    "atol": 1e-10,
+    "rtol": 0
+  }
+}
