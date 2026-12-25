@@ -72,10 +72,16 @@ def fase3():
         **{k:table('simulacoes/'+k+'.csv') for k in ('cenarios','interacoes','prioridades')})
     return (HERE/'fase3.html').read_text().replace('__DADOS3__',pack(data))
 
+def fase5():
+    dados = dict(rotas=rows(BASE/'docs/fase5/MECANISMOS.csv'),
+                 perguntas=rows(BASE/'docs/fase5/ESTADO_FINAL.csv'))
+    return (HERE/'fase5/painel.html').read_text().replace('__DADOS5__', pack(dados))
+
+
 def html():
     base=initial()
     template=(HERE/'painel.html').read_text()
-    return (template.replace('__FASE3__',fase3()).replace('__MAPA__',(HERE/'mapa.js').read_text())
+    return (template.replace('__FASE5__',fase5()).replace('__FASE3__',fase3()).replace('__MAPA__',(HERE/'mapa.js').read_text())
             .replace('__EXTRA__',pack(extra(base))).replace('__DADOS__',pack(base)))
 
 

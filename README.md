@@ -2,6 +2,12 @@
 
 **24 de dezembro de 2026** · Pesquisa em português sobre preservação da visão, regeneração e recuperação funcional.
 
+## Fase 5 · Validação funcional e mecanismos
+
+[**Relatório e decisões de pesquisa**](docs/fase5/RELATORIO_FINAL.md) · [Resumo de três páginas](relatorios/Fase5-resumo.pdf) · [Painel offline](Painel.html) · [Reproduzir](docs/fase5/REPRODUZIR.md) · [Resultados negativos](docs/fase5/RESULTADOS_NEGATIVOS.md) · [Acessos](docs/fase5/PENDENCIAS_ACESSO.md)
+
+O teste externo em 102 trocas de RHO não demonstrou ganho ao incluir a resposta a YC-001. A pergunta sobre sinalização sob luz ainda depende da tabela de Chen. Processamos os organoides RPGR, comparamos IDUA em dois atlas e confrontamos modelos de energia com medições experimentais. [O inventário](docs/fase5/ESTADO_FINAL.csv) preserva os estados anteriores. No painel, expanda **Fase 5** para explorar as evidências e os elos ainda hipotéticos de oito percursos.
+
 ## Fase 4 · Validação e limites das hipóteses
 
 [**Relatório dos cinco eixos**](docs/fase4/RELATORIO_FINAL.md) · [Resumo executivo em PDF](relatorios/Fase4-resumo.pdf) · [RHO](docs/fase4/RHO.md) · [Reproduzir e conferir](docs/fase4/REPRODUZIR.md) · [Resultados negativos](docs/fase4/RESULTADOS_NEGATIVOS.md) · [Acesso pendente](docs/fase4/PENDENCIAS_ACESSO.md)

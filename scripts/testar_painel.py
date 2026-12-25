@@ -25,6 +25,29 @@ def check(browser,w):
     page.locator('article summary').first.click()
     assert 'Müller' in page.locator('article details').first.text_content()
     fit()
+    page.locator('#fase5 > summary').click()
+    assert '0,4213' in page.locator('#achado5').text_content()
+    count = 0
+    for option in ('Preservação', 'Regeneração', 'Via alternativa'):
+        page.locator('#obj5').select_option(option)
+        for index in range(page.locator('#estudo5 option').count()):
+            page.locator('#estudo5').select_option(index=index)
+            assert page.locator('#elos5 li').count() == 5
+            assert len(page.locator('#achado5').text_content()) > 60
+            count += 1
+            fit()
+    assert count == 8
+    page.locator('#fase5 > details > summary').click()
+    assert 'Dataset S2' in page.locator('#lista5').text_content()
+    n = 0
+    for i in range(6):
+        page.locator('#filtro5').select_option(index=i)
+        n += page.locator('#lista5 details').count()
+        page.locator('#lista5 summary').first.click()
+        fit()
+    assert n == 53
+    page.locator('#fase5 > summary').click()
+    print(w, 'px · Fase 5, oito mecanismos, 53 entradas e seis filtros OK')
     page.locator('#fase3 > summary').click()
     def choose3(index):
         page.locator('#trilhas3 button').nth(index).click()
