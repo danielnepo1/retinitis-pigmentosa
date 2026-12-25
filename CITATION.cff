@@ -9,15 +9,11 @@ authors:
 repository-code: "https://github.com/danielnepo1/retinitis-pigmentosa"
 url: "https://github.com/danielnepo1/retinitis-pigmentosa"
 license: PolyForm-Noncommercial-1.0.0
-version: "1.0.0"
-doi: "10.5281/zenodo.25637326"
+version: "1.1.0"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25637326"
-    description: "Version DOI"
-  - type: doi
     value: "10.5281/zenodo.25637325"
-    description: "Concept DOI"
+    description: "Concept DOI (all versions)"
 date-released: "2026-12-25"
 abstract: >-
   Research library on retinitis pigmentosa, vision preservation, retinal
