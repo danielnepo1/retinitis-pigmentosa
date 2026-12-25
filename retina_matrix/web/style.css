@@ -931,3 +931,122 @@ details {
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+
+/* Estudos v4. O desfecho não muda a ordem, o tamanho ou a cor do estudo. */
+.study-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: var(--gap);
+}
+.study-grid .study {
+  margin: 0;
+  overflow-wrap: anywhere;
+  display: flex;
+  flex-direction: column;
+}
+.study > small {
+  margin-top: 6px;
+}
+.study .chip {
+  white-space: normal;
+}
+.study .study-hypothesis {
+  margin: 16px 0;
+  font-weight: 560;
+  color: var(--ink);
+}
+.study-reason,
+.study details {
+  font-size: 13px;
+}
+.study h4 {
+  margin: 18px 0 0;
+  font-size: 14px;
+}
+.study details {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.study code {
+  display: block;
+  margin-top: 12px;
+}
+.uncertainty {
+  padding: 14px;
+  background: var(--bg);
+  border-radius: 12px;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 5px;
+  container-type: inline-size;
+}
+.uncertainty figcaption {
+  font-weight: 640;
+  font-size: 16px;
+}
+.study-ranges {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0 8px;
+  margin: 10px 0;
+  font-size: 12px;
+}
+.study-ranges > div {
+  display: contents;
+}
+.study-ranges span:last-child {
+  text-align: right;
+}
+.study-track {
+  position: relative;
+  height: 27px;
+  background: linear-gradient(var(--line), var(--line)) center / 100% 1px no-repeat;
+}
+.study-track::before,
+.study-track::after {
+  content: "";
+  position: absolute;
+  height: 100%;
+  left: var(--null);
+  border-left: 1px solid var(--sub);
+}
+.study-track::after {
+  left: var(--target);
+  border-left: 2px dashed #a15413;
+}
+.study-track i,
+.study-track b {
+  position: absolute;
+  top: 50%;
+  height: 6px;
+  min-width: 2px;
+  border-radius: 4px;
+  background: var(--blue);
+  transform: translateY(-50%);
+}
+.study-ranges > div:first-child i,
+.study-track b {
+  background: var(--teal);
+}
+.study-track b {
+  border: 2px solid white;
+  border-radius: 50%;
+  width: 13px;
+  height: 13px;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+@container (width < 280px) {
+  .study-ranges {
+    display: block;
+  }
+  .study-ranges > div {
+    display: grid;
+    grid-template-columns: auto 1fr;
+  }
+  .study-track {
+    order: 1;
+    grid-column: 1 / -1;
+    height: 22px;
+  }
+}

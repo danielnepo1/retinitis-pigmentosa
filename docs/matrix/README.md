@@ -4,6 +4,8 @@ A pergunta desta edição é **quanto a reconstrução erra em uma medida que fi
 
 [Resultados e decisões](RELATORIO.md) · [Catálogo das fontes](CATALOGO.md) · [Auditoria](AUDITORIA.md) · [Código](../../retina_matrix/) · [Testes](../../tests/matrix/) · [Manifesto da edição](../../manifests/matrix/release.json)
 
+[Estudos do Cientista · Matrix v4](CIENTISTA_V4.md) acrescenta uma bancada sintética F1, com pré-registro, instrumentos cegados e auditoria por replay.
+
 ## Primeira execução
 
 Na raiz desta revisão, em Linux com CPython 3.12, crie um ambiente privado. A opção de campanhas com equações isoladas conserva os requisitos de segurança da [v2](../campaigns/README.md).

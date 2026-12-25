@@ -49,6 +49,13 @@ def make_index():
             str(p.relative_to(ROOT)): file_hash(p)
             for p in sorted(
                 list((ROOT / "retina_matrix").glob("*.py"))
+                + list((ROOT / "retina_matrix/bench").glob("*.py"))
+                + list((ROOT / "retina_matrix/scientist").glob("*.py"))
+                + list((DATA / "studies").rglob("*.json"))
+                + list((DATA / "studies").rglob("*.md"))
+                + [ROOT / "retina_lab" / p for p in (
+                    "core/identity.py", "biology/state.py", "adapters/energia.py"
+                )]
                 + list((ROOT / "retina_matrix/web").glob("*"))
                 + [
                     DATA / "energy_traces.json",

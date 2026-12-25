@@ -25,6 +25,7 @@
   "steps": 7,
   "summary": "Auditoria de leitura da onda a no exemplo animal Celeris do projeto ERGAssist.",
   "title": "Eletrorretinografia",
+  "unit": "µV e ms",
   "window_ms": [
     5,
     40

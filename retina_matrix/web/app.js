@@ -1,4 +1,5 @@
 import { createVolume, palette } from "./volume.js";
+import { renderStudies } from "./scientist.js";
 const $ = (s) => document.querySelector(s),
   $$ = (s) => [...document.querySelectorAll(s)];
 const main = $("main"),
@@ -10,6 +11,7 @@ const main = $("main"),
     tecidos: "Tecidos",
     progressao: "Progressão",
     validacao: "Validação",
+    cientista: "Estudos do Cientista",
   };
 const names = {
   oct: "Contornos manuais",
@@ -54,7 +56,7 @@ const link = (url, title) =>
   `<a class="link" target="_blank" rel="noopener noreferrer" href="${url}">${title}</a>`;
 const src = (name, label) =>
   link(
-    "https://github.com/danielnepo1/retinose-pigmentar/blob/lab/matrix-v3/docs/matrix/" +
+    "https://github.com/danielnepo1/retinose-pigmentar/blob/main/docs/matrix/" +
       name +
       ".md",
     label,
@@ -84,9 +86,9 @@ function toast(s) {
   $("#toast").textContent = s;
   timeout = setTimeout(() => ($("#toast").textContent = ""), 4800);
 }
-async function api(route, write = false) {
+async function api(route, write = false, version = 3) {
   const resp = await fetch(
-    "/v3/" + route,
+    `/v${version}/${route}`,
     write
       ? { method: "POST", headers: { "X-Retina": "3" } }
       : { cache: "no-store" },
@@ -649,6 +651,10 @@ async function navigate() {
     location.replace("/v2" + location.hash);
     return;
   }
+  const version = name === "cientista" ? "4.0" : "3.0";
+  $(".lab b").textContent = version;
+  $(".edition").textContent = "Retina Lab · Matrix " + version;
+  document.title = `Matrix ${version} · Retina Lab`;
   $("#topnav").innerHTML = Object.entries(tabs)
     .map(
       ([k, v]) =>
@@ -670,6 +676,18 @@ async function navigate() {
       ]);
       if (ticket !== seq) return;
       await anatomy(...data, ticket);
+    } else if (name === "cientista") {
+      const studies = await api("studies", false, 4);
+      if (ticket !== seq) return;
+      main.innerHTML = top(
+        null,
+        tabs.cientista,
+        "Pesquisa computacional · Sem uso clínico<br>Evidência F1 sintética. A validação biológica exige dados independentes.",
+      );
+      $("#actions").innerHTML =
+        `<div class="actions">${src("CIENTISTA_V4", "Guia de auditoria")}
+         <a class="btn" href="/v4/studies" download="matrix-estudos.json">${ico("download")} Exportar resumos</a></div>`;
+      renderStudies(main, studies);
     } else {
       const pages = {
         rho: ["rho", rho],

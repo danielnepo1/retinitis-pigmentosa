@@ -1,0 +1,97 @@
+{
+  "allocation": {
+    "054e8d4ae4ceaf4f354a9840": "veiculo",
+    "17609d9bd9c129433aaa30e3": "teste",
+    "2bf4a88ea8bc4c876d4cb97c": "veiculo",
+    "35c1f66c1134a76224e38543": "teste",
+    "3709c06d51b03b4c104d9f36": "teste",
+    "4040c914dd925a984846845b": "veiculo",
+    "55685b362fe32f7f6eef6dd5": "teste",
+    "69beb21426d2af7573d41b87": "teste",
+    "6d624cd78a15ed7b81aeab73": "veiculo",
+    "813186697334cd8be77d911e": "veiculo",
+    "94c475032bd1472763f58776": "teste",
+    "9cec90b9100fb830756e4b6b": "teste",
+    "9f1f13643d8dd1c80778e3ed": "veiculo",
+    "a2612aa3405bafef2711d2c3": "teste",
+    "a453511bfd15a440000c2d0e": "teste",
+    "af1c17690148105b54ac01c0": "veiculo",
+    "b3af2aa8a851c6bfdd2405c4": "teste",
+    "b5e9fc08aa4564c41e12df90": "teste",
+    "b8294a823d2ed2d69fbae74f": "veiculo",
+    "c4875a9b821c40d1ffc19db6": "veiculo",
+    "c868afdd638dcd5508768e49": "veiculo",
+    "cd6194a5a2df8e1c7052ae53": "veiculo",
+    "ef7abb27aa635843174d6c08": "veiculo",
+    "ff9833f8bf1c24787f35a553": "teste"
+  },
+  "analysis": {
+    "baseline": {
+      "gain": -0.00027777777777778304,
+      "model_mae": 0.017444444444444446,
+      "null_mae": 0.017166666666666663
+    },
+    "batch_effects": [
+      0.007333333333333192,
+      -0.009666666666666712,
+      -0.03966666666666674,
+      -0.01200000000000001
+    ],
+    "ci": [
+      -0.03730208333333335,
+      0.006127083333333312
+    ],
+    "controls": {
+      "teste": 0.8305,
+      "veiculo": 0.8440000000000001
+    },
+    "controls_ci": {},
+    "controls_sensitivity": {},
+    "counts": {
+      "abaixo_ld": 0,
+      "ausente": 3,
+      "ok": 45,
+      "saturado": 0,
+      "zero": 0
+    },
+    "effect": -0.013500000000000068,
+    "n": {
+      "teste": 12,
+      "veiculo": 12
+    },
+    "reason": "O IC e os cenários não separam o efeito da margem de modo robusto.",
+    "sensitivity": {
+      "batch": [
+        -0.020444444444444487,
+        -0.004777777777777843
+      ],
+      "missing": [
+        -0.08150000000000002,
+        0.04349999999999998
+      ],
+      "noise": [
+        -0.03755206056544887,
+        0.010552060565448738
+      ]
+    },
+    "unit": "u.a.",
+    "verdict": "INCONCLUSIVO"
+  },
+  "blinded": false,
+  "classification": "PRÉ-REGISTRADA",
+  "clinical_n": 0,
+  "domain": "F1 sintético · Apenas o cenário, a janela e os instrumentos registrados. Sem calibração biológica.",
+  "evidence": "F1",
+  "hypothesis": "Após estresse de intensidade 0,6 entre 1 e 2 τ, o índice energético em 3 τ ainda está mais de 0,06 u.a. abaixo do controle.",
+  "kind": "evaluation",
+  "notice": "Pesquisa computacional · Sem uso clínico",
+  "previous": "f9d5f23ba7ff58ee108aa968ec8453510bcf0d32e7a26adafa9653e535f866d1",
+  "primary": {
+    "direction": "decrease",
+    "margin": 0.06,
+    "model": "energy",
+    "time": 3
+  },
+  "sha256": "39fd1a3040d63bdb91db86aee36b7f01a840d52c16be7212387a0a8c1ace7ec1",
+  "wet_assay": "Comparação longitudinal do sinal relativo de ATeam1.03 com leitura ortogonal de estado energético e controle de deriva. A fluorescência não fornece ATP absoluto. Pré-registrar escala, janela real e margem próprias. Comparar intervenção e controle em novos lotes. O IC integralmente além da margem no sentido de redução sustentaria a previsão. Um IC que exclua tal efeito a derrubaria."
+}
