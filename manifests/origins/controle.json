@@ -1,0 +1,84 @@
+{
+  "batches": 6,
+  "bootstrap": 2000,
+  "budget": {
+    "animals": 96,
+    "credits": 5000,
+    "minutes": 4000
+  },
+  "groups": [
+    {
+      "chaperone": 0,
+      "end": 4,
+      "genotype": "mutant",
+      "glia": 0,
+      "name": "veiculo",
+      "role": "negative",
+      "start": 0,
+      "stress": 0
+    },
+    {
+      "chaperone": 0,
+      "end": 4,
+      "genotype": "mutant",
+      "glia": 1,
+      "name": "glial",
+      "role": "treatment",
+      "start": 0,
+      "stress": 0
+    },
+    {
+      "chaperone": 1,
+      "end": 4,
+      "genotype": "mutant",
+      "glia": 0,
+      "name": "positivo",
+      "role": "positive",
+      "start": 0,
+      "stress": 0
+    },
+    {
+      "chaperone": 0,
+      "end": 4,
+      "genotype": "mutant",
+      "glia": 0,
+      "name": "sham",
+      "role": "sham",
+      "start": 0,
+      "stress": 0
+    }
+  ],
+  "hypothesis": "A intervenção glial aumenta o tráfego de RHO em pelo menos 0,08 u.a. em 3 τ.",
+  "id": "origens-controle",
+  "instrument": {
+    "animal_sd": 0.025,
+    "batch_sd": 0.04,
+    "calibration_failure": 0.0,
+    "drift": 0.002,
+    "lod": 0.015,
+    "missing": 0.0,
+    "noise": 0.01,
+    "resolution": 0.002,
+    "saturation": 1.0,
+    "systematic_loss": 0.0
+  },
+  "models": [
+    "rho",
+    "tissue"
+  ],
+  "n_per_group": 24,
+  "primary": {
+    "direction": "increase",
+    "margin": 0.08,
+    "model": "rho",
+    "time": 3
+  },
+  "rivals": null,
+  "seed": 2651,
+  "technical": 2,
+  "times": [
+    0,
+    1,
+    3
+  ]
+}
