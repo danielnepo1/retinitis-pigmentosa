@@ -1,0 +1,333 @@
+{
+  "environment": {
+    "arch": "x86_64",
+    "implementation": "CPython",
+    "libc": "glibc",
+    "libc_version": "2.41",
+    "python": "3.12.14",
+    "rng": "MT19937 / SHA256 address",
+    "system": "Linux"
+  },
+  "mean_mae": {
+    "fixed": 0.013365867569838253,
+    "adaptive": 0.013365867569838253,
+    "random": 0.010263803608710148
+  },
+  "scores": [
+    {
+      "policy": "fixed",
+      "challenges": 20,
+      "designs": 35,
+      "readings": 5600,
+      "separated": 10,
+      "usable": 3600,
+      "matched": 5,
+      "linear_mae": 0.013367510501995375,
+      "seed": 11,
+      "checksum": "61ff0aa0cb4dc09d1f56c96b5796439d2cf190f14e64c675564f71339f5702e3",
+      "levels": [
+        32,
+        0,
+        31,
+        16,
+        8,
+        23,
+        4
+      ]
+    },
+    {
+      "policy": "adaptive",
+      "challenges": 20,
+      "designs": 35,
+      "readings": 5600,
+      "separated": 10,
+      "usable": 3600,
+      "matched": 5,
+      "linear_mae": 0.013367510501995375,
+      "seed": 11,
+      "checksum": "0f7168495d352a3b40a91852598e02e91277e65e893d34bf14427ffbcd6e6fff",
+      "levels": [
+        32,
+        0,
+        31,
+        16,
+        8,
+        23,
+        4
+      ]
+    },
+    {
+      "policy": "random",
+      "challenges": 10,
+      "designs": 35,
+      "readings": 5600,
+      "separated": 0,
+      "usable": 3598,
+      "matched": 5,
+      "linear_mae": 0.011859569660333906,
+      "seed": 11,
+      "checksum": "78a43efd218b081352fd95ac1d92467eb3d572d227d80f727ef3bd1e7b302d3b",
+      "levels": [
+        32,
+        8,
+        10,
+        16,
+        29,
+        11,
+        13
+      ]
+    },
+    {
+      "policy": "fixed",
+      "challenges": 20,
+      "designs": 35,
+      "readings": 5600,
+      "separated": 10,
+      "usable": 3602,
+      "matched": 5,
+      "linear_mae": 0.013350829132535168,
+      "seed": 17,
+      "checksum": "3cd6840629f4eb433ed7dd795081bd55de28b417ede98a29172d3e5a7bc391c9",
+      "levels": [
+        32,
+        0,
+        31,
+        16,
+        8,
+        23,
+        4
+      ]
+    },
+    {
+      "policy": "adaptive",
+      "challenges": 20,
+      "designs": 35,
+      "readings": 5600,
+      "separated": 10,
+      "usable": 3602,
+      "matched": 5,
+      "linear_mae": 0.013350829132535168,
+      "seed": 17,
+      "checksum": "14ed1feeddb72de45b9093d93f147a64f37d908eb3ead143404478b497bc4fc6",
+      "levels": [
+        32,
+        0,
+        31,
+        16,
+        8,
+        23,
+        4
+      ]
+    },
+    {
+      "policy": "random",
+      "challenges": 10,
+      "designs": 35,
+      "readings": 5600,
+      "separated": 0,
+      "usable": 3598,
+      "matched": 5,
+      "linear_mae": 0.005317415611814373,
+      "seed": 17,
+      "checksum": "a3485191f84b6c6d4a905d9f0e60506b8172898f40cb013894b1879f02a7e7be",
+      "levels": [
+        32,
+        31,
+        27,
+        19,
+        12,
+        23,
+        30
+      ]
+    },
+    {
+      "policy": "fixed",
+      "challenges": 20,
+      "designs": 35,
+      "readings": 5600,
+      "separated": 10,
+      "usable": 3628,
+      "matched": 5,
+      "linear_mae": 0.013358318630539767,
+      "seed": 23,
+      "checksum": "b8a1e2f9eb0d46ae7f77c594837c98fb69f660fa03538549806cc7a82f17bb4c",
+      "levels": [
+        32,
+        0,
+        31,
+        16,
+        8,
+        23,
+        4
+      ]
+    },
+    {
+      "policy": "adaptive",
+      "challenges": 20,
+      "designs": 35,
+      "readings": 5600,
+      "separated": 10,
+      "usable": 3628,
+      "matched": 5,
+      "linear_mae": 0.013358318630539767,
+      "seed": 23,
+      "checksum": "f3a838fa67973e1746f24dd1eeaf54fb14d6a197eee8986ac7d986a5e007460f",
+      "levels": [
+        32,
+        0,
+        31,
+        16,
+        8,
+        23,
+        4
+      ]
+    },
+    {
+      "policy": "random",
+      "challenges": 15,
+      "designs": 35,
+      "readings": 5600,
+      "separated": 4,
+      "usable": 3626,
+      "matched": 5,
+      "linear_mae": 0.014949041666666682,
+      "seed": 23,
+      "checksum": "731f381352de7e752e0db87ab07ae92742a55a4563e87c4aa0a2d651dd927584",
+      "levels": [
+        32,
+        21,
+        16,
+        1,
+        5,
+        15,
+        18
+      ]
+    },
+    {
+      "policy": "fixed",
+      "challenges": 20,
+      "designs": 35,
+      "readings": 5600,
+      "separated": 10,
+      "usable": 3614,
+      "matched": 5,
+      "linear_mae": 0.013383013547574013,
+      "seed": 31,
+      "checksum": "56e89988640e1d4a4289f8b70c1a1f8e879a1f95697ebb85b917b4b2ee3654e0",
+      "levels": [
+        32,
+        0,
+        31,
+        16,
+        8,
+        23,
+        4
+      ]
+    },
+    {
+      "policy": "adaptive",
+      "challenges": 20,
+      "designs": 35,
+      "readings": 5600,
+      "separated": 10,
+      "usable": 3614,
+      "matched": 5,
+      "linear_mae": 0.013383013547574013,
+      "seed": 31,
+      "checksum": "1d38a420f5905b02e2998c804fcb4535ceff27453afeb99111645f21bb574287",
+      "levels": [
+        32,
+        0,
+        31,
+        16,
+        8,
+        23,
+        4
+      ]
+    },
+    {
+      "policy": "random",
+      "challenges": 5,
+      "designs": 35,
+      "readings": 5600,
+      "separated": 4,
+      "usable": 3612,
+      "matched": 5,
+      "linear_mae": 0.00832072387443202,
+      "seed": 31,
+      "checksum": "940944ad7194248a8f710779958dd60e744ebff90bf1ebc5cfbbc1a9d50cd463",
+      "levels": [
+        32,
+        19,
+        17,
+        31,
+        29,
+        13,
+        8
+      ]
+    },
+    {
+      "policy": "fixed",
+      "challenges": 20,
+      "designs": 35,
+      "readings": 5600,
+      "separated": 10,
+      "usable": 3636,
+      "matched": 5,
+      "linear_mae": 0.013369666036546931,
+      "seed": 42,
+      "checksum": "dd3b7d52922925ed324656b8daa0cf0f4a43109708471356e477ef6692c31088",
+      "levels": [
+        32,
+        0,
+        31,
+        16,
+        8,
+        23,
+        4
+      ]
+    },
+    {
+      "policy": "adaptive",
+      "challenges": 20,
+      "designs": 35,
+      "readings": 5600,
+      "separated": 10,
+      "usable": 3636,
+      "matched": 5,
+      "linear_mae": 0.013369666036546931,
+      "seed": 42,
+      "checksum": "6f5727728e9134a5439f8bdf65e7ee4f66c3ac4660d667be5254ab68fe5d8f74",
+      "levels": [
+        32,
+        0,
+        31,
+        16,
+        8,
+        23,
+        4
+      ]
+    },
+    {
+      "policy": "random",
+      "challenges": 20,
+      "designs": 35,
+      "readings": 5600,
+      "separated": 5,
+      "usable": 3626,
+      "matched": 5,
+      "linear_mae": 0.010872267230303758,
+      "seed": 42,
+      "checksum": "24e1452511a8e7bba52410699454069fc36838e6b35ba32c5f2cb4217c7ff6fc",
+      "levels": [
+        32,
+        26,
+        2,
+        9,
+        21,
+        22,
+        23
+      ]
+    }
+  ]
+}

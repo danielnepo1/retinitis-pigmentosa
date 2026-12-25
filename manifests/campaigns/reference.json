@@ -1,0 +1,304 @@
+{
+  "version": "2.0.0",
+  "environment": {
+    "arch": "x86_64",
+    "implementation": "CPython",
+    "libc": "glibc",
+    "libc_version": "2.41",
+    "python": "3.12.14",
+    "rng": "MT19937 / SHA256 address",
+    "system": "Linux"
+  },
+  "campaigns": [
+    {
+      "plan": {
+        "cpu": 120,
+        "disk_mb": 64,
+        "limit": 8,
+        "memory_mb": 512,
+        "mission": "A",
+        "policy": "adaptive",
+        "replicas": 8,
+        "seed": 42
+      },
+      "seal": "5de88b6401ee36df45cdaa1048627ac4aa5643aa8f9dc968bee279f703445d7a",
+      "checksum": "05b735df594d8c96f85bd7cc48ae48403e1c98eeefa8c013d6f4e2bfc63e6745",
+      "count": 8,
+      "reason": "Limite de simulações atingido.",
+      "metrics": {
+        "challenges": 5,
+        "designs": 8,
+        "readings": 1920,
+        "separated": 5,
+        "usable": 1920
+      },
+      "proposals": {
+        "EXPLORATÓRIO": 1,
+        "REFUTADO": 1
+      },
+      "summary": [
+        "7 de 8 cenários com discordância entre tráfego e sinal. Esse comportamento é imposto pelas equações.",
+        "5 desafios de previsão em incrementos novos, 0 sem distinção pela margem sintética."
+      ],
+      "levels": [
+        32,
+        0,
+        31,
+        16,
+        8,
+        23,
+        4,
+        27
+      ]
+    },
+    {
+      "plan": {
+        "cpu": 120,
+        "disk_mb": 64,
+        "limit": 8,
+        "memory_mb": 512,
+        "mission": "C",
+        "policy": "adaptive",
+        "replicas": 8,
+        "seed": 42
+      },
+      "seal": "956323cdcf037ea3c633264126dcf0099f7b8c5addf4f0a3f5608c695f8cea4d",
+      "checksum": "60d52fddd3c9036f51495acf608a5c86ebfa4bdb73b989c100baf5c551cea764",
+      "count": 8,
+      "reason": "Limite de simulações atingido.",
+      "metrics": {
+        "challenges": 5,
+        "designs": 8,
+        "readings": 1920,
+        "separated": 5,
+        "usable": 1920
+      },
+      "proposals": {
+        "EXPLORATÓRIO": 1,
+        "REFUTADO": 1
+      },
+      "summary": [
+        "8 de 8 cenários com ambiguidade do marcador glial. Esse comportamento é imposto pelas equações.",
+        "5 desafios de previsão em incrementos novos, 0 sem distinção pela margem sintética."
+      ],
+      "levels": [
+        32,
+        0,
+        31,
+        16,
+        8,
+        23,
+        4,
+        12
+      ]
+    },
+    {
+      "plan": {
+        "cpu": 120,
+        "disk_mb": 64,
+        "limit": 42,
+        "memory_mb": 512,
+        "mission": "D",
+        "policy": "adaptive",
+        "replicas": 8,
+        "seed": 42
+      },
+      "seal": "a1dc48794f4367c129abcf24eaf0eae0bfeac1f261338aa381e167885b838026",
+      "checksum": "18bc7088b5978c213766f8399c7700a3bb3987449ebc4e722633ac8347635942",
+      "count": 42,
+      "reason": "Limite de simulações atingido.",
+      "metrics": {
+        "challenges": 21,
+        "designs": 42,
+        "readings": 7680,
+        "separated": 15,
+        "usable": 5998
+      },
+      "proposals": {
+        "EXPLORATÓRIO": 7,
+        "INCONCLUSIVO": 5,
+        "REFUTADO": 2
+      },
+      "summary": [
+        "Maior separação final de ATP entre M0–M4 de 0.30213 u.a. no incremento 1.",
+        "M3 e M4 coincidiram com a mesma capacidade. Um ATP final não identifica os dez parâmetros.",
+        "5 de 6 cenários com discordância entre tráfego e sinal. Esse comportamento é imposto pelas equações.",
+        "6 de 6 cenários com ambiguidade do marcador glial. Esse comportamento é imposto pelas equações.",
+        "21 desafios de previsão em incrementos novos, 6 sem distinção pela margem sintética.",
+        "Trajetórias independentes de A, B e C. Não há transformação validada entre os domínios."
+      ],
+      "levels": [
+        32,
+        32,
+        32,
+        0,
+        0,
+        0,
+        31,
+        31,
+        31,
+        16,
+        16,
+        16,
+        8,
+        8,
+        8,
+        23,
+        23,
+        23
+      ]
+    },
+    {
+      "plan": {
+        "cpu": 120,
+        "disk_mb": 64,
+        "limit": 30,
+        "memory_mb": 512,
+        "mission": "B",
+        "policy": "random",
+        "replicas": 8,
+        "seed": 42
+      },
+      "seal": "7fc931ac223d9f4f16d2b759d1faff89d9fee144837e32b26dc5a8c81320682c",
+      "checksum": "b6cb4294b03e5c33130440fe2fdd60b1f37bafb9700c28d87dbfc098e61e30fa",
+      "count": 30,
+      "reason": "Limite de simulações atingido.",
+      "metrics": {
+        "challenges": 15,
+        "designs": 30,
+        "readings": 4800,
+        "separated": 5,
+        "usable": 3108
+      },
+      "proposals": {
+        "EXPLORATÓRIO": 5,
+        "INCONCLUSIVO": 5
+      },
+      "summary": [
+        "Maior separação final de ATP entre M0–M4 de 0.30213 u.a. no incremento 1.",
+        "M3 e M4 coincidiram com a mesma capacidade. Um ATP final não identifica os dez parâmetros.",
+        "15 desafios de previsão em incrementos novos, 10 sem distinção pela margem sintética."
+      ],
+      "levels": [
+        32,
+        26,
+        2,
+        9,
+        21,
+        22
+      ]
+    },
+    {
+      "plan": {
+        "cpu": 120,
+        "disk_mb": 64,
+        "limit": 30,
+        "memory_mb": 512,
+        "mission": "B",
+        "policy": "fixed",
+        "replicas": 8,
+        "seed": 42
+      },
+      "seal": "bd1e3cebd9e3b3ae74e3fb9e9375e512404cf9cb11dee6969c339e47a6687aaa",
+      "checksum": "4406b2fd6f6408496911f96973380972aa6bfb54d79bd3cb4147cdab4c1c5abc",
+      "count": 30,
+      "reason": "Limite de simulações atingido.",
+      "metrics": {
+        "challenges": 15,
+        "designs": 30,
+        "readings": 4800,
+        "separated": 9,
+        "usable": 3118
+      },
+      "proposals": {
+        "EXPLORATÓRIO": 5,
+        "INCONCLUSIVO": 5
+      },
+      "summary": [
+        "Maior separação final de ATP entre M0–M4 de 0.30213 u.a. no incremento 1.",
+        "M3 e M4 coincidiram com a mesma capacidade. Um ATP final não identifica os dez parâmetros.",
+        "15 desafios de previsão em incrementos novos, 6 sem distinção pela margem sintética."
+      ],
+      "levels": [
+        32,
+        0,
+        31,
+        16,
+        8,
+        23
+      ]
+    },
+    {
+      "plan": {
+        "cpu": 120,
+        "disk_mb": 64,
+        "limit": 30,
+        "memory_mb": 512,
+        "mission": "B",
+        "policy": "adaptive",
+        "replicas": 8,
+        "seed": 42
+      },
+      "seal": "2388db489c5144b0c05efdcec7e1c2dc85df6264c812da34aa555d92cb362d16",
+      "checksum": "a361a9df05a858ea078c6c03bfc28039f93136bac763fc34482a44acd58e8737",
+      "count": 30,
+      "reason": "Limite de simulações atingido.",
+      "metrics": {
+        "challenges": 15,
+        "designs": 30,
+        "readings": 4800,
+        "separated": 9,
+        "usable": 3118
+      },
+      "proposals": {
+        "EXPLORATÓRIO": 5,
+        "INCONCLUSIVO": 5
+      },
+      "summary": [
+        "Maior separação final de ATP entre M0–M4 de 0.30213 u.a. no incremento 1.",
+        "M3 e M4 coincidiram com a mesma capacidade. Um ATP final não identifica os dez parâmetros.",
+        "15 desafios de previsão em incrementos novos, 6 sem distinção pela margem sintética."
+      ],
+      "levels": [
+        32,
+        0,
+        31,
+        16,
+        8,
+        23
+      ]
+    }
+  ],
+  "energy_comparison": [
+    {
+      "policy": "random",
+      "challenges": 15,
+      "designs": 30,
+      "readings": 4800,
+      "separated": 5,
+      "usable": 3108,
+      "matched": 5,
+      "linear_mae": 0.011764610837438409
+    },
+    {
+      "policy": "fixed",
+      "challenges": 15,
+      "designs": 30,
+      "readings": 4800,
+      "separated": 9,
+      "usable": 3118,
+      "matched": 5,
+      "linear_mae": 0.011940274758372635
+    },
+    {
+      "policy": "adaptive",
+      "challenges": 15,
+      "designs": 30,
+      "readings": 4800,
+      "separated": 9,
+      "usable": 3118,
+      "matched": 5,
+      "linear_mae": 0.011940274758372635
+    }
+  ]
+}

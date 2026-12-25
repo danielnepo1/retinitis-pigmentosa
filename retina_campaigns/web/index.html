@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f5f8fa" />
+    <title>Retina Lab · Central de pesquisa</title>
+    <link rel="icon" href="/iris.svg" />
+    <link rel="stylesheet" href="/studio/studio.css" />
+    <script type="module" src="/studio/studio.js"></script>
+  </head>
+  <body>
+    <aside>
+      <a class="brand" href="#pesquisador"
+        ><img src="/iris.svg" alt="" />Retina <span>Lab</span><b>2.0</b></a
+      >
+      <nav aria-label="Navegação"></nav>
+      <div class="bottom">
+        <a class="old" href="/v1" target="_blank"
+          >Bancada v1
+          <svg class="ic"><use href="/studio/ui.svg#external-link" /></svg
+        ></a>
+        <button data-action="guide" class="old">
+          Guia do laboratório
+          <svg class="ic"><use href="/studio/ui.svg#circle-help" /></svg>
+        </button>
+      </div>
+    </aside>
+    <div class="content">
+      <header>
+        <button class="icon menu" aria-label="Menu" data-action="menu">
+          <svg class="ic"><use href="/studio/ui.svg#menu" /></svg>
+        </button>
+        <a class="mobilebrand" href="#pesquisador"
+          ><img src="/iris.svg" alt="" />Retina Lab</a
+        >
+        <div class="crumb">
+          <svg class="ic"><use href="/icons.svg#folders" /></svg>Retinose
+          pigmentar <span>/</span> <strong id="location"></strong>
+        </div>
+        <span id="server">Conectando…</span>
+      </header>
+      <main><p>Carregando o laboratório…</p></main>
+      <footer>
+        Retina Lab Engine 2.0
+        <span>Pesquisa computacional · Sem uso clínico</span>
+      </footer>
+    </div>
+    <div id="shade"></div>
+    <dialog aria-labelledby="dialogTitle"></dialog>
+    <div role="status" id="alert"></div>
+  </body>
+</html>

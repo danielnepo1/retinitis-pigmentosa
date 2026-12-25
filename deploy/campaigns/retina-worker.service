@@ -1,0 +1,36 @@
+[Unit]
+Description=Retina Lab 2 · campanhas locais
+RequiresMountsFor=/opt/retina-lab /var/lib/retina-lab
+
+[Service]
+Type=exec
+User=retina
+Group=retina
+WorkingDirectory=/opt/retina-lab
+UnsetEnvironment=RETINA_AUTH
+ExecStartPre=/usr/bin/test -d /var/lib/retina-lab/live
+ExecStart=/usr/bin/env /opt/retina-lab/.venv/bin/python -B -m retina_campaigns --home /var/lib/retina-lab/live worker
+Restart=always
+RestartSec=5s
+KillMode=control-group
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+PrivateNetwork=yes
+RestrictAddressFamilies=AF_UNIX
+ProtectSystem=strict
+ReadWritePaths=/var/lib/retina-lab
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+CapabilityBoundingSet=
+RestrictSUIDSGID=yes
+LimitCORE=0
+CPUQuota=100%
+MemoryMax=3G
+TasksMax=16
+
+[Install]
+WantedBy=multi-user.target

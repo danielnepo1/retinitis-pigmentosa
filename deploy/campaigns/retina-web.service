@@ -1,0 +1,38 @@
+[Unit]
+Description=Retina Lab 2 · console privada
+Wants=retina-worker.service
+After=retina-worker.service
+RequiresMountsFor=/opt/retina-lab /var/lib/retina-lab
+
+[Service]
+Type=exec
+User=retina
+Group=retina
+WorkingDirectory=/opt/retina-lab
+EnvironmentFile=/etc/retina-lab/auth.env
+ExecStartPre=/bin/sh -ec 'test -n "$$RETINA_AUTH"'
+ExecStartPre=/usr/bin/test -d /var/lib/retina-lab/live
+ExecStart=/usr/bin/env /opt/retina-lab/.venv/bin/python -B -m retina_campaigns --home /var/lib/retina-lab/live serve --host 127.0.0.1 --port 3000 --external-worker
+Restart=on-failure
+RestartSec=5s
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ReadWritePaths=/var/lib/retina-lab
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX AF_INET
+IPAddressDeny=any
+IPAddressAllow=localhost
+CapabilityBoundingSet=
+RestrictSUIDSGID=yes
+LimitCORE=0
+MemoryMax=1G
+TasksMax=64
+
+[Install]
+WantedBy=multi-user.target
