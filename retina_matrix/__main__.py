@@ -66,7 +66,7 @@ def main():
             release.integrity()
             missing = [key for key in release.KEYS if not sources.available(key)]
             if a.require_all and missing:
-                raise ValueError('Absent external sources of' + ", ".join(missing))
+                raise ValueError('Absent external sources of ' + ", ".join(missing))
             if sources.originals:
                 release.Scans(sources)
             result = dict(

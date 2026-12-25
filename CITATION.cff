@@ -6,9 +6,18 @@ type: software
 authors:
   - family-names: "Nepomuceno"
     given-names: "Daniel Monteiro Bittencourt"
-repository-code: "https://github.com/danielnepo1/retinose-pigmentar"
-url: "https://github.com/danielnepo1/retinose-pigmentar"
+repository-code: "https://github.com/danielnepo1/retinitis-pigmentosa"
+url: "https://github.com/danielnepo1/retinitis-pigmentosa"
 license: PolyForm-Noncommercial-1.0.0
+version: "1.0.0"
+doi: "10.5281/zenodo.25637326"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25637326"
+    description: "Version DOI"
+  - type: doi
+    value: "10.5281/zenodo.25637325"
+    description: "Concept DOI"
 date-released: "2026-12-25"
 abstract: >-
   Research library on retinitis pigmentosa, vision preservation, retinal

@@ -63,7 +63,7 @@
     "retina_lab/biology/state.py": "45d26f7fbb8219dad5c16a5fa30f2251490400bf85aca4aba56ab03320ec55f6",
     "retina_lab/core/identity.py": "9b24001e65c3bd3c55373da8cbe2f26d738cee56c7e63c9832ed5044bd2e02c0",
     "retina_matrix/__init__.py": "08a613f31a04e18a32317dfff9a7696ebce5ee4c0098b702a14955c3bb85c300",
-    "retina_matrix/__main__.py": "3c0a2dae141c61bcd15cbf20a7c4a28881a6ba3ff2baccf458c497979b1a3a90",
+    "retina_matrix/__main__.py": "067e024a7133ffda4c80a9b87f1142634c0baa617e17864b9701713c2f4418d0",
     "retina_matrix/automatic.py": "740a1f00749b2a82a00963b13fd6019ff8707eab070f2b5fa4fe552d7a7afa5a",
     "retina_matrix/bench/__init__.py": "09805d08b93a51559dc214427c0b98daa76046ae3f030be5938bf690b0ec6fee",
     "retina_matrix/bench/__main__.py": "0dbfea840f79b4d20b036718c69b2dafdc7a81b86548a3fea28415a34d1a62f7",
