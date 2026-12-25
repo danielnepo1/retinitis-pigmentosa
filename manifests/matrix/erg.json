@@ -1,0 +1,32 @@
+{
+  "calibrated": false,
+  "clinical_n": 0,
+  "dt_ms": 0.5,
+  "fidelity": "F2",
+  "independent_files": 1,
+  "limitations": [
+    "Um arquivo de exemplo animal. Espécie, condições de adaptação e independência não estabelecidas para inferência.",
+    "Os mínimos de 5 a 40 ms são uma regra técnica. As marcações do software não são uma referência clínica independente.",
+    "As repetições vêm dos mesmos canais nos dois primeiros estímulos. Não há generalização demonstrada a outra unidade.",
+    "O campo total não localiza atividade. A ligação à geometria requer medidas locais corregistradas."
+  ],
+  "mae_ms": 2.225,
+  "mae_uv": 10.84643,
+  "markers": 20,
+  "p95_ms": 6.775,
+  "repeat_mae_uv": {
+    "first": 5.74274,
+    "mean": 4.96602,
+    "zero": 3.54171
+  },
+  "repeats": 6,
+  "sha256": "071fabe4e8110e91a7101c87bba0e66a7b9c7a035a9cf4aec07fd1bd6d51825f",
+  "source": "https://github.com/afeola2/ERGAssist/blob/509d1f129c83d9d06df55cf3115c0ef9297d9130/Example%205%20Loading%20Celeris/PRAC1.TXT",
+  "steps": 7,
+  "summary": "Auditoria de leitura da onda a no exemplo animal Celeris do projeto ERGAssist.",
+  "title": "Eletrorretinografia",
+  "window_ms": [
+    5,
+    40
+  ]
+}

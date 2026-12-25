@@ -1,0 +1,148 @@
+"""Teste opcional da interface em servidor descartável local, com e sem WebGL."""
+
+import json
+import os
+from pathlib import Path
+import shutil
+import signal
+import socket
+import subprocess
+import sys
+import tempfile
+from time import monotonic, sleep
+from urllib.request import urlopen
+
+from playwright.sync_api import sync_playwright, expect
+
+
+def exercise(p, address, original, mobile):
+    args = ["--disable-webgl"] if mobile else ["--enable-unsafe-swiftshader"]
+    browser = p.chromium.launch(executable_path=shutil.which("chromium"), args=args)
+    try:
+        page = browser.new_page(viewport={"width": 390 if mobile else 1440, "height": 965})
+        page.set_default_timeout(30000)
+        errors = []
+        page.on("pageerror", lambda e: errors.append(str(e)))
+        page.on("response", lambda resp: errors.append(resp.url) if resp.status >= 400 else None)
+        ref = page.locator
+        page.goto(address)
+        expect(ref("#layers button")).to_have_count(5)
+        expect(ref("#mesh")).to_have_attribute("data-mode", "canvas" if mobile else "webgl2")
+        expect(ref("#cutLabel")).to_have_text("10 de 19")
+        expect(ref("#tag0")).to_have_text("OCT + CONSENSO" if original else "CONSENSO")
+        ref("#graph0").press("ArrowRight")
+        for i in range(3):
+            expect(ref("#read" + str(i))).to_contain_text("261–264")
+        ref("#slices summary").click()
+        expect(ref("#sliceScores button")).to_have_count(9)
+        ref("#sliceScores button").nth(4).click()
+        expect(ref("#cutNote")).to_contain_text("Diferença entre leitores")
+        ref("#mesh canvas").press("ArrowLeft")
+        ref("#in").click()
+        ref("#reset").click()
+        ref("#layers button").nth(1).click()
+        expect(ref("#layers button").nth(1)).to_have_attribute("aria-pressed", "true")
+        ref("#display button").last.click()
+        expect(ref("#layers")).to_contain_text("Erro de espessura")
+        ref("#reveal").click()
+        expect(ref("#read2")).to_contain_text("Revele")
+        ref("#cut").press("ArrowRight")
+        expect(ref("#cutLabel")).to_have_text("12 de 19")
+        ref("#reveal").click()
+        ref("#display button").first.click()
+        ref("#method").select_option("linear")
+        expect(ref("#tag1")).to_have_text("LINEAR")
+        if original:
+            ref("#volume").select_option("V20")
+            expect(ref("#cut")).to_be_enabled()
+            for mode in ["auto", "paired"]:
+                ref("#origin").select_option(mode)
+                expect(ref("#layers button")).to_have_count(2)
+                expect(ref("#cut")).to_be_enabled()
+            expect(ref("#guide")).to_contain_text("exploratório")
+            ref("#volume").select_option("avg")
+            expect(ref("#layers button")).to_have_count(5)
+        expect(ref("#origin")).to_be_disabled()
+        with page.expect_download() as event:
+            ref("#actions a").click()
+        assert json.loads(event.value.path().read_bytes())["hidden"] == 255
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+        for name in ["rho", "energia", "funcao", "tecidos", "progressao", "validacao"]:
+            ref(f'nav a[href="#{name}"]').click()
+            expect(ref("h1")).to_be_visible()
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"), name
+            if name == "rho":
+                ref("#models button").nth(1).click()
+                expect(ref("#points circle")).to_have_count(74)
+            if name == "energia":
+                before = ref("#sample").inner_text()
+                ref("#conditions button").last.click()
+                assert before != ref("#sample").inner_text()
+                ref("#timeRange").press("ArrowRight")
+            if name == "progressao":
+                expect(ref("main")).to_contain_text("F1")
+        expect(ref(".jobs .job")).to_have_count(7)
+        expect(ref("[data-run]")).to_have_count(7 if original else 4)
+        key = "erg" if original else "tissue"
+        ref(f'[data-run="{key}"]').click()
+        expect(ref(f'[data-job="{key}"]')).to_have_text("Reproduzido", timeout=45000)
+        ref(".exit").click()
+        page.wait_for_url(address + "/v2")
+        expect(ref("main")).to_contain_text("Tráfego e função de RHO")
+        assert not errors, errors
+        print(
+            "OK",
+            "celular Canvas" if mobile else "desktop WebGL",
+            "originais" if original else "agregados",
+        )
+    finally:
+        browser.close()
+
+
+def main():
+    root = Path(__file__).resolve().parents[2]
+    paths = {"OCT5K_ZIP": "--oct-zip", "RASTI_ROOT": "--originals", "ERG_FILE": "--erg-file"}
+    with sync_playwright() as p:
+        for mobile in [True, False]:
+            with tempfile.TemporaryDirectory() as folder, socket.socket() as sock:
+                sock.bind(("127.0.0.1", 0))
+                host, port = sock.getsockname()
+                sock.close()
+                address = f"http://{host}:{port}"
+                original = not mobile and all(os.getenv(k) for k in paths)
+                args = [
+                    sys.executable,
+                    "-m",
+                    "retina_matrix",
+                    "serve",
+                    "--home",
+                    folder,
+                    "--port",
+                    str(port),
+                ]
+                if original:
+                    for k, v in paths.items():
+                        args.extend([v, str(Path(os.environ[k]).resolve())])
+                env = {k: v for k, v in os.environ.items() if k != "RETINA_AUTH" and k not in paths}
+                with subprocess.Popen(
+                    args, cwd=root, env=env, start_new_session=True, stderr=subprocess.DEVNULL
+                ) as process:
+                    try:
+                        start = monotonic()
+                        while True:
+                            if process.poll() is not None or monotonic() - start > 20:
+                                raise RuntimeError("Servidor indisponível")
+                            try:
+                                with urlopen(address + "/v3/status", timeout=5) as response:
+                                    assert json.load(response)["images"] == original
+                                break
+                            except OSError:
+                                sleep(0.1)
+                        exercise(p, address, original, mobile)
+                    finally:
+                        if process.poll() is None:
+                            os.killpg(process.pid, signal.SIGTERM)
+
+
+if __name__ == "__main__":
+    main()
