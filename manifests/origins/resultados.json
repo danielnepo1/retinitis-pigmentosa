@@ -678,7 +678,7 @@
     "retina_origins/design.py": "612fbdf61740f75cd23e11a15b55db8973f179534f76b3d5cc45c4ac307e7c25",
     "retina_origins/empirical.py": "410adc7343a0cc145850470f2197e7060b7b1e1f313ac385f7191e1314b6b008",
     "retina_origins/extract.py": "b5861b6161e8b174ca96f6828873c22d74c33b4f80f051a29287b5f974062dfe",
-    "retina_origins/registry.py": "ffceb8a7a089ae93e8469b68010152565c65d42afacc40a31c858f2707f7a60a"
+    "retina_origins/registry.py": "aae1d387a29c780f0aaeeb7554649c13f034403a80862d41354c6e1924af73c0"
   },
   "manifest": "6d67228729b5aa280d4882e5a8fa21a6816fe45aa3d09b6132ce5033279c3353"
 }

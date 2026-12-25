@@ -61,7 +61,8 @@ def make_index():
                 + list((ROOT / "manifests/origins").glob("*.json"))
                 + list((ROOT / "manifests/origins").glob("*.csv"))
                 + [ROOT / "docs/origins" / name for name in (
-                    "PERGUNTAS.md", "MAPA_CAUSAL.md", "PROTOCOLOS.md", "RELATORIO_CIENTIFICO.md"
+                    "PERGUNTAS.md", "MAPA_CAUSAL.md", "PROTOCOLOS.md", "RELATORIO_CIENTIFICO.md",
+                    "CONES_TRANSICAO.md", "ESTRUTURA.md", "FONTES_COMPLEMENTARES.md", "REPRODUZIR.md",
                 )]
                 + [
                     DATA / "energy_traces.json",

@@ -40,6 +40,7 @@ def registry():
           "Campanhas divergentes")
     for row in [*questions.values(), *edges.values(), *results.values()]:
         check(set(row["pmids"]) <= pmids, "Referência desconhecida em " + row["id"])
+    check(set(edges) == {f"E{i:02}" for i in range(1, 17)}, "Relações incompletas")
     nodes = set("BCSEMUGIX")
     check({e[k] for e in edges.values() for k in ("de", "para")} == nodes, "Compartimentos")
     for e in edges.values():

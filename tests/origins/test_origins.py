@@ -8,7 +8,7 @@ import numpy as np
 
 from retina_origins import DATA, design, empirical
 from retina_origins.__main__ import run, verify
-from retina_origins.registry import registry, panel
+from retina_origins.registry import registry, panel, table
 
 
 class Records(unittest.TestCase):
@@ -29,6 +29,17 @@ class Records(unittest.TestCase):
         self.assertIn("?", {r["sinal"] for r in edges})
         self.assertTrue({("B", "X"), ("X", "E"), ("E", "B")} <=
                         {(r["de"], r["para"]) for r in edges if r["atraso"] == "1"})
+
+    def test_missing_edge_despite_all_compartments(self):
+        def omit(file, prefix, fields):
+            data = table(file, prefix, fields)
+            if prefix == "E":
+                del data["E01"]
+            return data
+
+        with patch("retina_origins.registry.table", side_effect=omit):
+            with self.assertRaisesRegex(ValueError, "Relações incompletas"):
+                registry()
 
     def test_tamper_blocks_before_analysis(self):
         with patch("retina_origins.__main__.hashes", return_value={}):
