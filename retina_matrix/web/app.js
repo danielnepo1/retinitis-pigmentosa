@@ -12,6 +12,7 @@ const main = $("main"),
     progressao: "Progressão",
     validacao: "Validação",
     cientista: "Estudos do Cientista",
+    origens: "Investigação causal",
   };
 const names = {
   oct: "Contornos manuais",
@@ -642,6 +643,68 @@ function validation(d) {
         `<p>${src("VALIDACAO", "Procedimento de avaliação")} · ${src("CATALOGO", "Catálogo de dados")} · ${src("AUDITORIA", "Auditoria científica")} · <a class="link" href="/v3/manifest" download="matrix-release.json">Baixar manifesto</a></p>`,
     );
 }
+function renderOrigins({ campaigns }) {
+  main.innerHTML = top(
+    null,
+    tabs.origens,
+    "Pesquisa computacional · Sem uso clínico. As hipóteses causais permanecem abertas.",
+  );
+  const element = (tag, text = "", classes = "") => {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    node.className = classes;
+    return node;
+  };
+  const guide = element(
+    "p",
+    "F2 identifica reanálises retrospectivas. Literatura identifica resultados de estudos publicados. F1 identifica testes sintéticos limitados às premissas do modelo.",
+    "note",
+  );
+  const section = element("section");
+  section.setAttribute("aria-labelledby", "origins-title");
+  const heading = element("h2", "Campanhas de investigação", "sectionhead");
+  heading.id = "origins-title";
+  const grid = element("div", "", "origins-grid");
+  for (const campaign of campaigns) {
+    const article = element("article", "", "card pad");
+    const title = element("h3", campaign.pergunta);
+    const identifiers = element("small", `${campaign.id} · ${campaign.qid}`);
+    const hypotheses = element("ol");
+    for (const hypothesis of campaign.hipoteses) {
+      hypotheses.append(element("li", hypothesis));
+    }
+    const evidence = element("dl");
+    for (const [label, value] of [
+      ["Nível de evidência", campaign.nivel],
+      ["Evidência a favor", campaign.favor],
+      ["Evidência contrária", campaign.contra],
+      ["O que falta", campaign.falta],
+      ["Resultado", campaign.resultado],
+      ["Próxima observação", campaign.proxima],
+    ]) {
+      evidence.append(element("dt", label), element("dd", value));
+    }
+    article.append(
+      identifiers,
+      title,
+      element("h4", "Hipóteses concorrentes"),
+      hypotheses,
+      evidence,
+    );
+    const sources = element("p", "", "origins-sources");
+    for (const pmid of campaign.pmids) {
+      if (typeof pmid !== "string" || !/^[0-9]+$/.test(pmid)) continue;
+      const source = element("a", `PMID ${pmid}`, "link");
+      source.href = `https://pubmed.ncbi.nlm.nih.gov/${pmid}/`;
+      sources.append(source);
+    }
+    if (sources.childElementCount) article.append(sources);
+    grid.append(article);
+  }
+  section.append(heading, grid);
+  main.append(guide, section);
+}
+
 async function navigate() {
   const ticket = ++seq;
   dispose?.();
@@ -651,7 +714,7 @@ async function navigate() {
     location.replace("/v2" + location.hash);
     return;
   }
-  const version = name === "cientista" ? "4.0" : "3.0";
+  const version = name === "cientista" || name === "origens" ? "4.0" : "3.0";
   $(".lab b").textContent = version;
   $(".edition").textContent = "Retina Lab · Matrix " + version;
   document.title = `Matrix ${version} · Retina Lab`;
@@ -667,6 +730,11 @@ async function navigate() {
   main.innerHTML = '<div class="waiting">Verificando os dados da edição…</div>';
   window.scrollTo(0, 0);
   try {
+    if (name === "origens") {
+      const origins = await api("origins", false, 4);
+      if (ticket === seq) renderOrigins(origins);
+      return;
+    }
     state = await api("status");
     if (ticket !== seq) return;
     if (name === "anatomia") {

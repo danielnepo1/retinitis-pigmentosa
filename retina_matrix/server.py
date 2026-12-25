@@ -3,6 +3,7 @@
 from base64 import b64encode
 from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
+from hashlib import sha256
 from http.server import ThreadingHTTPServer
 import mimetypes
 import os
@@ -17,6 +18,7 @@ from . import ROOT, VERSION
 from . import release
 
 WEB = ROOT / "retina_matrix/web"
+ORIGINS_PANEL = "manifests/origins/painel.json"
 
 
 class Suite:
@@ -92,6 +94,15 @@ class Handler(Campaigns):
                         "local": list_studies(self.server.store.path / "scientist"),
                     }
                 )
+            if route == "/v4/origins":
+                expected = release.index()["files"][ORIGINS_PANEL]
+                path = ROOT / ORIGINS_PANEL
+                if path.resolve() != path:
+                    raise ValueError("Painel fora do catálogo.")
+                raw = path.read_bytes()
+                if sha256(raw).hexdigest() != expected:
+                    raise ValueError("Painel alterado.")
+                return self.send(raw)
             if route == "/v3/status":
                 return self.send(suite.status())
             if route == "/v3/manifest":

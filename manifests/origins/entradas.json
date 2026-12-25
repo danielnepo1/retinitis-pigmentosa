@@ -1,0 +1,93 @@
+{
+  "base": "6b3f94ef48d62f6d7746a49dea36121e54333ad5",
+  "contract": "cbd57f5001061dcf41c8b9450b4448bd10935945",
+  "history": [
+    "manifests/fase5/rho_idua_fontes.csv",
+    "manifests/fase5_ext/rho_clinica_fontes.csv",
+    "docs/matrix/CATALOGO.md"
+  ],
+  "independence": "F2 exploratória, sem nova reserva. Sem participantes adicionados.",
+  "primary_access": "Chen 10.1073/pnas.2624087123 S02 BLOCKED",
+  "sha256": {
+    "descobertas/rho_resumo.csv": "f806ec9ec7f902d7f9404ea8e5c5143257fe257ff0fa56f4de0a14c11253973f",
+    "docs/fase4/PROTOCOLOS/RHO.md": "ae33258aeae19e76af6bdb12f10d5c42d2265fec662864237fd01cef87bbf602",
+    "docs/fase5/PROTOCOLOS/RHO.md": "dbc96a894e33530eb0a2f3530a2c2bb983c455bb8e3ac4eeaf3981ed7c92ce55",
+    "docs/fase5/continuidade/PROTOCOLOS/RHO_CLINICA.md": "fc60b19edc6a381191e3fd195e44a6bdfe4eaf8b929b6b65ef4b3e12f0ec263e",
+    "docs/fase5/continuidade/PROTOCOLOS/RHO_ESCALAS.md": "f76495649c4e4ca38af36a77dabcbb05a6741a337ea7927b356da074bfdfbe9e",
+    "docs/fase5/continuidade/PROTOCOLOS/SENSIBILIDADE_RHO.md": "0b1f881e07e78723ca02d1257498407d30b9c2a4f892afa5b57d43cfda0c4823",
+    "manifests/fase5_ext/rho_clinica_fontes.csv": "ed1c7d50c1ee2dad393c5721bba68f6016a71ff28c92b524e4476403f93c8f70",
+    "manifests/fase5_ext/rho_colonias.csv": "f67fac69bbf24464f48d86e52233119a5768007145b0199f09ec81b8187e4781",
+    "manifests/fase5_ext/rho_manian.csv": "09497465708f74023275d9d8cc1e2ba814142436e1e443c1fc8dd6513cb1cdd9",
+    "manifests/fase5_ext/rho_s2.csv": "80fbbff8f62489b8e3b779b86c972d0dd09d97d5498d95cbd75d77325e31d90f",
+    "manifests/origins/controle.json": "04f088ffa6f269365565d25abe3a7ebb65383cbbce89fb3428d1760bb7b4aca0",
+    "manifests/origins/desenho.json": "a2855e94c0361ea6dd24b4aa94c8ad54294f37cdaff8126fa0f0522a6c09d92f",
+    "manifests/origins/fontes.csv": "010887519dba09ff028e8ebb3a130171341472310dbf8d7b2b46312921382860",
+    "manifests/origins/medidas.json": "9db489fada45a6f66bfc06e5379c28c515342c48a63ed5c4c2e77d7a11e8bd19",
+    "manifests/origins/picos.csv": "f8bdb04722148fa91ae09bf3478c8584f10d227b0f3009c3feab57b4a7c21115",
+    "resultados/fase4/rho/desempenho.csv": "1e60d6e2c4500b8209278fdc56e9abb4d16e35cd332859f3aae5c275a1702ed2",
+    "resultados/fase4/rho/matriz.csv": "098502fba27be0b7857c7814c6d6423178c3757c62244754f3e047ada8b19ad7",
+    "resultados/fase5/rho/contrastes.csv": "0bdc4deeeccbed1ce9732a789d4a35c60678e19bcd49adf13b56ca6dbadb4fe1",
+    "resultados/fase5/rho/desempenho.csv": "7e8d8f79ee9d8ac789e1df7700121b116f59d5f5b87f00f6206c3f20ff516d03",
+    "resultados/fase5_ext/rho/ganhos.csv": "e2553c8caa058ea2ae0b52b76f9fe3ae4ae499e25901b4cbf7a6244afa9f3fbc",
+    "resultados/fase5_ext/rho/pares.csv": "d76e12a0cb5a76382bee91d0123315243705d582d3664fe70a74557e7195fb73",
+    "resultados/fase5_ext/rho/predicoes.csv": "4aa797508bdaed6c5fb5a9f706de61750e02e274a7f1ea96554707330c093d37"
+  },
+  "sources": {
+    "McKee.pdf": {
+      "pmid": "34756884",
+      "rights": "CC BY 4.0 conforme artigo ou depósito, manter atribuição e transformação",
+      "scope": "reutilização da Fase 4 · razão com/sem 9-cis e 27/37 graus",
+      "sha256": "8e4ce23ad5441036a6d14944b956378c27a8e473317be14e94c37cc0539d88cf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8649220.1/mmc1.pdf"
+    },
+    "Roushar.pdf": {
+      "pmid": "35850308",
+      "rights": "CC BY 4.0 conforme artigo ou depósito, manter atribuição e transformação",
+      "scope": "reutilização da Fase 4 · conferência dos dois braços da razão por troca",
+      "sha256": "97243b82ab66d38ae63d02822a57eb8d839476c21cd77b80379705bd0a25cb41",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9399271.1/mmc1.pdf"
+    },
+    "Roushar_McKee_2022.csv": {
+      "pmid": "35850308",
+      "rights": "CC BY 4.0 conforme artigo ou depósito, manter atribuição e transformação",
+      "scope": "reutilização da Fase 4 · razão +Ret/Apo",
+      "sha256": "421c64cc8594e74ff970f3125ff397bfcc2d0f3d2e724afe879ce12968916404",
+      "url": "https://raw.githubusercontent.com/octantbio/rho-dms/824c066e9130ae921c8d0bd80c34f12050a6cef8/data/Roushar_McKee_2022.csv"
+    },
+    "caruso.xlsx": {
+      "pmid": "39932789",
+      "rights": "CC BY 4.0 conforme artigo ou depósito, manter atribuição e transformação",
+      "scope": "Fig. 1B,D e 4B,C. Colunas de animal ou médias e STDV por tecido, tempo e analito.",
+      "sha256": "04e069b6a07a2eb7c18e52384f7ac5553c2ca41fe89c0ca553366297615b2aa0",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11957697.1/jci-135-185796-s127.xlsx"
+    },
+    "megaw.xlsx": {
+      "pmid": "38773095",
+      "rights": "CC BY 4.0 conforme artigo ou depósito, manter atribuição e transformação",
+      "scope": "Fig. 3e, PRCD/α-tubulina, colunas D42:D47 por animal.",
+      "sha256": "908cbe17f6e2f64c7530df29490d31845412cd8255207e7cd9c7dff84a6bd50c",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11109262.1/41467_2024_48639_MOESM13_ESM.xlsx"
+    },
+    "s2.tif": {
+      "pmid": "25392995",
+      "rights": "CC BY 4.0 conforme artigo ou depósito, manter atribuição e transformação",
+      "scope": "Tabela S2, médias e EPM de três marcadores em % ONL e n de espécimes. Transcrição manual conferida em duplicata.",
+      "sha256": "5a3a010af4ff7a0bcf6eabeab047eea5f663e87bccea8c25524f725d46d14c5b",
+      "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0112142.s005"
+    },
+    "scott.xlsx": {
+      "pmid": "30514708",
+      "rights": "CC BY 4.0 conforme artigo ou depósito, manter atribuição e transformação",
+      "scope": "Folha 1, colunas C a H, identidade e valores de 34 missense",
+      "sha256": "2d727e906a8174819e1b6fa75fbf35c7a7e2e4f96722ad416922b5dd25aa3f77",
+      "url": "https://ndownloader.figshare.com/files/13722851"
+    },
+    "supplementary-table-1.csv": {
+      "pmid": "42525778",
+      "rights": "CC BY 4.0 conforme artigo ou depósito, manter atribuição e transformação",
+      "scope": "reutilização da Fase 4 · basais e diferença YC-001 publicada, identidade numérica",
+      "sha256": "36f6ea2982859321057e3d595cb6eb86a6e23d3d33dad318b8ab4f715fff9be9",
+      "url": "https://raw.githubusercontent.com/octantbio/rho-dms/824c066e9130ae921c8d0bd80c34f12050a6cef8/paper/supplementary-table-1.csv"
+    }
+  }
+}

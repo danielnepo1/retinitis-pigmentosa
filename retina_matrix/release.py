@@ -57,6 +57,12 @@ def make_index():
                     "core/identity.py", "biology/state.py", "adapters/energia.py"
                 )]
                 + list((ROOT / "retina_matrix/web").glob("*"))
+                + list((ROOT / "retina_origins").glob("*.py"))
+                + list((ROOT / "manifests/origins").glob("*.json"))
+                + list((ROOT / "manifests/origins").glob("*.csv"))
+                + [ROOT / "docs/origins" / name for name in (
+                    "PERGUNTAS.md", "MAPA_CAUSAL.md", "PROTOCOLOS.md", "RELATORIO_CIENTIFICO.md"
+                )]
                 + [
                     DATA / "energy_traces.json",
                     DATA / "energy_supplement.json",

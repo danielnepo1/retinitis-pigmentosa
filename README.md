@@ -2,6 +2,12 @@
 
 **24 de dezembro de 2026** · Pesquisa em português sobre preservação da visão, regeneração e recuperação funcional.
 
+## Retina Origins · investigação causal
+
+[Relatório científico](docs/origins/RELATORIO_CIENTIFICO.md) · [16 perguntas](docs/origins/PERGUNTAS.md) · [Mapa causal](docs/origins/MAPA_CAUSAL.md) · [Protocolos](docs/origins/PROTOCOLOS.md) · [Reprodução](docs/origins/REPRODUZIR.md) · [Auditoria](docs/origins/AUDITORIA.md)
+
+Cinco comparações retrospectivas investigam função de RHO, renovação dos discos, perda secundária dos cones, metabolismo do EPR e reversibilidade. Os dados mostram limites de uma explicação comum. Em rd1, por exemplo, dois marcadores atingiram o pico no mesmo dia sem colocalização aparente. A seção **Investigação causal** da Matrix (`#origens`) reúne as previsões rivais e as medidas que ainda faltam. Sem uso clínico.
+
 ## Fase 5 · Continuidade da validação funcional
 
 [**Relatório atualizado e decisões**](docs/fase5/continuidade/RELATORIO_FINAL.md) · [Resumo em PDF](relatorios/Fase5-continuidade.pdf) · [Painel offline atualizado](Painel-fase5.html) · [Inventário dos 70 itens](docs/fase5/continuidade/ESTADO_FINAL.csv) · [Reprodução](docs/fase5/continuidade/REPRODUZIR.md) · [Parecer](docs/fase5/continuidade/PARECER.md) · [Acesso e minutas](docs/fase5/continuidade/PENDENCIAS_ACESSO.md)
