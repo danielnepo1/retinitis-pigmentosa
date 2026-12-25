@@ -42,8 +42,11 @@ class Archives(unittest.TestCase):
         ]:
             with self.assertRaises(ValueError):
                 device.measure(row)
-        with self.assertRaises(TypeError):
+        with self.assertRaisesRegex(ValueError, "estado simulado"):
             device.execute({"synthetic": 1})
+        aligned = device.calibrate(0.0, 1.0)
+        self.assertEqual(device.calibrate(), aligned)
+        self.assertEqual(device.measure({"cpm": "0", "contagem": "0", "biblioteca": "1"})["qc"], "zero")
 
     def test_quality(self):
         ratio = CATALOG["ratio"]

@@ -80,10 +80,15 @@ def validate(p):
     expected["observation_schedule"] = schedule.copy()
     if key == "B" and p.get("mechanism") in ("M0", "M1", "M2", "M3", "M4"):
         expected["mechanism"] = p["mechanism"]
+    units = p.get("units")
     if (
         encode(normalized_json(expected)) != encode(normalized_json(p))
         or p["initial_state"] != INITIAL[key]
         or p["instrument_ids"] != CHANNELS[key]
+        or p.get("time_unit") != "τ"
+        or not isinstance(units, dict)
+        or set(units) != set(p["initial_state"])
+        or any(unit not in ("adimensional", "u.a.") for unit in units.values())
     ):
         raise ValueError("Plano, controles, parâmetros ou dependências fora do protocolo congelado")
     for code in p["instrument_ids"]:

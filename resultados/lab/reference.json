@@ -2,12 +2,12 @@
   "engine": "1.0.0",
   "base": "ccc61e0bb7a6009564d788b64571cff892784b5e",
   "environment": {
-    "python": "3.12.14",
+    "python": "3.12.3",
     "implementation": "CPython",
     "system": "Linux",
     "arch": "x86_64",
     "libc": "glibc",
-    "libc_version": "2.41",
+    "libc_version": "2.39",
     "rng": "MT19937 / SHA256 address"
   },
   "planner": [
@@ -85,12 +85,14 @@
           {
             "label": "Discordâncias em Scott",
             "value": 9,
-            "unit": "de 23 trocas"
+            "unit": "de 23 trocas",
+            "scale": 23
           },
           {
             "label": "Mantidas com margens",
             "value": 5,
-            "unit": "trocas"
+            "unit": "trocas",
+            "scale": 23
           },
           {
             "label": "MAE da média na transferência",
@@ -122,11 +124,11 @@
           "missing": 6493,
           "qc": "ok"
         },
-        "sha256": "08e7d311e09f974bc21595f1522ac257e074ae5c48e1f441c0e6775baffd5387"
+        "sha256": "d68700df4f34674b5ba9b6a86d148f6aeb5b63f542bbe20db828f52c5a4ac6f2"
       },
       "synthetic": {
-        "id": "fea20e560653efaf9ce5f158dcc2d01ac23352b634c1135326640d8fc1a4961f",
-        "sha256": "9b57efbc261fbedb1521afa8e747b87f0c90846554610e29da40c082b3e9a8f0",
+        "id": "4bbf90cf672fc905dd0b51ac719d8fafb21e2b89fefd27094517b86fd1802334",
+        "sha256": "3aca1dbad01abcd8ead9a63b7557807c59b66d794863644f345c5d32c491b2f2",
         "events": 5,
         "readings": 240,
         "decision": "Tráfego e sinal discordam.",
@@ -216,11 +218,11 @@
           "missing": 0,
           "qc": "ok"
         },
-        "sha256": "94077929eb0f4e80f0e36d5a45af11460c6ec9e423001e1abe9a90e374b44d62"
+        "sha256": "e6df50536bd37213144f7e6ed325b83acc9c5836ffbda2ef1d9672dbe1a56227"
       },
       "synthetic": {
-        "id": "91e847533b78ae74bf7875f5b253511b11a6c983b496d7d28ae6f891cce6b64d",
-        "sha256": "cde6a3b64432f7793a9db4bbd906551e79cd02e0327aa80a06cda6716f369a68",
+        "id": "a8fd3d92a306e57fa77076a69026f161ae365e670444dd7a10fa0372b9330d0e",
+        "sha256": "3b9b7e5bce0fa01a1d0185b719532ae795f94bf9fe3a40887dde008eba7cc9f4",
         "events": 5,
         "readings": 160,
         "decision": "Ganho acima do limiar não demonstrado.",
@@ -298,11 +300,11 @@
           "missing": 0,
           "qc": "ok"
         },
-        "sha256": "504ce3e9a6a37d6254be7a1401b5524dd990ca1901e37e108c97d610b048f4f1"
+        "sha256": "71c7caf1766a41b2e3962d5e014d27172dcf4b9afe0ba31ee9f82a2f59102cb3"
       },
       "synthetic": {
-        "id": "57b6ddfc8948585764453abb5b4d39fd22d9daae40d27c7dcac27b24ef34f2bf",
-        "sha256": "b7521e92ab77aa61f9fae8142f43d2941ed64c360e1c4a06ba755786e021ea9b",
+        "id": "24c6177c314258c1a0da0a19d21ec86ee1b1e7c238b91c993687f95c17ca5174",
+        "sha256": "3f8852cca8900d0385bea2f875cf611244c34a6cd14051e614cc8cf3cfebbc54",
         "events": 5,
         "readings": 240,
         "decision": "O marcador não distingue os cenários.",

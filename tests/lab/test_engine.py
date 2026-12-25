@@ -92,6 +92,8 @@ class Engine(unittest.TestCase):
             ("calibration_data", None),
             ("primary_endpoint", "Light"),
             ("unit", "h"),
+            ("time_unit", "h"),
+            ("units", {"abundancia": "u.a."}),
             ("seed", False),
             ("seed", -1),
             ("model_id", "Chen"),
@@ -165,21 +167,52 @@ class Engine(unittest.TestCase):
 
     def test_observation(self):
         inst = CATALOG["surface"]
-        for x, status in [(0, "zero"), (0.005, "abaixo_ld"), (1.02, "saturado"), (0.5, "ok")]:
+        for x, status in [
+            (0, "zero"),
+            (0.0004, "zero"),
+            (0.005, "abaixo_ld"),
+            (1.02, "saturado"),
+            (0.5, "ok"),
+        ]:
             self.assertEqual(status, inst.quality_control(x))
 
-        def read(x, failure=False):
-            return inst.execute(x, stream(1, "A"), inst.calibrate(), failure)
+        def read(x, failure=False, seed=1):
+            return inst.execute(x, stream(seed, "A"), inst.calibrate(), failure)
 
         self.assertEqual("falha", read({}, True)["qc"])
         self.assertEqual("ausente", read({"sinal": 0.2})["qc"])
         self.assertNotEqual(0.5, read({"trafego": 0.5})["value"])
+        zero = read({"trafego": 0.0}, seed=4)
+        below = read({"trafego": 0.0}, seed=0)
+        self.assertEqual(("zero", 0), (zero["qc"], zero["value"]))
+        self.assertEqual(("abaixo_ld", None), (below["qc"], below["value"]))
         with self.assertRaises(ValueError):
             CATALOG["chen"].execute({}, None, None)
         with self.assertRaises(ValueError):
             inst.validate_setup("trafego", "u.a.", 129)
         with self.assertRaises(ValueError):
             inst.calibrate(1, 1)
+
+    def test_catalog_stations(self):
+        stations = {item.station for item in CATALOG.values()}
+        self.assertEqual(
+            {
+                "Cultura e organoides",
+                "Preparação de amostras",
+                "Proteínas",
+                "Microscopia",
+                "Metabolismo",
+                "Genômica e RNA",
+                "Eletrofisiologia",
+                "Imagem retiniana",
+                "Visão funcional",
+                "Computação científica",
+            },
+            stations,
+        )
+        compute = CATALOG["compute"]
+        self.assertEqual(("Computação científica", "BLOQUEADO"), (compute.station, compute.status))
+        self.assertFalse(compute.capabilities()["operational"])
 
     def test_ledger(self):
         self.assertEqual(10, len(index()["hipoteses"]))

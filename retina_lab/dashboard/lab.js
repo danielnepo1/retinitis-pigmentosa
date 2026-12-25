@@ -19,6 +19,7 @@ const icons = {
   Eletrofisiologia: "activity",
   "Imagem retiniana": "scan-eye",
   "Visão funcional": "orbit",
+  "Computação científica": "cpu",
 };
 const names = {
   trafego: "Tráfego",
@@ -412,7 +413,13 @@ async function analyses(k, token) {
     `<div class="tabs" style="margin-bottom:18px">${keys.map((id) => btn(labels[id], "analysis", "", k === id ? "active" : "", id)).join("")}</div>
     <div class="panel pad"><div class="row"><h2>${db.lines[k].title}</h2>${statusTag("EXPLORATÓRIO")}</div>
     <p>${esc(data.summary)}</p>
-    <div class="bars">${data.metrics.map((m) => `<span>${esc(m.label)}</span><div><i style="width:${(100 * Math.abs(m.value)) / (k === "A" && m.unit.includes("trocas") ? 23 : maxima[m.unit])}%;background:${m.value < 0 ? "#9269cb" : "var(--teal)"}"></i></div><strong>${fmt(m.value)}<br><small>${esc(m.unit)}</small></strong>`).join("")}</div>
+    <div class="bars">${data.metrics
+      .map((m) => {
+        const scale = Number(m.scale ?? maxima[m.unit]);
+        const width = Number.isFinite(scale) && scale > 0 ? (100 * Math.abs(m.value)) / scale : 0;
+        return `<span>${esc(m.label)}</span><div><i style="width:${width}%;background:${m.value < 0 ? "#9269cb" : "var(--teal)"}"></i></div><strong>${fmt(m.value)}<br><small>${esc(m.unit)}</small></strong>`;
+      })
+      .join("")}</div>
     <small>Barras em magnitude por unidade. Roxo indica valor negativo. Para erro absoluto, menor é melhor.</small>
     ${section("Limitações e resultados negativos")}
     <ul>${data.limitations.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>

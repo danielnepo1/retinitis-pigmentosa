@@ -12,6 +12,12 @@
     "trafego": 0.25,
     "sinal": 0.3
   },
+  "units": {
+    "abundancia": "u.a.",
+    "dobramento": "u.a.",
+    "trafego": "u.a.",
+    "sinal": "u.a."
+  },
   "mechanism": "linear",
   "intervention_or_parameter_change": {
     "name": "Incremento de tráfego",

@@ -62,7 +62,10 @@ class Instrument:
     def quality_control(self, raw):
         if self.status != "SINTÉTICO" or not isfinite(raw):
             raise ValueError("Sinal ou instrumento inválido")
-        if raw == 0:
+        # Zero: leitura quantizada na resolução coincide com o branco.
+        # Abaixo do LD: leitura não nula, inferior ao limite de detecção.
+        quantized = round(raw / self.resolution) * self.resolution
+        if quantized == 0:
             return "zero"
         if raw < self.lod:
             return "abaixo_ld"
@@ -140,6 +143,12 @@ for code, station, name, reason in [
         "Visão funcional",
         "Perimetria, FST e tarefas",
         "Desfechos pareados e calibração por tarefa",
+    ),
+    (
+        "compute",
+        "Computação científica",
+        "Núcleos, armazenamento e filas",
+        "Reserva física de memória, prioridade e escalonador distribuído",
     ),
 ]:
     CATALOG[code] = Instrument(code, station, name, "—", "BLOQUEADO", reason)
