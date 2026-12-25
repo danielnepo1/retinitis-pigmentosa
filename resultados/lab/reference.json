@@ -1,0 +1,326 @@
+{
+  "engine": "1.0.0",
+  "base": "ccc61e0bb7a6009564d788b64571cff892784b5e",
+  "environment": {
+    "python": "3.12.14",
+    "implementation": "CPython",
+    "system": "Linux",
+    "arch": "x86_64",
+    "libc": "glibc",
+    "libc_version": "2.41",
+    "rng": "MT19937 / SHA256 address"
+  },
+  "planner": [
+    {
+      "title": "Chen · tráfego versus Light em posições reservadas",
+      "status": "BLOQUEADO",
+      "reason": "Obter e validar S02 final antes do teste. Sem substituição por Scott.",
+      "score": 24,
+      "factors": {
+        "lacuna": 3,
+        "discriminacao": 3,
+        "dados": 0,
+        "economia": 3,
+        "reproducao": 3
+      }
+    },
+    {
+      "title": "ATP · estabilidade a escalas e modelos M0–M4",
+      "status": "EXPLORATÓRIO",
+      "reason": "Reexecutar B com mecanismos distintos e confrontar os resíduos por domínio.",
+      "score": 21,
+      "factors": {
+        "lacuna": 2,
+        "discriminacao": 2,
+        "dados": 2,
+        "economia": 3,
+        "reproducao": 2
+      }
+    },
+    {
+      "title": "Glia · separar preservação de integração",
+      "status": "BLOQUEADO",
+      "reason": "Exige dados conjuntos de destino e função. C testa apenas a ambiguidade.",
+      "score": 21,
+      "factors": {
+        "lacuna": 3,
+        "discriminacao": 3,
+        "dados": 0,
+        "economia": 1,
+        "reproducao": 2
+      }
+    },
+    {
+      "title": "USH2A · previsão longitudinal da zona elipsoide",
+      "status": "BLOQUEADO",
+      "reason": "Requer dados RUSH2A autorizados e separação por pessoa.",
+      "score": 16,
+      "factors": {
+        "lacuna": 2,
+        "discriminacao": 2,
+        "dados": 0,
+        "economia": 2,
+        "reproducao": 2
+      }
+    },
+    {
+      "title": "IDUA · sensibilidade à cobertura no EPR",
+      "status": "EXPLORATÓRIO",
+      "reason": "Estender o adaptador regional mantendo os quatro pares e limiares separados.",
+      "score": 15,
+      "factors": {
+        "lacuna": 1,
+        "discriminacao": 1,
+        "dados": 2,
+        "economia": 3,
+        "reproducao": 2
+      }
+    }
+  ],
+  "experiments": {
+    "A": {
+      "reanalysis": {
+        "summary": "Em Scott, 9 de 23 trocas com tráfego ≥ 0,70 tiveram sinal abaixo de 0,70. Na transferência, a diferença de MAE entre M3 e a média foi de +0,181 (razão WT).",
+        "metrics": [
+          {
+            "label": "Discordâncias em Scott",
+            "value": 9,
+            "unit": "de 23 trocas"
+          },
+          {
+            "label": "Mantidas com margens",
+            "value": 5,
+            "unit": "trocas"
+          },
+          {
+            "label": "MAE da média na transferência",
+            "value": 0.2685985813925559,
+            "unit": "razão WT"
+          },
+          {
+            "label": "MAE de M3 na transferência",
+            "value": 0.4494538667103821,
+            "unit": "razão WT"
+          }
+        ],
+        "limitations": [
+          "Chen Light bloqueado até validação do Dataset S02 final. Dark e abundância também indisponíveis.",
+          "Scott usa levedura e Manian usa HEK293T. O corte descritivo não mede visão nem prevalência.",
+          "Amostras selecionadas do mesmo laboratório. Intervalos nominais sobre previsões fixas.",
+          "YC-001 e OCT-980 são distintos. A resposta por variante a OCT-980 permanece bloqueada."
+        ],
+        "reader": {
+          "instrument": "rous",
+          "observable": "Roushar_log10",
+          "status": "EXPLORATÓRIO",
+          "unit": "log₁₀ de fluorescência",
+          "source": "resultados/fase4/rho/matriz.csv",
+          "sha256": "098502fba27be0b7857c7814c6d6423178c3757c62244754f3e047ada8b19ad7",
+          "records": 6612,
+          "observed": 119,
+          "zeros": 0,
+          "missing": 6493,
+          "qc": "ok"
+        },
+        "sha256": "08e7d311e09f974bc21595f1522ac257e074ae5c48e1f441c0e6775baffd5387"
+      },
+      "synthetic": {
+        "id": "fea20e560653efaf9ce5f158dcc2d01ac23352b634c1135326640d8fc1a4961f",
+        "sha256": "9b57efbc261fbedb1521afa8e747b87f0c90846554610e29da40c082b3e9a8f0",
+        "events": 5,
+        "readings": 240,
+        "decision": "Tráfego e sinal discordam.",
+        "contrasts": {
+          "abundancia": {
+            "mean": 0.0028750000000000026,
+            "low": -0.004825000000000005,
+            "high": 0.016075000000000016,
+            "n": 8
+          },
+          "sinal": {
+            "mean": -0.0008750000000000008,
+            "low": -0.010125000000000009,
+            "high": 0.005475000000000006,
+            "n": 8
+          },
+          "trafego": {
+            "mean": 0.35224999999999995,
+            "low": 0.3444,
+            "high": 0.35895,
+            "n": 8
+          }
+        }
+      }
+    },
+    "B": {
+      "reanalysis": {
+        "summary": "Em Feng, prever ATP pela razão de NAD+ errou mais que manter o controle. Em Wögenstein, a referência de bastonetes WT superou a média WT. Em Xue, a direção do repórter em cones mudou entre glicose e lactato.",
+        "metrics": [
+          {
+            "label": "ATP RCS · Persistência",
+            "value": 0.487738858455804,
+            "unit": "erro absoluto da razão"
+          },
+          {
+            "label": "ATP RCS · Proporcional",
+            "value": 0.7377221766423516,
+            "unit": "erro absoluto da razão"
+          },
+          {
+            "label": "ATP RCS · Restauração RDY",
+            "value": 0.17243490124143568,
+            "unit": "erro absoluto da razão"
+          },
+          {
+            "label": "ATP RCS · M0",
+            "value": 0.487738858455804,
+            "unit": "erro absoluto da razão"
+          },
+          {
+            "label": "ATP RCS · M1",
+            "value": 0.487738858455804,
+            "unit": "erro absoluto da razão"
+          },
+          {
+            "label": "ATP RCS · M2",
+            "value": 0.18807834845580396,
+            "unit": "erro absoluto da razão"
+          },
+          {
+            "label": "ATP RCS · M3",
+            "value": 0.458914428455804,
+            "unit": "erro absoluto da razão"
+          },
+          {
+            "label": "ATP RCS · M4",
+            "value": 0.36960826845580397,
+            "unit": "erro absoluto da razão"
+          }
+        ],
+        "limitations": [
+          "Condições agregadas e retrospectivas. Os ensaios têm sistemas e escalas distintos.",
+          "Imagens e cortes não definem animais independentes. ±2 px mede apenas precisão de leitura.",
+          "M0–M4 não são calibrados em cones. Um valor final não identifica dez parâmetros.",
+          "Em P4 o ganho proporcional muda de sinal com a escala e o intervalo primário inclui zero."
+        ],
+        "reader": {
+          "instrument": "ratio",
+          "observable": "razao",
+          "status": "EXPLORATÓRIO",
+          "unit": "razão adimensional",
+          "source": "resultados/fase5_ext/energia/razoes.csv",
+          "sha256": "90129e0d1ef7aa4d6b9fd6cf29f13beec9baac7cf4e56e0ac51f6c592944c44f",
+          "records": 40,
+          "observed": 40,
+          "zeros": 0,
+          "missing": 0,
+          "qc": "ok"
+        },
+        "sha256": "94077929eb0f4e80f0e36d5a45af11460c6ec9e423001e1abe9a90e374b44d62"
+      },
+      "synthetic": {
+        "id": "91e847533b78ae74bf7875f5b253511b11a6c983b496d7d28ae6f891cce6b64d",
+        "sha256": "cde6a3b64432f7793a9db4bbd906551e79cd02e0327aa80a06cda6716f369a68",
+        "events": 5,
+        "readings": 160,
+        "decision": "Ganho acima do limiar não demonstrado.",
+        "contrasts": {
+          "A": {
+            "mean": 0.02075000000000002,
+            "low": 0.0075250000000000065,
+            "high": 0.028650000000000026,
+            "n": 8
+          },
+          "N": {
+            "mean": null,
+            "low": null,
+            "high": null,
+            "n": 0
+          }
+        }
+      }
+    },
+    "C": {
+      "reanalysis": {
+        "summary": "O contraste de ciclo em SMART contraria o aumento previsto. Em RPGR, CLRN1 muda de direção entre D150 e D200 nas duas anotações.",
+        "metrics": [
+          {
+            "label": "SMART · ciclo",
+            "value": -0.35436919453447774,
+            "unit": "pp"
+          },
+          {
+            "label": "SMART · progenitor",
+            "value": 4.036568682042022,
+            "unit": "pp"
+          },
+          {
+            "label": "10x · ciclo",
+            "value": 3.3211644641740667,
+            "unit": "pp"
+          },
+          {
+            "label": "10x · progenitor",
+            "value": -4.322557533361227,
+            "unit": "pp"
+          },
+          {
+            "label": "RPGR D150 · CLRN1",
+            "value": 1.3956775848365122,
+            "unit": "log₂ razão"
+          },
+          {
+            "label": "RPGR D200 · CLRN1",
+            "value": -3.0447048741824116,
+            "unit": "log₂ razão"
+          },
+          {
+            "label": "PRPF31 D285 · CLRN1",
+            "value": -0.32861279155395073,
+            "unit": "log₂ razão"
+          }
+        ],
+        "limitations": [
+          "SMART e 10x usam desenhos distintos do mesmo artigo. Faltam vínculos por animal.",
+          "Um pool por condição e dia. A anotação e a maturação podem alterar os sinais.",
+          "RNA não identifica destino celular, integração nem recuperação visual."
+        ],
+        "reader": {
+          "instrument": "rna",
+          "observable": "cpm",
+          "status": "EXPLORATÓRIO",
+          "unit": "CPM",
+          "source": "resultados/fase5/glia/organoides_pseudobulk.csv",
+          "sha256": "b18b6dade27df901cab9b85cc4dc9b4de458fa463d6e4abd506bc96fa4fd49f9",
+          "records": 3165,
+          "observed": 3165,
+          "zeros": 712,
+          "missing": 0,
+          "qc": "ok"
+        },
+        "sha256": "504ce3e9a6a37d6254be7a1401b5524dd990ca1901e37e108c97d610b048f4f1"
+      },
+      "synthetic": {
+        "id": "57b6ddfc8948585764453abb5b4d39fd22d9daae40d27c7dcac27b24ef34f2bf",
+        "sha256": "b7521e92ab77aa61f9fae8142f43d2941ed64c360e1c4a06ba755786e021ea9b",
+        "events": 5,
+        "readings": 240,
+        "decision": "O marcador não distingue os cenários.",
+        "contrasts": {
+          "marcador": {
+            "mean": -0.004500000000000004,
+            "low": -0.01247500000000001,
+            "high": 0.0026500000000000026,
+            "n": 8
+          },
+          "sobrevivencia": {
+            "mean": -0.0027500000000000024,
+            "low": -0.012775000000000012,
+            "high": 0.005650000000000006,
+            "n": 8
+          }
+        }
+      }
+    }
+  }
+}

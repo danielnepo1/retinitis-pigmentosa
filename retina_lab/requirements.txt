@@ -1,0 +1,2 @@
+# Opcional para entrada YAML. Núcleo, servidor e protocolos JSON usam Python 3.12.
+PyYAML==6.0.3
