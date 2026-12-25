@@ -26,8 +26,51 @@ const displayStatus = (value) =>
     INCONCLUSIVO: "INCONCLUSIVE",
   })[value] ?? value;
 const tag = (t, c = "") => `<span class="tag ${c}">${esc(displayStatus(t))}</span>`;
+const displayKeys = {
+  plano: "plan",
+  identidade: "identity",
+  controle: "control",
+  cenario: "scenario",
+  trocas: "substitutions",
+};
+const topicNames = {
+  rna: "RNA",
+  nad: "NAD",
+  complemento: "complement",
+  circuito: "circuit",
+  metabolismo: "metabolism",
+  envelhecimento: "aging",
+  transplante: "transplantation",
+  oncologia: "oncology",
+  neuroprotecao: "neuroprotection",
+  selecao: "selection",
+  proteostase: "proteostasis",
+  mitocondria: "mitochondria",
+  "morte celular": "cell death",
+  "glia muller": "Müller glia",
+  "regeneracao animal": "animal regeneration",
+  "terapia genica": "gene therapy",
+};
+const displayTopics = (topics) => {
+  let text = String(topics ?? "");
+  for (const [src, dst] of Object.entries(topicNames))
+    text = text.replaceAll(src, dst);
+  return text;
+};
+const present = (value) => {
+  if (Array.isArray(value)) return value.map(present);
+  if (value && typeof value === "object") {
+    const out = {};
+    for (const [key, item] of Object.entries(value)) {
+      const name = displayKeys[key] || key;
+      out[Object.hasOwn(out, name) ? key : name] = present(item);
+    }
+    return out;
+  }
+  return value;
+};
 const summary = (title, data) =>
-  `<details><summary>${title}</summary><pre>${esc(JSON.stringify(data, null, 2))}</pre></details>`;
+  `<details><summary>${title}</summary><pre>${esc(JSON.stringify(present(data), null, 2))}</pre></details>`;
 const fmt = (n, d = 4) =>
   n == null ? "—" : n.toLocaleString("en-US", { maximumFractionDigits: d });
 const date = (t) =>
@@ -730,7 +773,7 @@ async function campaign(id, token) {
       ? section("Comparison with published data") + evidence(r.evidence)
       : "") +
     section("Campaign notebook") +
-    panel(`<p>Plan <code>${d.seal}</code></p><p>Result <code>${d.checksum || "Pending"}</code></p>${summary("Protocol, models and environment", { plano: d.plan, identidade: d.identity, comparators: d.approved })}
+    panel(`<p>Plan <code>${d.seal}</code></p><p>Result <code>${d.checksum || "Pending"}</code></p>${summary("Protocol, models and environment", { plan: d.plan, identity: d.identity, comparators: d.approved })}
  <details><summary>History and rationale</summary>${d.events.map((v) => `<p><small>${date(v.at)} · ${human[v.action] || v.action}</small><br>${esc(v.note)}</p>`).join("")}</details>`);
 }
 function trial(i) {
@@ -801,7 +844,7 @@ function papers(matches) {
         (
           m,
         ) => `<article class="article"><a href="${esc(m.url)}" target="_blank" rel="noopener noreferrer"><strong>${esc(m.title)}</strong> ${icon("external-link")}</a>
- <p>${esc(m.author)} · ${esc(m.journal)} · ${m.year}</p><small>PMID ${esc(m.pmid)} ${m.preprint ? " · Preprint" : ""} · ${esc(m.topics)}</small></article>`,
+ <p>${esc(m.author)} · ${esc(m.journal)} · ${m.year}</p><small>PMID ${esc(m.pmid)} ${m.preprint ? " · Preprint" : ""} · ${esc(displayTopics(m.topics))}</small></article>`,
       )
       .join("") || panel("No titles found. Try fewer terms.")
   );

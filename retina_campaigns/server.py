@@ -106,7 +106,7 @@ class Handler(Legacy):
         if not self.authorized():
             return
         if self.headers.get("Sec-Fetch-Site") == "cross-site":
-            return self.send({"error": "Origem não permitida."}, status=403)
+            return self.send({"error": "Origin not allowed."}, status=403)
         if self.path.startswith("/api/"):
             return super().do_POST()
         store = self.server.store

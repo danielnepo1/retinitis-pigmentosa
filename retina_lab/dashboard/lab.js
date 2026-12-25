@@ -40,11 +40,19 @@ const names = {
   marcador: "Marker",
   sobrevivencia: "Survival",
   cenario: "Scenario",
+  scenario: "Scenario",
   rival: "Rival",
   controle: "Control",
+  control: "Control",
 };
 const labels = { A: "Rhodopsin", B: "Energy", C: "Glia" };
-const colors = { cenario: "#00897b", controle: "#637289", rival: "#8657c9" };
+const colors = {
+  cenario: "#00897b",
+  scenario: "#00897b",
+  controle: "#637289",
+  control: "#637289",
+  rival: "#8657c9",
+};
 const esc = (x) =>
   String(x)
     .replaceAll("&", "&amp;")
@@ -59,14 +67,112 @@ const btn = (text, action, img = "arrow-right", cl = "btn", id = "") =>
   `<button class="${cl}" data-action="${action}" data-id="${id}">${img ? icon(img) : ""}${text}</button>`;
 const go = (text, path) =>
   `<a class="link" href="#${path}">${text} ${icon("arrow-right")}</a>`;
+const displayKeys = {
+  atlas: "atlas",
+  estrutura: "structure",
+  hipoteses: "hypotheses",
+  registro: "registry",
+  idua: "idua",
+  recuperacao: "recovery",
+  proposicao: "proposition",
+  fase4: "phase4",
+  edicao_inicial: "initial_edition",
+  estado: "status",
+  escopo_ou_entrada_minima: "scope_or_minimum_input",
+  fonte: "source",
+  lacuna: "gap",
+  discriminacao: "discrimination",
+  dados: "data",
+  economia: "savings",
+  reproducao: "reproduction",
+  controle: "control",
+  cenario: "scenario",
+  rival: "rival",
+  abundancia: "abundance",
+  dobramento: "folding",
+  trafego: "trafficking",
+  sinal: "signal",
+  marcador: "marker",
+  sobrevivencia: "survival",
+  grupo: "group",
+  versao: "version",
+  evidencia: "evidence",
+  causa: "cause",
+  durabilidade: "durability",
+  seguranca: "safety",
+  replicacao: "replication",
+  abrangencia: "scope",
+  motivo: "rationale",
+  benigna: "benign",
+  incerta: "uncertain",
+  conflito: "conflict",
+  rp_ampla: "rp_broad",
+  rp_estrita: "rp_strict",
+  serie: "series",
+  matrizes_rna: "rna_matrices",
+  genes_por_matriz: "genes_per_matrix",
+  nucleos_total: "total_nuclei",
+  marcadores_epr_bilaterais: "bilateral_rpe_markers",
+  controles_regionais_na_direcao_publicada: "regional_controls_in_published_direction",
+  deteccao_bilateral_idua: "bilateral_idua_detection",
+  vies_regional_consistente_idua: "consistent_regional_idua_bias",
+  melhoras_hipoteticas_entre_nao_avaliados: "hypothetical_improvements_among_unevaluated",
+  total_tarefas: "total_tasks",
+  ambos_min: "both_min",
+  ambos_max: "both_max",
+  diferenca_min_pp: "difference_min_pp",
+  diferenca_max_pp: "difference_max_pp",
+  trocas: "substitutions",
+  posições: "positions",
+  contrastes: "contrasts",
+  ganho: "gain",
+  "resíduo médio": "mean_residual",
+  abundância: "abundance",
+  Transferência: "Transfer",
+  "Scott por posição": "Scott by position",
+  "Scott por segmento": "Scott by segment",
+  "Sensibilidade posterior com margens": "Later sensitivity with margins",
+  "Quadrantes T e sinal, corte 0,70": "T and signal quadrants, cutoff 0.70",
+  "Regra T ≥ 0,70 implica sinal ≥ 0,70 em Scott": "Rule T ≥ 0.70 implies signal ≥ 0.70 in Scott",
+  "Referências históricas": "Historical references",
+  "Mesmo teste com fundo descontado": "Same test with background subtracted",
+  "Fase 3 • tráfego médio por grupo": "Phase 3 • mean trafficking by group",
+  "Fase 4 • superfície Apo, MAE log10": "Phase 4 • Apo surface, MAE log10",
+  "Fase 5 • superfície +Ret/Apo, MAE log2": "Phase 5 • +Ret/Apo surface, MAE log2",
+  "Ganho B − M3 no dirigido": "Gain B − M3 in the directed panel",
+  "Ganho ao incluir delta YC-001, IC95 nominal": "Gain from including delta YC-001, nominal 95% CI",
+  IC95_nominal_arquivado: "archived_nominal_CI95",
+};
+const displayValues = {
+  controle: "control",
+  cenario: "scenario",
+  INCONCLUSIVO: "INCONCLUSIVE",
+  inconclusiva: "inconclusive",
+  reproduzida: "reproduced",
+  contradita: "contradicted",
+};
+const present = (value) => {
+  if (Array.isArray(value)) return value.map(present);
+  if (value && typeof value === "object") {
+    const out = {};
+    for (const [key, item] of Object.entries(value)) {
+      const name = displayKeys[key] || key;
+      out[Object.hasOwn(out, name) ? key : name] = present(item);
+    }
+    return out;
+  }
+  return displayValues[value] ?? value;
+};
 const raw = (title, data) =>
-  `<details><summary>${title}</summary><pre>${esc(JSON.stringify(data, null, 2))}</pre></details>`;
+  `<details><summary>${title}</summary><pre>${esc(JSON.stringify(present(data), null, 2))}</pre></details>`;
 const statusTag = (status) => {
   const s = {
     BLOQUEADO: "BLOCKED",
     SINTÉTICO: "SYNTHETIC",
     EXPLORATÓRIO: "EXPLORATORY",
     REANÁLISE: "REANALYSIS",
+    INCONCLUSIVO: "INCONCLUSIVE",
+    INCONCLUSIVE: "INCONCLUSIVE",
   }[status] ?? status;
   return `<span class="status ${s === "BLOCKED" ? "block" : s === "SYNTHETIC" ? "syn" : ""}">${esc(s[0] + s.slice(1).toLowerCase())}</span>`;
 };

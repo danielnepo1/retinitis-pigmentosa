@@ -57,8 +57,8 @@
   ],
   "primary_endpoint": "A",
   "analysis_plan": "Final paired differences in τ=4, mean and empirical quantis 2.5–97.5%. Reference Δ=0.",
-  "calibration_date": "Synthetic scale 0–1. No biological adjustment.",
-  "held_out_validation_date": "Feng RCS and P4 in different analyses with frozen forecasts.",
+  "calibration_data": "Synthetic scale 0–1. No biological adjustment.",
+  "held_out_validation_data": "Feng RCS and P4 in different analyses, with frozen predictions.",
   "falsification_criterion": "If Δ ATP ≤ 0.04, gain above the noise not shown in the scenario.",
   "uncertainty_plan": "Uniform initial variation ±0.02 per unit. Uniform independent reading error ±0.01. No imputation.",
   "resource_budget": {
