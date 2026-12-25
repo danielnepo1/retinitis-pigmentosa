@@ -1,0 +1,121 @@
+{
+  "clinical_n": 0,
+  "cost": {
+    "animals": 24,
+    "credits": 568,
+    "minutes": 348
+  },
+  "domain": "F1 sintético · Apenas o cenário, a janela e os instrumentos registrados. Sem calibração biológica.",
+  "engine_sha256": "5879bb4c0c0fd53f9b5aa875311c07e7a2828a15cf24e7bebf07d0aaa6632829",
+  "evidence": "F1",
+  "kind": "preregistration",
+  "notice": "Pesquisa computacional · Sem uso clínico",
+  "plan": {
+    "baseline": "Prever contraste zero versus efeito constante estimado nos demais lotes. MAE deixando um lote de fora por vez. Ganho = MAE nulo − MAE do efeito.",
+    "controls": "Se houver positivo, seu contraste com o negativo deve excluir zero no IC e nos cenários, no mesmo sentido entre si, ou o estudo fica bloqueado. Se houver sham, corroboração exige que tratamento menos sham também exclua zero na direção prevista.",
+    "decision": "Orientar contrastes por +1 em increase e −1 em decrease. REFUTADO se todo o IC e os três cenários ficarem abaixo da margem. CORROBORADO_IN_SILICO se todos ficarem acima, com ganho de MAE positivo e controles satisfeitos. Empates (tolerância absoluta de 1e-12 u.a.) ou divergência dão INCONCLUSIVO. QC reprovado, amostras insuficientes ou falha do positivo dão BLOQUEADO_POR_DADOS.",
+    "estimand": "Tratamento menos negativo em u.a. no modelo e tempo primários. Média das leituras ok e zero por animal, depois dos animais por braço e lote, depois dos contrastes com peso igual por lote. Exige QC integral e ≥2 animais válidos por braço em cada lote.",
+    "interval": "IC nominal de 95% por percentis interpolados do bootstrap hierárquico. Reamostrar lotes inteiros e, em cada sorteio, animais dentro de cada braço. Semente do estudo com endereço por contraste.",
+    "rivals": "Se fornecidas, confrontar também as previsões fixas de contraste em u.a. por MAE médio nos novos lotes. Diagnóstico sem mudar a regra primária.",
+    "sensitivity": "Em u.a., omitir cada lote, propagar ±1,96 desvios de ruído técnico duplicado mais um passo de resolução e imputar extremos da escala instrumental recortada. Ausente em [0, saturação], abaixo_ld em [0, LD], saturado no teto. São cenários separados, sem interpretação de cobertura conjunta."
+  },
+  "previous": null,
+  "protocol": {
+    "batches": 4,
+    "bootstrap": 1500,
+    "budget": {
+      "animals": 120,
+      "credits": 1600,
+      "minutes": 1100
+    },
+    "groups": [
+      {
+        "chaperone": 0,
+        "end": 4,
+        "genotype": "mutant",
+        "glia": 0,
+        "name": "veiculo",
+        "role": "negative",
+        "start": 0,
+        "stress": 0
+      },
+      {
+        "chaperone": 0,
+        "end": 2,
+        "genotype": "mutant",
+        "glia": 0,
+        "name": "teste",
+        "role": "treatment",
+        "start": 1,
+        "stress": 0.6
+      }
+    ],
+    "hypothesis": "Após estresse de intensidade 0,6 entre 1 e 2 τ, o índice energético em 3 τ ainda está mais de 0,06 u.a. abaixo do controle.",
+    "id": "energia-pulso",
+    "instrument": {
+      "animal_sd": 0.025,
+      "batch_sd": 0.06,
+      "calibration_failure": 0.0,
+      "drift": 0.002,
+      "lod": 0.015,
+      "missing": 0.08,
+      "noise": 0.01,
+      "resolution": 0.002,
+      "saturation": 1.0,
+      "systematic_loss": 0.0
+    },
+    "models": [
+      "energy"
+    ],
+    "n_per_group": 12,
+    "primary": {
+      "direction": "decrease",
+      "margin": 0.06,
+      "model": "energy",
+      "time": 3
+    },
+    "rivals": null,
+    "seed": 4103,
+    "technical": 2,
+    "times": [
+      1,
+      2,
+      3
+    ]
+  },
+  "sha256": "336da432b8f0deab37d7abcf95bd3e023d8d842773e6fb395f947c8cad23cae9",
+  "stopping": "Uma corrida de tamanho fixo. Sem reposição. QC reprovado bloqueia a abertura.",
+  "units": {
+    "animal_sd": "u.a.",
+    "animals": "animais simulados",
+    "batch_sd": "u.a.",
+    "batches": "lotes",
+    "bootstrap": "reamostragens",
+    "calibration_failure": "probabilidade",
+    "chaperone": "adimensional",
+    "credits": "créditos simulados",
+    "drift": "u.a./τ",
+    "end": "τ",
+    "expected_bits": "bits",
+    "fraction": "adimensional",
+    "glia": "adimensional",
+    "lod": "u.a.",
+    "margin": "u.a.",
+    "minutes": "minutos operacionais simulados",
+    "missing": "probabilidade",
+    "n_per_group": "animais por grupo",
+    "noise": "u.a.",
+    "p_usable": "probabilidade",
+    "resolution": "u.a.",
+    "rivals": "u.a.",
+    "saturation": "u.a.",
+    "se_ua": "u.a.",
+    "signal": "u.a.",
+    "start": "τ",
+    "stress": "adimensional",
+    "systematic_loss": "probabilidade",
+    "technical": "leituras por animal, canal e tempo",
+    "time": "τ"
+  },
+  "wet_assay": "Comparação longitudinal do sinal relativo de ATeam1.03 com leitura ortogonal de estado energético e controle de deriva. A fluorescência não fornece ATP absoluto. Pré-registrar escala, janela real e margem próprias. Comparar intervenção e controle em novos lotes. O IC integralmente além da margem no sentido de redução sustentaria a previsão. Um IC que exclua tal efeito a derrubaria."
+}

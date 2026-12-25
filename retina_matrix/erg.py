@@ -74,6 +74,7 @@ def report(path):
     return dict(
         title="Eletrorretinografia",
         fidelity="F2",
+        unit="µV e ms",
         source=SOURCE,
         sha256=SHA256,
         summary="Auditoria de leitura da onda a no exemplo animal Celeris do projeto ERGAssist.",

@@ -86,6 +86,19 @@ def exercise(p, address, original, mobile):
         key = "erg" if original else "tissue"
         ref(f'[data-run="{key}"]').click()
         expect(ref(f'[data-job="{key}"]')).to_have_text("Reproduzido", timeout=45000)
+        ref('nav a[href="#cientista"]').click()
+        expect(ref("h1")).to_have_text("Estudos do Cientista")
+        expect(ref('a[href$="/blob/main/docs/matrix/CIENTISTA_V4.md"]')).to_be_visible()
+        expect(ref(".study-grid")).to_contain_text("Refutada")
+        expect(ref(".study-grid")).to_contain_text("Próximo experimento real de bancada")
+        expect(ref(".uncertainty").first).to_contain_text("IC 95%")
+        expect(ref(".study [data-run]")).to_have_count(0)
+        ref(".study summary").first.click()
+        expect(ref(".study code").first).to_contain_text("SHA-256")
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+        with page.expect_download() as event:
+            ref('[download="matrix-estudos.json"]').click()
+        assert len(json.loads(event.value.path().read_bytes())["published"]) >= 3
         ref(".exit").click()
         page.wait_for_url(address + "/v2")
         expect(ref("main")).to_contain_text("Tráfego e função de RHO")

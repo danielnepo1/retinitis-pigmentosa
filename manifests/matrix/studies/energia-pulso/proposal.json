@@ -1,0 +1,130 @@
+{
+  "axis": "intensity",
+  "candidates": 76,
+  "clinical_n": 0,
+  "cost": {
+    "animals": 72,
+    "credits": 840,
+    "minutes": 468
+  },
+  "criterion": "Informação mútua aproximada em bits entre três previsões equiprováveis em u.a. e três faixas do contraste, ponderada por retenção e QC.",
+  "domain": "F1 sintético · Apenas o cenário, a janela e os instrumentos registrados. Sem calibração biológica.",
+  "evidence": "F1",
+  "expected_bits": 1.0471766961420024,
+  "fraction": 1.0,
+  "kind": "proposal",
+  "notice": "Pesquisa computacional · Sem uso clínico",
+  "p_usable": 0.9970675911808562,
+  "predictions": {
+    "constant": -0.06,
+    "null": 0,
+    "proportional": -0.013500000000000068
+  },
+  "previous": "39fd1a3040d63bdb91db86aee36b7f01a840d52c16be7212387a0a8c1ace7ec1",
+  "protocol": {
+    "batches": 12,
+    "bootstrap": 1500,
+    "budget": {
+      "animals": 96,
+      "credits": 1032,
+      "minutes": 752
+    },
+    "groups": [
+      {
+        "chaperone": 0,
+        "end": 4,
+        "genotype": "mutant",
+        "glia": 0,
+        "name": "veiculo",
+        "role": "negative",
+        "start": 0,
+        "stress": 0
+      },
+      {
+        "chaperone": 0,
+        "end": 2,
+        "genotype": "mutant",
+        "glia": 0,
+        "name": "teste",
+        "role": "treatment",
+        "start": 1,
+        "stress": 0.6
+      }
+    ],
+    "hypothesis": "Em lotes independentes, o desfecho «Índice energético relativo» diminui mais de 0.06 u.a. frente ao controle em 3 τ.",
+    "id": "energia-pulso-prox-5c4b403fc0",
+    "instrument": {
+      "animal_sd": 0.025,
+      "batch_sd": 0.06,
+      "calibration_failure": 0.0,
+      "drift": 0.002,
+      "lod": 0.015,
+      "missing": 0.08,
+      "noise": 0.01,
+      "resolution": 0.002,
+      "saturation": 1.0,
+      "systematic_loss": 0.0
+    },
+    "models": [
+      "energy"
+    ],
+    "n_per_group": 36,
+    "primary": {
+      "direction": "decrease",
+      "margin": 0.06,
+      "model": "energy",
+      "time": 3
+    },
+    "rivals": {
+      "constant": -0.06,
+      "null": 0,
+      "proportional": -0.013500000000000068
+    },
+    "seed": 4104,
+    "technical": 2,
+    "times": [
+      3
+    ]
+  },
+  "reason": "Confrontar efeito nulo, constante e proporcional com novas unidades. Pré-registrar antes de medir. Ganho estimado sob premissas sintéticas.",
+  "remaining": {
+    "animals": 96,
+    "credits": 1032,
+    "minutes": 752
+  },
+  "se_ua": 0.008815495616411076,
+  "sha256": "d5e6de645eb5a3b1f9201b3774177dedd4074c3f86440d05dc69493a9dcf87f8",
+  "units": {
+    "animal_sd": "u.a.",
+    "animals": "animais simulados",
+    "batch_sd": "u.a.",
+    "batches": "lotes",
+    "bootstrap": "reamostragens",
+    "calibration_failure": "probabilidade",
+    "chaperone": "adimensional",
+    "credits": "créditos simulados",
+    "drift": "u.a./τ",
+    "end": "τ",
+    "expected_bits": "bits",
+    "fraction": "adimensional",
+    "glia": "adimensional",
+    "lod": "u.a.",
+    "margin": "u.a.",
+    "minutes": "minutos operacionais simulados",
+    "missing": "probabilidade",
+    "n_per_group": "animais por grupo",
+    "noise": "u.a.",
+    "p_usable": "probabilidade",
+    "resolution": "u.a.",
+    "rivals": "u.a.",
+    "saturation": "u.a.",
+    "se_ua": "u.a.",
+    "signal": "u.a.",
+    "start": "τ",
+    "stress": "adimensional",
+    "systematic_loss": "probabilidade",
+    "technical": "leituras por animal, canal e tempo",
+    "time": "τ"
+  },
+  "wet_assay": "Comparação longitudinal do sinal relativo de ATeam1.03 com leitura ortogonal de estado energético e controle de deriva. A fluorescência não fornece ATP absoluto. Pré-registrar escala, janela real e margem próprias. Comparar intervenção e controle em novos lotes. O IC integralmente além da margem no sentido de redução sustentaria a previsão. Um IC que exclua tal efeito a derrubaria."
+}

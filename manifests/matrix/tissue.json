@@ -1,5 +1,6 @@
 {
   "fidelity": "F2",
+  "unit": "CPM e log₂ da razão",
   "calibrated": false,
   "summary": "A direção de IDUA muda com o mínimo de núcleos. Em glia putativa, CLRN1 depende do estágio em RPGR e da seleção de células em G8.",
   "limitations": [

@@ -4,13 +4,20 @@ import argparse
 import json
 from pathlib import Path
 import sqlite3
-
-from . import release, validation
+import sys
 
 
 def main():
+    if sys.argv[1:2] == ["scientist"]:
+        from .scientist.cli import main as scientist
+
+        return scientist(sys.argv[2:])
+
+    from . import release, validation
+
     parser = argparse.ArgumentParser(prog="python -m retina_matrix")
     sub = parser.add_subparsers(required=True, dest="cmd")
+    sub.add_parser("scientist", help="Estudos independentes F1 da Matrix v4")
     for name in ["serve", "verify", "run"]:
         p = sub.add_parser(name)
         p.add_argument("--oct-zip", type=Path)

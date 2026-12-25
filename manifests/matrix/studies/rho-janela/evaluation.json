@@ -1,0 +1,131 @@
+{
+  "allocation": {
+    "02a8ec8eb8a42b941469bef5": "veiculo",
+    "067c06577cc09f6baa955ee6": "simulado",
+    "259d34e041f3a13635b028f7": "veiculo",
+    "30207690d36e63024eedcbd8": "veiculo",
+    "3f95f66f857b34413528f8b4": "teste",
+    "44378a898e952c980294e154": "simulado",
+    "4b58fb8910a614c624097972": "teste",
+    "4bd8366b8a7fe72ddf65bd7f": "teste",
+    "4e7d927cd7291aea1a5bab23": "veiculo",
+    "5538e53cd44613f809e8d253": "teste",
+    "62470bc8c3742250e6ba2b98": "simulado",
+    "6438ed084a1a9c3305931cfa": "veiculo",
+    "696b9d8a96041863b2e065ac": "simulado",
+    "6bd0eb82db55c09d35702150": "veiculo",
+    "6e5b7060825940b1ae4ead87": "veiculo",
+    "7537d63b3b72f8e3f01c9527": "teste",
+    "834cee66d81d0add1b4996f8": "veiculo",
+    "8539a20eb2976ee8b5ea3250": "simulado",
+    "8a6061e31fdd40ce069fc138": "simulado",
+    "9042846b4f2c01670f37c490": "simulado",
+    "9237a969559e37fcba5c5449": "teste",
+    "95eed162c12c609c12d83316": "teste",
+    "9cd69ad361f39282e1720534": "simulado",
+    "a7b4c3ad6ce21441765d1bb9": "simulado",
+    "abef7d574e10681e29d65b71": "veiculo",
+    "b9c2c827c57ac1c6e465a5b8": "veiculo",
+    "baf0959d51f246433ba64f99": "teste",
+    "bcc2a20c2ff5c7a1b5f90118": "veiculo",
+    "bec7223d79bbbf476411d54e": "teste",
+    "c40fd26c4c33e6b9d19eccba": "teste",
+    "cd51137510f6b0879e015f49": "veiculo",
+    "e39df3ca24b0c3dc8db0811c": "simulado",
+    "f1fb20567491bd179bfafd61": "teste",
+    "f38ba3717d5a92a9897df4ed": "simulado",
+    "f55d25aacc211f9f094d7ddc": "simulado",
+    "f9e9e0fc6891c6163eb24240": "teste"
+  },
+  "analysis": {
+    "baseline": {
+      "gain": 0.1576111111111111,
+      "model_mae": 0.016222222222222256,
+      "null_mae": 0.17383333333333334
+    },
+    "batch_effects": [
+      0.174,
+      0.16233333333333333,
+      0.16099999999999992,
+      0.19800000000000006
+    ],
+    "ci": [
+      0.15458333333333335,
+      0.19629791666666666
+    ],
+    "controls": {
+      "simulado": 0.30325,
+      "teste": 0.48075,
+      "veiculo": 0.30691666666666667
+    },
+    "controls_ci": {
+      "sham": [
+        0.152,
+        0.20263124999999996
+      ]
+    },
+    "controls_sensitivity": {
+      "sham": {
+        "batch": [
+          0.17122222222222225,
+          0.18766666666666665
+        ],
+        "missing": [
+          0.1775,
+          0.1775
+        ],
+        "noise": [
+          0.15971019166508554,
+          0.19528980833491444
+        ]
+      }
+    },
+    "counts": {
+      "abaixo_ld": 0,
+      "ausente": 0,
+      "ok": 72,
+      "saturado": 0,
+      "zero": 0
+    },
+    "effect": 0.17383333333333334,
+    "n": {
+      "simulado": 12,
+      "teste": 12,
+      "veiculo": 12
+    },
+    "reason": "Margem superada nos cenários e no IC, com ganho frente ao nulo em lotes omitidos.",
+    "sensitivity": {
+      "batch": [
+        0.16577777777777775,
+        0.1781111111111111
+      ],
+      "missing": [
+        0.17383333333333334,
+        0.17383333333333334
+      ],
+      "noise": [
+        0.1560229197678661,
+        0.1916437468988006
+      ]
+    },
+    "unit": "u.a.",
+    "verdict": "CORROBORADO_IN_SILICO"
+  },
+  "blinded": false,
+  "classification": "PRÉ-REGISTRADA",
+  "clinical_n": 0,
+  "domain": "F1 sintético · Apenas o cenário, a janela e os instrumentos registrados. Sem calibração biológica.",
+  "evidence": "F1",
+  "hypothesis": "Na janela de 1 a 3 τ, uma chaperona de intensidade 0,8 aumenta o sinal de superfície de RHO mutante em mais de 0,06 u.a. frente ao veículo em 3 τ.",
+  "kind": "evaluation",
+  "notice": "Pesquisa computacional · Sem uso clínico",
+  "previous": "4740bc52aa34d819c6281542904631818faae9a47a5deaa4959792196b1232a8",
+  "primary": {
+    "direction": "increase",
+    "margin": 0.06,
+    "model": "rho",
+    "time": 3
+  },
+  "sha256": "8272ab141ad4240f5031b793396b3fd5171c0ea087e89940371567dae815a9ad",
+  "wet_assay": "Citometria de fluxo para comparar RHO de superfície com RHO total em amostras independentes. Medir função em paralelo para distinguir transporte de atividade. Pré-registrar escala, janela real e margem próprias. Comparar intervenção e controle em novos lotes. O IC integralmente além da margem no sentido de aumento sustentaria a previsão. Um IC que exclua tal efeito a derrubaria."
+}

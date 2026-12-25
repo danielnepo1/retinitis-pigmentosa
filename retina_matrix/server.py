@@ -74,9 +74,23 @@ class Handler(Campaigns):
                 return self.send((WEB / "index.html").read_bytes(), "text/html; charset=utf-8")
             if route == "/v2":
                 return self.send((STUDIO / "index.html").read_bytes(), "text/html; charset=utf-8")
-            if route in ("/matrix/app.js", "/matrix/volume.js", "/matrix/style.css"):
+            if route in (
+                "/matrix/app.js",
+                "/matrix/volume.js",
+                "/matrix/scientist.js",
+                "/matrix/style.css",
+            ):
                 return self.send(
                     (WEB / route.split("/")[-1]).read_bytes(), mimetypes.guess_type(route)[0]
+                )
+            if route == "/v4/studies":
+                from .scientist import list_studies
+
+                return self.send(
+                    {
+                        "published": list_studies(ROOT / "manifests/matrix/studies"),
+                        "local": list_studies(self.server.store.path / "scientist"),
+                    }
                 )
             if route == "/v3/status":
                 return self.send(suite.status())
@@ -97,6 +111,8 @@ class Handler(Campaigns):
     def do_POST(self):
         if not self.authorized():
             return
+        if self.path.startswith("/v4/"):
+            return self.send({"error": "Estudos disponíveis somente para leitura."}, status=405)
         if not self.path.startswith("/v3/"):
             return super().do_POST()
         if self.headers.get("Sec-Fetch-Site") == "cross-site" or self.headers.get("X-Retina") != "3":

@@ -1,0 +1,131 @@
+{
+  "allocation": {
+    "00f03be3dab7974027c216e8": "referencia",
+    "0a88e52a266895cd850a65c0": "veiculo",
+    "19bbbaa0c5c026a4509e3995": "teste",
+    "1a589ece8cf705460cd00ee2": "referencia",
+    "22ecc4cfc38d6927e1512d17": "referencia",
+    "2439d4e319cced0e5d56ce3c": "teste",
+    "258eed51e4c28fb535a98e2c": "referencia",
+    "28d98f1e081ff2a1f9741045": "referencia",
+    "3400d4bd1a22d819c2f1172c": "teste",
+    "3b47a629b98c16feff66003c": "teste",
+    "42734e8c0dec25228bb33ff8": "veiculo",
+    "4ea70c2b3a4521b38f76bbb3": "referencia",
+    "5b12fef64e528894afa1a524": "teste",
+    "61d57533373ce1a0422b56e5": "referencia",
+    "688c3d66ff26d2f7d3bc7b1b": "teste",
+    "6ed29ca2846b5d82000661cf": "referencia",
+    "7232723720c17f692208f13a": "veiculo",
+    "7d6e87dfedff09474ad7b41b": "referencia",
+    "7e1c8121e5dd8375eef629ef": "teste",
+    "7ff64131b510b3463ccbe502": "teste",
+    "986f70419cbd6346a168f50b": "veiculo",
+    "9ae8a54875ee480dd5ce2cc6": "referencia",
+    "a2447d6adcfcfec204d6b617": "veiculo",
+    "a655c60c756b9adab2dbedc4": "veiculo",
+    "aab35f6d1a8d958806225bd3": "veiculo",
+    "b5eb466c7a455f7038ea8364": "teste",
+    "bdc4dffbb79228c6f69365f3": "referencia",
+    "c4f1c19742bb90919d253ec7": "veiculo",
+    "d10922915c8389a01e1d8bb2": "referencia",
+    "d36f6003a44643295c1ccb5b": "teste",
+    "d47f753deb404c63534ef682": "veiculo",
+    "e2cd51cc8a051361d974a569": "teste",
+    "e5b32bcd284b0c5a11efbcaa": "veiculo",
+    "eb772d701fce630e1bc20803": "veiculo",
+    "f6e85ec10a0fdf34e678b7ac": "veiculo",
+    "fa0239e05f59611c6ca832fe": "teste"
+  },
+  "analysis": {
+    "baseline": {
+      "gain": 0.01247222222222218,
+      "model_mae": 0.010777777777777813,
+      "null_mae": 0.023249999999999993
+    },
+    "batch_effects": [
+      0.02633333333333332,
+      0.013666666666666633,
+      0.036333333333333384,
+      0.016666666666666635
+    ],
+    "ci": [
+      0.0049083333333333245,
+      0.041499999999999995
+    ],
+    "controls": {
+      "referencia": 0.46525000000000005,
+      "teste": 0.22258333333333336,
+      "veiculo": 0.19933333333333336
+    },
+    "controls_ci": {
+      "positive": [
+        0.24503541666666667,
+        0.2875999999999999
+      ]
+    },
+    "controls_sensitivity": {
+      "positive": {
+        "batch": [
+          0.25722222222222224,
+          0.2707777777777778
+        ],
+        "missing": [
+          0.2659166666666667,
+          0.2659166666666667
+        ],
+        "noise": [
+          0.24876047002106988,
+          0.2830728633122635
+        ]
+      }
+    },
+    "counts": {
+      "abaixo_ld": 0,
+      "ausente": 0,
+      "ok": 72,
+      "saturado": 0,
+      "zero": 0
+    },
+    "effect": 0.023249999999999993,
+    "n": {
+      "referencia": 12,
+      "teste": 12,
+      "veiculo": 12
+    },
+    "reason": "Contra o controle negativo, o IC e os cenários excluem o efeito mínimo previsto.",
+    "sensitivity": {
+      "batch": [
+        0.01888888888888886,
+        0.026444444444444448
+      ],
+      "missing": [
+        0.023249999999999993,
+        0.023249999999999993
+      ],
+      "noise": [
+        0.007538332919411694,
+        0.03896166708058829
+      ]
+    },
+    "unit": "u.a.",
+    "verdict": "REFUTADO"
+  },
+  "blinded": false,
+  "classification": "PRÉ-REGISTRADA",
+  "clinical_n": 0,
+  "domain": "F1 sintético · Apenas o cenário, a janela e os instrumentos registrados. Sem calibração biológica.",
+  "evidence": "F1",
+  "hypothesis": "Uma chaperona de intensidade 0,7 aumenta também o marcador glial em mais de 0,08 u.a. frente ao veículo em 2 τ.",
+  "kind": "evaluation",
+  "notice": "Pesquisa computacional · Sem uso clínico",
+  "previous": "7aa8ce7a2b9e39663a22dfef92906ccf9e01482b71284c1a0ad391607543fa84",
+  "primary": {
+    "direction": "increase",
+    "margin": 0.08,
+    "model": "tissue",
+    "time": 2
+  },
+  "sha256": "f8b03f1e434bc60c84a046c06900e97667839fa4d1ed88c92bd740886131bc32",
+  "wet_assay": "Imunofluorescência quantitativa de marcador glial em organoides independentes com anotação cega de tipos celulares e um desfecho funcional separado. Pré-registrar escala, janela real e margem próprias. Comparar intervenção e controle em novos lotes. O IC integralmente além da margem no sentido de aumento sustentaria a previsão. Um IC que exclua tal efeito a derrubaria."
+}
