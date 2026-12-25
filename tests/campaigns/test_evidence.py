@@ -1,4 +1,4 @@
-"""Reprodução em escala de grupo. Nenhum teste usa estados sintéticos."""
+"""Group scale reproduction. No test uses synthetic states."""
 
 import json
 import unittest
@@ -55,14 +55,14 @@ class TestEvidence(unittest.TestCase):
 
     def test_reference_tampering(self):
         with patch.dict(e.PINNED, {e._REGIONS: "0" * 64}):
-            with self.assertRaisesRegex(ValueError, "Fonte divergente"):
+            with self.assertRaisesRegex(ValueError, "Diverging source"):
                 e.regions()
-            with self.assertRaisesRegex(ValueError, "Fonte divergente"):
+            with self.assertRaisesRegex(ValueError, "Diverging source"):
                 e.assess("D")
 
     def test_bibliography(self):
         self.assertEqual(len(e._catalog()), 26149)
-        self.assertEqual(e.library("38450284"), [])  # Retratação no índice.
+        self.assertEqual(e.library("38450284"), [])  # Portrait on the index.
         self.assertTrue(e.library("43134629")[0]["preprint"])
         self.assertEqual(e.library("40133314")[0]["author"], "Lee")
         self.assertEqual(e.library("glia Müller"), e.library("glia muller"))

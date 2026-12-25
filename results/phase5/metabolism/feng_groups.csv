@@ -1,0 +1,17 @@
+dashboard,assay,group,n,unit,unit_sampling,mean,deviation_standard
+4a,NAD+,RDY+water,8,ng/ml on the published axis,pool of two rats,7.81375,2.25205264
+4a,NAD+,RDY+NMN,8,ng/ml on the published axis,pool of two rats,9.18875,2.55831104
+4a,NAD+,RCS+water,8,ng/ml on the published axis,pool of two rats,2.10125,0.316157172
+4a,NAD+,RCS+NMN,8,ng/ml on the published axis,pool of two rats,4.67625,0.695104052
+4c,ATP,RDY+water,10,nmol/mg protein,retinal assay entry,1.29792947,0.1334975
+4c,ATP,RDY+NMN,10,nmol/mg protein,retinal assay entry,1.27692947,0.133034745
+4c,ATP,RCS+water,10,nmol/mg protein,retinal assay entry,0.781803388,0.0773798553
+4c,ATP,RCS+NMN,10,nmol/mg protein,retinal assay entry,1.16311928,0.121162878
+4d,OCR,RDY+water,10,pmol/min/μg protein,retinal assay entry,125.554985,4.73727903
+4d,OCR,RDY+NMN,10,pmol/min/μg protein,retinal assay entry,126.454985,4.3969984
+4d,OCR,RCS+water,10,pmol/min/μg protein,retinal assay entry,75.8667132,2.99782963
+4d,OCR,RCS+NMN,10,pmol/min/μg protein,retinal assay entry,113.032978,4.06821057
+4r,ERG,RDY+water,12,"photopic amplitude b, 10 cd·s/m2","ERG entry, unidentified eye",132.5,47.5184749
+4r,ERG,RDY+NMN,12,"photopic amplitude b, 10 cd·s/m2","ERG entry, unidentified eye",143.266667,41.3667045
+4r,ERG,RCS+water,12,"photopic amplitude b, 10 cd·s/m2","ERG entry, unidentified eye",18.6166667,7.06808876
+4r,ERG,RCS+NMN,12,"photopic amplitude b, 10 cd·s/m2","ERG entry, unidentified eye",55,21.7773861

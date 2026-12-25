@@ -1,4 +1,4 @@
-"""Extração opcional das planilhas abertas. Não baixa ou sobrescreve arquivos."""
+"""Optional extract of open sheets. Do not download or overwrite files."""
 
 from hashlib import sha256
 import json
@@ -17,17 +17,17 @@ BOOKS = {
 def book(path):
     from openpyxl import load_workbook
 
-    check(sha256(path.read_bytes()).hexdigest() == BOOKS[path.name], "Edição XLSX divergente")
+    check(sha256(path.read_bytes()).hexdigest() == BOOKS[path.name], "Diverging XLSX Edition")
     return load_workbook(path, read_only=True, data_only=True)
 
 
 def extract(folder):
     wb = book(folder / "megaw.xlsx")
-    sheet = wb["Fig 3 - OS length and PRCD WB"]
+    sheet = wb["Fig 3 - Os length and PRCD WB"]
     rows = list(sheet.iter_rows(min_row=42, max_row=47, max_col=4, values_only=True))
-    check([r[0] for r in rows] == ["WT"] * 3 + ["mut"] * 3, "Grupos de Megaw")
-    # D é publicado separadamente. Reconstituir a coluna C com sua precisão de 0,01.
-    check(all(round(b / d, 2) == c for _, b, c, d in rows), "Normalização PRCD")
+    check([r[0] for r in rows] == ["WT"] * 3 + ["mut"] * 3, "Megaw Groups")
+    # D is published separately. Reconstitute column C with its 0.01 accuracy.
+    check(all(round(b / d, 2) == c for _, b, c, d in rows), "PRCD Standardization")
     result = {"PRCD": [[r[3] for r in group] for group in (rows[:3], rows[3:])]}
     wb.close()
 
@@ -37,17 +37,17 @@ def extract(folder):
         result[endpoint] = {}
         for i, age in enumerate((4, 6, 8)):
             row = fig1[start + i]
-            check(row[17] == row[27] == f"{age} Weeks", "Idade ERG")
+            check(row[17] == row[27] == f"{age} Weeks", "ERG Age")
             result[endpoint][age] = [
                 [x for x in row[j:j + 8] if x is not None] for j in (18, 28)
             ]
     result["onl_um"] = {}
-    # Uma média de 12 excentricidades por coluna da planilha. Sem chave entre painéis.
+    # A 12-year-old eccentricity per column of the spreadsheet, no key between panels.
     for age, start, sizes in [(4, 5, (5, 7)), (6, 23, (6, 5)), (8, 41, (5, 7))]:
         result["onl_um"][age] = []
         for first, size in zip((1, sizes[0] + 3), sizes):
             check([fig1[start + i][first - 1] for i in range(13)]
-                  == list(range(-1800, 1801, 300)), "Grade ONL")
+                  == list(range(-1800, 1801, 300)), "Grid ONL")
             result["onl_um"][age].append([
                 fmean(fig1[start + i][col] for i in range(13) if i != 6)
                 for col in range(first, first + size)
@@ -59,7 +59,7 @@ def extract(folder):
         block = result["m3_pmol_ug"][tissue] = {}
         for i, label in enumerate(("3PG", "Pyruvate", "Lactate")):
             row = fig4[start + i]
-            check(row[0] == label, "Analito divergente")
+            check(row[0] == label, "Diversifying analysis")
             block[label] = {30: [row[1:3], row[5:7]], 90: [row[3:5], row[7:9]]}
     wb.close()
     return result

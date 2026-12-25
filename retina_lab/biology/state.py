@@ -1,14 +1,14 @@
-"""Cenários adimensionais. Nenhuma taxa é estimativa clínica."""
+"""Adimensional scenarios, no rate is clinical estimate."""
 
 import math
 
-from retina_lab.adapters import energia
+from retina_lab.adapters import energy
 from retina_lab.core.identity import stream
 
 CHANNELS = {"A": ["surface", "signal", "protein"], "B": ["atp", "nad"], "C": ["marker", "survival"]}
 INITIAL = {
     "A": dict(abundancia=0.8, dobramento=None, trafego=0.25, sinal=0.3),
-    "B": energia.initial(),
+    "B": energy.initial(),
     "C": dict(
         sobrevivencia=0.65,
         glia=0.8,
@@ -42,13 +42,13 @@ def initial_units(p):
 
 
 def advance(key, state, delta, strength, model, group):
-    """A e C usam transição afim exata por intervalo. B usa o modelo histórico."""
+    """A and C use exact-end transition by interval. B uses the historical model."""
     x = state.copy()
     u = 0 if group == "controle" else strength
     if key == "A":
         x["trafego"] += delta * u / 4
     elif key == "B":
-        x = energia.advance(x, delta, model=model, capacity=1 + u)
+        x = energy.advance(x, delta, model=model, capacity=1 + u)
     else:
         x["marcador"] += delta * u / 4
         x["ciclo"] += delta * u / 4
@@ -58,7 +58,7 @@ def advance(key, state, delta, strength, model, group):
     if any(
         v is not None and (not math.isfinite(v) or v < 0 or (key != "B" and v > 1)) for v in x.values()
     ):
-        raise ValueError("Estado fora do domínio")
+        raise ValueError("State outside the domain")
     if key == "B" and any(abs(x[a] + x[b] - state[a] - state[b]) > 1e-10 for a, b in ("AD", "NH")):
-        raise ValueError("Violação de conservação de pools")
+        raise ValueError("Pool conservation violation")
     return x

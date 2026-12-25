@@ -1,7 +1,7 @@
-"""Teste adicional, em pixels, da propagação do erro de segmentação de cortes visíveis.
+"""Additional testing, in pixels, of the propagation of the segmentation error of visible cuts.
 
-Requer os TIFFs originais da edição Rasti antiga, obtidos separadamente pelo operador.
-Nenhuma imagem ou identificador original integra o relatório.
+Requires the original TIFFs of the old Rasti edition, obtained separately by the operator.
+In the original image or identifier is part of the report.
 """
 
 from collections import Counter, defaultdict
@@ -30,19 +30,19 @@ def _read(raw):
             or image.n_frames != 1
             or not 100 <= min(image.size) <= max(image.size) <= 4096
         ):
-            raise ValueError("TIFF inválido ou multipágina.")
+            raise ValueError("Invalid or multipage TIFF.")
         if image.getexif().get(274, 1) != 1:
-            raise ValueError("Orientação não suportada.")
+            raise ValueError("Unsupported guidance.")
         if image.mode in ("RGB", "RGBA", "P"):
             image = image.convert("L")
         if image.mode not in ("L", "I", "I;16", "I;16B", "F"):
-            raise ValueError("Profundidade de leitura não suportada.")
+            raise ValueError("Unsupported reading depth.")
         plane = image.convert("F").resize((oct.WIDTH, oct.WIDTH), Image.Resampling.BILINEAR)
         return np.asarray(plane), image.size
 
 
 def _path(scores):
-    """Maximizar contraste, penalizando variação axial entre blocos de quatro colunas."""
+    """Maximize contrast, penalizing axial variation between four-column blocks."""
     n, m = scores.shape
     back = np.zeros((m, n), dtype=np.int16)
     costs = scores[:, 0]
@@ -58,7 +58,7 @@ def _path(scores):
         costs = scores[:, k] + table[order, rows]
         back[k] = prev[order, rows]
     if not np.isfinite(costs).any():
-        raise ValueError("Sem caminho de segmentação válido.")
+        raise ValueError('In the valid targeting path.')
     result = np.empty(m, dtype=int)
     result[-1] = np.argmax(costs)
     for k in range(m - 1, 0, -1):
@@ -69,10 +69,10 @@ def _path(scores):
 def segment(plane, paired=False):
     """Extrator independente dos rótulos e dos cortes adjacentes. Grade OCT5k de 512²."""
     if plane.shape != (oct.WIDTH, oct.WIDTH) or not np.isfinite(plane).all():
-        raise ValueError("Grade não suportada.")
+        raise ValueError("Grid not supported.")
     lo, hi = np.quantile(plane, [0.02, 0.9975])
     if hi <= lo:
-        raise ValueError("Imagem sem contraste.")
+        raise ValueError("Image has no contrast.")
     image = np.clip((plane.astype(float) - lo) / (hi - lo), 0, 1)
     image = gaussian_filter(image, (1.0, 1.5))
     image = image.reshape(oct.WIDTH, -1, STEP).mean(axis=2)
@@ -82,16 +82,16 @@ def segment(plane, paired=False):
         smoothed = uniform_filter1d(image, radius * 2 + 1, axis=0, mode="nearest")
         return smoothed[(y + offset).clip(0, oct.WIDTH - 1)]
 
-    # OBRPE. Contraste descendente local e suporte hiper-refletivo logo acima da borda.
+    # OBPE. Local descending contrast and hyper-reflective support just above the edge.
     positive = band(2, -3)
     outer = (positive - band(2, 3)) + 0.45 * positive + 0.4 * (band(10, -13) - band(10, 13))
     outer[: TMIN + 4] = -np.inf
     outer[-4:] = -np.inf
-    # ILM. Transição ascendente com sinal baixo no vítreo imediatamente anterior.
+    # ILM. Upward transition with low signal in the vitreous immediately anterior.
     inner = band(2, 3) - positive + 0.45 * (band(8, 10) - band(8, -10)) - 0.55 * band(13, -16)
     if paired:
-        # Sensibilidade pós-análise. Uma borda descendente isolada pode ser
-        # artefato. Buscar suporte em outra borda 35 a 115 px acima.
+        # Post-analysis sensitivity. An isolated descending edge may be
+        # Artefact. Seek support on another edge 35 to 115 px above.
         support = maximum_filter1d(inner, 81, axis=0, mode="constant", cval=-np.inf)
         outer[75:] += 0.85 * support[:-75]
         outer[:75] = -np.inf
@@ -105,12 +105,12 @@ def segment(plane, paired=False):
 
 
 def _files(root, paths):
-    """Conferir a correspondência publicada. Só expor TIFFs das âncoras ao segmentador."""
+    """Check the published correspondence, only expose TIFFs from anchors to the segmenter."""
     result = []
     for p in paths:
         tiff = (root / ORIGINAL / (p[:-4] + ".TIFF")).resolve()
         if not tiff.is_relative_to(root) or not tiff.is_file():
-            raise ValueError("Coleção incompleta de TIFFs Rasti.")
+            raise ValueError("Incomplete collection of TIFFs Rasti.")
         result.append(tiff)
     return result
 
@@ -120,16 +120,16 @@ def _verified_anchors(zip_path, originals, volume=None):
     with oct._source(zip_path) as archive:
         index = oct._index(archive)
     if volume is not None and volume not in index:
-        raise ValueError("Volume desconhecido.")
+        raise ValueError("Unknown volume.")
     anchors = defaultdict(list)
     full_hash, visible_hash = sha256(), sha256()
     for k, paths in index.items():
         for i, filename in enumerate(_files(root, paths)):
             if filename.stat().st_size > 2000000:
-                raise ValueError("Tamanho do TIFF inesperado.")
+                raise ValueError("Unexpected TIFF size.")
             raw = filename.read_bytes()
-            # Na conferência dos alvos ocultos somente os bytes opacos entram
-            # no checksum. Nada segue para o decodificador ou normalizador.
+            # At the conference of hidden targets only opaque bytes enter
+            # Nothing goes to the decoder or normalizer.
             token = sha256(raw).digest()
             full_hash.update(token)
             if i % 2 == 0:
@@ -137,7 +137,7 @@ def _verified_anchors(zip_path, originals, volume=None):
                 if volume is None or k == volume:
                     anchors[k].append(raw)
     if full_hash.hexdigest() != TIFF_SHA256 or visible_hash.hexdigest() != ANCHOR_SHA256:
-        raise ValueError("Divergência nos TIFFs da edição de referência.")
+        raise ValueError("Divergence in the TIFFs of the reference edition.")
     return anchors
 
 
@@ -151,7 +151,7 @@ def _automatic(anchors, dimensions, paired=False):
 
 
 def outer_view(zip_path, originals, volume, *, paired=False):
-    """Apenas modo local. Contornos extraídos e reconstruídos, sem expor os TIFFs."""
+    """Local mode only, contours extracted and reconstructed, without exposing the TIFFs."""
     anchors = _verified_anchors(zip_path, originals, volume)
     samples = oct._load(zip_path)
     target = next(v for v in samples if v.code == volume)
@@ -187,7 +187,7 @@ def _metric(pred, truth):
 
 
 def evaluate(zip_path, originals):
-    """Avaliar sem usar as imagens ocultas para segmentação, normalização ou seleção."""
+    """Evaluate without using hidden images for targeting, normalization or selection."""
     anchors = _verified_anchors(zip_path, originals)
     samples = oct._load(zip_path)
     main = _scores(samples, anchors, False)

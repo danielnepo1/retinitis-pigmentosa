@@ -1,4 +1,4 @@
-"""Inferência F1 usando apenas leituras instrumentais e a alocação aberta após QC."""
+"""F1 inference using only instrument readings and allocations unblinded after QC."""
 
 from collections import Counter, defaultdict
 from dataclasses import dataclass
@@ -9,40 +9,42 @@ from retina_lab.core.identity import stream
 
 PLAN = {
     "estimand": (
-        "Tratamento menos negativo em u.a. no modelo e tempo primários. Média das leituras "
-        "ok e zero por animal, depois dos animais por braço e lote, depois dos contrastes "
-        "com peso igual por lote. Exige QC integral e ≥2 animais válidos por braço em cada lote."
+        "Treatment minus negative control in a.u. at the primary model and time. Average "
+        "valid readings (ok and zero) per animal, then animals per arm and batch. Average "
+        "contrasts with equal weight per batch. Require complete QC and at least two evaluable "
+        "animals per arm in every batch."
     ),
     "baseline": (
-        "Prever contraste zero versus efeito constante estimado nos demais lotes. "
-        "MAE deixando um lote de fora por vez. Ganho = MAE nulo − MAE do efeito."
+        "Compare zero contrast with a constant effect estimated from the other batches. "
+        "Compute MAE leaving out one batch at a time. Gain = null MAE − model MAE."
     ),
     "rivals": (
-        "Se fornecidas, confrontar também as previsões fixas de contraste em u.a. "
-        "por MAE médio nos novos lotes. Diagnóstico sem mudar a regra primária."
+        "If supplied, score fixed contrast predictions in a.u. by mean absolute error across "
+        "new batches. This diagnostic does not change the primary rule."
     ),
     "interval": (
-        "IC nominal de 95% por percentis interpolados do bootstrap hierárquico. "
-        "Reamostrar lotes inteiros e, em cada sorteio, animais dentro de cada braço. "
-        "Semente do estudo com endereço por contraste."
+        "Nominal 95% CI using interpolated hierarchical bootstrap percentiles. "
+        "Resample whole batches and, for each draw, animals within arms. "
+        "Use the study seed with a separate stream for each contrast."
     ),
     "sensitivity": (
-        "Em u.a., omitir cada lote, propagar ±1,96 desvios de ruído técnico duplicado "
-        "mais um passo de resolução e imputar extremos da escala instrumental recortada. "
-        "Ausente em [0, saturação], abaixo_ld em [0, LD], saturado no teto. "
-        "São cenários separados, sem interpretação de cobertura conjunta."
+        "In a.u., omit one batch at a time, propagate ±1.96 standard errors with doubled "
+        "technical noise plus one resolution step, and impute extremes of the clipped instrument "
+        "scale. Missing readings range from zero to saturation, readings below detection from "
+        "zero to the detection limit, and saturated readings stay at the ceiling. These are "
+        "separate scenarios without joint coverage guarantees."
     ),
     "controls": (
-        "Se houver positivo, seu contraste com o negativo deve excluir zero no IC e nos "
-        "cenários, no mesmo sentido entre si, ou o estudo fica bloqueado. Se houver sham, "
-        "corroboração exige que tratamento menos sham também exclua zero na direção prevista."
+        "If present, the positive control contrast against the negative must exclude zero in "
+        "the same direction in the CI and all scenarios, or the study is blocked. With a sham arm, "
+        "corroboration also requires treatment minus sham to exclude zero in the predicted direction."
     ),
     "decision": (
-        "Orientar contrastes por +1 em increase e −1 em decrease. REFUTADO se todo o IC e "
-        "os três cenários ficarem abaixo da margem. CORROBORADO_IN_SILICO se todos ficarem "
-        "acima, com ganho de MAE positivo e controles satisfeitos. Empates (tolerância "
-        "absoluta de 1e-12 u.a.) ou divergência dão INCONCLUSIVO. QC reprovado, amostras "
-        "insuficientes ou falha do positivo dão BLOQUEADO_POR_DADOS."
+        "Multiply contrasts by +1 for increase and −1 for decrease. REFUTED if the entire CI and "
+        "all three scenarios fall below the margin. CORROBORATED_IN_SILICO if all exceed it, "
+        "MAE gain is positive and controls pass. Ties (absolute tolerance 1e-12 a.u.) or "
+        "disagreement yield INCONCLUSIVE. QC failure, insufficient samples or positive control "
+        "failure yield BLOCKED_BY_DATA."
     ),
 }
 
@@ -55,13 +57,13 @@ def _passed(p, qc):
     for row in qc:
         key = row["batch"], row["model"]
         if type(row["batch"]) is not int or key not in keys or type(row["passed"]) is not bool:
-            raise ValueError("QC duplicado ou incompatível com o desenho.")
+            raise ValueError("Duplicate QC record or inconsistent study design.")
         keys.remove(key)
     return not keys and all(row["passed"] for row in qc)
 
 
 def _animals(p, readings, allocation):
-    """Uma única observação por endereço técnico, inclusive quando ausente."""
+    """One observation per technical replicate, including explicit missing values."""
     groups = {g["name"] for g in p["groups"]}
     primary = p["primary"]
     batches, samples, counts = {}, defaultdict(dict), Counter()
@@ -79,7 +81,7 @@ def _animals(p, readings, allocation):
             or not 1 <= tech <= p["technical"]
             or tech in samples[animal]
         ):
-            raise ValueError("Pseudorreplicação ou identificação de animal/lote inválida.")
+            raise ValueError("Pseudoreplication or invalid animal or batch ID.")
         status, value = r["status"], r["value"]
         inst = p["instrument"]
         if (
@@ -92,30 +94,30 @@ def _animals(p, readings, allocation):
             or (status == "zero" and value != 0)
             or (status not in ("ok", "zero") and value is not None)
         ):
-            raise ValueError("Leitura incompatível com a escala, status ou unidade do instrumento.")
+            raise ValueError("Reading incompatible with the scale, status or unit of the instrument.")
         samples[animal][tech] = r
         counts[status] += 1
 
     expected = p["n_per_group"] // p["batches"]
     cells = defaultdict(list)
     if set(samples) != set(allocation):
-        raise ValueError("Alocação não corresponde às unidades medidas.")
+        raise ValueError("Allocation does not correspond to the measured units.")
     for animal in sorted(samples):
         if len(samples[animal]) != p["technical"]:
-            raise ValueError("Leitura técnica omitida. Registre explicitamente as ausências.")
+            raise ValueError("Technical reading omitted. Record missing values explicitly.")
         rows = [r for _, r in sorted(samples[animal].items())]
         cells[batches[animal], allocation[animal]].append(rows)
     if len(cells) != p["batches"] * len(groups) or any(len(c) != expected for c in cells.values()):
-        raise ValueError("Número de animais por lote divergente do pré-registro.")
+        raise ValueError("Animal counts by batch differ from preregistration.")
     return cells, {s: counts[s] for s in _STATUSES}
 
 
 @dataclass(frozen=True)
 class _Cell:
-    values: list  # uma média por animal avaliável
-    low: float  # cenários com todos os animais planejados
+    values: list  # a mean per evaluable animal
+    low: float  # scenarios with all the animals planned
     high: float
-    variance: float  # contribuição do ruído técnico para a média do braço no lote
+    variance: float  # Technical noise contribution to arm mean in batch
 
 
 def _summarize(samples, inst):
@@ -131,7 +133,7 @@ def _summarize(samples, inst):
         values = [r["value"] for r in rows if r["value"] is not None]
         if values:
             observed.append(fmean(values))
-            # Aproximação local na escala medida, sem consultar o sinal latente.
+            # Local approximation on the measured scale without observing latent signal.
             variance += (
                 sum((2 * inst["noise"] * (1 + abs(v))) ** 2 for v in values) / len(values) ** 2
             )
@@ -139,7 +141,7 @@ def _summarize(samples, inst):
             lo, hi = bounds.get(r["status"], (r["value"], r["value"]))
             low.append(lo)
             high.append(hi)
-    # Cada animal tem o mesmo número registrado de leituras, inclusive as ausentes.
+    # Each animal has the same number of readings recorded, including those missing.
     return _Cell(observed, fmean(low), fmean(high), variance / max(1, len(observed)) ** 2)
 
 
@@ -197,7 +199,7 @@ def _range(contrast, sign):
 
 
 def analyze(p, run, allocation):
-    """Contrastes em sinal original. A direção registrada só orienta a decisão."""
+    """Keep original contrast signs. Only the decision uses the preregistered direction."""
     result = {
         "unit": "u.a.",
         "verdict": "BLOQUEADO_POR_DADOS",
@@ -213,9 +215,9 @@ def analyze(p, run, allocation):
         "batch_effects": [],
     }
     if not _passed(p, run["qc"]):
-        return result | {"reason": "QC incompleto ou reprovado. Alocação mantida cega."}
+        return result | {"reason": "QC incomplete or failed. Allocation remains blinded."}
     if not isinstance(allocation, dict):
-        raise TypeError("Abertura controlada necessária para a análise.")
+        raise TypeError("Analysis requires controlled unblinding.")
 
     samples, result["counts"] = _animals(p, run["readings"], allocation)
     cells = {k: _summarize(v, p["instrument"]) for k, v in samples.items()}
@@ -224,7 +226,7 @@ def analyze(p, run, allocation):
         result["n"][name] = sum(len(c.values) for (_, g), c in cells.items() if g == name)
     if any(len(c.values) < 2 for c in cells.values()):
         return result | {
-            "reason": "Menos de dois animais avaliáveis em pelo menos um braço e lote."
+            "reason": "Fewer than two evaluable animals in at least one arm within a batch."
         }
 
     for name in arms.values():
@@ -241,7 +243,7 @@ def analyze(p, run, allocation):
         low, high = _range(positive, 1)
         if low <= _EPS and high >= -_EPS:
             return result | {
-                "reason": "Controle positivo não se separa do negativo de modo robusto."
+                "reason": "The positive and negative controls are not reliably separated."
             }
 
     result.update(_contrast(p, cells, treatment, negative, "primary"))
@@ -262,17 +264,17 @@ def analyze(p, run, allocation):
     if high < margin - _EPS:
         return result | {
             "verdict": "REFUTADO",
-            "reason": "Contra o controle negativo, o IC e os cenários excluem o efeito mínimo previsto.",
+            "reason": "The CI and sensitivity analyses exclude the predicted minimum effect versus the negative control.",
         }
     if low <= margin + _EPS:
-        reason = "O IC e os cenários não separam o efeito da margem de modo robusto."
+        reason = "The CI and sensitivity analyses do not consistently separate the effect from the margin."
     elif not specific:
-        reason = "O contraste com o sham não sustenta um efeito específico na direção prevista."
+        reason = "The sham comparison does not support a specific effect in the predicted direction."
     elif result["baseline"]["gain"] <= _EPS:
-        reason = "A previsão de efeito não supera a de contraste zero em lotes omitidos."
+        reason = "The estimated effect does not outperform zero contrast in held-out batches."
     else:
         return result | {
             "verdict": "CORROBORADO_IN_SILICO",
-            "reason": "Margem superada nos cenários e no IC, com ganho frente ao nulo em lotes omitidos.",
+            "reason": "The CI and all scenarios exceed the margin, and prediction beats the null in held-out batches.",
         }
     return result | {"verdict": "INCONCLUSIVO", "reason": reason}

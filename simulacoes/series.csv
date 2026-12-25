@@ -1,6 +1,0 @@
-id,pmid,desfecho,k,n,proporcao,ic_inf,ic_sup
-H09,38065067,Enxerto estável por dois anos,2,2,1.0,0.1581139,1.0
-H09,38065067,Evento adverso grave no seguimento,0,2,0.0,0.0,0.8418861
-H10,42842903,Maior sensibilidade à luz,7,10,0.7,0.3475471,0.9332605
-H10,42842903,Limiar funcional pós-hoc,6,10,0.6,0.2623781,0.8784477
-H10,42842903,Algum evento adverso ocular,9,10,0.9,0.5549839,0.9974714

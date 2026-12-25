@@ -1,4 +1,4 @@
-"""Sensibilidade descritiva em energia com cinco sementes e três políticas."""
+"""Descriptive sensitivity in energy with five seeds and three policies."""
 
 import argparse
 import json
@@ -42,7 +42,7 @@ def evaluate():
                     )
                 )
     if any(r["matched"] != 5 or r["designs"] != 35 for r in scores):
-        raise ValueError("Comparação incompleta.")
+        raise ValueError("Incomplete comparison.")
     averages = {p: fmean(r["linear_mae"] for r in scores if r["policy"] == p) for p in policies}
     return dict(environment=runs[0]["identity"]["environment"], mean_mae=averages, scores=scores)
 
@@ -55,6 +55,6 @@ if __name__ == "__main__":
     if args.print_json:
         print(json.dumps(bench, ensure_ascii=False, indent=2, allow_nan=False))
     elif bench != json.loads((ROOT / "manifests/campaigns/benchmark.json").read_bytes()):
-        raise ValueError("Referências de energia divergentes.")
+        raise ValueError("Diverging energy references.")
     else:
-        print("PASS · 15 campanhas B · 525 simulações")
+        print('PASS · 15 campaigns B · 525 simulations')

@@ -1,0 +1,394 @@
+origin,relationship,destination
+Contexto|Atrofia geográfica na degeneração macular relacionada à idade,documented on,PMID|31209071
+Contexto|Atrofia geográfica na degeneração macular relacionada à idade,documented on,PMID|37865470
+Contexto|Atrofia geográfica na degeneração macular relacionada à idade,context gene,Gene|C3
+Contexto|Atrofia geográfica na degeneração macular relacionada à idade,context gene,Gene|ITGAM
+Contexto|Atrofia geográfica na degeneração macular relacionada à idade,context gene,Gene|ITGB2
+Contexto|Atrofia geográfica na degeneração macular relacionada à idade,related record,NCT|NCT03525600
+Contexto|Atrofia geográfica na degeneração macular relacionada à idade,related record,NCT|NCT03525613
+Contexto|Atrofia geográfica na degeneração macular relacionada à idade,related to,Pergunta|H02
+Contexto|Atrofia geográfica na degeneração macular relacionada à idade,related to,Pergunta|H06
+Contexto|Atrofia muscular espinhal (AME),documented on,PMID|29091570
+Contexto|Atrofia muscular espinhal (AME),documented on,PMID|33895329
+Contexto|Atrofia muscular espinhal (AME),context gene,Gene|SMN1
+Contexto|Atrofia muscular espinhal (AME),context gene,Gene|SMN2
+Contexto|Atrofia muscular espinhal (AME),context gene,Gene|USH2A
+Contexto|Atrofia muscular espinhal (AME),related record,NCT|NCT02193074
+Contexto|Atrofia muscular espinhal (AME),related record,NCT|NCT06627179
+Contexto|Atrofia muscular espinhal (AME),related to,Pergunta|H05
+Contexto|Bardet-Biedl e degenerações precoces,documented on,PMID|22110077
+Contexto|Bardet-Biedl e degenerações precoces,documented on,PMID|42183349
+Contexto|Bardet-Biedl e degenerações precoces,context gene,Gene|BBS1
+Contexto|Bardet-Biedl e degenerações precoces,context gene,Gene|PDE6B
+Contexto|Bardet-Biedl e degenerações precoces,context gene,Gene|RHO
+Contexto|Bardet-Biedl e degenerações precoces,related to,Pergunta|H01
+Contexto|Bardet-Biedl e degenerações precoces,related to,Pergunta|H04
+Contexto|Câncer ovariano e reparo do DNA,documented on,PMID|28004814
+Contexto|Câncer ovariano e reparo do DNA,documented on,PMID|30345884
+Contexto|Câncer ovariano e reparo do DNA,documented on,PMID|35327647
+Contexto|Câncer ovariano e reparo do DNA,context gene,Gene|CNGB1
+Contexto|Câncer ovariano e reparo do DNA,context gene,Gene|PARP1
+Contexto|Câncer ovariano e reparo do DNA,context gene,Gene|PARP2
+Contexto|Câncer ovariano e reparo do DNA,context gene,Gene|PDE6B
+Contexto|Câncer ovariano e reparo do DNA,related record,NCT|NCT01844986
+Contexto|Câncer ovariano e reparo do DNA,related to,Pergunta|H07
+Contexto|Demência na doença de Parkinson,documented on,PMID|28065882
+Contexto|Demência na doença de Parkinson,documented on,PMID|40587145
+Contexto|Demência na doença de Parkinson,context gene,Gene|GBA1
+Contexto|Demência na doença de Parkinson,context gene,Gene|RHO
+Contexto|Demência na doença de Parkinson,related record,NCT|NCT02914366
+Contexto|Demência na doença de Parkinson,related to,Pergunta|H04
+Contexto|Distrofia muscular de Duchenne,documented on,PMID|29879277
+Contexto|Distrofia muscular de Duchenne,documented on,PMID|37456870
+Contexto|Distrofia muscular de Duchenne,documented on,PMID|38508835
+Contexto|Distrofia muscular de Duchenne,context gene,Gene|HDAC1
+Contexto|Distrofia muscular de Duchenne,context gene,Gene|HDAC2
+Contexto|Distrofia muscular de Duchenne,context gene,Gene|PARP1
+Contexto|Distrofia muscular de Duchenne,related record,NCT|NCT01233609
+Contexto|Distrofia muscular de Duchenne,related record,NCT|NCT02851797
+Contexto|Distrofia muscular de Duchenne,related to,Pergunta|H07
+Contexto|Doença de Alzheimer e processamento de lipídios,documented on,PMID|26139610
+Contexto|Doença de Alzheimer e processamento de lipídios,documented on,PMID|31209071
+Contexto|Doença de Alzheimer e processamento de lipídios,documented on,PMID|31902528
+Contexto|Doença de Alzheimer e processamento de lipídios,documented on,PMID|42389350
+Contexto|Doença de Alzheimer e processamento de lipídios,context gene,Gene|C3
+Contexto|Doença de Alzheimer e processamento de lipídios,context gene,Gene|CFB
+Contexto|Doença de Alzheimer e processamento de lipídios,context gene,Gene|CFH
+Contexto|Doença de Alzheimer e processamento de lipídios,context gene,Gene|ITGAM
+Contexto|Doença de Alzheimer e processamento de lipídios,context gene,Gene|TREM2
+Contexto|Doença de Alzheimer e processamento de lipídios,related to,Pergunta|H02
+Contexto|Doenças do desenvolvimento e distrofias da retina,documented on,PMID|35974011
+Contexto|Doenças do desenvolvimento e distrofias da retina,documented on,PMID|41513982
+Contexto|Doenças do desenvolvimento e distrofias da retina,context gene,Gene|PRPF31
+Contexto|Doenças do desenvolvimento e distrofias da retina,context gene,Gene|RNU4-2
+Contexto|Doenças do desenvolvimento e distrofias da retina,context gene,Gene|RNU6-1
+Contexto|Doenças do desenvolvimento e distrofias da retina,context gene,Gene|RNU6-2
+Contexto|Doenças do desenvolvimento e distrofias da retina,context gene,Gene|RNU6-8
+Contexto|Doenças do desenvolvimento e distrofias da retina,context gene,Gene|RNU6-9
+Contexto|Doenças do desenvolvimento e distrofias da retina,related to,Pergunta|H02
+Contexto|Doenças do desenvolvimento e distrofias da retina,related to,Pergunta|H05
+Contexto|Esclerose lateral amiotrófica (ELA),documented on,PMID|32312889
+Contexto|Esclerose lateral amiotrófica (ELA),documented on,PMID|33107823
+Contexto|Esclerose lateral amiotrófica (ELA),documented on,PMID|36207571
+Contexto|Esclerose lateral amiotrófica (ELA),context gene,Gene|NMNAT1
+Contexto|Esclerose lateral amiotrófica (ELA),context gene,Gene|RHO
+Contexto|Esclerose lateral amiotrófica (ELA),context gene,Gene|SARM1
+Contexto|Esclerose lateral amiotrófica (ELA),related to,Pergunta|H03
+Contexto|Glaucoma,documented on,PMID|34792559
+Contexto|Glaucoma,context gene,Gene|NMNAT1
+Contexto|Glaucoma,context gene,Gene|SARM1
+Contexto|Glaucoma,related record,NCT|NCT03797469
+Contexto|Glaucoma,related to,Pergunta|H03
+Contexto|Neuropatia óptica hereditária de Leber (LHON),documented on,PMID|21788663
+Contexto|Neuropatia óptica hereditária de Leber (LHON),documented on,PMID|36350566
+Contexto|Neuropatia óptica hereditária de Leber (LHON),documented on,PMID|42545893
+Contexto|Neuropatia óptica hereditária de Leber (LHON),context gene,Gene|CLRN1
+Contexto|Neuropatia óptica hereditária de Leber (LHON),context gene,Gene|MT-ND4
+Contexto|Neuropatia óptica hereditária de Leber (LHON),related record,NCT|NCT03293524
+Contexto|Neuropatia óptica hereditária de Leber (LHON),related to,Pergunta|H02
+Contexto|Neuropatia óptica hereditária de Leber (LHON),related to,Pergunta|H03
+Contexto|Optogenética e fotofármacos,documented on,PMID|35302843
+Contexto|Optogenética e fotofármacos,documented on,PMID|39060177
+Contexto|Optogenética e fotofármacos,documented on,PMID|41981307
+Contexto|Optogenética e fotofármacos,documented on,PMID|42842903
+Contexto|Optogenética e fotofármacos,context gene,Gene|ALDH1A1
+Contexto|Optogenética e fotofármacos,context gene,Gene|RARA
+Contexto|Optogenética e fotofármacos,context gene,Gene|RARB
+Contexto|Optogenética e fotofármacos,related record,NCT|NCT03326336
+Contexto|Optogenética e fotofármacos,related record,NCT|NCT05282953
+Contexto|Optogenética e fotofármacos,related record,NCT|NCT06628947
+Contexto|Optogenética e fotofármacos,related to,Pergunta|H10
+Contexto|Organoides humanos e transplantes,documented on,PMID|27701378
+Contexto|Organoides humanos e transplantes,documented on,PMID|38065067
+Contexto|Organoides humanos e transplantes,documented on,PMID|38486269
+Contexto|Organoides humanos e transplantes,documented on,PMID|40138453
+Contexto|Organoides humanos e transplantes,context gene,Gene|CRX
+Contexto|Organoides humanos e transplantes,context gene,Gene|RCVRN
+Contexto|Organoides humanos e transplantes,related record,NCT|NCT06789445
+Contexto|Organoides humanos e transplantes,related record,NCT|NCT06891885
+Contexto|Organoides humanos e transplantes,related to,Pergunta|H09
+"Contexto|Peixe-zebra, tritão e camundongo",documented on,PMID|15766753
+"Contexto|Peixe-zebra, tritão e camundongo",documented on,PMID|28746305
+"Contexto|Peixe-zebra, tritão e camundongo",documented on,PMID|33004674
+"Contexto|Peixe-zebra, tritão e camundongo",documented on,PMID|40133314
+"Contexto|Peixe-zebra, tritão e camundongo",context gene,Gene|ASCL1
+"Contexto|Peixe-zebra, tritão e camundongo",context gene,Gene|FGF2
+"Contexto|Peixe-zebra, tritão e camundongo",context gene,Gene|IGF1
+"Contexto|Peixe-zebra, tritão e camundongo",context gene,Gene|PROX1
+"Contexto|Peixe-zebra, tritão e camundongo",related to,Pergunta|H08
+Contexto|Retinopatia diabética,documented on,PMID|33847261
+Contexto|Retinopatia diabética,documented on,PMID|38815945
+Contexto|Retinopatia diabética,context gene,Gene|BDNF
+Contexto|Retinopatia diabética,context gene,Gene|LDHB
+Contexto|Retinopatia diabética,context gene,Gene|TXNIP
+Contexto|Retinopatia diabética,related to,Pergunta|H01
+Contexto|Retinopatia diabética,related to,Pergunta|H02
+Contexto|Senescência e acúmulo de colesterol,documented on,PMID|39167399
+Contexto|Senescência e acúmulo de colesterol,context gene,Gene|ABCA1
+Contexto|Senescência e acúmulo de colesterol,context gene,Gene|ABCG1
+Contexto|Senescência e acúmulo de colesterol,related to,Pergunta|H01
+Contexto|Senescência e acúmulo de colesterol,related to,Pergunta|H02
+Contexto|Surdez por OTOF e doença de Stargardt,documented on,PMID|37852949
+Contexto|Surdez por OTOF e doença de Stargardt,documented on,PMID|41085057
+Contexto|Surdez por OTOF e doença de Stargardt,context gene,Gene|ABCA4
+Contexto|Surdez por OTOF e doença de Stargardt,context gene,Gene|OTOF
+Contexto|Surdez por OTOF e doença de Stargardt,context gene,Gene|USH2A
+Contexto|Surdez por OTOF e doença de Stargardt,related record,NCT|NCT05788536
+Contexto|Surdez por OTOF e doença de Stargardt,related to,Pergunta|H05
+Contexto|Telangiectasia macular tipo 2 (MacTel),documented on,PMID|23668681
+Contexto|Telangiectasia macular tipo 2 (MacTel),documented on,PMID|27457255
+Contexto|Telangiectasia macular tipo 2 (MacTel),documented on,PMID|40693847
+Contexto|Telangiectasia macular tipo 2 (MacTel),context gene,Gene|CNTF
+Contexto|Telangiectasia macular tipo 2 (MacTel),context gene,Gene|CNTFR
+Contexto|Telangiectasia macular tipo 2 (MacTel),context gene,Gene|STAT3
+Contexto|Telangiectasia macular tipo 2 (MacTel),related record,NCT|NCT00447980
+Contexto|Telangiectasia macular tipo 2 (MacTel),related record,NCT|NCT00447993
+Contexto|Telangiectasia macular tipo 2 (MacTel),related record,NCT|NCT03316300
+Contexto|Telangiectasia macular tipo 2 (MacTel),related record,NCT|NCT03319849
+Contexto|Telangiectasia macular tipo 2 (MacTel),related to,Pergunta|H02
+Contexto|Telangiectasia macular tipo 2 (MacTel),related to,Pergunta|H09
+Controle|C3 e micróglia,documented on,PMID|26139610
+Controle|C3 e micróglia,documented on,PMID|31209071
+Controle|C3 e micróglia,documented on,PMID|42389350
+Controle|CNTF em RP,documented on,PMID|23668681
+Controle|CNTF em RP,documented on,PMID|27457255
+Controle|CNTF em RP,documented on,PMID|40693847
+Controle|CNTF em RP,related record,NCT|NCT00447980
+Controle|CNTF em RP,related record,NCT|NCT00447993
+Controle|NAC Attack,documented on,PMID|41282901
+Controle|NAC Attack,related record,NCT|NCT05537220
+Controle|PDE6A,documented on,PMID|40825661
+Controle|PDE6A,related record,NCT|NCT04611503
+Controle|RPE65 bialélico,documented on,PMID|28712537
+Controle|RPE65 bialélico,documented on,PMID|33798654
+Controle|RPE65 bialélico,related record,NCT|NCT00999609
+Controle|RPGR em LUMEOS,related record,NCT|NCT04671433
+Controle|RPGR em XIRIUS,documented on,PMID|38423215
+Controle|RPGR em XIRIUS,related record,NCT|NCT03116113
+Controle|STAT3,documented on,PMID|34265077
+Controle|STAT3,documented on,PMID|41992230
+Controle|TUDCA,documented on,PMID|21508111
+Controle|TUDCA,documented on,PMID|22110077
+Controle|Valproato,documented on,PMID|29879277
+Controle|Valproato,related record,NCT|NCT01233609
+Controle|jCell,related record,NCT|NCT03073733
+Pergunta|H01,documented on,PMID|25957687
+Pergunta|H01,documented on,PMID|32531192
+Pergunta|H01,documented on,PMID|33847261
+Pergunta|H01,documented on,PMID|35974011
+Pergunta|H01,documented on,PMID|41769936
+Pergunta|H01,context gene,Gene|BSG
+Pergunta|H01,context gene,Gene|LDHB
+Pergunta|H01,context gene,Gene|NXNL1
+Pergunta|H01,context gene,Gene|SLC2A1
+Pergunta|H01,context gene,Gene|TXNIP
+Pergunta|H01,investigate,Mecanismo|Energia dos cones após a perda dos bastonetes
+Pergunta|H01,objective,Objetivo|Preservação
+Pergunta|H01,related record,NCT|NCT05748873
+Pergunta|H01,related record,NCT|NCT06323772
+Pergunta|H02,documented on,PMID|23668681
+Pergunta|H02,documented on,PMID|32531192
+Pergunta|H02,documented on,PMID|34265077
+Pergunta|H02,documented on,PMID|35974011
+Pergunta|H02,documented on,PMID|40365019
+Pergunta|H02,documented on,PMID|41992230
+Pergunta|H02,documented on,PMID|42390169
+Pergunta|H02,documented on,PMID|42545893
+Pergunta|H02,documented on,PMID|42884126
+Pergunta|H02,context gene,Gene|CLRN1
+Pergunta|H02,context gene,Gene|CNTF
+Pergunta|H02,context gene,Gene|GLUL
+Pergunta|H02,context gene,Gene|PRPF31
+Pergunta|H02,context gene,Gene|RDH12
+Pergunta|H02,context gene,Gene|RLBP1
+Pergunta|H02,context gene,Gene|RP2
+Pergunta|H02,context gene,Gene|STAT3
+Pergunta|H02,investigate,Mecanismo|Resposta da glia e dos fotorreceptores
+Pergunta|H02,objective,Objetivo|Preservação
+Pergunta|H02,related record,NCT|NCT00447980
+Pergunta|H02,related record,NCT|NCT00447993
+Pergunta|H03,documented on,PMID|32312889
+Pergunta|H03,documented on,PMID|33107823
+Pergunta|H03,documented on,PMID|34792559
+Pergunta|H03,documented on,PMID|36207571
+Pergunta|H03,context gene,Gene|NMNAT1
+Pergunta|H03,context gene,Gene|RHO
+Pergunta|H03,context gene,Gene|SARM1
+Pergunta|H03,investigate,Mecanismo|Perda de NAD e degeneração neuronal
+Pergunta|H03,objective,Objetivo|Preservação
+Pergunta|H03,related record,NCT|NCT03797469
+Pergunta|H04,documented on,PMID|28065882
+Pergunta|H04,documented on,PMID|31080404
+Pergunta|H04,documented on,PMID|35472194
+Pergunta|H04,documented on,PMID|39808594
+Pergunta|H04,documented on,PMID|40587145
+Pergunta|H04,documented on,PMID|41358132
+Pergunta|H04,context gene,Gene|GBA1
+Pergunta|H04,context gene,Gene|PRKAA1
+Pergunta|H04,context gene,Gene|PRKAA2
+Pergunta|H04,context gene,Gene|RHO
+Pergunta|H04,investigate,Mecanismo|Rodopsina estável além do transporte
+Pergunta|H04,objective,Objetivo|Preservação
+Pergunta|H04,related record,NCT|NCT02914366
+Pergunta|H05,documented on,PMID|29091570
+Pergunta|H05,documented on,PMID|33121974
+Pergunta|H05,documented on,PMID|33895329
+Pergunta|H05,documented on,PMID|36980924
+Pergunta|H05,context gene,Gene|SMN1
+Pergunta|H05,context gene,Gene|SMN2
+Pergunta|H05,context gene,Gene|USH2A
+Pergunta|H05,investigate,Mecanismo|Correção de RNA específica do alelo
+Pergunta|H05,objective,Objetivo|Preservação
+Pergunta|H05,related record,NCT|NCT02193074
+Pergunta|H05,related record,NCT|NCT03146078
+Pergunta|H05,related record,NCT|NCT06627179
+Pergunta|H06,documented on,PMID|32028545
+Pergunta|H06,documented on,PMID|33491671
+Pergunta|H06,documented on,PMID|35300301
+Pergunta|H06,documented on,PMID|41848364
+Pergunta|H06,context gene,Gene|GPX4
+Pergunta|H06,context gene,Gene|HMOX1
+Pergunta|H06,context gene,Gene|MERTK
+Pergunta|H06,context gene,Gene|NFE2L2
+Pergunta|H06,investigate,Mecanismo|Defesa antioxidante e ferro no epitélio
+Pergunta|H06,objective,Objetivo|Preservação
+Pergunta|H07,documented on,PMID|28004814
+Pergunta|H07,documented on,PMID|29879277
+Pergunta|H07,documented on,PMID|30345884
+Pergunta|H07,documented on,PMID|35327647
+Pergunta|H07,documented on,PMID|37456870
+Pergunta|H07,context gene,Gene|CNGB1
+Pergunta|H07,context gene,Gene|HDAC1
+Pergunta|H07,context gene,Gene|PARP1
+Pergunta|H07,context gene,Gene|PARP2
+Pergunta|H07,context gene,Gene|PDE6B
+Pergunta|H07,investigate,Mecanismo|Canais iônicos e morte celular
+Pergunta|H07,objective,Objetivo|Preservação
+Pergunta|H07,related record,NCT|NCT01233609
+Pergunta|H07,related record,NCT|NCT01844986
+Pergunta|H08,documented on,PMID|15766753
+Pergunta|H08,documented on,PMID|28746305
+Pergunta|H08,documented on,PMID|33004674
+Pergunta|H08,documented on,PMID|37440060
+Pergunta|H08,documented on,PMID|40133314
+Pergunta|H08,documented on,PMID|42545893
+Pergunta|H08,context gene,Gene|ASCL1
+Pergunta|H08,context gene,Gene|GLUL
+Pergunta|H08,context gene,Gene|NFIA
+Pergunta|H08,context gene,Gene|NFIB
+Pergunta|H08,context gene,Gene|NFIX
+Pergunta|H08,context gene,Gene|PROX1
+Pergunta|H08,investigate,Mecanismo|Limites da regeneração pela glia de Müller
+Pergunta|H08,objective,Objetivo|Regeneração
+Pergunta|H09,documented on,PMID|27701378
+Pergunta|H09,documented on,PMID|38065067
+Pergunta|H09,documented on,PMID|38486269
+Pergunta|H09,documented on,PMID|40138453
+Pergunta|H09,context gene,Gene|CRX
+Pergunta|H09,context gene,Gene|RCVRN
+Pergunta|H09,context gene,Gene|RHO
+Pergunta|H09,investigate,Mecanismo|Integração de células transplantadas
+Pergunta|H09,objective,Objetivo|Regeneração
+Pergunta|H09,related record,NCT|NCT06789445
+Pergunta|H09,related record,NCT|NCT06891885
+Pergunta|H10,documented on,PMID|35302843
+Pergunta|H10,documented on,PMID|39060177
+Pergunta|H10,documented on,PMID|41981307
+Pergunta|H10,documented on,PMID|42842903
+Pergunta|H10,context gene,Gene|ALDH1A1
+Pergunta|H10,context gene,Gene|ALDH1A2
+Pergunta|H10,context gene,Gene|RARA
+Pergunta|H10,context gene,Gene|RARB
+Pergunta|H10,context gene,Gene|RARG
+Pergunta|H10,investigate,Mecanismo|Ruído do circuito e visão assistida
+Pergunta|H10,objective,Objetivo|Recuperação funcional
+Pergunta|H10,related record,NCT|NCT03326336
+Pergunta|H10,related record,NCT|NCT04945772
+Pergunta|H10,related record,NCT|NCT05282953
+Pergunta|H10,related record,NCT|NCT06319872
+Pergunta|H10,related record,NCT|NCT06628947
+Substância|9-cis-9-desmetil-retinal,documented on,PMID|28065882
+Substância|9-cis-9-desmetil-retinal,documented on,PMID|41358132
+Substância|9-cis-9-desmetil-retinal,related to,Pergunta|H04
+Substância|Ambroxol,documented on,PMID|40587145
+Substância|Ambroxol,related record,NCT|NCT02914366
+Substância|Ambroxol,related to,Pergunta|H04
+Substância|Dasatinibe,documented on,PMID|39167399
+Substância|Dasatinibe,related to,Pergunta|H01
+Substância|Deferiprona,documented on,PMID|40389413
+Substância|Deferiprona,related to,Pergunta|H06
+Substância|Deferiprona,related to,Pergunta|H07
+Substância|Dipalmitato de zeaxantina,documented on,PMID|34265077
+Substância|Dipalmitato de zeaxantina,documented on,PMID|41992230
+Substância|Dipalmitato de zeaxantina,related to,Pergunta|H02
+Substância|Dissulfiram,documented on,PMID|35302843
+Substância|Dissulfiram,documented on,PMID|39060177
+Substância|Dissulfiram,related record,NCT|NCT06319872
+Substância|Dissulfiram,related to,Pergunta|H10
+Substância|F5257-0462,documented on,PMID|35472194
+Substância|F5257-0462,related to,Pergunta|H04
+Substância|Ferrostatina-1,documented on,PMID|41848364
+Substância|Ferrostatina-1,related to,Pergunta|H06
+Substância|Givinostate,documented on,PMID|38508835
+Substância|Givinostate,related record,NCT|NCT02851797
+Substância|Givinostate,related to,Pergunta|H07
+Substância|Halofantrina,documented on,PMID|42183349
+Substância|Halofantrina,related to,Pergunta|H01
+Substância|Halofantrina,related to,Pergunta|H04
+Substância|ITH12674,documented on,PMID|32028545
+Substância|ITH12674,documented on,PMID|41848364
+Substância|ITH12674,related to,Pergunta|H06
+Substância|Idebenona,documented on,PMID|21788663
+Substância|Idebenona,documented on,PMID|42545893
+Substância|Idebenona,related to,Pergunta|H02
+Substância|Idebenona,related to,Pergunta|H03
+Substância|KIO-301,documented on,PMID|41981307
+Substância|KIO-301,related record,NCT|NCT05282953
+Substância|KIO-301,related record,NCT|NCT06628947
+Substância|KIO-301,related to,Pergunta|H10
+Substância|Metformina,documented on,PMID|28065882
+Substância|Metformina,documented on,PMID|31080404
+Substância|Metformina,related to,Pergunta|H04
+Substância|Minociclina,documented on,PMID|39627217
+Substância|Minociclina,related record,NCT|NCT04068207
+Substância|Minociclina,related to,Pergunta|H02
+Substância|N-acetilcisteína (NAC),documented on,PMID|31805012
+Substância|N-acetilcisteína (NAC),documented on,PMID|41282901
+Substância|N-acetilcisteína (NAC),related record,NCT|NCT03063021
+Substância|N-acetilcisteína (NAC),related record,NCT|NCT05537220
+Substância|N-acetilcisteína (NAC),related to,Pergunta|H01
+Substância|N-acetilcisteína (NAC),related to,Pergunta|H06
+Substância|Nicotinamida,documented on,PMID|34792559
+Substância|Nicotinamida,related record,NCT|NCT03797469
+Substância|Nicotinamida,related to,Pergunta|H03
+Substância|Olaparibe,documented on,PMID|28004814
+Substância|Olaparibe,documented on,PMID|30345884
+Substância|Olaparibe,documented on,PMID|35327647
+Substância|Olaparibe,related record,NCT|NCT01844986
+Substância|Olaparibe,related to,Pergunta|H07
+Substância|Pegcetacoplana,documented on,PMID|31209071
+Substância|Pegcetacoplana,documented on,PMID|37865470
+Substância|Pegcetacoplana,related record,NCT|NCT03525600
+Substância|Pegcetacoplana,related record,NCT|NCT03525613
+Substância|Pegcetacoplana,related to,Pergunta|H02
+Substância|Piruvato de sódio,documented on,PMID|34792559
+Substância|Piruvato de sódio,related record,NCT|NCT03797469
+Substância|Piruvato de sódio,related to,Pergunta|H03
+Substância|Quercetina,documented on,PMID|39167399
+Substância|Quercetina,related to,Pergunta|H01
+Substância|Sulforafano,documented on,PMID|35300301
+Substância|Sulforafano,related to,Pergunta|H06
+Substância|TUDCA,documented on,PMID|21508111
+Substância|TUDCA,documented on,PMID|22110077
+Substância|TUDCA,related to,Pergunta|H01
+Substância|UDCA,documented on,PMID|33537951
+Substância|UDCA,related to,Pergunta|H01
+Substância|Vorinostate (SAHA),documented on,PMID|29879277
+Substância|Vorinostate (SAHA),documented on,PMID|33907370
+Substância|Vorinostate (SAHA),documented on,PMID|37456870
+Substância|Vorinostate (SAHA),related to,Pergunta|H07
+Substância|YC-001,documented on,PMID|35472194
+Substância|YC-001,related to,Pergunta|H04
+Substância|Ácido valproico,documented on,PMID|29879277
+Substância|Ácido valproico,related record,NCT|NCT01233609
+Substância|Ácido valproico,related to,Pergunta|H07

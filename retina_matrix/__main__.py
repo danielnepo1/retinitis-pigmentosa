@@ -1,6 +1,7 @@
-"""Console e verificações de fidelidade da Matrix."""
+"""Console and Matrix loyalty checks."""
 
 import argparse
+from retina_english import english
 import json
 from pathlib import Path
 import sqlite3
@@ -17,7 +18,7 @@ def main():
 
     parser = argparse.ArgumentParser(prog="python -m retina_matrix")
     sub = parser.add_subparsers(required=True, dest="cmd")
-    sub.add_parser("scientist", help="Estudos independentes F1 da Matrix v4")
+    sub.add_parser("scientist", help="Independent studies F1 of Matrix v4")
     for name in ["serve", "verify", "run"]:
         p = sub.add_parser(name)
         p.add_argument("--oct-zip", type=Path)
@@ -65,7 +66,7 @@ def main():
             release.integrity()
             missing = [key for key in release.KEYS if not sources.available(key)]
             if a.require_all and missing:
-                raise ValueError("Faltam fontes externas de " + ", ".join(missing))
+                raise ValueError('Absent external sources of' + ", ".join(missing))
             if sources.originals:
                 release.Scans(sources)
             result = dict(
@@ -89,7 +90,7 @@ def main():
             result = validation.review(a.ledger, a.id, a.stage, a.note)
         elif a.cmd == "audit":
             result = validation.audit(a.ledger, a.id)
-        print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
+        print(json.dumps(english(result, schema=True), ensure_ascii=False, indent=2, allow_nan=False))
     except (ValueError, OSError, TypeError, KeyError, ArithmeticError, sqlite3.Error) as e:
         parser.error(str(e))
 

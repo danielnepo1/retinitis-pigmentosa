@@ -59,7 +59,7 @@ def english(value, *, schema=False):
             key = fields.get(k, k)
             if key in out:
                 raise ValueError("Ambiguous English field name")
-            out[key] = english(v, schema=schema)
+            out[key] = v if k in ("id", "uid", "sha256", "pmid", "doi", "url", "seed", "previous") else english(v, schema=schema)
         return out
     if isinstance(value, str):
         if schema:

@@ -1,4 +1,4 @@
-"""Retina Origins. Contrastes retrospectivos e controles de identificação."""
+"""Retina Origins. Retrospective contrasts and identification controls."""
 
 from retina_lab import ROOT
 

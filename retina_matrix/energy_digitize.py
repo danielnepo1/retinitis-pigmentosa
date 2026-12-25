@@ -1,7 +1,7 @@
-"""Extrair leituras agregadas dos JPEG originais de Wögenstein et al., DOI 10.1126/sciadv.aeg8687.
+"""Extract aggregate readings from the original JPEGs of Wögenstein et al., DOI 10.1126/sciadv.aeg8687.
 
-Usar somente com o PDF CC BY 4.0 identificado. O caminho de produção usa a tabela
-derivada versionada, sem PDF, rede, Pillow ou Poppler.
+Use only with the PDF CC BY 4.0 identified. The production path uses the table
+derivative versioned, without PDF, network, Pillow or Poppler.
 """
 
 from __future__ import annotations
@@ -21,8 +21,8 @@ PLATES = {
     4: "16123307aeade66d8b2960251533a0c72eb0c655483f2c7285f9e1d602c8bdb1",
     8: "727e8edff2011d4f236c384f0fcd72aaa95c89c03d85823906a4b8533751b6c9",
 }
-# Manual, origem superior esquerda. Página, x em 0 e 35 min, y em 1,4 e 2,4 ns,
-# limites da janela vertical de busca, limiar cromático da linha central.
+# Manual, top left source. Page, x in 0 and 35 min, y in 1.4 and 2.4 ns,
+# search vertical window limits, chromatic threshold of the central line.
 PANELS = {
     "2Da": (4, 181.5, 779.0, 1036, 1434.5, 1183, 1360, 65),
     "2Db": (4, 994, 1604, 1034.5, 1441.5, 1183, 1360, 70),
@@ -33,14 +33,14 @@ PANELS = {
 
 def _check(path, digest):
     if hashlib.sha256(Path(path).read_bytes()).hexdigest() != digest:
-        raise ValueError("A versão desta imagem não corresponde às coordenadas conferidas.")
+        raise ValueError("The version of this image does not match the coordinates given.")
 
 
 def _trace(img, panel):
     page, x0, x35, y14, y24, lo, hi, threshold = PANELS[panel]
     points = []
-    # Amostrar o traço impresso em grade de 25 s. 1,25–3,33 min de basal,
-    # 3,75–23,33 min de transferência, antes da segunda mudança de meio.
+    # Sample the printed trace in 25 s. 1.25–3.33 min grid at baseline,
+    # 3.75–23.33 min of transfer, before the second half change.
     for tick in range(3, 57):
         x = round(x0 + tick * (25 / 60) * (x35 - x0) / 35)
         w = img[lo:hi, x - 2 : x + 3]
@@ -48,8 +48,8 @@ def _trace(img, panel):
         region = np.flatnonzero(np.convolve(np.median(color, axis=1) > 10, np.ones(4), "same") >= 3)
         if len(region) < 6 or region.min() == 0 or region.max() >= len(w) - 1:
             raise ValueError(f"Faixa da curva não identificada em {panel}, índice {tick}.")
-        # Média ± DP delimita uma faixa simétrica. Filtrar pontilhados das bordas
-        # e tinta preta do traço oblíquo antes de procurar a média.
+        # Mean ± SD delimits a symmetrical range. Filter pointers of the edges
+        # And black paint from the oblique trace before looking for the mean.
         center = (region.min() + region.max() - 1) / 2
         inside = abs(np.arange(len(w)) - center) <= min(7, 0.3 * np.ptp(region))
         rows, _ = np.where(inside[:, None] & (color > threshold))
@@ -103,7 +103,7 @@ def extract(pdf):
 
 
 def extract_supplement(pdf):
-    """Traços vetoriais das médias dos painéis de estabilidade e recuperação."""
+    """Vector traces of the averages of the stability and recovery panels."""
     _check(pdf, SUPPLEMENT)
     import pymupdf
 
@@ -113,8 +113,8 @@ def extract_supplement(pdf):
     for key, x_axis, y_axis, path, count in [("S2A", 10, 11, 15, 79), ("S2C", 2, 3, 7, 80)]:
         x_ticks = drawings[x_axis]["items"]
         y_ticks = drawings[y_axis]["items"]
-        # Os últimos marcadores de 35 min têm pequeno deslocamento gráfico.
-        # Usar a escala comum de 0 a 30 min nos dois painéis.
+        # The last 35-minute markers have a small graphic displacement.
+        # Use the common scale from 0 to 30 min on both panels.
         x0, x30 = x_ticks[-2][1].x, x_ticks[1][1].x
         y14, y24 = y_ticks[-2][1].y, y_ticks[0][1].y
         items = drawings[path]["items"]
@@ -124,7 +124,7 @@ def extract_supplement(pdf):
             or any(u[2] != v[1] for u, v in zip(items, items[1:]))
             or items[0][1] != items[0][2]
         ):
-            raise ValueError("Traço vetorial incompatível.")
+            raise ValueError("Vector trace incompatible.")
         points = [[round(i[2].x, 4), round(i[2].y, 4)] for i in items]
         panels[key] = dict(
             x_0_30min=[round(x0, 4), round(x30, 4)],

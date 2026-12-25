@@ -1,14 +1,15 @@
-"""Vínculos imutáveis entre perguntas, fontes, controles e limites."""
+"""Unchangeable links between questions, sources, controls and limits."""
 
 import csv
 import json
 
-from retina_lab import ROOT
-from retina_lab.adapters import energia, glia, rho
+from retina_english import source
+ROOT = source()
+from retina_lab.adapters import energy, glia, rho
 from retina_lab.core.identity import hashes, require_current_source
 from retina_lab.equipment.archive import CATALOG
 
-ADAPTERS = {"A": rho, "B": energia, "C": glia}
+ADAPTERS = {"A": rho, "B": energy, "C": glia}
 READERS = {"A": "rous", "B": "ratio", "C": "rna"}
 INDEX = {
     "atlas": "atlas-mutacional/cobertura.csv",
@@ -70,7 +71,7 @@ def inputs(key):
 def check_inputs(key):
     require_current_source()
     pinned = json.loads((ROOT / "manifests/lab/inputs.json").read_bytes())
-    actual = hashes(inputs(key))
+    actual = hashes(inputs(key), ROOT)
     for path, sha in actual.items():
         if pinned.get(path) != sha:
             raise ValueError(f"Entrada divergente da edição congelada: {path}")

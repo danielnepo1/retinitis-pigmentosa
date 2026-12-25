@@ -1,0 +1,64 @@
+<style>
+#phase5{border:1px solid var(--border);border-left:5px solid var(--teal);border-radius:.6em;background:var(--card);margin:1em 0;padding:.85em 1em}
+#phase5 summary{color:var(--teal);font-weight:740}
+#phase5 label{display:block;min-width:0;font-weight:600;color:var(--muted)}
+#phase5 select{width:100%;margin:.35em 0;max-width:100%}
+#phase5 .choice5{display:grid;gap:.8em;grid-template-columns:1fr 2fr}
+#phase5 .mec5{display:grid;gap:.8em;grid-template-columns:repeat(5,1fr);list-style:none;padding:0}
+#phase5 .mec5 li{padding:.75em;background:var(--paper);border-top:3px solid var(--teal);font-size:.88em}
+#phase5 .mec5 strong{display:block;color:var(--teal);margin-bottom:.4em}
+#phase5 .leg5{font-size:.82em;color:var(--muted)}
+#phase5 #finding5{font-size:1.08em;max-width:78ch;background:var(--label);padding:.85em 1em;border-radius:.35em}
+@media(max-width:850px){#phase5 .mec5{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){#phase5 .choice5,#phase5 .mec5{grid-template-columns:1fr}}
+</style>
+<details id="phase5">
+<summary>Phase 5 · From molecular changes to visual function</summary>
+<p>Choose a goal and a study. The codes indicate the evidence for each link. The last column describes a research question.</p>
+<div class="choice5">
+<label>Goal<select id="obj5"></select></label>
+<label>Study or model<select id="study5"></select></label>
+</div>
+<div aria-live="polite">
+<p id="finding5"></p>
+<ol class="mec5" id="links5"></ol>
+<p class="leg5">ED · direct experimental evidence &nbsp; AS · association &nbsp; HP · hypothesis &nbsp; EX · extrapolation across models or species &nbsp; SIM · simulation</p>
+</div>
+<details><summary>Browse the phase 4 and 5 inventory</summary>
+<label>Research status<select id="filter5"></select></label>
+<p id="count5" role="status"></p><div id="list5"></div>
+</details>
+<script>
+(()=>{
+ const {pathways,questions}=__DATA5__;
+ const el=id=>document.getElementById(id);
+ const node=(type,s)=>{const c=document.createElement(type);c.textContent=s;return c};
+ const list=(a,values)=>a.replaceChildren(...values.map(v=>new Option(v,v)));
+ const obj=el('obj5'), study=el('study5'), filterKey=el('filter5');
+ list(obj,[...new Set(pathways.map(x=>x.objective))]);
+ function update(){
+   const r=pathways.find(x=>x.context===study.value);
+   el('finding5').textContent=r.evidence;
+   const fields={defect:'Initial defect',state:'Cell state',degeneration:'Degeneration',reserve:'Functional reserve',test:'Next test'};
+   el('links5').replaceChildren(...Object.entries(fields).map(([k,t])=>{
+      const item=node('li',r[k]);item.prepend(node('strong',t));return item;
+   }));
+ }
+ function choose(){list(study,pathways.filter(x=>x.objective===obj.value).map(x=>x.context));update()}
+ obj.onchange=choose;study.onchange=update;choose();
+ list(filterKey,[...new Set(questions.map(x=>x.phase5_state))].sort());
+ filterKey.value='BLOCKED BY DATA';
+ function filterItems(){
+    const items=questions.filter(x=>x.phase5_state===filterKey.value);
+    el('count5').textContent=items.length+' of '+questions.length+' questions and tasks. Completing a task does not confirm the hypothesis.';
+    el('list5').replaceChildren(...items.map(x=>{
+       const item=node('details','');
+       item.append(node('summary',x.id+' · '+x.proposition),node('p',x.scope_or_minimum_input));
+       if(x.phase4_state)item.append(node('small','Phase 4 record · '+x.phase4_state));
+       return item;
+    }));
+ }
+ filterKey.onchange=filterItems;filterItems();
+})();
+</script>
+</details>

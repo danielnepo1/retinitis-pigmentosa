@@ -1,4 +1,4 @@
-"""Matrix 3 · estabilidade de contrastes de RNA, sem inferir função do tecido."""
+"""Matrix 3 · stability of RNA contrasts, without inferring tissue function."""
 
 from __future__ import annotations
 
@@ -12,7 +12,8 @@ from collections import defaultdict
 from pathlib import Path
 from statistics import median
 
-ROOT = Path(__file__).resolve().parents[1]
+from retina_english import source
+ROOT = source()
 CONTRASTS = "resultados/fase5_ext/liso/contrastes.csv"
 REGIONS = "resultados/fase5_ext/liso/regioes.csv"
 POOLS = "resultados/fase5/glia/organoides_pseudobulk.csv"
@@ -26,8 +27,8 @@ HASHES = {
     SELECTION: "6138c23407c06650ccd3f1ba6db4ab38b38fe5d9bb4bde2c3ab199faca3295dc",
 }
 GEO_SHA256 = "dee10ef4d89da59889cc273582fa8f9aa0d1886a38af357dd403d7a293d713e2"
-# Reproduzido por raw_omissions(GSE220155_RAW.tar). Somente os totais
-# (n de omissões permitidas, contrastes positivos, contrastes negativos).
+# Played by raw_omissions(GSE220155_RAW.tar). Only totals
+# (n of permitted omissions, positive contrasts, negative contrasts).
 IDUA_OMISSIONS = {(20, 1.0): (4, 2, 2), (50, 1.0): (0, 0, 0), (20, 0.1): (4, 2, 2)}
 CONTROLS = {"USH2A": "4.10", "USH1C": "healthy-1"}
 GENES = ("CLRN1", "STAT3")
@@ -41,13 +42,13 @@ def _read(name):
 
 
 def raw_omissions(path):
-    """Recalcula os totais do arquivo local público. Nenhum par individual sai da função."""
-    from scripts.fase5_ext import liso_epr as liso
+    """Recalculate the totals of the public local file. No individual pair leaves the function."""
+    from scripts.phase5_ext import lysosome_rpe as liso
 
     path = Path(path)
     with path.open("rb") as source:
         if hashlib.file_digest(source, "sha256").hexdigest() != GEO_SHA256:
-            raise ValueError("GSE220155 não corresponde à edição fixada.")
+            raise ValueError("GSE220155 does not correspond to the fixed edition.")
     samples, _ = liso.ler_tar(path)
     results = {}
     for minimum, pseudo in liso.CENARIOS:
@@ -79,7 +80,7 @@ def _idua():
         total, positive, negative = IDUA_OMISSIONS[minimum, pseudo]
         n = int(row["pares"])
         if n < 3 or total != (n if n > 3 else 0) or positive + negative > total:
-            raise ValueError("Cobertura pareada incompatível com as omissões.")
+            raise ValueError("Paired coverage incompatible with omissions.")
         out.append(
             dict(
                 minimum_nuclei=minimum,
@@ -113,7 +114,7 @@ def _pools():
             continue
         key = row["etiologia"], int(row["dia"]), row["anotacao"], row["gene"]
         if row["condicao"] in pools[key]:
-            raise ValueError("Pool glial duplicado.")
+            raise ValueError("Double-glylled Pool.")
         pools[key][row["condicao"]] = (
             int(row["celulas"]),
             1e6 * int(row["contagem"]) / int(row["biblioteca"]),
@@ -139,7 +140,7 @@ def _pools():
 
 
 def _omit_one(a, c):
-    """Extremos por omissão, sem publicar índices nem confundir omissões com réplicas."""
+    """We are out of line, without publishing indexes or confusing omissions with replicas."""
     changes = []
     for side in (a, c):
         for i in range(len(side)):
@@ -167,7 +168,7 @@ def _organoids():
             key = row["estudo"], row["tempo"], row["gene"], annotation
             group = pooled[key][row["grupo"]]
             if row["unidade"] in group:
-                raise ValueError("Organoide duplicado na mesma seleção.")
+                raise ValueError("Duplicate organoid in the same selection.")
             group[row["unidade"]] = 1e6 * int(row["contagem"]) / int(row["umi"])
     out = []
     for (study, stage, gene, annotation), groups in sorted(pooled.items()):
@@ -217,7 +218,7 @@ def report():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "--source", type=Path, help="Confere os totais de omissões com GSE220155_RAW.tar local"
+        "--source", type=Path, help="Checks total omissions with local GSE220155_RAW.tar"
     )
     args = parser.parse_args()
     if args.source and raw_omissions(args.source) != IDUA_OMISSIONS:

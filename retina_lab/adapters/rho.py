@@ -1,4 +1,4 @@
-"""Reanálise de RHO. O repórter de Scott e o teste primário de Chen são distintos."""
+"""The Scott reporter and Chen's primary test are distinct."""
 
 import csv
 from collections import defaultdict
@@ -50,25 +50,25 @@ def _index(rows, *fields):
 def _number(value):
     x = float(value)
     if not isfinite(x):
-        raise ValueError("Medida não finita em RHO")
+        raise ValueError("Measure not finite in RHO")
     return x
 
 
 def _colonies(rows, subtract_blank=False):
-    """Uma razão por troca. Cada tabela tem controles próprios."""
+    """One reason for exchange. Each table has its own controls."""
     tables = defaultdict(lambda: defaultdict(list))
     for (table, _), row in _index(rows, "tabela", "colonia").items():
         if row["troca"] == "WT" and row["observacao"] != "plasmideo":
-            raise ValueError("WT fora dos controles de plasmídeo")
+            raise ValueError("WT off Plasmid Controls")
         if row["observacao"] != "mistura":
             tables[table][row["troca"]].append(_number(row["sinal"]))
     ratios = defaultdict(list)
     for variants in tables.values():
         if not {"WT", "VETOR"} <= variants.keys():
-            raise ValueError("Controle ausente")
+            raise ValueError("Missing control")
         wt, blank = median(variants.pop("WT")), median(variants.pop("VETOR"))
         if wt <= max(0, blank):
-            raise ValueError("Controle WT inválido")
+            raise ValueError("Invalid WT Control")
         offset = blank if subtract_blank else 0
         for key, signals in variants.items():
             ratios[key].append((median(signals) - offset) / (wt - offset))
@@ -76,7 +76,7 @@ def _colonies(rows, subtract_blank=False):
 
 
 def _predict(train, t):
-    """M0 e T com intercepto livre e ridge 1 em escala padronizada no treino."""
+    """M0 and T with free intercept andridge 1 on a standardized scale in training."""
     x, y = zip(*train)
     x0, y0 = fmean(x), fmean(y)
     ss = sum((v - x0) ** 2 for v in x)
@@ -92,7 +92,7 @@ def _predict_held_out(k, partition, directed, ref):
         (_number(ref[j]["Manian_T"]), y) for j, y in directed.items() if ref[j][group] != ref[k][group]
     ]
     if partition == "transferência" and len(train) != len(directed):
-        raise ValueError("Posição de transferência usada no ajuste")
+        raise ValueError("Transfer position used in the adjustment")
     return _predict(train, _number(ref[k]["Manian_T"]))
 
 
@@ -108,7 +108,7 @@ def _score(root, panel, partition, directed, target, ref):
     expected = {(k, m) for k in test for m in models}
     positions = {ref[k]["posicao"] for k in test}
     if frozen.keys() != expected or len(positions) < 20:
-        raise ValueError("Cobertura ou partição de RHO incompatível")
+        raise ValueError("Incompatible RHO coverage or partition")
     residuals = {m: defaultdict(list) for m in models}
     for k, observed in test.items():
         predictions = _predict_held_out(k, partition, directed, ref)
@@ -133,13 +133,13 @@ def _score(root, panel, partition, directed, target, ref):
         a, b = row["base"], row["ampliado"]
         gain = mae[a] - mae[b]
         if not isclose(gain, _number(row["ganho_mae"]), abs_tol=1e-8):
-            raise ValueError("Ganho divergente do protocolo de Scott")
+            raise ValueError("Deferring gain from Scott's protocol")
         contrasts[f"{a} − {b}"] = {
             "ganho": gain,
             "IC95_nominal_arquivado": [_number(row[c]) for c in ("li95", "ls95")],
         }
     if len(contrasts) != 4:
-        raise ValueError("Contrastes de Scott incompletos")
+        raise ValueError("Incomplete Scott Contrasts")
     return {
         "trocas": len(test),
         "posições": len(positions),
@@ -171,7 +171,7 @@ def analyze(root: Path) -> dict:
     colonies = _colonies(rows)
     corrected = _colonies(rows, subtract_blank=True)
     if len(y) != 34 or len(colonies) != 23:
-        raise ValueError("Cobertura de Scott divergente")
+        raise ValueError("Diverging Scott Coverage")
     ref = _index(
         row for row in _rows(root, F4 + "matriz.csv") if row["troca"] in y or row["troca"] in colonies
     )
@@ -189,7 +189,7 @@ def analyze(root: Path) -> dict:
         t, se = _number(traffic[k]["T"]), _number(traffic[k]["EP"])
         margin = _number(directed[k]["semi_IC95"])
         if min(se, margin) < 0:
-            raise ValueError("Margem de incerteza negativa")
+            raise ValueError("Negative uncertainty margin")
         quadrants[2 * (t >= 0.7) + (response >= 0.7)] += 1
         if t - 1.96 * se >= 0.7 and response + margin < 0.7:
             robust.append(k)

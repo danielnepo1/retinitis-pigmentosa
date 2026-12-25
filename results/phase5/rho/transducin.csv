@@ -1,0 +1,5 @@
+unit,source,label,k,plus_minus,k_relative,T,delta_YC001,ratio_Ret,use
+10^-3 s^-1,PMID 35850308 Fig.5B,WT,3.5,0.2,1.0,,,,reference
+10^-3 s^-1,PMID 35850308 Fig.5B,R135G,4.4,0.3,1.257142857,0.72053401,0.032753036,1.685815038,partial amplitude
+10^-3 s^-1,PMID 35850308 Fig.5B,ΔN73,7.0,1.0,2.0,,,,"deletion, outside the intersection"
+10^-3 s^-1,PMID 35850308 Fig.5B,S131P,,,,,,,"Fig.5A without native pigment, label incompatible with P08100 and S1"

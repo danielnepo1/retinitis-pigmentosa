@@ -1,4 +1,4 @@
-"""Dimensionamento com piloto artificial, sem acesso ao avaliador privado."""
+"""Adjustable pilot dimensioning without access to the private evaluator."""
 
 import json
 from pathlib import Path
@@ -60,7 +60,7 @@ class PowerTests(TestCase):
         self.assertAlmostEqual(result["pilot_sd_gain"], stdev([-0.1, 0.2, 0.2, 0.0, 0.1, -0.15]))
 
     def test_compare_direct_bootstrap(self):
-        # Réplica direta dos 2.000 sorteios por grupo, sem matriz de frequências.
+        # Direct replicate of the 2,000 draw by group, in frequency matrix.
         n, seed = 7, 704
         gains = np.sort(1 - np.array([1.1, 0.8, 0.8, 1, 0.9, 1.15]))
         err = (gains - gains.mean()) * (6 / 5) ** 0.5

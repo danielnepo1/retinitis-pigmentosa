@@ -379,7 +379,7 @@ small,
   cursor: grabbing;
 }
 #mesh:empty:after {
-  content: "Calculando superfícies…";
+  content: "Computing surfaces…";
   position: absolute;
   top: 48%;
   width: 100%;
@@ -888,7 +888,7 @@ details {
   visibility: hidden;
 }
 #mesh.pending:after {
-  content: "Calculando superfícies…";
+  content: "Computing surfaces…";
   position: absolute;
   top: 48%;
   width: 100%;

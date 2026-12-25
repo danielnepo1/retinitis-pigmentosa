@@ -1,7 +1,7 @@
-"""OCT5k v4. Interpolação técnica de contornos ocultos, no índice do corte e em pixels.
+"""OCT5k v4. Technical interpolation of hidden contours, in the cut index and in pixels.
 
-Os controles da aquisição física e a identidade de participante não constam dos CSVs.
-O benchmark é retrospectivo. Nenhuma imagem é extraída ou executada do ZIP.
+Physical acquisition controls and participant identity are not included in the CSVs.
+The benchmark is retrospective. No image is extracted or executed from ZIP.
 """
 
 from collections import Counter, defaultdict
@@ -35,7 +35,7 @@ BOOTSTRAP_SEED = 30220
 @dataclass(frozen=True)
 class Volume:
     code: str
-    # [avaliador, corte, x, fronteira]. NaN conserva lacunas sem imputar o alvo.
+    # [Evaluator, cut, x, border] NaN keeps gaps without imputing the target.
     graders: np.ndarray
     median: np.ndarray
     qc: dict
@@ -50,16 +50,16 @@ def _index(archive):
                 continue
             match = TARGET.fullmatch(target)
             if not match or source != "./Macular-Dataset-R.Rasti_old/" + target[:-4] + ".TIFF":
-                raise ValueError("Mapa de imagens OCT5k incompatível.")
+                raise ValueError("Uncompatible OCT5k image map.")
             key, pos = map(int, match.groups())
             if pos in pairs[key]:
-                raise ValueError("Corte duplicado no mapa OCT5k.")
+                raise ValueError("Double cut on the map OCT5k.")
             pairs[key][pos] = target[:-4] + ".csv"
     if Counter(map(len, pairs.values())) != {19: 12, 25: 2, 31: 3, 37: 1, 61: 2}:
-        raise ValueError("Número de volumes ou cortes divergente.")
+        raise ValueError("Number of volumes or divergent cuts.")
     for paths in pairs.values():
         if sorted(paths) != list(range(1, len(paths) + 1)):
-            raise ValueError("O índice dos cortes deve ser contíguo.")
+            raise ValueError("The cut rate should be contiguous.")
     for grade in (1, 2, 3):
         prefix = f"{LABELS}{grade}/"
         files = [
@@ -68,7 +68,7 @@ def _index(archive):
             if f.startswith(prefix + "Normal Part") and f.endswith(".csv")
         ]
         if len(files) != 530 or set(files) != {s for p in pairs.values() for s in p.values()}:
-            raise ValueError("Perda de correspondência entre avaliadores.")
+            raise ValueError("Loss of correspondence between evaluators.")
     return {
         f"V{i:02}": [paths[pos] for pos in sorted(paths)]
         for i, (_, paths) in enumerate(sorted(pairs.items()), 1)
@@ -78,15 +78,15 @@ def _index(archive):
 def _source(zip_path):
     path = Path(zip_path)
     if path.stat().st_size != SIZE:
-        raise ValueError("Tamanho do OCT5k v4 divergente.")
+        raise ValueError("Size of the divergent OCT5k v4.")
     raw = path.read_bytes()
     if sha256(raw).hexdigest() != SHA256:
-        raise ValueError("Hash OCT5k v4 divergente.")
+        raise ValueError("Hash OCT5k v4 divergent.")
     return ZipFile(io.BytesIO(raw))
 
 
 def volumes(zip_path):
-    """Códigos locais opacos ordenados pelo número do volume informado no arquivo."""
+    """Opaque local codes ordered by the number of the volume reported in the file."""
     with _source(zip_path) as archive:
         return list(_index(archive))
 
@@ -94,7 +94,7 @@ def volumes(zip_path):
 def _contours(archive, name):
     header, rows = archive.read(name).split(b"\n", 1)
     if header.strip().decode() != "x," + ",".join(LAYERS):
-        raise ValueError("Ordem de fronteiras incompatível.")
+        raise ValueError("Border order incompatible.")
     a = np.loadtxt(io.BytesIO(rows), delimiter=",")
     if (
         a.shape != (WIDTH, 6)
@@ -103,23 +103,23 @@ def _contours(archive, name):
         or a.min() < 0
         or a.max() >= WIDTH
     ):
-        raise ValueError("Coordenadas fora da grade de anotação.")
+        raise ValueError("Coordinates off the annotation grid.")
     return a[:, 1:]
 
 
 def _prepare(code, data):
-    """Descartar apenas o traçado inválido do próprio avaliador na coluna afetada."""
+    """Only discard invalid tracing of the evaluator itself in the affected column."""
     graders = data.astype(float, copy=True)
     crossing = np.any(np.diff(graders, axis=-1) < 0, axis=-1)
     zero = np.any(graders == 0, axis=-1)
     valid = ~(crossing | zero)
     graders[~valid] = np.nan
     if np.any(valid.sum(axis=0) == 0):
-        raise ValueError("Coluna sem anotação aproveitável.")
+        raise ValueError("Column no user-friendly annotation.")
     median = np.nanmedian(graders, axis=0)
     median[valid.sum(axis=0) < 2] = np.nan
     if not np.isfinite(median[::2]).all():
-        raise ValueError("Âncora sem consenso. Interpolação suspensa.")
+        raise ValueError('Anchor lacks consensus. Interpolation stopped.')
     return Volume(
         code,
         graders,
@@ -150,9 +150,9 @@ def _load(zip_path):
 
 @lru_cache(maxsize=32)
 def _weights(n, alpha):
-    """Spline natural no índice ordinal. Penalizar segundas diferenças nas âncoras."""
+    """Natural spline in the ordinal index. Penalize second differences in anchors."""
     if n < 3 or n % 2 != 1:
-        raise ValueError("São necessários extremos observados em ambos os lados.")
+        raise ValueError("Extremes are needed observed on both sides.")
     anchors = np.arange(0, n, 2)
     eye = np.eye(len(anchors))
     diff = np.diff(eye, n=2, axis=0)
@@ -161,14 +161,14 @@ def _weights(n, alpha):
 
 
 def _predict(anchors, alpha):
-    """O único argumento com medidas contém apenas os contornos visíveis."""
+    """The only argument with measures contains only the visible contours."""
     if not np.isfinite(anchors).all() or np.any(np.diff(anchors, axis=-1) < 0):
-        raise ValueError("Âncoras incompatíveis.")
+        raise ValueError("Uncompatible anchors.")
     if alpha is None:
         return (anchors[1:] + anchors[:-1]) / 2, 0
     w = _weights(2 * len(anchors) - 1, alpha)
     raw = np.einsum("ij,jkl->ikl", w, anchors).round(8)
-    # Retificar somente as previsões, sem usar o alvo como limite geométrico.
+    # Only correct the predictions without using the target as a geometric limit.
     corrected = np.maximum.accumulate(raw.clip(0, WIDTH - 1), axis=-1)
     return corrected, int(np.count_nonzero(np.any(corrected != raw, axis=-1)))
 
@@ -187,14 +187,14 @@ def _folds(codes):
 
 
 def _choose(training_losses):
-    """Um voto por volume de treino. Em empate, preferir menor suavização."""
+    """One vote per training volume. In tie, prefer less smoothing."""
     mean = np.mean(training_losses, axis=0)
     return ALPHAS[int(np.argmin(mean))]
 
 
 def _fit(samples):
-    # Os erros internos poderiam ser calculados a cada dobra. Armazenar uma vez e
-    # expor ao seletor apenas os vetores dos volumes de treino da dobra atual.
+    # Internal errors could be calculated at each fold. Store once and
+    # expose to the selector only the vectors of the training volumes of the current fold.
     losses = {
         v.code: [_loss(_predict(v.median[::2], s)[0], v.median[1::2]) for s in ALPHAS] for v in samples
     }
@@ -221,11 +221,11 @@ def _json(array):
 def _view(samples, selected):
     n = len(samples[0].median)
     if any(len(v.median) != n for v in samples):
-        raise ValueError("A vista só admite grades de mesmo tamanho.")
+        raise ValueError("The view only admits grids of the same size.")
     fields = defaultdict(list)
     for v in samples:
         fields["observed"].append(v.median)
-        # Comparar avaliadores na mesma coluna válida antes da agregação visual.
+        # Compare evaluators in the same valid column before visual aggregation.
         distance = _distance(v.graders)
         pairs = np.stack([np.abs(distance[i] - distance[j]) for i, j in ((0, 1), (0, 2), (1, 2))])
         counts = np.isfinite(pairs).sum(axis=0)
@@ -239,7 +239,7 @@ def _view(samples, selected):
             full[1::2] = pred
             fields[name].append(full)
             fields["error_" + name].append(np.abs(_distance(full) - _distance(v.median)))
-    # Índices sem consenso em algum volume da vista, sem expor a chave do volume.
+    # Indexes without consensus on any volume of view, without exposing the key to volume.
     missing = np.argwhere(np.any([~np.isfinite(v.median[..., 0]) for v in samples], axis=0))
     out = dict(
         missing=missing.tolist(),
@@ -251,7 +251,7 @@ def _view(samples, selected):
         cuts=n,
     )
     for key, stack in fields.items():
-        # Agrupar blocos de quatro colunas. Erro absoluto vem antes das médias.
+        # Group four column blocks. Absolute error comes before averages.
         shape = (len(stack), n, 128, 4) + stack[0].shape[2:]
         reduced = np.nanmean(np.stack(stack).reshape(shape), axis=(0, 3))
         out[key] = _json(reduced if reduced.ndim == 2 else reduced.transpose(2, 0, 1))
@@ -259,11 +259,11 @@ def _view(samples, selected):
 
 
 def outer_view(zip_path, volume):
-    """Modo local. Não persistir a visualização individual no relatório publicado."""
+    """Local mode. Do not persist individual display in the published report."""
     samples = _load(zip_path)
     target = next((v for v in samples if v.code == volume), None)
     if not target:
-        raise ValueError("Volume desconhecido.")
+        raise ValueError("Unknown volume.")
     return _view([target], _fit(samples))
 
 
@@ -300,7 +300,7 @@ def _aggregate(rows):
 
 
 def evaluate(zip_path):
-    """Relatório livre de volumes individuais, com vista média dos 12 volumes de 19 cortes."""
+    """Free individual volumes report, with a view to the 12 volumes of 19 cuts."""
     samples = _load(zip_path)
     selected = _fit(samples)
     rows = defaultdict(list)

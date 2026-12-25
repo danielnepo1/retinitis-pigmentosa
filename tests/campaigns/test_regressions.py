@@ -1,4 +1,4 @@
-"""Regressões de integridade e concorrência em uma fila local descartável."""
+"""Integrity and competition returns in a disposable local queue."""
 
 from io import BytesIO
 import json
@@ -38,7 +38,7 @@ class RegressionTest(unittest.TestCase):
         self.assertEqual(self.lab.get(uid)["reviews"], [])
         self.approve(uid, model["proposal"])
 
-        # D inclui A, mas usa uma identidade própria por reunir fontes de três linhas.
+        # D includes A, but uses a self-identity by gathering three-line sources.
         for mission in ("A", "D"):
             with self.subTest(mission=mission):
                 plan = self.plan | dict(mission=mission)

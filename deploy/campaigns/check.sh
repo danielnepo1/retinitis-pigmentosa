@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# Sonda HTTP local sem expor a senha nos argumentos de processos.
+# Probe the local HTTP server without exposing credentials in process arguments.
 set -euo pipefail
-: "${RETINA_AUTH:?Carregue o usuário e a senha do console}"
+: "${RETINA_AUTH:?Load the console username and password}"
 port=${1:-3000}
 [[ $port =~ ^[0-9]+$ ]] || exit 1
 url="http://127.0.0.1:$port/v2/status"
 [[ $(curl --noproxy 127.0.0.1 -sS --max-time 5 -o /dev/null -w '%{http_code}' "$url") == 401 ]] || {
-    echo 'Console indisponível ou acesso sem autenticação.' >&2
+    echo 'Console unavailable or accessible without authentication.' >&2
     exit 1
 }
 token=$(printf '%s' "$RETINA_AUTH" | base64 -w0)
@@ -17,6 +17,6 @@ printf 'Authorization: Basic %s\n' "$token" |
 import json, sys
 d = json.load(sys.stdin)
 if d["online"] is not True:
-    raise SystemExit("Executor sem pulso recente.")
-print("OK · versão", d["version"], "· executor ativo · campanhas", len(d["campaigns"]))
+    raise SystemExit("No recent worker heartbeat.")
+print("OK · version", d["version"], "· worker online · campaigns", len(d["campaigns"]))
 '

@@ -1,7 +1,7 @@
-"""Avaliação offline de séries de ATeam1.03 em bastonetes, com partições explícitas.
+"""Offline evaluation of ATeam1.03 series in rolls, with explicit partitions.
 
-Não inferir identidade de animal a partir de nome de arquivo, região ou fatia.
-O CSV deve ser preparado e autorizado pelo custodiante no ambiente de análise.
+Do not infer animal identity from file name, region or slice.
+The CSV shall be prepared and authorised by the custodian in the analysis environment.
 """
 
 from __future__ import annotations
@@ -49,14 +49,14 @@ GROUPS = ("train", "interval", "test", "transfer")
 def _parse(data):
     reader = csv.DictReader(io.StringIO(data.decode("utf-8-sig"), newline=""))
     if tuple(reader.fieldnames or ()) != COLUMNS:
-        raise ValueError("Cabeçalho incompatível com o contrato de séries ATeam1.03.")
+        raise ValueError("Header incompatible with the ATeam1.03 series contract.")
     curves = defaultdict(dict)
     signatures = {}
     parties = {}
     ages = defaultdict(set)
     for row in reader:
         if None in row or not all(row.get(k) and row[k] == row[k].strip() for k in COLUMNS):
-            raise ValueError("Campos ausentes ou ambíguos no CSV.")
+            raise ValueError("Absent or ambiguous fields in the CSV.")
         label = row["group"]
         if (
             label not in GROUPS
@@ -67,11 +67,11 @@ def _parse(data):
             or row["condition"] not in ("depletion", "lactate")
             or not re.fullmatch("[a-f0-9]{64}", row["control_sha256"])
         ):
-            raise ValueError("Domínio, grupo ou referência de controle incompatível.")
+            raise ValueError("Domain, group or control reference incompatible.")
         for field in ("batch", "animal"):
             if parties.setdefault((field, row[field]), label) != label:
-                raise ValueError("Partições compartilham lote ou animal.")
-        # Não confundir linhagem de base com efeito de genótipo, nem agrupar estudos.
+                raise ValueError("Partitions share lot or animal.")
+        # Do not confuse baseline with genotype effect or group studies.
         for key, fields in (
             (("study",), FIXED),
             (("group", row["genotype"]), ("strain",)),
@@ -80,7 +80,7 @@ def _parse(data):
         ):
             signature = tuple(row[f] for f in fields)
             if signatures.setdefault(key, signature) != signature:
-                raise ValueError("Metadados conflitantes. Separe estudos, fundos e protocolos.")
+                raise ValueError('Conflicting metadata, separate studies, funds, and protocols.')
         t, y, s, drift, age = [
             float(row[x]) for x in ("minute", "lifetime_ns", "noise_ns", "drift_ns_min", "age_weeks")
         ]
@@ -90,19 +90,19 @@ def _parse(data):
             or t < -3.5
             or t > 20
         ):
-            raise ValueError("Tempo, idade, incerteza ou leitura fora do domínio.")
+            raise ValueError("Time, age, uncertainty or reading outside the domain.")
         ages[row["condition"], label].add(age)
         key = tuple(row[x] for x in ("condition", "group", "animal", "session", "slice", "batch"))
         if t in curves[key]:
-            raise ValueError("Instante duplicado na série.")
+            raise ValueError("Instant duplicate in the series.")
         curves[key][t] = (y, s, drift)
     if not curves:
-        raise ValueError("CSV sem leituras.")
+        raise ValueError('CSV on readings.')
     return curves, signatures[("study",)][0], ages
 
 
 def _weights(keys):
-    """Mesmo peso de cada animal, depois sessão e fatia."""
+    """Same weight as every animal, then session and slice."""
     sessions = defaultdict(set)
     slices = defaultdict(int)
     for animal, session, _, _ in keys:
@@ -112,7 +112,7 @@ def _weights(keys):
 
 
 def _block(block, t):
-    # Cada fatia usa apenas o próprio basal e deriva independente da resposta.
+    # Each slice uses only the basal itself and derives independently from the response.
     keys = sorted(block)
     initial = []
     y = []
@@ -121,12 +121,12 @@ def _block(block, t):
     pre = t < 0
     for key in keys:
         if sorted(block[key]) != list(t):
-            raise ValueError("Grades de tempo diferentes ou série incompleta.")
+            raise ValueError("Different time grids or incomplete series.")
         z, noise, drift = np.asarray([block[key][m] for m in t]).T
         corrected = z - drift * t
         b = np.average(corrected[pre], weights=1 / noise[pre] ** 2)
         if b <= 0 or np.min(corrected) <= 0:
-            raise ValueError("Controle de deriva incompatível com o basal.")
+            raise ValueError("Drift control incompatible with baseline.")
         initial.append(b)
         bases.append(b + drift[~pre] * t[~pre])
         y.append(z[~pre])
@@ -144,11 +144,11 @@ def _block(block, t):
 def _train(block, t):
     keys, _, y, sigma, bases, w = _block(block, t)
     if len({k[0] for k in keys}) < 2:
-        raise ValueError("São necessários pelo menos dois animais no treino.")
+        raise ValueError("At least two animals are needed in training.")
     challenge = t[t >= 0]
     delta = y - bases
     common = np.average(delta, weights=w, axis=0)
-    # Correlação estimada apenas no treino, em intervalos uniformes.
+    # Estimated correlation only in training, at uniform intervals.
     z = (delta - common) / sigma
     x = z[:, :-1]
     magnitude = float(np.sum(w[:, None] * x * x))
@@ -159,9 +159,9 @@ def _train(block, t):
     )
     result = fit(challenge, delta, sigma, rho, w)
     if result.jacobian_rank < 3 or result.constrained:
-        raise ValueError("Ajuste não identificável ou dependente dos limites.")
-    # Heterogeneidade observada após corrigir o basal de cada sessão.
-    # Sem replicação não identificamos a componente de sessão.
+        raise ValueError("Unidentifiable or limit-dependent adjustment.")
+    # Heterogeneity observed after correction of baseline for each session.
+    # No replication. We can't identify the session component.
     sessions = defaultdict(list)
     for key, response in zip(keys, delta):
         sessions[key[:2]].append(response)
@@ -179,7 +179,7 @@ def _train(block, t):
 
 
 def _predict(model, tt, b, bases):
-    # Intencionalmente não recebe y do bloco reservado.
+    # Intentionally does not receive y from the reserved block.
     fit_model, _, average, raw = model
     stack = np.array([fit_model.predict(tt, 1, i) - 1 for i in range(len(fit_model.alternatives))])
     pred = dict(
@@ -189,7 +189,7 @@ def _predict(model, tt, b, bases):
         raw=np.broadcast_to(raw, bases.shape),
     )
     if min(np.min(p) for p in pred.values()) <= 0:
-        raise ValueError("A calibração resulta em previsão não física.")
+        raise ValueError("Calibration results in non-physical prediction.")
     return pred, bases + np.min(stack, axis=0), bases + np.max(stack, axis=0)
 
 
@@ -222,7 +222,7 @@ def _summary(block, t, model, radius):
         rng = np.random.default_rng(314159)
         fields = ("model", "persistence", "aligned", "raw")
         mae = np.array([[a["metrics"][name + "_mae_ns"] for name in fields] for a in animals.values()])
-        # Uma única reamostragem pareada por animal atende a todos os contrastes.
+        # A single animal paired resample meets all contrasts.
         sample = np.asarray(
             [np.mean(mae[rng.integers(0, count, size=count)], axis=0) for _ in range(2000)]
         )
@@ -249,7 +249,7 @@ def _summary(block, t, model, radius):
 
 
 def evaluate_csv(path):
-    """Calibração exploratória offline. Sem liberação automática, exportação de IDs ou persistência."""
+    """Offline exploratory calibration. No automatic release, ID export or persistence."""
     data = Path(path).read_bytes()
     curves, kind, ages = _parse(data)
     conditions = defaultdict(lambda: defaultdict(dict))
@@ -258,7 +258,7 @@ def evaluate_csv(path):
     output = {}
     for condition, blocks in sorted(conditions.items()):
         if not {"train", "test"} <= blocks.keys():
-            raise ValueError("Exige treino e teste separados na mesma condição.")
+            raise ValueError("It requires separate training and testing in the same condition.")
         t = np.array(sorted(next(iter(blocks["train"].values()))))
         window = t[t >= 0]
         if (
@@ -266,7 +266,7 @@ def evaluate_csv(path):
             or len(window) < 6
             or not np.allclose(np.diff(window), np.diff(window)[0], rtol=1e-4, atol=1e-6)
         ):
-            raise ValueError("Exige três basais e pelo menos seis pontos pós-basais uniformes.")
+            raise ValueError("It requires three baselines and at least six uniform post-basal points.")
         model, spread = _train(blocks["train"], t)
         radius = None
         ncal = 0

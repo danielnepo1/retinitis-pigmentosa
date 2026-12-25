@@ -1,6 +1,0 @@
-dados,modelo,n_treino,n_holdout,mae_holdout
-sinteticos_M3,M0_media,48,48,0.06417600904553598
-sinteticos_M3,M1_linear_substratos,48,48,0.1127688798519521
-sinteticos_M3,M3_equacao_geradora,48,48,0.0
-nulo_constante,M0_media,48,48,0.0
-nulo_constante,M1_linear_substratos,48,48,1.1102230246251565e-16

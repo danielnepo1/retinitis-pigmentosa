@@ -1,0 +1,11 @@
+id,evidence,cause,durability,safety,replication,scope,reason,pmids
+H01,2,1,,,3,4,Viable cones and metabolic support with functional evidence in animals. Additional benefit beyond treating the cause remains unknown.,25957687 33847261 41769936
+H02,1,1,,,1,2,Association in RP2 and PRPF31 with discordant signal in RDH12. The direction of an intervention was not identified.,32531192 35974011 40365019 42884126
+H03,2,1,,,3,3,Shared pathway in RHO and NMNAT1 models. Early change and late consequence still need to be distinguished.,32312889 33107823
+H04,2,3,,,1,2,Protein rescue in the RHO subgroup. Better trafficking can coexist with instability and damage.,35472194 39808594 28065882 42525778
+H05,2,4,,,2,1,Modulation of RNA of USH2A in the subgroup of exon 13. DNA sequence remains altered and lacks clinical demonstration of duration.,33895329 36980924
+H06,2,2,,,1,3,The intended direction can change with the state of the epithelium and iron pathway in MERTK. Animal function in part of the models.,33491671 32028545 41848364
+H07,1,2,,,1,2,Cell survival in PDE6B model. The loss of protection in dual mutant restricts inference.,28004814 35327647 37456870
+H08,1,0,,,1,4,Delaying the visual loss in the animal does not prove functional cone replacement by glia. It is necessary to measure the cost for the old cells.,28746305 40133314 42545893
+H09,2,0,,,2,4,Function in animal model and grafts present for two years in two people. Assignment of gain to integration remains open.,40138453 38065067 27701378 38486269
+H10,3,0,,,2,4,Exploratory signs of sensitivity in people and eye events in 9 out of 10 in PIONEER. The role of noise in visual tasks with or without device remains to be validated.,35302843 39060177 42842903 41981307

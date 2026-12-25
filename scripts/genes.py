@@ -1,4 +1,4 @@
-"""Catálogo de símbolos, contagens descritivas, sobreposição e enriquecimento."""
+"""Catalog of symbols, descriptive counts, overlapping and enrichment."""
 from collections import Counter, defaultdict
 import csv
 import gzip
@@ -6,11 +6,11 @@ import json
 import re
 from scipy.stats import hypergeom
 import numpy as np
-from ampliar import BASE, CACHE, DEST, rows, save, ler
-from fontes_fase2 import download
+from expand import BASE, CACHE, DEST, rows, save, ler
+from sources_phase2 import download
 
-DIR=BASE/'mecanismos'
-CROSS=BASE/'cruzamentos'
+DIR=BASE/'mechanisms'
+CROSS=BASE/'cross-study-analysis'
 HGNC='https://storage.googleapis.com/public-download-files/hgnc/json/json/hgnc_complete_set.json'
 CV='https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/gene_specific_summary.txt'
 SETS='https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=Reactome_2022'
@@ -26,19 +26,19 @@ def referencias():
             aliases[alias].add(d['symbol'])
     clinvar=download('clinvar.tsv',CV).decode().splitlines()
     cv={x['#Symbol']:x for x in csv.DictReader(clinvar[1:],delimiter='\t')}
-    orpha={r['simbolo']:r for r in ler('atlas')}
-    allgenes=set(orpha)|set((DIR/'genes_adicionais.txt').read_text().split())
+    orpha={r['symbol']:r for r in ler('atlas')}
+    allgenes=set(orpha)|set((DIR/'genes_additional.txt').read_text().split())
     for gene in sorted(allgenes):
         item=symbols[gene]
         alt=sorted(a for a in item.get('alias_symbol',[])+item.get('prev_symbol',[])
                    if a not in symbols and len(aliases[a])==1 and re.fullmatch(r'[A-Z0-9-]{4,}',a))
         cvrow={k:v for k,v in cv.get(gene,{}).items() if v!='-'}
-        yield dict(gene=gene,grupo=orpha.get(gene,{}).get('modulo','Complementar'),
-                   relacao=orpha.get(gene,{}).get('relacao',''),hgnc=item['hgnc_id'],
+        yield dict(gene=gene,group=orpha.get(gene,{}).get('module','Complementar'),
+                   relationship=orpha.get(gene,{}).get('relationship',''),hgnc=item['hgnc_id'],
                    ensembl=item.get('ensembl_gene_id',''),aliases=' '.join(sorted(set(alt))),
-                   clinvar_alelos=cvrow.get('Total_alleles',''),
+                   clinvar_alleles=cvrow.get('Total_alleles',''),
                    clinvar_p_lp=cvrow.get('Alleles_reported_Pathogenic_Likely_pathogenic',''),
-                   clinvar_conflitos=cvrow.get('Number_with_conflicts',''),
+                   clinvar_conflicts=cvrow.get('Number_with_conflicts',''),
                    url='https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/'+item['hgnc_id'])
 
 
@@ -55,10 +55,10 @@ def mencionar(catalogo):
             for word in sorted(title_hits|ab_hits):
                 matches[tags[word]].append(word)
             for gene,forms in sorted(matches.items()):
-                yield dict(pmid=pm,gene=gene,termos=' '.join(forms),
-                           titulo=int(bool(title_hits.intersection(forms))),
-                           resumo=int(bool(ab_hits.intersection(forms))),
-                           origem='inicial' if pm in base else 'adicional')
+                yield dict(pmid=pm,gene=gene,terms=' '.join(forms),
+                           title=int(bool(title_hits.intersection(forms))),
+                           summary=int(bool(ab_hits.intersection(forms))),
+                           origin='inicial' if pm in base else 'adicional')
 
 
 def corrigir(p):
@@ -81,8 +81,8 @@ def vias(genes,label,tsv):
         if not 10<=len(members)<=500:continue
         n=len(test&members)
         p=hypergeom.sf(n-1,len(universe),len(members),len(test))
-        rows_out.append(dict(fonte=label,via=name,universo=len(universe),n_rp=len(test),
-                             tamanho=len(members),intersecao=n,esperado=len(members)*len(test)/len(universe),
+        rows_out.append(dict(source=label,via=name,universe=len(universe),n_rp=len(test),
+                             size=len(members),intersection=n,expected=len(members)*len(test)/len(universe),
                              p=float(p),genes=' '.join(sorted(test&members))))
     for row,q in zip(rows_out,corrigir([x['p'] for x in rows_out])):
         row['q_bh']=float(q)
@@ -90,24 +90,24 @@ def vias(genes,label,tsv):
 
 
 def comparar(alvos):
-    conds={x['id']:x['condicao'] for x in alvos}
+    conds={x['id']:x['condition'] for x in alvos}
     for size in (250,100):
-        groups={k:{r['ensembl']:r['gene'] for r in alvos if r['id']==k and int(r['posicao'])<=size} for k in conds}
+        groups={k:{r['ensembl']:r['gene'] for r in alvos if r['id']==k and int(r['position'])<=size} for k in conds}
         rp=groups.pop('MONDO_0019200')
         for k,genes in groups.items():
             shared=rp.keys()&genes.keys()
-            yield dict(id=k,condicao=conds[k],limite=size,n_rp=len(rp),n_condicao=len(genes),
-                       comuns=len(shared),jaccard=round(len(shared)/len(rp.keys()|genes.keys()),5),
+            yield dict(id=k,condition=conds[k],limit=size,n_rp=len(rp),n_condition=len(genes),
+                       common=len(shared),jaccard=round(len(shared)/len(rp.keys()|genes.keys()),5),
                        genes=' '.join(sorted(rp[x] for x in shared)))
 
 
 if __name__=='__main__':
     records=list(referencias())
     save(DIR/'genes.csv',records)
-    save(DEST/'mencoes.csv',mencionar(records))
-    causal={r['gene'] for r in records if r['relacao'].startswith('Disease-causing')}
+    save(DEST/'mentions.csv',mencionar(records))
+    causal={r['gene'] for r in records if r['relationship'].startswith('Disease-causing')}
     tests=vias(causal,'Enrichr Reactome 2022',download('gsea',SETS))
     tests+=vias(causal,'MSigDB Reactome 2025.1',download('msigdb',SETS_B))
-    save(CROSS/'vias.csv',tests)
-    save(CROSS/'sobreposicao.csv',comparar(rows(BASE/'outras-doencas/alvos.csv')))
-    print(len(records),len(causal),len(tests),Counter(r['fonte'] for r in tests if r['q_bh']<0.05))
+    save(CROSS/'pathways.csv',tests)
+    save(CROSS/'overlap.csv',comparar(rows(BASE/'other-diseases/targets.csv')))
+    print(len(records),len(causal),len(tests),Counter(r['source'] for r in tests if r['q_bh']<0.05))

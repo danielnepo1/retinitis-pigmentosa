@@ -1,4 +1,4 @@
-"""Matrix 3.0. Avaliação científica isolada da identidade das campanhas v2."""
+"""Matrix 3.0. Isolated scientific evaluation of the identity of v2 campaigns."""
 
 from pathlib import Path
 

@@ -1,4 +1,4 @@
-"""Avaliação técnica sobre exemplo publicado do Celeris. Apenas métricas agregadas."""
+"""Technical evaluation of published example of Celeris. Only aggregated metrics."""
 
 import csv
 import io

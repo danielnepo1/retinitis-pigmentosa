@@ -1,0 +1,11 @@
+gene,group,pairs,rp,ref,only_rp,only_ref
+ABCA4,other,52,22,23,14,15
+CDHR1,other,1,1,1,0,0
+CNGA1,other,7,1,0,1,0
+CNGB1,other,5,0,0,0,0
+CRB1,other,54,53,53,1,1
+MERTK,other,9,2,4,0,2
+PROM1,other,1,1,1,0,0
+PRPH2,origin,22,21,7,14,0
+RHO,origin,59,26,15,20,9
+USH2A,other,101,101,98,3,0

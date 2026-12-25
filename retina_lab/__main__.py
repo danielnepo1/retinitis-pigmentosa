@@ -1,6 +1,7 @@
-"""Interface de linha de comando do laboratório."""
+"""Lab command line interface."""
 
 import argparse
+from retina_english import english
 import json
 from pathlib import Path
 
@@ -14,7 +15,7 @@ def main():
     parser = argparse.ArgumentParser(prog="python -m retina_lab")
     commands = parser.add_subparsers(required=True, dest="cmd")
     run = commands.add_parser("run")
-    run.add_argument("protocol", help="A, B, C ou caminho JSON/YAML")
+    run.add_argument("protocol", help="A, B, C or JSON/YAML path")
     run.add_argument("--until", type=int, default=4)
     run.add_argument("--seed", type=int)
     run.add_argument("--strength", type=float)
@@ -57,7 +58,7 @@ def main():
         elif a.cmd == "resume":
             old = s.read(a.uid)
             if s.freeze(old["manifest"]["protocol"]) != old["manifest"]:
-                raise ValueError("Ambiente ou protocolo divergente")
+                raise ValueError("Environment or divergent protocol")
             job = s.run(old["manifest"]["protocol"])
         elif a.cmd == "replay":
             job = s.replay(a.uid)
@@ -76,7 +77,7 @@ def main():
                 "reanalyze": lambda: analyze(a.key),
                 "compare": lambda: s.compare(s.read(a.uid), s.read(a.other)),
             }[a.cmd]()
-            print(json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False))
+            print(json.dumps(english(result, schema=True), indent=2, ensure_ascii=False, allow_nan=False))
             return
         print(
             json.dumps(
@@ -84,8 +85,8 @@ def main():
                     id=job["manifest"]["id"],
                     sha256=job["sha256"],
                     completed=job["completed"],
-                    mode="SINTÉTICO",
-                    analysis=job.get("analysis"),
+                    mode="SYNTHETIC",
+                    analysis=english(job.get("analysis"), schema=True),
                 ),
                 indent=2,
                 sort_keys=True,

@@ -1,6 +1,7 @@
-"""CLI para pesquisa local e servidor contínuo."""
+"""CLI for local search and continuous server."""
 
 import argparse
+from retina_english import english
 import json
 from pathlib import Path
 from zipfile import BadZipFile
@@ -23,7 +24,7 @@ def main():
     serve.add_argument("--external-worker", action="store_true")
     serve.add_argument("--private-preview", action="store_true")
     worker = cmd.add_parser("worker")
-    worker.add_argument("--once", action="store_true", help="Esvaziar a fila e encerrar")
+    worker.add_argument("--once", action="store_true", help="Clear queue and close")
     worker.add_argument("--parent", type=int, help=argparse.SUPPRESS)
     cmd.add_parser("list")
     cmd.add_parser("cancel-series").add_argument("id")
@@ -104,7 +105,7 @@ def main():
         else:
             s.command(a.id, a.cmd)
             result = dict(state=s.get(a.id)["state"])
-        print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
+        print(json.dumps(english(result, schema=True), ensure_ascii=False, indent=2, allow_nan=False))
         if a.cmd == "run" and result["state"] != "done":
             parser.exit(1)
     except (ValueError, TypeError, KeyError, OSError, BadZipFile) as e:

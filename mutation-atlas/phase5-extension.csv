@@ -1,0 +1,2 @@
+gene,hgnc,ensembl,transcript_study,scope,inheritance,base,source,limit
+IDUA,HGNC:5391,ENSG00000127415,NM_000203.5,RP associated with hypomorphic genotypes with variable systemic spectrum,biallelic,GRCh38,PMID 42838055,Curated extension outside ClinVar's historical counts and filters

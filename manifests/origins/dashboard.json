@@ -1,0 +1,114 @@
+{
+  "campaigns": [
+    {
+      "contrary_evidence": "Nine of 23 substitutions with high trafficking showed discordant results. F220C forms dimers in cells.",
+      "hypotheses": [
+        "Active pigment quantity alone explains the response.",
+        "Basal activity or response per molecule adds information.",
+        "Organization or recovery explains residual variation."
+      ],
+      "id": "P1",
+      "level": "Exploratory F2 and literature",
+      "missing_evidence": "Chen’s final S02 and measurements of active pigment, transducin and recovery in the same preparation.",
+      "next_observation": "Measure active pigment, basal activity, transducin activation per molecule, recovery and oligomerization in the same system.",
+      "pmids": [
+        "30514708",
+        "42525778",
+        "34006992",
+        "36823167",
+        "42961938"
+      ],
+      "qid": "Q02",
+      "question": "Does adequate trafficking ensure RHO function?",
+      "result": "INDETERMINATE. The interval for the gain from adding the dark signal includes zero. The negative transfer result stands.",
+      "supporting_evidence": "Trafficking predicts part of the yeast signal."
+    },
+    {
+      "contrary_evidence": "Open disc counts depend on both input and duration. EYS affects cones early in fish.",
+      "hypotheses": [
+        "The outer segment forms abnormally.",
+        "Net renewal fails after normal formation.",
+        "The assembled segment loses integrity despite initially balanced renewal."
+      ],
+      "id": "P2",
+      "level": "Exploratory F2 and literature",
+      "missing_evidence": "Time series of formation, closure, transport and shedding per animal.",
+      "next_observation": "Label new discs and measure closure, distal shedding and RPE clearance at matched circadian phases.",
+      "pmids": [
+        "38773095",
+        "37991486",
+        "27737822"
+      ],
+      "qid": "Q05",
+      "question": "Does the outer segment fail to form or degenerate later?",
+      "result": "INDETERMINATE. Counts alone cannot identify renewal rates.",
+      "supporting_evidence": "Rpgr mutants have lower relative PRCD levels and abnormal basal discs."
+    },
+    {
+      "contrary_evidence": "Oxygen also modifies function in another model. Density and response can diverge.",
+      "hypotheses": [
+        "Rod-derived trophic and metabolic support declines.",
+        "Hyperoxia and oxidative damage predominate.",
+        "Local inflammation precedes functional loss."
+      ],
+      "id": "P3",
+      "level": "Exploratory F2 and preclinical literature",
+      "missing_evidence": "Function and mediators by region, cone subtype and stage.",
+      "next_observation": "Align local cone response, structure, carbon utilization, pO₂ and engulfment before and after rod loss.",
+      "pmids": [
+        "39932789",
+        "25957687",
+        "36736930",
+        "41384792"
+      ],
+      "qid": "Q08",
+      "question": "What accelerates secondary cone loss?",
+      "result": "INDETERMINATE. This contrast cannot apportion effects among three pathways.",
+      "supporting_evidence": "The group with rod-specific Vhl ablation shows higher photopic ERG at three ages."
+    },
+    {
+      "contrary_evidence": "Labeled lactate does not follow the same pattern and the sensitivity range is wide.",
+      "hypotheses": [
+        "Immediate glucose supply explains the difference.",
+        "Lactate exchange and epithelial consumption redistribute carbon.",
+        "Mitochondrial or redox limitation persists with matched substrates."
+      ],
+      "id": "P4",
+      "level": "Exploratory F2 and preclinical literature",
+      "missing_evidence": "Exchange across intact compartments, oxidation and redox controls.",
+      "next_observation": "Measure transepithelial glucose flux, lactate export and redox status per paired unit while varying substrates separately.",
+      "pmids": [
+        "39932789",
+        "28901286",
+        "38739438"
+      ],
+      "qid": "Q10",
+      "question": "When does the RPE compete for substrates?",
+      "result": "INDETERMINATE. The means contradict a uniform prediction.",
+      "supporting_evidence": "In common medium, differences in labeled 3PG have opposite signs across tissues."
+    },
+    {
+      "contrary_evidence": "In rd10, the TUNEL+ fraction exceeds the fraction labeled for somatic cGMP at the peak.",
+      "hypotheses": [
+        "Accumulated damage remains reversible.",
+        "Crossing a damage threshold prevents recovery.",
+        "Trajectory and recovery window depend on genotype."
+      ],
+      "id": "P5",
+      "level": "Exploratory F2 and preclinical literature",
+      "missing_evidence": "Within-cell sequence, function before and after withdrawal, and cell fate.",
+      "next_observation": "Link ionic and lysosomal signals, withdrawal, electrical recovery and fate in the same cell across multiple genotypes.",
+      "pmids": [
+        "25392995",
+        "21149284",
+        "35327647",
+        "25501597",
+        "23392176"
+      ],
+      "qid": "Q11",
+      "question": "Is there a shared irreversible transition?",
+      "result": "INDETERMINATE. The means fail to support obligatory simultaneity.",
+      "supporting_evidence": "In rd1, channel perturbation alters degeneration despite elevated cGMP."
+    }
+  ]
+}

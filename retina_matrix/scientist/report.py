@@ -1,110 +1,125 @@
-"""Relatório derivado exclusivamente dos eventos selados."""
+"""Report derived exclusively from sealed events. Translate the v4 wire codes only for display."""
 
 from html import escape
 
 from ..bench import MODELS
 from .protocol import NOTICE
 
+_VERDICTS = {
+    "REFUTADO": "REFUTED",
+    "CORROBORADO_IN_SILICO": "CORROBORATED_IN_SILICO",
+    "INCONCLUSIVO": "INCONCLUSIVE",
+    "BLOQUEADO_POR_DADOS": "BLOCKED_BY_DATA",
+}
+_CLASSIFICATIONS = {"PRÉ-REGISTRADA": "PREREGISTERED", "EXPLORATÓRIA": "EXPLORATORY"}
+_READINGS = {
+    "ok": "valid",
+    "zero": "zero",
+    "abaixo_ld": "below detection",
+    "ausente": "missing",
+    "saturado": "saturated",
+}
+
 
 def _interval(bounds):
-    return " a ".join(f"{x:.6f}" for x in bounds) + " u.a."
+    return " to ".join(f"{x:.6f}" for x in bounds) + " a.u."
 
 
 def markdown(reg, run, evaluation, proposal):
     p, a = reg["protocol"], evaluation["analysis"]
     primary, cost = evaluation["primary"], run["cost"]
-    direction = "aumento" if primary["direction"] == "increase" else "redução"
+    direction = primary["direction"]
     question = escape(evaluation["hypothesis"])
     for char in ("\\", chr(96), "[", "]", "*", "_", "|"):
         question = question.replace(char, f"&#{ord(char)};")
     lines = [
-        f"# {p['id']} · {evaluation['classification']}",
+        f"# {p['id']} · {_CLASSIFICATIONS[evaluation['classification']]}",
         "",
         NOTICE,
         "",
         reg["domain"],
         "",
-        f"**{a['verdict']}**",
+        f"**{_VERDICTS[a['verdict']]}**",
         "",
         a["reason"],
         "",
         f"> {question}",
         "",
         (
-            f"{MODELS[primary['model']]} em {primary['time']} τ. Limiar de {direction} "
-            f"de {primary['margin']} u.a. frente ao negativo."
+            f"{MODELS[primary['model']]} at {primary['time']} τ. The threshold is a predicted "
+            f"{direction} of {primary['margin']} a.u. relative to the negative control."
         ),
         "",
         (
-            f"{p['batches']} lotes, {p['n_per_group']} animais por braço, {p['technical']} leituras "
-            f"por animal, canal e instante. Total de {cost['animals']} animais, "
-            f"{cost['credits']} créditos e {cost['minutes']} minutos operacionais simulados."
+            f"{p['batches']} batches, {p['n_per_group']} animals per arm, {p['technical']} readings "
+            f"per animal, channel and time point. Total of {cost['animals']} simulated animals, "
+            f"{cost['credits']} credits and {cost['minutes']} simulated operating minutes."
         ),
         "",
-        f"QC aprovado em {sum(c['passed'] for c in run['qc'])} de {len(run['qc'])} verificações. "
-        + ("Cegamento mantido." if evaluation["blinded"] else "Grupos abertos após o QC."),
+        f"QC passed {sum(c['passed'] for c in run['qc'])} of {len(run['qc'])} checks. "
+        + ("Blinding maintained." if evaluation["blinded"] else "Groups unblinded after QC."),
         "",
     ]
     if a["n"]:
-        lines += ["Animais avaliáveis por braço", ""]
+        lines += ["Evaluable animals by arm", ""]
         lines += [f"- {name} · {n}" for name, n in sorted(a["n"].items())] + [""]
     if a["counts"]:
-        lines += ["Leituras no desfecho primário", ""]
+        lines += ["Primary outcome readings", ""]
         lines += [
-            " · ".join(f"{count} {status}" for status, count in sorted(a["counts"].items())),
+            " · ".join(f"{count} {_READINGS[status]}" for status, count in sorted(a["counts"].items())),
             "",
         ]
     for role, bounds in sorted(a["controls_ci"].items()):
-        comparison = "Positivo menos negativo" if role == "positive" else "Intervenção menos sham"
-        lines += [f"{comparison} com IC nominal de 95% de {_interval(bounds)}", ""]
+        comparison = "Positive minus negative control" if role == "positive" else "Treatment minus sham"
+        lines += [f"{comparison} with nominal 95% CI of {_interval(bounds)}", ""]
     if a["ci"] is not None:
         baseline = a["baseline"]
         lines += [
             (
-                f"Intervenção menos negativo de {a['effect']:.6f} u.a. "
-                f"com IC nominal de 95% de {_interval(a['ci'])}"
+                f"Treatment minus negative control was {a['effect']:.6f} a.u. "
+                f"with nominal 95% CI of {_interval(a['ci'])}."
             ),
             "",
             (
-                f"MAE ao omitir lotes de {baseline['null_mae']:.6f} u.a. para efeito zero e "
-                f"{baseline['model_mae']:.6f} u.a. para efeito constante."
+                f"Leave-one-batch-out MAE was {baseline['null_mae']:.6f} a.u. for zero effect and "
+                f"{baseline['model_mae']:.6f} a.u. for a constant effect."
             ),
             "",
-            "| Cenário | Faixa do contraste |",
+            "| Scenario | Contrast range |",
             "|---|---|",
         ]
-        for key, name in [("noise", "Ruído"), ("batch", "Lotes"), ("missing", "Perdas e censura")]:
+        for key, name in [("noise", "Noise"), ("batch", "Batches"), ("missing", "Losses and censoring")]:
             lines.append(f"| {name} | {_interval(a['sensitivity'][key])} |")
         lines += [""]
     if a.get("rival_mae"):
-        lines += ["Erro absoluto médio das previsões anteriores por lote", ""]
+        lines += ["Mean absolute error of prior predictions across batches", ""]
         lines += [
-            f"- {name} · {error:.6f} u.a." for name, error in sorted(a["rival_mae"].items())
+            f"- {name} · {error:.6f} a.u." for name, error in sorted(a["rival_mae"].items())
         ] + [""]
     if proposal:
-        lines += ["## Próximo estudo F1", "", proposal["reason"], ""]
+        lines += ["Next F1 study", "", proposal["reason"], ""]
         if proposal["protocol"]:
             lines += [
                 (
-                    f"Entre {proposal['candidates']} desenhos, a estimativa máxima foi de "
-                    f"{proposal['expected_bits']:.4f} bits. [Conferir previsão e orçamento](proposal.json)."
+                    f"Across {proposal['candidates']} designs, the highest estimated information gain was "
+                    f"{proposal['expected_bits']:.4f} bits. [Check prediction and budget](proposal.json)."
                 ),
                 "",
             ]
     lines += [
-        "## Próximo experimento real de bancada necessário para validar ou derrubar",
+        "Next biological experiment to test or refute this prediction",
         "",
         evaluation["wet_assay"],
         "",
-        "## Trilha SHA-256",
+        "# SHA-256 audit trail",
         "",
-        f"- Pré-registro `{reg['sha256']}`",
-        f"- Corrida cega `{run['sha256']}`",
-        f"- Avaliação `{evaluation['sha256']}`",
+        f"- Preregistration `{reg['sha256']}`",
+        f"- Blinded run `{run['sha256']}`",
+        f"- Evaluation `{evaluation['sha256']}`",
         "",
     ]
     if proposal:
-        lines.insert(-1, f"- Proposta `{proposal['sha256']}`")
+        lines.insert(-1, f"- Proposal `{proposal['sha256']}`")
     else:
-        lines.insert(-1, f"- Emenda exploratória `{evaluation['previous']}`")
+        lines.insert(-1, f"- Exploratory amendment `{evaluation['previous']}`")
     return "\n".join(lines).encode()

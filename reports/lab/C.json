@@ -1,0 +1,80 @@
+{
+  "hypothesis_id": "LAB-C",
+  "model_id": "C",
+  "model_version": "1.0",
+  "protocol_version": "1.0",
+  "mode": "SYNTHETIC",
+  "research_question": "Does the marker distinguish isolated proliferation from differentiation?",
+  "biological_context": "Müller glia · independent reserve and integration",
+  "initial_state": {
+    "survival": 0.65,
+    "glia": 0.8,
+    "ciclo": 0.1,
+    "marker": 0.2,
+    "novas": 0.0,
+    "differentiation": 0.0,
+    "integracao": 0.0,
+    "function": 0.35,
+    "assistida": 0.0,
+    "organizacao": null
+  },
+  "units": {
+    "survival": "a.u.",
+    "glia": "a.u.",
+    "ciclo": "a.u.",
+    "marker": "a.u.",
+    "novas": "a.u.",
+    "differentiation": "a.u.",
+    "integracao": "a.u.",
+    "function": "a.u.",
+    "assistida": "a.u.",
+    "organizacao": "a.u."
+  },
+  "mechanism": "linear",
+  "intervention_or_parameter_change": {
+    "name": "Marker and cycle increment",
+    "strength": 0.35,
+    "start": 0
+  },
+  "comparison_groups": [
+    "control",
+    "scenario",
+    "rival"
+  ],
+  "experimental_unit": "Replicated virtual unit",
+  "controls": [
+    "No change",
+    "White 0",
+    "Default 1"
+  ],
+  "observation_schedule": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "time_unit": "τ",
+  "unit": "a.u.",
+  "instrument_ids": [
+    "marker",
+    "survival"
+  ],
+  "primary_endpoint": "marcador",
+  "analysis_plan": "Final paired differences in τ=4, mean and empirical quantis 2.5–97.5%. Reference Δ=0.",
+  "calibration_date": "Synthetic scale 0–1. No biological adjustment.",
+  "held_out_validation_date": "No paired functional validation. RPRG and PRPF31 separated.",
+  "falsification_criterion": "If 0.04, insufficient marker in the scenario.",
+  "uncertainty_plan": "Uniform initial variation ±0.02 per unit. Uniform independent reading error ±0.01. No imputation.",
+  "resource_budget": {
+    "replicas": 8,
+    "max_readings": 1024
+  },
+  "seed": 42,
+  "solver_config": {
+    "method": "exact match",
+    "step": 1,
+    "atol": 1e-10,
+    "rtol": 0
+  }
+}

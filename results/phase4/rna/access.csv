@@ -1,0 +1,4 @@
+id,access,license,bytes,decision,unit
+PRPF31_sc,publico,Article CC BY 4.0; GEO without explicit license,150046720,Pilot and 4 matrices; no FASTQ,"4 pools, 1 cell line per condition"
+RPGR,publico,Creative Commons Attribution 4.0 International,1480060578,metadata; RDS 1.48 GB and FASTQ excluded by cost,"8 libraries, 2 BioSamples, 1 cell line per condition"
+atlas_saudaveis,publico,artigos CC BY 4.0; conferir termos CELLxGENE,842685743,published abstracts; no download H5AD,donors x class; 3 and 7 donors

@@ -1,4 +1,4 @@
-"""Console Matrix. O avaliador cego é uma CLI separada, sem acesso pela Web."""
+"""The blind appraiser is a separate CLI, without Web access."""
 
 from base64 import b64encode
 from concurrent.futures import ThreadPoolExecutor
@@ -18,7 +18,7 @@ from . import ROOT, VERSION
 from . import release
 
 WEB = ROOT / "retina_matrix/web"
-ORIGINS_PANEL = "manifests/origins/painel.json"
+ORIGINS_PANEL = "manifests/origins/dashboard.json"
 
 
 class Suite:
@@ -36,9 +36,9 @@ class Suite:
     def run(self, key):
         with self.lock:
             if any(not f.done() for f in self.latest.values()):
-                raise ValueError("Já existe um recálculo em andamento.")
+                raise ValueError("There's already a recalculation in progress.")
             if key not in release.KEYS or not self.scans.sources.available(key):
-                raise ValueError("Fonte indisponível.")
+                raise ValueError("Font unavailable.")
             self.latest[key] = self.pool.submit(release.reproduce, key, self.scans.sources)
 
     def status(self):
@@ -62,7 +62,7 @@ class Suite:
 
 class Handler(Campaigns):
     def log_request(self, code="-", size="-"):
-        # Não persistir as URLs de exames, mesmo nos logs de acesso locais.
+        # Do not persist test URLs, even in local access logs.
         if not self.path.startswith(("/v3/scan/", "/v3/volume/")):
             super().log_request(code, size)
 
@@ -85,6 +85,12 @@ class Handler(Campaigns):
                 return self.send(
                     (WEB / route.split("/")[-1]).read_bytes(), mimetypes.guess_type(route)[0]
                 )
+            guide = re.fullmatch(r"/matrix/guide/(AUDIT|CATALOG|ENERGY|ERG|OCT|PROGRESSION|RHO|SCIENTIST_V4|TISSUE|VALIDATION)\.md", route)
+            if guide:
+                path = ROOT / "docs/matrix" / (guide[1] + ".md")
+                if path.resolve() != path:
+                    raise ValueError("Invalid guide path.")
+                return self.send(path.read_bytes(), "text/plain; charset=utf-8")
             if route == "/v4/studies":
                 from .scientist import list_studies
 
@@ -98,10 +104,22 @@ class Handler(Campaigns):
                 expected = release.index()["files"][ORIGINS_PANEL]
                 path = ROOT / ORIGINS_PANEL
                 if path.resolve() != path:
-                    raise ValueError("Painel fora do catálogo.")
+                    raise ValueError("Panel off the catalog.")
                 raw = path.read_bytes()
                 if sha256(raw).hexdigest() != expected:
-                    raise ValueError("Painel alterado.")
+                    raise ValueError("Panel's altered.")
+                # Older clients rely on the original card keys.
+                if self.headers.get("X-Retina-English") != "schema-1":
+                    import json
+                    from retina_english import catalog
+                    payload = json.loads(raw)
+                    keys = catalog("fields")
+                    aliases = {keys[k]: k for k in ("pergunta", "nivel", "favor", "contra",
+                                                    "falta", "resultado", "hipoteses", "proxima")}
+                    if any("question" in c for c in payload["campaigns"]):
+                        return self.send({"campaigns": [
+                            {aliases.get(k, k): v for k, v in c.items()} for c in payload["campaigns"]
+                        ]})
                 return self.send(raw)
             if route == "/v3/status":
                 return self.send(suite.status())
@@ -117,7 +135,7 @@ class Handler(Campaigns):
                 return self.send(suite.scans.frame(m[1], int(m[2])), "image/png")
             return super().do_GET()
         except (OSError, ValueError, TypeError, KeyError, IndexError):
-            self.send(dict(error="Dados ausentes ou integridade não confirmada."), status=400)
+            self.send(dict(error="Missing data or unconfirmed integrity."), status=400)
 
     def do_POST(self):
         if not self.authorized():
@@ -127,11 +145,11 @@ class Handler(Campaigns):
         if not self.path.startswith("/v3/"):
             return super().do_POST()
         if self.headers.get("Sec-Fetch-Site") == "cross-site" or self.headers.get("X-Retina") != "3":
-            return self.send(dict(error="Origem não permitida."), status=403)
+            return self.send(dict(error="Origin not allowed."), status=403)
         try:
             m = re.fullmatch("/v3/reproduce/([a-z_]+)", self.path)
             if not m:
-                raise ValueError("Operação desconhecida.")
+                raise ValueError("Operation unknown.")
             self.server.suite.run(m[1])
             self.send(dict(key=m[1]), status=202)
         except ValueError as err:
@@ -145,9 +163,9 @@ def serve(store, sources, host, port, external_worker=False, private_preview=Fal
         or len(credentials.split(":", 1)[1]) < 16
         or not credentials.split(":")[0]
     ):
-        raise ValueError("RETINA_AUTH requer usuário e senha de pelo menos 16 caracteres.")
+        raise ValueError("RETINA_AUTH requires user and password of at least 16 characters.")
     if host not in ("127.0.0.1", "localhost") and not credentials and not private_preview:
-        raise ValueError("Exige RETINA_AUTH ou prévia privada autenticada.")
+        raise ValueError("Requires RETINA_AUTH or private prior authenticated.")
     release.integrity()
     with ThreadingHTTPServer((host, port), Handler) as srv:
         srv.store = store

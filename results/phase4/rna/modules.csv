@@ -1,0 +1,441 @@
+dataset,etiology,type,time,filter,floor,scale,module,genes_predicted,genes_eligible,genes,median_effect,p,q,status
+GSE148300,RP2,bulk,150,KO,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.13358447193168554,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,KO,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.1492322117601353,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,KO,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.32703607034036203,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,KO,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,0.5934087179860177,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,KO,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.045119515282544535,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,KO,1,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.13358447193168554,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,KO,1,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.1492322117601353,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,KO,1,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.32703607034036203,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,KO,1,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,0.5934087179860177,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,KO,1,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.09023903056508907,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,KO,5,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.13358447193168554,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,KO,5,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,0.17833807375252225,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,KO,5,log2_CPM_mais1,glia,6,5,AQP4 GFAP GLUL RLBP1 SOX9,0.13238998753264933,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,KO,5,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,0.5934087179860177,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,KO,5,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.09023903056508907,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,R120X,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.18626398704989885,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,R120X,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.041474202810290677,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,R120X,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.09909600647562258,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,R120X,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.6721440354678934,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,R120X,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.1698448996756612,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,R120X,1,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.18626398704989885,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,R120X,1,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.041474202810290677,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,R120X,1,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.09909600647562258,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,R120X,1,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.6721440354678934,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,R120X,1,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.20967194546799217,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,R120X,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.15541269865328033,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,R120X,5,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,0.08217772827982928,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,R120X,5,log2_CPM_mais1,glia,6,5,AQP4 GFAP GLUL RLBP1 SOX9,0.0943477840944248,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,R120X,5,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.6721440354678934,,,descritivo_without_replication_independent
+GSE148300,RP2,bulk,150,R120X,5,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.20967194546799217,,,descritivo_without_replication_independent
+GSE327431,CEP290_tratamento,bulk,NA,HAL_vs_veiculo,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.18239127134944563,,,descritivo_without_replication_independent
+GSE327431,CEP290_tratamento,bulk,NA,HAL_vs_veiculo,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.18315443644143198,,,descritivo_without_replication_independent
+GSE327431,CEP290_tratamento,bulk,NA,HAL_vs_veiculo,0,log2_CPM_mais1,glia,6,5,AQP4 GFAP GLUL RLBP1 SOX9,0.12472226938357969,,,descritivo_without_replication_independent
+GSE327431,CEP290_tratamento,bulk,NA,HAL_vs_veiculo,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.2564403990869778,,,descritivo_without_replication_independent
+GSE327431,CEP290_tratamento,bulk,NA,HAL_vs_veiculo,0,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.06917612532749817,,,descritivo_without_replication_independent
+GSE327431,CEP290_tratamento,bulk,NA,HAL_vs_veiculo,1,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.18239127134944563,,,descritivo_without_replication_independent
+GSE327431,CEP290_tratamento,bulk,NA,HAL_vs_veiculo,1,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.18315443644143198,,,descritivo_without_replication_independent
+GSE327431,CEP290_tratamento,bulk,NA,HAL_vs_veiculo,1,log2_CPM_mais1,glia,6,5,AQP4 GFAP GLUL RLBP1 SOX9,0.12472226938357969,,,descritivo_without_replication_independent
+GSE327431,CEP290_tratamento,bulk,NA,HAL_vs_veiculo,1,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.2564403990869778,,,descritivo_without_replication_independent
+GSE327431,CEP290_tratamento,bulk,NA,HAL_vs_veiculo,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.06917612532749817,,,descritivo_without_replication_independent
+GSE327431,CEP290_tratamento,bulk,NA,HAL_vs_veiculo,5,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.18239127134944563,,,descritivo_without_replication_independent
+GSE327431,CEP290_tratamento,bulk,NA,HAL_vs_veiculo,5,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.18315443644143198,,,descritivo_without_replication_independent
+GSE327431,CEP290_tratamento,bulk,NA,HAL_vs_veiculo,5,log2_CPM_mais1,glia,6,5,AQP4 GFAP GLUL RLBP1 SOX9,0.12472226938357969,,,descritivo_without_replication_independent
+GSE327431,CEP290_tratamento,bulk,NA,HAL_vs_veiculo,5,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.2564403990869778,,,descritivo_without_replication_independent
+GSE327431,CEP290_tratamento,bulk,NA,HAL_vs_veiculo,5,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.09720256519329624,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,isogenico,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.18956944519688992,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,isogenico,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.08229385815513954,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,isogenico,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.16932546459602985,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,isogenico,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-1.0533302953708157,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,isogenico,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.10045696165230585,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,isogenico,1,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.18956944519688992,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,isogenico,1,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,0.1391094692762576,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,isogenico,1,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.16932546459602985,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,isogenico,1,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-1.0533302953708157,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,isogenico,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.2574127317186003,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,isogenico,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.15284719302319938,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,isogenico,5,log2_CPM_mais1,estresse_oxidativo,7,4,CAT KEAP1 NFE2L2 SOD1,0.06375782987172403,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,isogenico,5,log2_CPM_mais1,glia,6,5,AQP4 CLRN1 GLUL RLBP1 SOX9,0.11993290780582472,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,isogenico,5,log2_CPM_mais1,fototransducao,8,7,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C SAG,-0.879040458004644,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,isogenico,5,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.16155743901963535,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,assintomatico,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.005522417057304828,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,assintomatico,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.19846466176209496,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,assintomatico,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.2988526038811888,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,assintomatico,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.6811104028116481,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,assintomatico,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,-0.0035834008234806695,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,assintomatico,1,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.005522417057304828,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,assintomatico,1,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,0.3407774687365411,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,assintomatico,1,log2_CPM_mais1,glia,6,5,CLRN1 GFAP GLUL RLBP1 SOX9,0.1606317745044998,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,assintomatico,1,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.6811104028116481,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,assintomatico,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,-0.0068210437964258686,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,assintomatico,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,0.011596734475859292,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,assintomatico,5,log2_CPM_mais1,estresse_oxidativo,7,4,CAT KEAP1 NFE2L2 SOD1,0.19846466176209496,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,assintomatico,5,log2_CPM_mais1,glia,6,4,CLRN1 GLUL RLBP1 SOX9,0.13923650328627005,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,assintomatico,5,log2_CPM_mais1,fototransducao,8,7,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C SAG,-0.7222678686036554,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,assintomatico,5,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,-0.0068210437964258686,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,control,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.14246564667042166,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,control,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.26318083083531657,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,control,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.37425905112730107,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,control,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.680619997737673,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,control,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.03668654113716986,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,control,1,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.14246564667042166,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,control,1,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,0.2688527603518161,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,control,1,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.37425905112730107,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,control,1,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.680619997737673,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,control,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.13205417940365877,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,control,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.10067596289954259,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,control,5,log2_CPM_mais1,estresse_oxidativo,7,4,CAT KEAP1 NFE2L2 SOD1,0.26318083083531657,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,control,5,log2_CPM_mais1,glia,6,4,CLRN1 GLUL RLBP1 SOX9,0.18634943470731408,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,control,5,log2_CPM_mais1,fototransducao,8,7,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C SAG,-0.6027774898432299,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,100,control,5,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.034016597989363365,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,isogenico,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.0016871539443593098,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,isogenico,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.04951906158538008,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,isogenico,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.27936204458374403,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,isogenico,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.8413295364457039,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,isogenico,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.012963614362960684,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,isogenico,1,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.0016871539443593098,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,isogenico,1,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,0.07094358500893988,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,isogenico,1,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.27936204458374403,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,isogenico,1,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.8413295364457039,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,isogenico,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.02693543210425166,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,isogenico,5,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.0016871539443593098,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,isogenico,5,log2_CPM_mais1,estresse_oxidativo,7,4,CAT KEAP1 NFE2L2 SOD1,0.04951906158538008,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,isogenico,5,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.27936204458374403,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,isogenico,5,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.8413295364457039,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,isogenico,5,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.02693543210425166,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,assintomatico,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.039460952976679946,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,assintomatico,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.06496360058019277,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,assintomatico,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.74821804977077,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,assintomatico,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.651992565797102,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,assintomatico,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.030756657405513452,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,assintomatico,1,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.039460952976679946,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,assintomatico,1,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,-0.09609157504532352,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,assintomatico,1,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.74821804977077,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,assintomatico,1,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.651992565797102,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,assintomatico,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.26308795776340876,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,assintomatico,5,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.039460952976679946,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,assintomatico,5,log2_CPM_mais1,estresse_oxidativo,7,4,CAT KEAP1 NFE2L2 SOD1,0.00316123315092319,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,assintomatico,5,log2_CPM_mais1,glia,6,5,CLRN1 GFAP GLUL RLBP1 SOX9,0.6430552222786866,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,assintomatico,5,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.651992565797102,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,assintomatico,5,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.26308795776340876,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,control,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-6.616106321204324e-05,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,control,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.020111481372090612,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,control,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.7041678207231314,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,control,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,0.9174195395158145,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,control,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.09329760949921015,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,control,1,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-6.616106321204324e-05,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,control,1,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,-0.002401896857474891,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,control,1,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.7041678207231314,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,control,1,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,0.9174195395158145,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,control,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.3545743251296204,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,control,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.002105719034908502,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,control,5,log2_CPM_mais1,estresse_oxidativo,7,4,CAT KEAP1 NFE2L2 SOD1,0.09123069598340179,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,control,5,log2_CPM_mais1,glia,6,5,AQP4 CLRN1 GLUL RLBP1 SOX9,0.6495363634168055,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,control,5,log2_CPM_mais1,fototransducao,8,7,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C SAG,0.7844608832798848,,,descritivo_without_replication_independent
+GSE206529,PRPF31,bulk,130,control,5,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.3545743251296204,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,control,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.2774828768493207,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,control,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.1189260186150974,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,control,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,-0.28836775211203325,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,control,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.029279075872287032,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,control,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.23761614044462845,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,control,1,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.30573686130570654,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,control,1,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,-0.19318258670747795,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,control,1,log2_CPM_mais1,glia,6,3,GLUL RLBP1 SOX9,-0.3073024618899295,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,control,1,log2_CPM_mais1,fototransducao,8,2,CNGB3 PDE6B,,,,insufficient_coverage
+GSE206529,PRPF31,RPE,NA,control,1,log2_CPM_mais1,inflamacao,6,5,CCL2 IL6 NFKB1 RELA STAT3,0.33368874510959823,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,control,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.30573686130570654,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,control,5,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,-0.19318258670747795,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,control,5,log2_CPM_mais1,glia,6,3,GLUL RLBP1 SOX9,-0.3073024618899295,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,control,5,log2_CPM_mais1,fototransducao,8,2,CNGB3 PDE6B,,,,insufficient_coverage
+GSE206529,PRPF31,RPE,NA,control,5,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.23761614044462845,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,assintomatico,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.47509874042867273,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,assintomatico,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.2036876267822779,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,assintomatico,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,-0.2577236668571036,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,assintomatico,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.04567758784205196,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,assintomatico,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.07046769547848357,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,assintomatico,1,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.5095146707220024,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,assintomatico,1,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,-0.36537647532401957,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,assintomatico,1,log2_CPM_mais1,glia,6,3,GLUL RLBP1 SOX9,-0.2500765872852038,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,assintomatico,1,log2_CPM_mais1,fototransducao,8,2,CNGB3 PDE6B,,,,insufficient_coverage
+GSE206529,PRPF31,RPE,NA,assintomatico,1,log2_CPM_mais1,inflamacao,6,5,CCL2 IL6 NFKB1 RELA STAT3,0.11603316722184934,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,assintomatico,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.5095146707220024,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,assintomatico,5,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,-0.36537647532401957,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,assintomatico,5,log2_CPM_mais1,glia,6,3,GLUL RLBP1 SOX9,-0.2500765872852038,,,descritivo_without_replication_independent
+GSE206529,PRPF31,RPE,NA,assintomatico,5,log2_CPM_mais1,fototransducao,8,2,CNGB3 PDE6B,,,,insufficient_coverage
+GSE206529,PRPF31,RPE,NA,assintomatico,5,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.07046769547848357,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_AD,bulk,no_resolvido,AD,NA,delta_VST,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.2326857288815507,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_AD,bulk,no_resolvido,AD,NA,delta_VST,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.20441627100698767,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_AD,bulk,no_resolvido,AD,NA,delta_VST,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.011824738264825108,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_AD,bulk,no_resolvido,AD,NA,delta_VST,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.2990881459461745,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_AD,bulk,no_resolvido,AD,NA,delta_VST,inflamacao,6,5,CCL2 IL6 NFKB1 RELA STAT3,0.3045242828550663,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_A1,bulk,no_resolvido,A1,NA,delta_VST,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.3553690219783512,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_A1,bulk,no_resolvido,A1,NA,delta_VST,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.04679331645709972,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_A1,bulk,no_resolvido,A1,NA,delta_VST,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.22983283421820033,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_A1,bulk,no_resolvido,A1,NA,delta_VST,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.456901674584401,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_A1,bulk,no_resolvido,A1,NA,delta_VST,inflamacao,6,5,CCL2 IL6 NFKB1 RELA STAT3,0.3040678521159954,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_A2,bulk,no_resolvido,A2,NA,delta_VST,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.19737425863705127,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_A2,bulk,no_resolvido,A2,NA,delta_VST,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.24652902241668162,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_A2,bulk,no_resolvido,A2,NA,delta_VST,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,-0.19078712753364968,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_A2,bulk,no_resolvido,A2,NA,delta_VST,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.037331441371400764,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_A2,bulk,no_resolvido,A2,NA,delta_VST,inflamacao,6,5,CCL2 IL6 NFKB1 RELA STAT3,0.027967985641080162,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_AR,bulk,no_resolvido,AR,NA,delta_VST,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.08120598633385079,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_AR,bulk,no_resolvido,AR,NA,delta_VST,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.13095287954555168,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_AR,bulk,no_resolvido,AR,NA,delta_VST,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,-0.8795558750378749,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_AR,bulk,no_resolvido,AR,NA,delta_VST,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,0.21608790751929963,,,descritivo_without_replication_independent
+RDH12_deduplicado,RDH12_AR,bulk,no_resolvido,AR,NA,delta_VST,inflamacao,6,5,CCL2 IL6 NFKB1 RELA STAT3,0.0,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,primary,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.0,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,primary,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.24350099498725308,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,primary,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.291050374733465,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,primary,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,0.9592429904898088,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,primary,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.06649197615602379,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,primary,1,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.04109411563001041,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,primary,1,log2_CPM_mais1,estresse_oxidativo,7,4,HMOX1 KEAP1 NFE2L2 SOD1,-0.0916013173302095,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,primary,1,log2_CPM_mais1,glia,6,3,CLRN1 GLUL SOX9,0.8650452934660322,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,primary,1,log2_CPM_mais1,fototransducao,8,4,ARR3 GNAT2 PDE6B PDE6C,0.9592429904898088,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,primary,1,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.07151525667272347,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,primary,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.04109411563001041,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,primary,5,log2_CPM_mais1,estresse_oxidativo,7,3,KEAP1 NFE2L2 SOD1,0.15722481831365712,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,primary,5,log2_CPM_mais1,glia,6,2,GLUL SOX9,,,,insufficient_coverage
+GSE307923,PRPF31,Ganglionares,85,primary,5,log2_CPM_mais1,fototransducao,8,2,GNAT2 PDE6B,,,,insufficient_coverage
+GSE307923,PRPF31,Ganglionares,85,primary,5,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.07151525667272347,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,primary,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.05878865064214771,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,primary,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.08896994381881344,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,primary,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.09580132786275701,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,primary,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.8148011242048181,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,primary,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.08105088402179726,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,primary,1,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,0.06583210924920321,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,primary,1,log2_CPM_mais1,estresse_oxidativo,7,4,HMOX1 KEAP1 NFE2L2 SOD1,-0.22666348672281006,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,primary,1,log2_CPM_mais1,glia,6,4,GFAP GLUL RLBP1 SOX9,-0.03122769464678858,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,primary,1,log2_CPM_mais1,fototransducao,8,3,GNAT2 PDE6B PDE6C,-1.19906762943808,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,primary,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.2946176418739646,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,primary,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,0.06583210924920321,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,primary,5,log2_CPM_mais1,estresse_oxidativo,7,4,HMOX1 KEAP1 NFE2L2 SOD1,-0.22666348672281006,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,primary,5,log2_CPM_mais1,glia,6,4,GFAP GLUL RLBP1 SOX9,-0.03122769464678858,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,primary,5,log2_CPM_mais1,fototransducao,8,1,PDE6B,,,,insufficient_coverage
+GSE307923,PRPF31,Glia_de_Muller,85,primary,5,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.2946176418739646,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,primary,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.10942145257108148,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,primary,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.5481164684769841,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,primary,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.8493395469051832,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,primary,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,0.6119019238033203,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,primary,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.05519911295741849,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,primary,1,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.17908324456286084,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,primary,1,log2_CPM_mais1,estresse_oxidativo,7,4,HMOX1 KEAP1 NFE2L2 SOD1,-0.46621172697102325,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,primary,1,log2_CPM_mais1,glia,6,3,CLRN1 GLUL SOX9,0.8052836789446721,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,primary,1,log2_CPM_mais1,fototransducao,8,2,ARR3 GNAT2,,,,insufficient_coverage
+GSE307923,PRPF31,Horizontais,85,primary,1,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.11039822591483699,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,primary,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.17908324456286084,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,primary,5,log2_CPM_mais1,estresse_oxidativo,7,3,KEAP1 NFE2L2 SOD1,0.348391412103105,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,primary,5,log2_CPM_mais1,glia,6,3,CLRN1 GLUL SOX9,0.8052836789446721,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,primary,5,log2_CPM_mais1,fototransducao,8,2,ARR3 GNAT2,,,,insufficient_coverage
+GSE307923,PRPF31,Horizontais,85,primary,5,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.11039822591483699,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,primary,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.0694244616637281,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,primary,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.1135343381578574,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,primary,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,-0.30426087530416185,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,primary,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,0.18194744633174792,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,primary,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,-0.0035206678895336047,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,primary,1,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,0.0655593732465186,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,primary,1,log2_CPM_mais1,estresse_oxidativo,7,4,HMOX1 KEAP1 NFE2L2 SOD1,-0.28536983139957484,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,primary,1,log2_CPM_mais1,glia,6,5,CLRN1 GFAP GLUL RLBP1 SOX9,-0.5804526932950015,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,primary,1,log2_CPM_mais1,fototransducao,8,4,ARR3 GNAT2 PDE6B PDE6C,0.4345912221094348,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,primary,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,-0.0035206678895336047,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,primary,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,0.0655593732465186,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,primary,5,log2_CPM_mais1,estresse_oxidativo,7,3,KEAP1 NFE2L2 SOD1,0.04295741393408088,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,primary,5,log2_CPM_mais1,glia,6,3,CLRN1 GLUL SOX9,0.12841544121638568,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,primary,5,log2_CPM_mais1,fototransducao,8,3,ARR3 GNAT2 PDE6B,0.28677317766781507,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,primary,5,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.09399796199970216,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,primary,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.13621910929069964,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,primary,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.3119679374693539,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,primary,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.4812810420718575,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,primary,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,0.34220215398424964,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,primary,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.0,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,primary,1,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.2536510099408631,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,primary,1,log2_CPM_mais1,estresse_oxidativo,7,5,HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.6800175002962751,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,primary,1,log2_CPM_mais1,glia,6,4,CLRN1 GFAP GLUL SOX9,0.9698746406553431,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,primary,1,log2_CPM_mais1,fototransducao,8,4,CNGB3 GNAT2 PDE6B PDE6C,0.6551067872088088,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,primary,1,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,-0.15825226625159433,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,primary,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.2536510099408631,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,primary,5,log2_CPM_mais1,estresse_oxidativo,7,3,KEAP1 NFE2L2 SOD1,0.056081625357567236,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,primary,5,log2_CPM_mais1,glia,6,3,CLRN1 GLUL SOX9,0.962562084143715,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,primary,5,log2_CPM_mais1,fototransducao,8,1,PDE6B,,,,insufficient_coverage
+GSE307923,PRPF31,Progenitores,85,primary,5,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,-0.15825226625159433,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,strict,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.0,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,strict,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.23889060039310314,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,strict,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.29402193672077814,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,strict,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,0.9704094439102348,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,strict,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.07768179792875451,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,strict,1,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.04267703678710155,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,strict,1,log2_CPM_mais1,estresse_oxidativo,7,4,HMOX1 KEAP1 NFE2L2 SOD1,-0.09570311959374803,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,strict,1,log2_CPM_mais1,glia,6,3,CLRN1 GLUL SOX9,0.863185440077534,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,strict,1,log2_CPM_mais1,fototransducao,8,4,ARR3 GNAT2 PDE6B PDE6C,0.9704094439102348,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,strict,1,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.08305330907975693,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,strict,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.04267703678710155,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,strict,5,log2_CPM_mais1,estresse_oxidativo,7,3,KEAP1 NFE2L2 SOD1,0.14078352860480314,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Ganglionares,85,strict,5,log2_CPM_mais1,glia,6,2,GLUL SOX9,,,,insufficient_coverage
+GSE307923,PRPF31,Ganglionares,85,strict,5,log2_CPM_mais1,fototransducao,8,2,GNAT2 PDE6B,,,,insufficient_coverage
+GSE307923,PRPF31,Ganglionares,85,strict,5,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.08305330907975693,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,strict,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.0,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,strict,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.029226572370434824,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,strict,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.11587405768453599,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,strict,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-1.2092806683828141,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,strict,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.14039202278400298,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,strict,1,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,0.006363060406542151,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,strict,1,log2_CPM_mais1,estresse_oxidativo,7,4,HMOX1 KEAP1 NFE2L2 SOD1,-0.19384410614515885,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,strict,1,log2_CPM_mais1,glia,6,4,GFAP GLUL RLBP1 SOX9,-0.08603739768734875,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,strict,1,log2_CPM_mais1,fototransducao,8,2,GNAT2 PDE6B,,,,insufficient_coverage
+GSE307923,PRPF31,Glia_de_Muller,85,strict,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.3977424309093064,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,strict,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,0.006363060406542151,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,strict,5,log2_CPM_mais1,estresse_oxidativo,7,4,HMOX1 KEAP1 NFE2L2 SOD1,-0.19384410614515885,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,strict,5,log2_CPM_mais1,glia,6,4,GFAP GLUL RLBP1 SOX9,-0.08603739768734875,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,85,strict,5,log2_CPM_mais1,fototransducao,8,1,PDE6B,,,,insufficient_coverage
+GSE307923,PRPF31,Glia_de_Muller,85,strict,5,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.3977424309093064,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,strict,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.10839369070596111,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,strict,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.5287443600646171,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,strict,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.7970050034562097,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,strict,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,0.5537411806760828,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,strict,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.0,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,strict,1,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.16309352356757345,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,strict,1,log2_CPM_mais1,estresse_oxidativo,7,4,HMOX1 KEAP1 NFE2L2 SOD1,-0.4709350220605357,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,strict,1,log2_CPM_mais1,glia,6,3,CLRN1 GLUL SOX9,0.7215790229081128,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,strict,1,log2_CPM_mais1,fototransducao,8,2,ARR3 GNAT2,,,,insufficient_coverage
+GSE307923,PRPF31,Horizontais,85,strict,1,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,-0.013268754301282305,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,strict,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.16309352356757345,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,strict,5,log2_CPM_mais1,estresse_oxidativo,7,3,KEAP1 NFE2L2 SOD1,0.32022695689832803,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,strict,5,log2_CPM_mais1,glia,6,3,CLRN1 GLUL SOX9,0.7215790229081128,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Horizontais,85,strict,5,log2_CPM_mais1,fototransducao,8,2,ARR3 GNAT2,,,,insufficient_coverage
+GSE307923,PRPF31,Horizontais,85,strict,5,log2_CPM_mais1,inflamacao,6,2,RELA STAT3,,,,insufficient_coverage
+GSE307923,PRPF31,Nao_classificada,85,strict,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.08155154593915395,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,strict,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.024418978229637994,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,strict,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,-0.29680716998385315,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,strict,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,0.2506313342127868,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,strict,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.04559528310810531,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,strict,1,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,0.04900905239662527,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,strict,1,log2_CPM_mais1,estresse_oxidativo,7,5,HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.027154529630161052,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,strict,1,log2_CPM_mais1,glia,6,5,CLRN1 GFAP GLUL RLBP1 SOX9,-0.5665214464377603,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,strict,1,log2_CPM_mais1,fototransducao,8,5,ARR3 CNGB3 GNAT2 PDE6B PDE6C,0.36356676183286585,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,strict,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.030700410114897717,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,strict,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,0.04900905239662527,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,strict,5,log2_CPM_mais1,estresse_oxidativo,7,3,KEAP1 NFE2L2 SOD1,0.07599248608943704,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,strict,5,log2_CPM_mais1,glia,6,3,CLRN1 GLUL SOX9,0.26637537646816456,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,strict,5,log2_CPM_mais1,fototransducao,8,3,ARR3 GNAT2 PDE6B,0.36356676183286585,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,85,strict,5,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.11828345974615669,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,strict,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.12459315356432736,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,strict,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.300047616557922,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,strict,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.4672277751095989,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,strict,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,0.37436583183583805,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,strict,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.0,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,strict,1,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.23013075320654744,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,strict,1,log2_CPM_mais1,estresse_oxidativo,7,5,HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.6594386998037722,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,strict,1,log2_CPM_mais1,glia,6,4,CLRN1 GFAP GLUL SOX9,0.9635614424719002,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,strict,1,log2_CPM_mais1,fototransducao,8,4,CNGB3 GNAT2 PDE6B PDE6C,0.6797308399649684,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,strict,1,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,-0.1745540898642825,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,strict,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.23013075320654744,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,strict,5,log2_CPM_mais1,estresse_oxidativo,7,3,KEAP1 NFE2L2 SOD1,0.059343466687928274,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,strict,5,log2_CPM_mais1,glia,6,3,CLRN1 GLUL SOX9,0.9344555502191978,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Progenitores,85,strict,5,log2_CPM_mais1,fototransducao,8,1,PDE6B,,,,insufficient_coverage
+GSE307923,PRPF31,Progenitores,85,strict,5,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,-0.1745540898642825,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,primary,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.2829136335811949,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,primary,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.2160545974598509,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,primary,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,-0.2844471069198822,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,primary,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.6786969516507293,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,primary,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.19824603337199767,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,primary,1,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.2829136335811949,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,primary,1,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.2160545974598509,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,primary,1,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,-0.2844471069198822,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,primary,1,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.6786969516507293,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,primary,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.1992874707351591,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,primary,5,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.2829136335811949,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,primary,5,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,-0.24809941158814608,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,primary,5,log2_CPM_mais1,glia,6,4,GFAP GLUL RLBP1 SOX9,-0.2844471069198822,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,primary,5,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.6786969516507293,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,primary,5,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.4021793297502517,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Cones,285,primary,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.2700093427427365,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Cones,285,primary,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.5612719919269282,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Cones,285,primary,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,-0.8652171993456264,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Cones,285,primary,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.7757679985648317,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Cones,285,primary,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.0,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Cones,285,primary,1,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.2700093427427365,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Cones,285,primary,1,log2_CPM_mais1,estresse_oxidativo,7,3,KEAP1 NFE2L2 SOD1,0.786119712526121,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Cones,285,primary,1,log2_CPM_mais1,glia,6,2,GFAP GLUL,,,,insufficient_coverage
+GSE307923,PRPF31,Cones,285,primary,1,log2_CPM_mais1,fototransducao,8,7,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C SAG,-0.7019779858939748,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Cones,285,primary,1,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.7749280823240995,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Cones,285,primary,5,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.2700093427427365,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Cones,285,primary,5,log2_CPM_mais1,estresse_oxidativo,7,3,KEAP1 NFE2L2 SOD1,0.786119712526121,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Cones,285,primary,5,log2_CPM_mais1,glia,6,2,GFAP GLUL,,,,insufficient_coverage
+GSE307923,PRPF31,Cones,285,primary,5,log2_CPM_mais1,fototransducao,8,6,ARR3 CNGB3 GNAT2 PDE6B PDE6C SAG,-0.7757679985648317,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Cones,285,primary,5,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.7749280823240995,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,primary,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.3304395115849483,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,primary,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.06551872884898582,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,primary,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.40995304067236904,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,primary,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,0.0,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,primary,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.0,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,primary,1,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.1581590199792207,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,primary,1,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,0.13103745769797165,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,primary,1,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.40995304067236904,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,primary,1,log2_CPM_mais1,fototransducao,8,3,ARR3 CNGB3 PDE6B,0.23272942162941654,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,primary,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,-0.11519953824350775,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,primary,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.1581590199792207,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,primary,5,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,0.13103745769797165,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,primary,5,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.40995304067236904,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,primary,5,log2_CPM_mais1,fototransducao,8,2,CNGB3 PDE6B,,,,insufficient_coverage
+GSE307923,PRPF31,Glia_de_Muller,285,primary,5,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,-0.11519953824350775,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,primary,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.13593558386156168,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,primary,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.05320177570797162,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,primary,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.33339969999205565,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,primary,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.9065883754816968,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,primary,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,-0.09413693959588504,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,primary,1,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.13593558386156168,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,primary,1,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.05320177570797162,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,primary,1,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.33339969999205565,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,primary,1,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.9065883754816968,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,primary,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,-0.0788003719995136,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,primary,5,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.13593558386156168,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,primary,5,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,0.07152398917903073,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,primary,5,log2_CPM_mais1,glia,6,5,AQP4 GFAP GLUL RLBP1 SOX9,0.24035877350996532,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,primary,5,log2_CPM_mais1,fototransducao,8,7,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C SAG,-0.9228815592253542,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,primary,5,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,-0.0788003719995136,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,strict,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.28625049336056185,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,strict,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.23452806396560882,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,strict,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,-0.24978256256155978,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,strict,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.6580703309991655,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,strict,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.2032927021997115,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,strict,1,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.28625049336056185,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,strict,1,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,-0.23452806396560882,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,strict,1,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,-0.24978256256155978,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,strict,1,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.6580703309991655,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,strict,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.2032927021997115,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,strict,5,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.28625049336056185,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,strict,5,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,-0.28839646532859414,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,strict,5,log2_CPM_mais1,glia,6,4,GFAP GLUL RLBP1 SOX9,-0.24978256256155978,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,strict,5,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.6580703309991655,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Rods,285,strict,5,log2_CPM_mais1,inflamacao,6,3,NFKB1 RELA STAT3,0.3979648045818292,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,strict,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,-0.3073532453252723,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,strict,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.09547638952360657,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,strict,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.4798685645803937,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,strict,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,0.0,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,strict,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.0,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,strict,1,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.1393469997277142,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,strict,1,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,0.19095277904721314,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,strict,1,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.4798685645803937,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,strict,1,log2_CPM_mais1,fototransducao,8,3,ARR3 CNGB3 PDE6B,0.22476042261888718,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,strict,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,-0.08995788120823978,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,strict,5,log2_CPM_mais1,metabolism,9,8,BSG HK2 LDHA LDHB PKM SLC2A1 SLC6A6 TXNIP,-0.1393469997277142,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,strict,5,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,0.19095277904721314,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,strict,5,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.4798685645803937,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Glia_de_Muller,285,strict,5,log2_CPM_mais1,fototransducao,8,2,CNGB3 PDE6B,,,,insufficient_coverage
+GSE307923,PRPF31,Glia_de_Muller,285,strict,5,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,-0.08995788120823978,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,strict,0,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.13026770599740034,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,strict,0,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.07786766615916335,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,strict,0,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.3485672098932055,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,strict,0,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.9478031388261686,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,strict,0,log2_CPM_mais1,inflamacao,6,6,CCL2 IL6 NFKB1 RELA STAT3 TNF,0.04803837034083375,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,strict,1,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.13026770599740034,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,strict,1,log2_CPM_mais1,estresse_oxidativo,7,6,CAT HMOX1 KEAP1 NFE2L2 SOD1 SOD2,0.07786766615916335,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,strict,1,log2_CPM_mais1,glia,6,6,AQP4 CLRN1 GFAP GLUL RLBP1 SOX9,0.3485672098932055,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,strict,1,log2_CPM_mais1,fototransducao,8,8,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C RHO SAG,-0.9478031388261686,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,strict,1,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.1192172147053013,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,strict,5,log2_CPM_mais1,metabolism,9,9,BSG HK2 LDHA LDHB NXNL1 PKM SLC2A1 SLC6A6 TXNIP,0.13026770599740034,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,strict,5,log2_CPM_mais1,estresse_oxidativo,7,5,CAT HMOX1 KEAP1 NFE2L2 SOD1,-0.009183734852870959,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,strict,5,log2_CPM_mais1,glia,6,5,AQP4 GFAP GLUL RLBP1 SOX9,0.28036634208762434,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,strict,5,log2_CPM_mais1,fototransducao,8,7,ARR3 CNGB3 GNAT1 GNAT2 PDE6B PDE6C SAG,-1.0341434110718015,,,descritivo_without_replication_independent
+GSE307923,PRPF31,Nao_classificada,285,strict,5,log2_CPM_mais1,inflamacao,6,4,CCL2 NFKB1 RELA STAT3,0.1192172147053013,,,descritivo_without_replication_independent

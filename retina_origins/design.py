@@ -1,4 +1,4 @@
-"""Desenho F1. Não ajusta equações às observações F2."""
+"""Drawing F1. Do not adjust equations to observations F2."""
 
 from collections import defaultdict
 import json
@@ -20,16 +20,16 @@ def trajectory(spec, genotype, direct, coupled, clamp=False):
     check(spec["step"] == "1 τ" and spec["unit"] == "u.a." and len(drive) == len(reserve)
           and all(type(x) in (int, float) and 0 <= x <= 1
                   for x in [*drive, *reserve, direct, coupled, a, b])
-          and direct + coupled <= 1, "Domínio F1 inválido")
+          and direct + coupled <= 1, "Invalid F1 domain")
     structure = cells = 1.
     records = []
     for t, (load, recovery) in enumerate(zip(drive, reserve)):
         support_loss = 0 if clamp and t in spec["clamp"] else load
-        # As duas colunas são também as sensibilidades da disfunção aos ganhos.
+        # The two columns are also the sensitivities of dysfunction to gains.
         sensitivity = [(1-recovery)*x for x in (load, support_loss)]
         failure = direct*sensitivity[0] + coupled*sensitivity[1]
         state = ("degenerativo" if cells < 1 else "disfuncional" if failure > 0
-                 else "compensado" if load > 0 else "saudável")
+                 else "compensado" if load > 0 else "healthy")
         records.append(dict(t=t, state=state, rod_drive=load, support=1-support_loss,
                             function=1-failure, structure=structure, cells=cells,
                             sensitivity=sensitivity))
@@ -56,7 +56,7 @@ def identify(spec, clamp):
 
 
 def marker_contrasts(run, result):
-    """Controle de manipulação após o QC e abertura pelo Cientista."""
+    """Handling control after QC and opening by Scientist."""
     if result["blinded"] or not run["qc_passed"]:
         return []
     values = defaultdict(lambda: defaultdict(list))
@@ -76,21 +76,19 @@ def marker_contrasts(run, result):
 
 
 def bench():
-    spec = scientist.ProtocolSpec(json.loads((DATA / "controle.json").read_bytes()))
-    name = spec.as_dict()["id"]
-    with TemporaryDirectory() as root:
-        reg = scientist.preregister(root, spec)
-        run = scientist.run_study(root, name)
-        evaluation = scientist.evaluate_study(root, name)
-        audit = scientist.audit_study(root, name, reg["sha256"])
-    contrasts = marker_contrasts(run, evaluation)
-    return dict(audit=audit, control=contrasts, qc=run["qc_passed"],
-                manipulation_passed=bool(contrasts and min(contrasts) > 0),
-                primary=evaluation["analysis"], cost=run["cost"],
-                run_sha256=run["sha256"], engine=reg["engine_sha256"])
+    # The receipt includes the protocol text and original engine hash.
+    import subprocess
+    import sys
+    from retina_english import source
+    child = subprocess.run(
+        [sys.executable, "-E", "-s", "-c",
+         "import json; from retina_origins.design import bench; print(json.dumps(bench()))"],
+        cwd=source(), capture_output=True, text=True, check=True,
+    )
+    return json.loads(child.stdout)
 
 
 def analyze():
-    spec = json.loads((DATA / "desenho.json").read_bytes())
+    spec = json.loads((DATA / "design.json").read_bytes())
     return dict(evidence="F1", clinical_n=0, natural=identify(spec, False),
                 intervention=identify(spec, True), bench=bench())

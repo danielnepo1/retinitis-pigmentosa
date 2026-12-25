@@ -1,0 +1,22 @@
+# Contradicted hypotheses, inconclusive comparisons and gaps
+
+[Phase 4 Negatives](../../phase4/NEGATIVE_RESULTS.md) · [First edition of Phase 5](../NEGATIVE_RESULTS.md) · [Consolidated inventory](FINAL_STATUS.csv) · [Opinion](ASSESSMENT.md)
+
+## Results that change the next decision
+
+| Question | Result limiting conclusion | What remains possible |
+|---|---|---|
+| X02 · Does RHO trafficking ≥0.70 guarantee light response ≥0.70? | In the [targeted panel](RHO.md), 9/23 contradicted the descriptive rule. Five continued to disagree in the subsequent verification with margins. | Variation of functional pigment, host, expression and coupling. The cut does not allow classifying people or estimating prevalence. |
+| X03–04 · Is the incremental gain of T transferred? | In the targeted panel, B−M3 gain was +0.071, nominal CI [−0.037 to +0.174]. In the transfer the M3 error was 0.449 versus 0.269 for the mean. [Values and uncertainty](../../../results/phase5_ext/rho/gains.csv). | The point-estimate superiority of M3 over the mean failed in the retained set. B−M3 and the contrast between mean and T alone on transfer remain inconclusive. Only one held-out substitution had T <0.70. |
+| X07–08 · Does substrate or NAD+ abundance predict ATP? | [In P4](ENERGY.md), using tissue glucose proportionally worsened the error by 0.330 [0.073 to 0.606]. Secondary comparison, peak scale. The proportional gain of NAD+ included zero and changed sign on the other scale. | The rule on concentration does not test glucose use. Lactate and the minimum of the two substrates gave the same prediction. M0–M4 remain scenarios. |
+| X09 · Does tissue ATP track the density of Arr3+ cones? | In four explant conditions, the mean error of ATP was 0.525 versus 0.487 for the constant. Omitting FCCP reverses order. The relative ATP condition 1.137 and relative Arr3 0.089 is a disagreement of means. | Marker expression, composition, age and common denominator. There's no electrical outcome matched by cone. |
+| X10–11 · Does the pigment epithelium explain the selectivity of IDUA? | [IDUA](LYSOSOMES.md) detectable in both regions in 2/4 pairs. Median contrast of −2.585 to +0.824 log2 when requiring 50 instead of 20 nuclei. | The effect of the capture and selection of donors. The systemic canine model showed marking in the internal retina, with RPE excluded from quantification. Human causality not tested. |
+| X12 · Is the late decrease of CLRN1 repeated in other etiologies? | [Four positive contrasts](RNA.md) in USH2A and USH1C contradict the intended direction. In G8, SOX9/VIM selection plus organoid omission ranged from −0.326 to +0.347. STAT3 was also unstable. | Identity, composition, label, maturation, stress and lineage origin. Nor is there support for a universal increase. |
+| X13–14 · Do increased markers imply neuronal fate with glial support preserved? | Rare co-expression even in ASCL1 controls. In murine YAP all 359 positive bipolar profiles of control came from one file. The difference changes sign when you remove it. | Different cohorts, different techniques and windows. No estimated transitions between states, no proof that the transfer of PROX1 is sufficient or necessary in humans. |
+| X15–17 · Does anatomical persistence or FST response identify task improvement? | [Hirami](CLINICAL.md) employs anatomical criteria and has ambiguity in exactly 3 dB. In PIONEER, all missing scenarios allow associations of either sign. | The published marginal totals do not determine agreement, even if there is individual benefit. Device, training and residual circuit remain distinct explanations. |
+
+## What remains as it was
+
+Regression checks confirmed the lack of a demonstrated general frequency, trafficking decomposition MAEs of 0.1081 and 0.1096, and the McKee transfer failure (1.465 versus 0.197). The first edition of Phase 5 also found an increase in error from 0.3998 to 0.4213 in 102 external substitutions by including YC-001 response to predict another surface assay. No test of this extension replaces these comparisons or the primary Chen metric.
+
+The lack of S02, variant-level OCT-980 response and authorized individual RUSH2A data leaves three tests blocked. No null effect was attributed to inaccessible data. The five simulated combinations, the safety of interventions and the complete visual recovery remain unvalidated by the project. [Minimum access per problem](PENDING_ACCESS.md).

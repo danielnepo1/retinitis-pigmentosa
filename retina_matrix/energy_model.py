@@ -1,4 +1,4 @@
-"""Modelo efetivo do sinal ATeam1.03, sem inversão para concentração de ATP."""
+"""Effective ATeam1.03 signal model, no inversion to ATP concentration."""
 
 from __future__ import annotations
 
@@ -9,7 +9,7 @@ from scipy.optimize import least_squares
 
 
 def _integral(y, t):
-    """Quadratura trapezoidal em intervalos físicos possivelmente desiguais."""
+    """Trapezoidal square at possibly unequal physical intervals."""
     return float(np.dot((y[1:] + y[:-1]) / 2, np.diff(t)) / (t[-1] - t[0]))
 
 
@@ -23,7 +23,7 @@ def metrics(t, measured, predicted):
         or not np.isfinite([t, y, z]).all()
         or np.any(np.diff(t) <= 0)
     ):
-        raise ValueError("Curvas incompatíveis ou instantes inválidos.")
+        raise ValueError("Uncompatible curves or invalid moments.")
     error = z - y
     centered = t - t.mean()
     return dict(
@@ -35,18 +35,18 @@ def metrics(t, measured, predicted):
 
 
 def step(available, minutes, supply, demand):
-    """Balanço normalizado exato numa fase de taxas constantes por minuto.
+    """Exact standard balance at a constant rate phase per minute.
 
-    Estado A disponível e reserva D=1-A. Consumo d*A, reposição s*D. O total
-    de entrada e o de saída são integrais, não taxas instantâneas.
+Status A available and reservation D=1-A. Consumption d*A, replacement s*D. Total
+input and output are integral, not instant rates.
     """
     if not all(map(math.isfinite, (available, minutes, supply, demand))) or not (
         0 <= available <= 1 and minutes >= 0 and supply >= 0 and demand >= 0
     ):
-        raise ValueError("Reserva, tempo ou taxa fora do domínio.")
+        raise ValueError("Reservation, time or fee outside the domain.")
     rate = supply + demand
     if not math.isfinite(rate * (minutes + 1)):
-        raise ValueError("Intervalo ou taxa fora de escala.")
+        raise ValueError("Range or rate off-scale.")
     if not rate:
         return dict(available=available, reserve=1 - available, inflow=0.0, outflow=0.0)
     target = supply / rate
@@ -56,13 +56,13 @@ def step(available, minutes, supply, demand):
     incoming = max(0.0, supply * ((demand / rate) * minutes - offset))
     outgoing = max(0.0, demand * (target * minutes + offset))
     if not 0 <= final <= 1 or abs(math.fsum([final, -available, -incoming, outgoing])) > 1e-10:
-        raise ArithmeticError("Balanço energético incompatível.")
+        raise ArithmeticError("Uncompatible energy balance.")
     return dict(available=final, reserve=1 - final, inflow=incoming, outflow=outgoing)
 
 
 @dataclass(frozen=True)
 class Sensor:
-    """Variações referidas ao basal. O ganho e a curvatura exigem controle independente."""
+    """Variations referred to at baseline. Gain and curvature require independent control."""
 
     gain_ns: float
     saturation: float = 0.0
@@ -74,7 +74,7 @@ class Sensor:
             or self.gain_ns <= 0
             or self.saturation < 0
         ):
-            raise ValueError("Parâmetro do leitor inválido.")
+            raise ValueError("Invalid reader parameter.")
 
     def read(self, available, baseline_ns, elapsed_min):
         a = np.asarray(available, float)
@@ -86,7 +86,7 @@ class Sensor:
             or not math.isfinite(baseline_ns)
             or baseline_ns <= 0
         ):
-            raise ValueError("Fora do domínio do sensor.")
+            raise ValueError("Outside sensor domain.")
         deficit = 1 - a
         signal = (
             baseline_ns
@@ -94,7 +94,7 @@ class Sensor:
             + self.gain_ns * deficit / (1 + self.saturation * deficit)
         )
         if np.any(signal <= 0) or not np.isfinite(signal).all():
-            raise ValueError("Leitura não física.")
+            raise ValueError("Non-physical reading.")
         return signal
 
 
@@ -122,7 +122,7 @@ class Fit:
             or not math.isfinite(base)
             or base <= 0
         ):
-            raise ValueError("Previsão fora da janela de ajuste ou basal inválido.")
+            raise ValueError("Prediction outside the invalid or basal setting window.")
         params = (
             (self.amplitude_ns, self.rate_min_inv, self.lag_min)
             if alternative is None
@@ -142,11 +142,11 @@ class Fit:
 
 
 def fit(t, delta, sigma=None, rho=0.0, weights=None):
-    """Ajustar a trajetória média de depleção. Cada linha é uma série basalizada.
+    """Adjust the mean depleted trajectory. Each line is a basalized series.
 
-    Sem ganho e curva de calibração, só são estimáveis a amplitude efetiva,
-    a taxa de relaxação conjunta e o atraso total. Não identificar demanda,
-    ganho instrumental, influxo ou atraso do leitor separadamente.
+    Without gain and calibration curve, only effective amplitude is estimated,
+the joint relaxation rate and the total delay.
+instrumental gain, inflow or delay of the reader separately.
     """
     t = np.asarray(t, float)
     d = np.atleast_2d(np.asarray(delta, float))
@@ -162,13 +162,13 @@ def fit(t, delta, sigma=None, rho=0.0, weights=None):
         or np.any(np.diff(t) <= 0)
         or not 0 <= rho < 1
     ):
-        raise ValueError("Dados insuficientes, não finitos, sem ordem ou correlação inválida.")
+        raise ValueError('Insufflicent, non-finite date, no invalid order or correlation.')
     sigma = np.ones_like(d) if sigma is None else np.asarray(sigma, float)
     if sigma.shape != d.shape or not np.isfinite(sigma).all() or np.min(sigma) <= 0:
-        raise ValueError("Incerteza de leitura inválida.")
+        raise ValueError("Invalid reading uncertainty.")
     w = np.ones(len(d)) if weights is None else np.asarray(weights, float)
     if w.shape != (len(d),) or not np.isfinite(w).all() or np.min(w) <= 0:
-        raise ValueError("Pesos de ajuste inválidos.")
+        raise ValueError("Invalid adjustment weights.")
     dt = np.diff(t)
     ar = rho ** (dt / np.median(dt))
 
@@ -180,7 +180,7 @@ def fit(t, delta, sigma=None, rho=0.0, weights=None):
     duration = float(t[-1])
     amplitude = float(np.average(d[:, -max(2, len(t) // 5) :].mean(axis=1), weights=w))
     if amplitude <= 0:
-        raise ValueError("O treino não sustenta a direção de depleção.")
+        raise ValueError("Training doesn't support the direction of depletion.")
     solutions = []
     bounds = ([0.0, 0.01 / duration, 0.0], [np.inf, 10 / dt.min(), duration / 2])
     for rate in (1 / duration, 5 / duration, 14 / duration):
@@ -197,9 +197,9 @@ def fit(t, delta, sigma=None, rho=0.0, weights=None):
             if result.success and np.isfinite(result.cost):
                 solutions.append(result)
     if not solutions:
-        raise ValueError("Ajuste não convergiu.")
+        raise ValueError("Adjust didn't converge.")
     best = min(solutions, key=lambda sol: sol.cost)
-    # Somente diagnóstico numérico entre pontos de partida, sem interpretação probabilística.
+    # Only numerical diagnosis between starting points, without probabilistic interpretation.
     candidates = []
     for s in sorted(solutions, key=lambda sol: sol.cost):
         if s.cost <= best.cost * 1.01 + 1e-14 and not any(

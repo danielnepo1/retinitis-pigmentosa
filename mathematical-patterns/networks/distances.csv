@@ -1,0 +1,193 @@
+cutoff,gene,group,status,degree,H01,H03,H06,M04,visual
+400,ABCA4,Visual cycle and retinoids,No edge in this cut,0,,,,,
+400,AGBL5,Axonema and centrosome,included,1,0.25,0.25,0.270833333,0.277777778,0.225
+400,AHI1,Ciliary transport,included,23,0.333333333,0.305555556,0.3125,0.388888889,0.333333333
+400,AHR,Expression adjustment,included,25,0.444444444,0.388888889,0.416666667,0.444444444,0.354166667
+400,ARHGEF18,"Matrix, adhesion and polarity",included,22,0.333333333,0.305555556,0.416666667,0.333333333,0.3125
+400,ARL2BP,Axonema and centrosome,included,5,0.305555556,0.25,0.270833333,0.333333333,0.270833333
+400,ARL3,Ciliary transport,included,24,0.333333333,0.277777778,0.333333333,0.333333333,0.354166667
+400,ARL6,Ciliary transport,included,12,0.25,0.25,0.270833333,0.277777778,0.354166667
+400,BBS1,Ciliary transport,included,27,0.305555556,0.305555556,0.354166667,0.333333333,0.375
+400,BBS2,Ciliary transport,included,22,0.333333333,0.25,0.3125,0.388888889,0.375
+400,BEST1,Pigment epithelium and homeostasis,No edge in this cut,0,,,,,
+400,CC2D2A,Ciliary transport,included,13,0.277777778,0.25,0.25,0.277777778,0.25
+400,CDHR1,External segment organisation,included,1,0.25,0.216666667,0.225,0.216666667,0.2
+400,CERKL,Protein control and stress,included,4,0.305555556,0.25,0.291666667,0.277777778,0.291666667
+400,CFAP20,Axonema and centrosome,included,42,0.305555556,0.305555556,0.3125,0.444444444,0.3125
+400,CFAP418,External segment organisation,with no univocal symbol,0,,,,,
+400,CLRN1,"Matrix, adhesion and polarity",No edge in this cut,0,,,,,
+400,CNGA1,Light signal,included,8,0.305555556,0.277777778,0.3125,0.305555556,0.479166667
+400,CNGB1,Light signal,included,22,0.333333333,0.305555556,0.3125,0.305555556,0.5
+400,COQ8B,Cell metabolism,included,2,0.277777778,0.25,0.25,0.25,0.2375
+400,CRB1,"Matrix, adhesion and polarity",included,5,0.333333333,0.25,0.291666667,0.305555556,0.291666667
+400,CRX,Expression adjustment,included,12,0.305555556,0.277777778,0.291666667,0.305555556,0.25
+400,DHDDS,Glycosylation and lysosome,included,2,0.277777778,0.2,0.2375,0.233333333,0.2125
+400,DHX38,RNA Processing,included,77,0.333333333,0.388888889,0.375,0.305555556,0.291666667
+400,EYS,"Matrix, adhesion and polarity",No edge in this cut,0,,,,,
+400,FAM161A,Axonema and centrosome,included,15,0.305555556,0.277777778,0.270833333,0.333333333,0.3125
+400,FSCN2,External segment organisation,included,35,0.333333333,0.305555556,0.333333333,0.333333333,0.333333333
+400,FSD1L,Axonema and centrosome,No edge in this cut,0,,,,,
+400,GUCA1B,Light signal,included,5,0.277777778,0.25,0.25,0.25,0.3125
+400,HGSNAT,Glycosylation and lysosome,No edge in this cut,0,,,,,
+400,HKDC1,Cell metabolism,included,9,0.333333333,0.305555556,0.333333333,0.555555556,0.270833333
+400,IDH3B,Cell metabolism,included,17,0.25,0.277777778,0.270833333,0.305555556,0.291666667
+400,IDH3G,Cell metabolism,included,18,0.25,0.277777778,0.270833333,0.305555556,0.291666667
+400,IFT140,Ciliary transport,included,33,0.305555556,0.305555556,0.291666667,0.333333333,0.3125
+400,IFT172,Ciliary transport,included,27,0.305555556,0.305555556,0.291666667,0.305555556,0.270833333
+400,IFT43,Ciliary transport,included,28,0.305555556,0.305555556,0.291666667,0.305555556,0.270833333
+400,IFT88,Ciliary transport,included,55,0.444444444,0.388888889,0.416666667,0.444444444,0.375
+400,IMPDH1,Cell metabolism,included,7,0.333333333,0.277777778,0.291666667,0.305555556,0.25
+400,IMPG1,"Matrix, adhesion and polarity",No edge in this cut,0,,,,,
+400,IMPG2,"Matrix, adhesion and polarity",No edge in this cut,0,,,,,
+400,KIAA1549,Incomplete causal connection,included,25,0.305555556,0.388888889,0.3125,0.333333333,0.3125
+400,KIZ,Axonema and centrosome,included,9,0.333333333,0.277777778,0.291666667,0.333333333,0.333333333
+400,KLHL7,Protein control and stress,included,39,0.305555556,0.305555556,0.541666667,0.305555556,0.333333333
+400,LRAT,Visual cycle and retinoids,included,1,0.233333333,0.216666667,0.258333333,0.216666667,0.2
+400,MAK,Axonema and centrosome,included,2,0.25,0.216666667,0.225,0.25,0.25
+400,MERTK,Pigment epithelium and homeostasis,included,14,0.388888889,0.333333333,0.333333333,0.333333333,0.3125
+400,NEK2,Axonema and centrosome,included,42,0.333333333,0.305555556,0.416666667,0.388888889,0.3125
+400,NR2E3,Expression adjustment,included,6,0.333333333,0.277777778,0.3125,0.305555556,0.270833333
+400,NRL,Expression adjustment,included,3,0.305555556,0.277777778,0.291666667,0.305555556,0.258333333
+400,OFD1,Ciliary transport,included,43,0.333333333,0.305555556,0.354166667,0.388888889,0.3125
+400,PCARE,External segment organisation,No edge in this cut,0,,,,,
+400,PDE6A,Light signal,included,4,0.25,0.233333333,0.2375,0.233333333,0.508333333
+400,PDE6B,Light signal,included,4,0.25,0.233333333,0.2375,0.233333333,0.508333333
+400,PDE6G,Light signal,included,6,0.25,0.25,0.270833333,0.25,0.508333333
+400,POMGNT1,Glycosylation and lysosome,included,2,0.25,0.25,0.270833333,0.25,0.225
+400,PRCD,External segment organisation,included,2,0.25,0.25,0.25,0.25,0.4375
+400,PROM1,External segment organisation,included,5,0.333333333,0.277777778,0.291666667,0.277777778,0.25
+400,PRPF3,RNA Processing,included,99,0.388888889,0.388888889,0.354166667,0.388888889,0.291666667
+400,PRPF31,RNA Processing,included,122,0.444444444,0.333333333,0.375,0.305555556,0.3125
+400,PRPF4,RNA Processing,included,80,0.388888889,0.333333333,0.3125,0.305555556,0.291666667
+400,PRPF6,RNA Processing,included,97,0.611111111,0.333333333,0.333333333,0.444444444,0.3125
+400,PRPF8,RNA Processing,included,167,0.388888889,0.388888889,0.416666667,0.388888889,0.3125
+400,PRPH2,External segment organisation,included,3,0.305555556,0.25,0.3125,0.277777778,0.25
+400,RBP3,Visual cycle and retinoids,No edge in this cut,0,,,,,
+400,RDH12,Visual cycle and retinoids,included,3,0.277777778,0.25,0.2375,0.233333333,0.225
+400,REEP6,Protein control and stress,included,6,0.25,0.216666667,0.25,0.233333333,0.2125
+400,RGR,Visual cycle and retinoids,included,20,0.277777778,0.25,0.25,0.25,0.633333333
+400,RHO,Light signal,included,57,0.333333333,0.333333333,0.333333333,0.333333333,0.833333333
+400,RLBP1,Visual cycle and retinoids,included,1,0.2,0.188888889,0.2375,0.2,0.225
+400,RNU4-2,RNA Processing,with no univocal symbol,0,,,,,
+400,RNU6-1,RNA Processing,with no univocal symbol,0,,,,,
+400,RNU6-2,RNA Processing,with no univocal symbol,0,,,,,
+400,RNU6-8,RNA Processing,with no univocal symbol,0,,,,,
+400,RNU6-9,RNA Processing,with no univocal symbol,0,,,,,
+400,ROM1,External segment organisation,included,3,0.25,0.233333333,0.258333333,0.25,0.279166667
+400,RP1,Axonema and centrosome,No edge in this cut,0,,,,,
+400,RP1L1,Axonema and centrosome,No edge in this cut,0,,,,,
+400,RP2,Ciliary transport,included,2,0.25,0.216666667,0.25,0.25,0.320833333
+400,RP9,RNA Processing,included,1,0.233333333,0.233333333,0.2375,0.233333333,0.2
+400,RPE65,Visual cycle and retinoids,No edge in this cut,0,,,,,
+400,RPGR,Ciliary transport,included,30,0.388888889,0.333333333,0.354166667,0.388888889,0.375
+400,SAG,Light signal,included,27,0.444444444,0.333333333,0.333333333,0.444444444,0.583333333
+400,SAXO6,Axonema and centrosome,with no univocal symbol,0,,,,,
+400,SCAPER,Incomplete causal connection,included,3,0.388888889,0.277777778,0.291666667,0.305555556,0.25
+400,SEMA4A,Incomplete causal connection,included,7,0.388888889,0.25,0.3125,0.305555556,0.291666667
+400,SLC7A14,Glycosylation and lysosome,No edge in this cut,0,,,,,
+400,SNRNP200,RNA Processing,included,144,0.388888889,0.444444444,0.333333333,0.333333333,0.3125
+400,SPATA7,Ciliary transport,included,4,0.277777778,0.25,0.270833333,0.277777778,0.270833333
+400,TMEM216,Ciliary transport,included,13,0.277777778,0.25,0.25,0.277777778,0.25
+400,TOPORS,Protein control and stress,included,30,0.444444444,0.333333333,0.416666667,0.388888889,0.270833333
+400,TTC8,Ciliary transport,included,16,0.25,0.25,0.270833333,0.361111111,0.375
+400,TUB,Ciliary transport,included,4,0.305555556,0.333333333,0.333333333,0.388888889,0.291666667
+400,TULP1,External segment organisation,included,5,0.305555556,0.277777778,0.270833333,0.277777778,0.25
+400,USH2A,"Matrix, adhesion and polarity",included,9,0.277777778,0.25,0.333333333,0.305555556,0.291666667
+400,ZNF408,Expression adjustment,included,3,0.277777778,0.277777778,0.2375,0.25,0.225
+400,ZNF513,Expression adjustment,No edge in this cut,0,,,,,
+700,ABCA4,Visual cycle and retinoids,No edge in this cut,0,,,,,
+700,AGBL5,Axonema and centrosome,No edge in this cut,0,,,,,
+700,AHI1,Ciliary transport,included,18,0.305555556,0.277777778,0.25,0.261111111,0.225
+700,AHR,Expression adjustment,included,9,0.305555556,0.388888889,0.341666667,0.277777778,0.25
+700,ARHGEF18,"Matrix, adhesion and polarity",included,6,0.233333333,0.205555556,0.216666667,0.233333333,0.2375
+700,ARL2BP,Axonema and centrosome,included,1,0.136904762,0.150793651,0.144345238,0.158730159,0.142857143
+700,ARL3,Ciliary transport,included,4,0.14484127,0.130952381,0.125992063,0.136904762,0.138392857
+700,ARL6,Ciliary transport,included,1,0.216666667,0.16984127,0.177380952,0.177777778,0.223214286
+700,BBS1,Ciliary transport,included,13,0.277777778,0.205555556,0.216666667,0.216666667,0.291666667
+700,BBS2,Ciliary transport,included,8,0.216666667,0.188888889,0.189880952,0.188888889,0.229166667
+700,BEST1,Pigment epithelium and homeostasis,No edge in this cut,0,,,,,
+700,CC2D2A,Ciliary transport,included,13,0.233333333,0.216666667,0.198214286,0.205555556,0.2
+700,CDHR1,External segment organisation,minor component,1,,,,,
+700,CERKL,Protein control and stress,No edge in this cut,0,,,,,
+700,CFAP20,Axonema and centrosome,included,34,0.233333333,0.216666667,0.229166667,0.316666667,0.204166667
+700,CFAP418,External segment organisation,with no univocal symbol,0,,,,,
+700,CLRN1,"Matrix, adhesion and polarity",No edge in this cut,0,,,,,
+700,CNGA1,Light signal,included,3,0.216666667,0.216666667,0.204166667,0.2,0.3
+700,CNGB1,Light signal,included,6,0.277777778,0.277777778,0.258333333,0.25,0.479166667
+700,COQ8B,Cell metabolism,minor component,1,,,,,
+700,CRB1,"Matrix, adhesion and polarity",included,3,0.216666667,0.188888889,0.185714286,0.216666667,0.204166667
+700,CRX,Expression adjustment,included,2,0.205555556,0.188888889,0.229166667,0.205555556,0.204166667
+700,DHDDS,Glycosylation and lysosome,included,1,0.158730159,0.16984127,0.164583333,0.158730159,0.160714286
+700,DHX38,RNA Processing,included,65,0.305555556,0.233333333,0.291666667,0.233333333,0.204166667
+700,EYS,"Matrix, adhesion and polarity",No edge in this cut,0,,,,,
+700,FAM161A,Axonema and centrosome,included,5,0.261111111,0.233333333,0.25,0.216666667,0.279166667
+700,FSCN2,External segment organisation,included,15,0.277777778,0.277777778,0.25,0.261111111,0.2375
+700,FSD1L,Axonema and centrosome,No edge in this cut,0,,,,,
+700,GUCA1B,Light signal,minor component,2,,,,,
+700,HGSNAT,Glycosylation and lysosome,No edge in this cut,0,,,,,
+700,HKDC1,Cell metabolism,included,9,0.277777778,0.233333333,0.25,0.483333333,0.225
+700,IDH3B,Cell metabolism,included,4,0.150793651,0.136904762,0.130456349,0.142857143,0.164583333
+700,IDH3G,Cell metabolism,included,4,0.150793651,0.136904762,0.130456349,0.142857143,0.164583333
+700,IFT140,Ciliary transport,included,12,0.2,0.216666667,0.198214286,0.177777778,0.191666667
+700,IFT172,Ciliary transport,included,16,0.233333333,0.233333333,0.198214286,0.188888889,0.191666667
+700,IFT43,Ciliary transport,included,7,0.2,0.188888889,0.185714286,0.177777778,0.185714286
+700,IFT88,Ciliary transport,included,22,0.25,0.277777778,0.25,0.216666667,0.2
+700,IMPDH1,Cell metabolism,included,1,0.158730159,0.177777778,0.189880952,0.16984127,0.148809524
+700,IMPG1,"Matrix, adhesion and polarity",No edge in this cut,0,,,,,
+700,IMPG2,"Matrix, adhesion and polarity",No edge in this cut,0,,,,,
+700,KIAA1549,Incomplete causal connection,No edge in this cut,0,,,,,
+700,KIZ,Axonema and centrosome,included,1,0.16984127,0.158730159,0.171428571,0.150793651,0.160714286
+700,KLHL7,Protein control and stress,included,33,0.25,0.277777778,0.479166667,0.277777778,0.2125
+700,LRAT,Visual cycle and retinoids,No edge in this cut,0,,,,,
+700,MAK,Axonema and centrosome,No edge in this cut,0,,,,,
+700,MERTK,Pigment epithelium and homeostasis,included,3,0.277777778,0.261111111,0.2375,0.277777778,0.2
+700,NEK2,Axonema and centrosome,included,18,0.216666667,0.233333333,0.2375,0.216666667,0.229166667
+700,NR2E3,Expression adjustment,No edge in this cut,0,,,,,
+700,NRL,Expression adjustment,included,1,0.16984127,0.158730159,0.183928571,0.16984127,0.169047619
+700,OFD1,Ciliary transport,included,4,0.2,0.188888889,0.189880952,0.188888889,0.191666667
+700,PCARE,External segment organisation,No edge in this cut,0,,,,,
+700,PDE6A,Light signal,included,2,0.166666667,0.158730159,0.150297619,0.166666667,0.3125
+700,PDE6B,Light signal,included,2,0.166666667,0.158730159,0.150297619,0.166666667,0.3125
+700,PDE6G,Light signal,included,5,0.2,0.188888889,0.177380952,0.2,0.508333333
+700,POMGNT1,Glycosylation and lysosome,No edge in this cut,0,,,,,
+700,PRCD,External segment organisation,No edge in this cut,0,,,,,
+700,PROM1,External segment organisation,minor component,1,,,,,
+700,PRPF3,RNA Processing,included,66,0.277777778,0.233333333,0.2375,0.216666667,0.2
+700,PRPF31,RNA Processing,included,90,0.305555556,0.277777778,0.291666667,0.261111111,0.2125
+700,PRPF4,RNA Processing,included,63,0.277777778,0.233333333,0.2375,0.216666667,0.2
+700,PRPF6,RNA Processing,included,76,0.305555556,0.261111111,0.270833333,0.261111111,0.2125
+700,PRPF8,RNA Processing,included,126,0.388888889,0.233333333,0.3125,0.233333333,0.225
+700,PRPH2,External segment organisation,minor component,1,,,,,
+700,RBP3,Visual cycle and retinoids,No edge in this cut,0,,,,,
+700,RDH12,Visual cycle and retinoids,included,2,0.12037037,0.112037037,0.123214286,0.112037037,0.102777778
+700,REEP6,Protein control and stress,No edge in this cut,0,,,,,
+700,RGR,Visual cycle and retinoids,No edge in this cut,0,,,,,
+700,RHO,Light signal,included,22,0.305555556,0.277777778,0.258333333,0.277777778,0.708333333
+700,RLBP1,Visual cycle and retinoids,No edge in this cut,0,,,,,
+700,RNU4-2,RNA Processing,with no univocal symbol,0,,,,,
+700,RNU6-1,RNA Processing,with no univocal symbol,0,,,,,
+700,RNU6-2,RNA Processing,with no univocal symbol,0,,,,,
+700,RNU6-8,RNA Processing,with no univocal symbol,0,,,,,
+700,RNU6-9,RNA Processing,with no univocal symbol,0,,,,,
+700,ROM1,External segment organisation,minor component,1,,,,,
+700,RP1,Axonema and centrosome,No edge in this cut,0,,,,,
+700,RP1L1,Axonema and centrosome,No edge in this cut,0,,,,,
+700,RP2,Ciliary transport,included,2,0.14484127,0.130952381,0.125992063,0.130952381,0.138392857
+700,RP9,RNA Processing,No edge in this cut,0,,,,,
+700,RPE65,Visual cycle and retinoids,No edge in this cut,0,,,,,
+700,RPGR,Ciliary transport,included,7,0.233333333,0.216666667,0.204166667,0.216666667,0.2375
+700,SAG,Light signal,included,4,0.388888889,0.305555556,0.279166667,0.277777778,0.395833333
+700,SAXO6,Axonema and centrosome,with no univocal symbol,0,,,,,
+700,SCAPER,Incomplete causal connection,included,1,0.244444444,0.233333333,0.2375,0.216666667,0.191666667
+700,SEMA4A,Incomplete causal connection,included,3,0.361111111,0.233333333,0.216666667,0.288888889,0.2375
+700,SLC7A14,Glycosylation and lysosome,No edge in this cut,0,,,,,
+700,SNRNP200,RNA Processing,included,119,0.388888889,0.305555556,0.3125,0.233333333,0.2125
+700,SPATA7,Ciliary transport,No edge in this cut,0,,,,,
+700,TMEM216,Ciliary transport,included,13,0.233333333,0.216666667,0.198214286,0.205555556,0.2
+700,TOPORS,Protein control and stress,included,12,0.333333333,0.305555556,0.279166667,0.277777778,0.2375
+700,TTC8,Ciliary transport,included,8,0.216666667,0.188888889,0.189880952,0.188888889,0.229166667
+700,TUB,Ciliary transport,No edge in this cut,0,,,,,
+700,TULP1,External segment organisation,No edge in this cut,0,,,,,
+700,USH2A,"Matrix, adhesion and polarity",included,6,0.2,0.216666667,0.198214286,0.216666667,0.191666667
+700,ZNF408,Expression adjustment,No edge in this cut,0,,,,,
+700,ZNF513,Expression adjustment,No edge in this cut,0,,,,,

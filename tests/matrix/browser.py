@@ -1,4 +1,4 @@
-"""Teste opcional da interface em servidor descartável local, com e sem WebGL."""
+"""Optional UI check on a temporary local server, with and without WebGL."""
 
 import json
 import os
@@ -28,26 +28,26 @@ def exercise(p, address, original, mobile):
         page.goto(address)
         expect(ref("#layers button")).to_have_count(5)
         expect(ref("#mesh")).to_have_attribute("data-mode", "canvas" if mobile else "webgl2")
-        expect(ref("#cutLabel")).to_have_text("10 de 19")
-        expect(ref("#tag0")).to_have_text("OCT + CONSENSO" if original else "CONSENSO")
+        expect(ref("#cutLabel")).to_have_text("10 of 19")
+        expect(ref("#tag0")).to_have_text("OCT + CONSENSUS" if original else "CONSENSUS")
         ref("#graph0").press("ArrowRight")
         for i in range(3):
             expect(ref("#read" + str(i))).to_contain_text("261–264")
         ref("#slices summary").click()
         expect(ref("#sliceScores button")).to_have_count(9)
         ref("#sliceScores button").nth(4).click()
-        expect(ref("#cutNote")).to_contain_text("Diferença entre leitores")
+        expect(ref("#cutNote")).to_contain_text("Intergrader difference")
         ref("#mesh canvas").press("ArrowLeft")
         ref("#in").click()
         ref("#reset").click()
         ref("#layers button").nth(1).click()
         expect(ref("#layers button").nth(1)).to_have_attribute("aria-pressed", "true")
         ref("#display button").last.click()
-        expect(ref("#layers")).to_contain_text("Erro de espessura")
+        expect(ref("#layers")).to_contain_text("Thickness error")
         ref("#reveal").click()
-        expect(ref("#read2")).to_contain_text("Revele")
+        expect(ref("#read2")).to_contain_text("Reveal")
         ref("#cut").press("ArrowRight")
-        expect(ref("#cutLabel")).to_have_text("12 de 19")
+        expect(ref("#cutLabel")).to_have_text("12 of 19")
         ref("#reveal").click()
         ref("#display button").first.click()
         ref("#method").select_option("linear")
@@ -59,7 +59,7 @@ def exercise(p, address, original, mobile):
                 ref("#origin").select_option(mode)
                 expect(ref("#layers button")).to_have_count(2)
                 expect(ref("#cut")).to_be_enabled()
-            expect(ref("#guide")).to_contain_text("exploratório")
+            expect(ref("#guide")).to_contain_text("Exploratory")
             ref("#volume").select_option("avg")
             expect(ref("#layers button")).to_have_count(5)
         expect(ref("#origin")).to_be_disabled()
@@ -67,46 +67,62 @@ def exercise(p, address, original, mobile):
             ref("#actions a").click()
         assert json.loads(event.value.path().read_bytes())["hidden"] == 255
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
-        for name in ["rho", "energia", "funcao", "tecidos", "progressao", "validacao"]:
+        for name in ["rho", "energy", "function", "tissues", "progression", "validation"]:
             ref(f'nav a[href="#{name}"]').click()
             expect(ref("h1")).to_be_visible()
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"), name
             if name == "rho":
                 ref("#models button").nth(1).click()
                 expect(ref("#points circle")).to_have_count(74)
-            if name == "energia":
+            if name == "energy":
                 before = ref("#sample").inner_text()
                 ref("#conditions button").last.click()
                 assert before != ref("#sample").inner_text()
                 ref("#timeRange").press("ArrowRight")
-            if name == "progressao":
+            if name == "progression":
                 expect(ref("main")).to_contain_text("F1")
         expect(ref(".jobs .job")).to_have_count(7)
         expect(ref("[data-run]")).to_have_count(7 if original else 4)
         key = "erg" if original else "tissue"
         ref(f'[data-run="{key}"]').click()
-        expect(ref(f'[data-job="{key}"]')).to_have_text("Reproduzido", timeout=45000)
-        ref('nav a[href="#cientista"]').click()
-        expect(ref("h1")).to_have_text("Estudos do Cientista")
-        expect(ref('a[href$="/blob/main/docs/matrix/CIENTISTA_V4.md"]')).to_be_visible()
-        expect(ref(".study-grid")).to_contain_text("Refutada")
-        expect(ref(".study-grid")).to_contain_text("Próximo experimento real de bancada")
-        expect(ref(".uncertainty").first).to_contain_text("IC 95%")
+        expect(ref(f'[data-job="{key}"]')).to_have_text("Reproduced", timeout=45000)
+        ref('nav a[href="#scientist"]').click()
+        expect(ref("h1")).to_have_text("Scientist Studies")
+        expect(ref('a[href$="/matrix/guide/SCIENTIST_V4.md"]')).to_be_visible()
+        guide = page.request.get(address.rstrip("/") + "/matrix/guide/SCIENTIST_V4.md")
+        assert guide.ok and guide.body() == Path("docs/matrix/SCIENTIST_V4.md").read_bytes()
+        expect(ref(".study-grid")).to_contain_text("Refuted")
+        expect(ref(".study-grid")).to_contain_text("Next wet lab experiment")
+        expect(ref(".uncertainty").first).to_contain_text("95% CI")
         expect(ref(".study [data-run]")).to_have_count(0)
         ref(".study summary").first.click()
         expect(ref(".study code").first).to_contain_text("SHA-256")
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
         with page.expect_download() as event:
-            ref('[download="matrix-estudos.json"]').click()
+            ref('[download="matrix-studies.json"]').click()
         assert len(json.loads(event.value.path().read_bytes())["published"]) >= 3
+        ref('nav a[href="#origins"]').click()
+        expect(ref(".origins-grid article")).to_have_count(5)
+        expect(ref(".origins-grid li")).to_have_count(15)
+        expect(ref("h1")).to_have_text("Causal Investigation")
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+        # Old clients and cached cards can still use the original field names.
+        page.route("**/v4/origins", lambda route: route.continue_(
+            headers={**route.request.headers, "x-retina-english": "1"}
+        ))
+        page.goto(address + "/#origens")
+        page.wait_for_url(address + "/#origins")
+        expect(ref(".origins-grid article")).to_have_count(5)
+        expect(ref(".origins-grid li")).to_have_count(15)
+        expect(ref(".origins-grid h3").first).to_have_text("Does adequate trafficking ensure RHO function?")
         ref(".exit").click()
         page.wait_for_url(address + "/v2")
-        expect(ref("main")).to_contain_text("Tráfego e função de RHO")
+        expect(ref("main")).to_contain_text("RHO trafficking and function")
         assert not errors, errors
         print(
             "OK",
-            "celular Canvas" if mobile else "desktop WebGL",
-            "originais" if original else "agregados",
+            "mobile Canvas" if mobile else "desktop WebGL",
+            "originals" if original else "aggregates",
         )
     finally:
         browser.close()
@@ -144,7 +160,7 @@ def main():
                         start = monotonic()
                         while True:
                             if process.poll() is not None or monotonic() - start > 20:
-                                raise RuntimeError("Servidor indisponível")
+                                raise RuntimeError("Server unavailable")
                             try:
                                 with urlopen(address + "/v3/status", timeout=5) as response:
                                     assert json.load(response)["images"] == original

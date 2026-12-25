@@ -1,4 +1,4 @@
-"""Catálogo agregado, com verificação de conteúdo e recálculo independente."""
+"""Combined catalogue, with content verification and independent recalculation."""
 
 from dataclasses import dataclass
 import hashlib
@@ -49,26 +49,29 @@ def make_index():
             str(p.relative_to(ROOT)): file_hash(p)
             for p in sorted(
                 list((ROOT / "retina_matrix").glob("*.py"))
+                + list((ROOT / "retina_english").glob("*.py"))
+                + list((ROOT / "migration").glob("*.json"))
+                + [ROOT / "archive/pt-9dd0de9.zip"]
                 + list((ROOT / "retina_matrix/bench").glob("*.py"))
                 + list((ROOT / "retina_matrix/scientist").glob("*.py"))
                 + list((DATA / "studies").rglob("*.json"))
                 + list((DATA / "studies").rglob("*.md"))
                 + [ROOT / "retina_lab" / p for p in (
-                    "core/identity.py", "biology/state.py", "adapters/energia.py"
+                    "core/identity.py", "biology/state.py", "adapters/energy.py"
                 )]
                 + list((ROOT / "retina_matrix/web").glob("*"))
                 + list((ROOT / "retina_origins").glob("*.py"))
                 + list((ROOT / "manifests/origins").glob("*.json"))
                 + list((ROOT / "manifests/origins").glob("*.csv"))
                 + [ROOT / "docs/origins" / name for name in (
-                    "PERGUNTAS.md", "MAPA_CAUSAL.md", "PROTOCOLOS.md", "RELATORIO_CIENTIFICO.md",
-                    "CONES_TRANSICAO.md", "ESTRUTURA.md", "FONTES_COMPLEMENTARES.md", "REPRODUZIR.md",
+                    "QUESTIONS.md", "CAUSAL_MAP.md", "PROTOCOLS.md", "SCIENTIFIC_REPORT.md",
+                    "CONES_TRANSITION.md", "STRUCTURE.md", "SUPPLEMENTARY_SOURCES.md", "REPRODUCE.md",
                 )]
                 + [
                     DATA / "energy_traces.json",
                     DATA / "energy_supplement.json",
-                    ROOT / "scripts/fase4/rush_contract.py",
-                    ROOT / "scripts/fase5_ext/liso_epr.py",
+                    ROOT / "scripts/phase4/rush_contract.py",
+                    ROOT / "scripts/phase5_ext/lysosome_rpe.py",
                     ROOT / "retina_matrix/requirements.txt",
                 ]
             )
@@ -142,7 +145,7 @@ def compute(key, paths):
         from .erg import report
 
         return report(paths.erg_file)
-    raise ValueError("Ensaio desconhecido.")
+    raise ValueError("Assay unknown.")
 
 
 def reproduce(key, sources):
@@ -153,7 +156,7 @@ def reproduce(key, sources):
 
 
 class Scans:
-    """Imagens restritas ao exame visual local. Jamais entram no ajuste do corte oculto."""
+    """Images restricted to local visual examination. Never enter the hidden cut adjustment."""
 
     def __init__(self, sources):
         self.images = {}

@@ -1,4 +1,4 @@
-"""Caixa-preta da bancada sintética, inclusive sem pacotes de site."""
+"""Black-box tests of the synthetic bench without site packages."""
 
 import importlib
 import json

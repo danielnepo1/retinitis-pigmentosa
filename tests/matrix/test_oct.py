@@ -1,4 +1,4 @@
-"""Ensaios do interpolador e auditoria do agregado público sem perfis individuais."""
+"""Interpolator Assays and public household audit without individual profiles."""
 
 import json
 import os
@@ -42,7 +42,7 @@ class GeometryTest(unittest.TestCase):
         self.assertTrue(np.isnan(volume.median[1, 0]).all())
         np.testing.assert_array_equal(volume.median[1, 1], data[0, 1, 1])
         data[:2, 0, 0, 0] = 0
-        with self.assertRaisesRegex(ValueError, "Âncora"):
+        with self.assertRaisesRegex(ValueError, "Anchor lacks consensus"):
             oct._prepare("T", data)
         self.assertEqual(oct._json(np.array([0, np.nan])), [0, None])
 
@@ -52,8 +52,8 @@ class GeometryTest(unittest.TestCase):
         self.assertEqual(len(set.union(*map(set, groups))), 20)
         self.assertEqual([len(g) for g in groups], [4] * 5)
         first = oct._fit(samples)
-        # Retirar o erro de mesma dobra da escolha de suavização e não passar
-        # medições dos cortes ocultos ao reconstrutor.
+        # Remove the same fold error from the smoothing choice and do not pass
+        # measurements of hidden cuts to the reconstructor.
         for v in samples:
             if v.code in groups[0]:
                 v.median[1::2, :, -1] += 100
@@ -98,7 +98,7 @@ class GeometryTest(unittest.TestCase):
             self.assertTrue((np.diff(a, axis=0) >= 0).all())
             np.testing.assert_array_equal(a[:, ::2], np.array(data["view"]["observed"])[:, ::2])
         self.assertGreater(data["gain"]["mean"], 0)
-        # O ganho de espessura não garante ganho de localização.
+        # The gain in thickness does not guarantee location gain.
         self.assertGreater(
             data["metrics"]["spline"]["border_mae"][0], data["metrics"]["linear"]["border_mae"][0]
         )

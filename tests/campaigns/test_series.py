@@ -1,4 +1,4 @@
-"""Agendamento em tempo real e invariância do tempo sintético."""
+"""Real-time scheduling and synthetic time invariance."""
 
 import tempfile
 import unittest

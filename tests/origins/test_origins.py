@@ -1,4 +1,4 @@
-"""Testes dos limites científicos, além da identidade dos artefatos."""
+"""Tests of scientific boundaries, in addition to the identity of artifacts."""
 
 import json
 import unittest
@@ -19,7 +19,7 @@ class Records(unittest.TestCase):
         self.assertEqual(len(panel(data)["campaigns"]), 5)
         for item in panel(data)["campaigns"]:
             self.assertEqual(len(set(item["hipoteses"])), 3)
-            self.assertIn("INDETERMINADO", item["resultado"])
+            self.assertIn("INDETERMINATE", item["resultado"])
             self.assertIn("F2", item["nivel"])
 
     def test_graph_keeps_rivals_uncertainty_and_feedback(self):
@@ -38,22 +38,22 @@ class Records(unittest.TestCase):
             return data
 
         with patch("retina_origins.registry.table", side_effect=omit):
-            with self.assertRaisesRegex(ValueError, "Relações incompletas"):
+            with self.assertRaisesRegex(ValueError, "Incomplete relationships"):
                 registry()
 
     def test_tamper_blocks_before_analysis(self):
         with patch("retina_origins.__main__.hashes", return_value={}):
-            with self.assertRaisesRegex(ValueError, "entrada"):
+            with self.assertRaisesRegex(ValueError, "Input"):
                 run()
 
     def test_no_unknown_references(self):
         with patch("retina_origins.registry.read_rows", return_value=[]):
-            with self.assertRaisesRegex(ValueError, "Referência"):
+            with self.assertRaisesRegex(ValueError, "Unknown reference"):
                 registry()
 
     def test_replay_and_no_promotion(self):
         self.assertEqual(verify()["status"], "PASS")
-        d = json.loads((DATA / "resultados.json").read_bytes())
+        d = json.loads((DATA / "results.json").read_bytes())
         self.assertEqual(d["clinical_n"], 0)
         self.assertEqual(d["F3"], "BLOCKED")
         self.assertEqual(d["F4"], "BLOCKED")
@@ -121,13 +121,13 @@ class Measurements(unittest.TestCase):
         self.assertAlmostEqual(rows["rd10"]["cGMP"]["adverse"], 2.98)
         self.assertLess(rows["Cngb1"]["cGMP"]["adverse_minus_rounding"], 0)
         self.assertLess(rows["cpfl1"]["calpaina"]["adverse_minus_rounding"], 0)
-        with self.assertRaisesRegex(ValueError, "repetido"):
-            empirical.p5(empirical.read_rows(DATA / "picos.csv") * 2)
+        with self.assertRaisesRegex(ValueError, "Repeated model"):
+            empirical.p5(empirical.read_rows(empirical.ROOT / "manifests/origins/picos.csv") * 2)
 
 
 class Synthetic(unittest.TestCase):
     def setUp(self):
-        self.spec = json.loads((DATA / "desenho.json").read_bytes())
+        self.spec = json.loads((DATA / "design.json").read_bytes())
 
     def test_equivalent_architectures_and_selective_input(self):
         a = design.trajectory(self.spec, "G1", .5, 0)
@@ -140,7 +140,7 @@ class Synthetic(unittest.TestCase):
     def test_separate_states_and_clock(self):
         seq = design.trajectory(self.spec, "G1", 0, .5)
         self.assertEqual({s["state"] for s in seq},
-                         {"saudável", "compensado", "disfuncional", "degenerativo"})
+                         {"healthy", "compensado", "disfuncional", "degenerativo"})
         self.assertLess(seq[2]["function"], 1)
         self.assertEqual(seq[2]["structure"], 1)
         self.assertLess(seq[3]["structure"], 1)

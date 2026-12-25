@@ -1,0 +1,19 @@
+{
+  "gene": "RHO",
+  "hypothesis": "H04",
+  "pattern": "M03",
+  "substitutions": 6612,
+  "positions": 348,
+  "both_methods": 6340,
+  "external_substitutions": 119,
+  "cross_study_rho": 0.850227,
+  "cross_study_pearson": 0.93286,
+  "cross_study_log10_pearson": 0.971763,
+  "stress_trafficking_rho": -0.781595,
+  "stress_n": 38,
+  "clinvar_p": 115,
+  "clinvar_p_score_ge_070": 40,
+  "permutations_per_structure": 100000,
+  "external_bootstrap": 10000,
+  "seed": 170401
+}

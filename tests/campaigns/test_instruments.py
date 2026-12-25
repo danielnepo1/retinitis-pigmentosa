@@ -1,11 +1,12 @@
-"""Os controles de levedura e a transferência de superfície têm escalas próprias."""
+"""The yeast controls and surface transfer have their own scales."""
 
 import json
 import unittest
 from statistics import median
 from unittest.mock import patch
 
-from retina_lab import ROOT
+from retina_english import source
+ROOT = source()
 from retina_campaigns import instruments as i
 
 
@@ -59,5 +60,5 @@ class TestInstruments(unittest.TestCase):
     def test_rejects_divergent_source(self):
         for source in self.report["dataset_hashes"]:
             with self.subTest(source=source), patch.dict(i._HASHES, {source: "0" * 64}):
-                with self.assertRaisesRegex(ValueError, "Fonte divergente"):
+                with self.assertRaisesRegex(ValueError, "Diverging source"):
                     i.audit()

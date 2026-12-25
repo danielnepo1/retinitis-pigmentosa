@@ -1,4 +1,4 @@
-"""Somente verificações sintéticas de progressão. Nenhum arquivo de participante."""
+"""Only synthetic progress checks, no participant files."""
 
 import json
 import unittest
@@ -121,11 +121,11 @@ class ProgressionTests(unittest.TestCase):
 
     def test_insufficient_or_singular_no_bootstrap(self):
         rows = p._fixtures()
-        with patch.object(p, "_contrasts", side_effect=AssertionError("pontuação indevida")):
+        with patch.object(p, "_contrasts", side_effect=AssertionError("undue score")):
             self.assertEqual(p._evaluate(rows[:59])["state"], "blocked")
             for row in rows:
                 row["baseline"]["ez"] = 1.0
-            self.assertEqual(p._evaluate(rows)["reason"], "Matriz singular")
+            self.assertEqual(p._evaluate(rows)["reason"], "Singular matrix")
         with self.assertRaises(ValueError):
             p._selection([rows[0], rows[0]])
         with self.assertRaises(ValueError):

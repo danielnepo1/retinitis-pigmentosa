@@ -1,4 +1,4 @@
-"""Teste opcional de integração. Execute python tests/campaigns/browser.py com Playwright e Chromium."""
+"""Optional integration test. Run python tests/campaigns/browser.py with Playwright and Chromium."""
 
 from contextlib import contextmanager
 import json
@@ -52,7 +52,7 @@ def server(folder):
                 time.sleep(0.1)
             else:
                 log.seek(0)
-                raise RuntimeError("Falha ao iniciar o motor\n" + log.read().decode())
+                raise RuntimeError("Engine failed to start\n" + log.read().decode())
             yield url, cli
         finally:
             if process.poll() is None:
@@ -97,7 +97,7 @@ def campaign(page, folder, cli):
         assert z.testzip() is None
         data = json.loads(z.read("campaign.json"))
         uid = json.loads(z.read("audit.json"))["id"]
-    assert page.url.endswith("#campanhas/" + uid)
+    assert page.url.endswith("#campaigns/" + uid)
     verified = json.loads(subprocess.check_output([*cli, "verify", str(archive)], cwd=ROOT, timeout=60))
     assert verified["checksum"] == data["checksum"] and verified["trials"] == 4
     page.click(f'a[href="#matrix/{uid}"]')
@@ -113,22 +113,22 @@ def matrix(page, uid, data):
     assert canvas.screenshot() != image
     page.check("#regions")
     expect(page.locator("#region-note")).to_be_visible()
-    expect(page.locator("#retina")).to_contain_text("19,504 CPM")
-    expect(page.locator("#retina")).to_contain_text("42,179 CPM")
+    expect(page.locator("#retina")).to_contain_text("19.504 CPM")
+    expect(page.locator("#retina")).to_contain_text("42.179 CPM")
     expect(page.locator('[data-action="layer"][data-key="rpe"]')).to_have_attribute(
         "aria-pressed", "true"
     )
     page.click('[data-action="layer"][data-key="rods"]')
-    expect(page.locator("#annotation")).to_contain_text("rodopsina")
+    expect(page.locator("#annotation")).to_contain_text("Rhodopsin")
     page.click('[data-action="reset"]')
     page.select_option("#simA", "0")
     page.select_option("#simB", "1")
     page.select_option("#obsA", "sinal")
     page.press("#time", "ArrowLeft")
     expect(page.locator("#retina [data-mode]")).to_have_attribute("data-time", "3")
-    expect(page.locator("#readA h3")).to_have_text("Sinalização · τ = 3")
-    expect(page.locator("#readB h3")).to_have_text("Tráfego · τ = 3")
-    # As leituras apresentadas precisam corresponder à campanha exportada e reproduzida.
+    expect(page.locator("#readA h3")).to_have_text("Signaling · τ = 3")
+    expect(page.locator("#readB h3")).to_have_text("Trafficking · τ = 3")
+    # Displayed readings must match the exported and replayed campaign.
     for side, trial, channel in (("A", 0, "sinal"), ("B", 1, "trafego")):
         points = data["trials"][trial]["analysis"]["series"]
         expected = [r["mean"] for r in points if r["time"] == 3 and r["observable"] == channel]
@@ -140,7 +140,7 @@ def matrix(page, uid, data):
 
 
 def review(page, uid, data, cli):
-    navigate(page, "revisao")
+    navigate(page, "review")
     expect(page.locator("#choose")).to_have_value(uid)
     page.locator('[data-action="technical"]').first.click()
     proposal = next(p["proposal"] for p in data["report"]["proposals"] if p["status"] == "EXPLORATÓRIO")
@@ -154,9 +154,9 @@ def review(page, uid, data, cli):
             proposal,
             "technical",
             "--actor",
-            "Teste A",
+            "Test A",
             "--note",
-            "Parecer de teste",
+            "Test assessment",
         ],
         cwd=ROOT,
         check=True,
@@ -164,9 +164,9 @@ def review(page, uid, data, cli):
         timeout=20,
     )
     page.reload()
-    for action, note in [("approve", "Comparador de teste"), ("reject", "Rejeição de teste")]:
+    for action, note in [("approve", "Test comparator"), ("reject", "Test rejection")]:
         page.locator(f'[data-action="{action}"]').first.click()
-        page.fill("#decision [name=actor]", "Teste B")
+        page.fill("#decision [name=actor]", "Test B")
         page.fill("#decision [name=note]", note)
         page.click("#decision button")
         expect(page.locator("main")).to_contain_text(note)
@@ -174,19 +174,19 @@ def review(page, uid, data, cli):
 
 
 def navigation(page):
-    navigate(page, "descobertas")
+    navigate(page, "findings")
     for key in "ACDB":
         button = page.locator(f'[data-action="evidence"][data-key="{key}"]')
         button.click()
         expect(button).to_have_class("active")
-        expect(page.locator("main")).to_contain_text("F2 · Reanálise")
+        expect(page.locator("main")).to_contain_text("F2 · Reanalysis")
         fits(page)
-    navigate(page, "biblioteca")
-    page.fill("#query", "rodopsina")
+    navigate(page, "library")
+    page.fill("#query", "rhodopsin")
     page.click("#search button")
     expect(page.locator("#results .article").first).to_be_visible(timeout=15000)
     fits(page)
-    navigate(page, "instrumentos")
+    navigate(page, "instruments")
     page.locator('[data-action="instrument"]').first.click()
     expect(page.locator("dialog table")).to_be_visible()
     fits(page)
@@ -198,19 +198,19 @@ def navigation(page):
 
 
 def benchmark(page):
-    navigate(page, "campanhas")
+    navigate(page, "campaigns")
     page.click('[data-action="benchmark"]')
     page.select_option("#benchkey", "C")
     page.click("#benchmark button")
-    expect(page.locator("a.row").filter(has_text="Concluída")).to_have_count(4, timeout=120000)
+    expect(page.locator("a.row").filter(has_text="Completed")).to_have_count(4, timeout=120000)
     page.click('[data-action="compare"]')
     page.select_option("#cmp2", index=3)
     page.click("#compare button")
     expect(page.locator("#diff tbody tr")).to_have_count(3)
     assert set(page.locator("#diff tbody td:first-child").all_text_contents()) == {
-        "Adaptativa",
-        "Grade fixa",
-        "Aleatória",
+        "Adaptive",
+        "Fixed grid",
+        "Random",
     }
     fits(page)
     page.keyboard.press("Escape")
@@ -223,15 +223,15 @@ def scheduled(page):
     page.locator("#mission summary").last.click()
     page.fill("#cycles", "3")
     page.fill("#hours", "1")
-    expect(page.locator("#seriesInfo")).to_contain_text("Até 3 simulações")
+    expect(page.locator("#seriesInfo")).to_contain_text("Up to 3 simulations")
     page.click("#mission button[type=submit]")
     expect(page.locator("a[download]")).to_be_visible(timeout=60000)
-    expect(page.locator("main")).to_contain_text("Ciclo 1 de 3")
+    expect(page.locator("main")).to_contain_text("Cycle 1 of 3")
     page.once("dialog", lambda d: d.accept())
     page.click('[data-action="cancel-series"]')
-    expect(page.locator("#alert")).to_contain_text("2 ciclos cancelados")
-    navigate(page, "campanhas")
-    expect(page.locator("a.row").filter(has_text="Cancelada")).to_have_count(2)
+    expect(page.locator("#alert")).to_contain_text("2 cycles canceled")
+    navigate(page, "campaigns")
+    expect(page.locator("a.row").filter(has_text="Canceled")).to_have_count(2)
 
 
 def check(pw, url, folder, cli, mobile, campaign_data=None):
@@ -263,8 +263,8 @@ def check(pw, url, folder, cli, mobile, campaign_data=None):
             fits(page)
             page.click('dialog [data-action="close"]')
             uid, data = campaign_data
-            navigate(page, "campanhas")
-            page.click(f'a.row[href="#campanhas/{uid}"]')
+            navigate(page, "campaigns")
+            page.click(f'a.row[href="#campaigns/{uid}"]')
             expect(page.locator("a[download]")).to_be_visible()
             fits(page)
             page.click(f'a[href="#matrix/{uid}"]')
@@ -274,22 +274,22 @@ def check(pw, url, folder, cli, mobile, campaign_data=None):
         if not mobile:
             review(page, uid, data, cli)
         else:
-            navigate(page, "revisao")
+            navigate(page, "review")
             page.select_option("#choose", uid)
-            expect(page.locator("main")).to_contain_text("Comparador de teste")
-            expect(page.locator("main")).to_contain_text("Rejeição de teste")
+            expect(page.locator("main")).to_contain_text("Test comparator")
+            expect(page.locator("main")).to_contain_text("Test rejection")
             fits(page)
         navigation(page)
         if not mobile:
             benchmark(page)
             scheduled(page)
-        navigate(page, "pesquisador")
+        navigate(page, "researcher")
         expect(page.locator(".reading .chart")).to_be_visible()
         fits(page)
         assert not errors, errors
         print(
-            f"PASS {width}px · Matrix, navegação e campanha"
-            + ("" if mobile else ", ZIP, revisão e estratégias")
+            f"PASS {width}px · Matrix, navigation and campaign"
+            + ("" if mobile else ", ZIP, review and strategies")
         )
         return uid, data
     finally:

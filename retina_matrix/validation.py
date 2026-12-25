@@ -1,4 +1,4 @@
-"""Avaliação separada. A interface de pesquisa não abre este banco nem recebe alvos."""
+"""Separate evaluation. The search interface does not open this database or receive targets."""
 
 import hashlib
 import json
@@ -29,7 +29,7 @@ def check(cond, reason):
 
 
 def parse(data):
-    """Preservar a unicidade de cada campo, inclusive em objetos aninhados."""
+    """Preserve the uniqueness of each field, including nested objects."""
 
     def unique(pairs):
         obj = dict(pairs)
@@ -66,7 +66,7 @@ def groups(train, calibration, test):
 
 
 def validate(plan):
-    """O contrato aceita estimativas pontuais, nunca alvos, estado latente ou código."""
+    """The contract accepts one-off estimates, never targets, latent status or code."""
     exact(
         plan,
         "study domain instrument endpoint unit scope source_hash model_hash target_hash permission protocol repeatability train calibration predictions limits",
@@ -116,7 +116,7 @@ def validate(plan):
 
 
 def evaluate(plan, truth):
-    """Uma linha por medida. Reamostrar unidades inteiras com peso igual."""
+    """One line per measure. Resample whole units with equal weight."""
     validate(plan)
     exact(truth, "study domain instrument endpoint unit observations")
     for k in "study domain instrument endpoint unit".split():
@@ -151,7 +151,7 @@ def evaluate(plan, truth):
     check(n >= 2, "Menos de duas unidades com previsões.")
     errors = [np.asarray(by_group[g])[:, 0] for g in sorted(by_group)]
     a = np.array([np.mean(by_group[g], axis=0) for g in sorted(by_group)])
-    # As métricas são condicionais às previsões registradas e aos casos avaliáveis.
+    # The metrics are conditional on the recorded predictions and the evaluable cases.
     a = np.column_stack((a, a[:, 1] - a[:, 0]))
     means = a.mean(axis=0)
     rng = np.random.default_rng(3001)
@@ -201,7 +201,7 @@ def evaluate(plan, truth):
 
 @contextmanager
 def ledger(path):
-    """Banco do custodiante. O diretório pai deve ser privado e externo à publicação."""
+    """The parent directory must be private and external to the publication."""
     path = Path(path)
     if not path.exists():
         path.touch(mode=0o600, exist_ok=False)
@@ -289,7 +289,7 @@ def read(con, uid):
 
 
 def target_digest(truth):
-    # Compromisso do custodiante, independente do nome da campanha e da ordem de entrada.
+    # Commitment of the custodian, regardless of the name of the campaign and the order of entry.
     exact(truth, "study domain instrument endpoint unit observations")
     observations = truth["observations"]
     check(isinstance(observations, list) and observations, "Reserva vazia.")

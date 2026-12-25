@@ -1,0 +1,10 @@
+file	url	sha256
+supplementary-table-1.csv	https://raw.githubusercontent.com/octantbio/rho-dms/824c066e9130ae921c8d0bd80c34f12050a6cef8/paper/supplementary-table-1.csv	36f6ea2982859321057e3d595cb6eb86a6e23d3d33dad318b8ab4f715fff9be9
+Roushar_McKee_2022.csv	https://raw.githubusercontent.com/octantbio/rho-dms/824c066e9130ae921c8d0bd80c34f12050a6cef8/data/Roushar_McKee_2022.csv	421c64cc8594e74ff970f3125ff397bfcc2d0f3d2e724afe879ce12968916404
+5W0P.pdb	https://files.rcsb.org/download/5W0P.pdb	17956ff74932fa2d193062dfa8614540cc21cecf71671985d7f693ede22a5d2d
+RHO.pdb	https://alphafold.ebi.ac.uk/files/AF-P08100-F1-model_v6.pdb	66e377efef971e8869fa4c24597263544ce6d3e3595903deade7d43acab27f21
+AAindex2	https://www.genome.jp/ftp/db/community/aaindex/aaindex2	d3eb30c075452aa737b111a3d127358d0b669d0e847fca967b253a05c7796aa9
+AAindex1	https://www.genome.jp/ftp/db/community/aaindex/aaindex1	560f102dbee8ca9837186c4b2b93e253ea6efc58c88617234cef4e54bd61f676
+McKee.pdf	https://pmc-oa-opendata.s3.amazonaws.com/PMC8649220.1/mmc1.pdf	8e4ce23ad5441036a6d14944b956378c27a8e473317be14e94c37cc0539d88cf
+Roushar.pdf	https://pmc-oa-opendata.s3.amazonaws.com/PMC9399271.1/mmc1.pdf	97243b82ab66d38ae63d02822a57eb8d839476c21cd77b80379705bd0a25cb41
+DMS_er_stress_basal_model_results_Fig4.tsv	https://raw.githubusercontent.com/octantbio/rho-dms/824c066e9130ae921c8d0bd80c34f12050a6cef8/data/DMS_er_stress_basal_model_results_Fig4.tsv	ee00922d348aca1546ff852f13f555c2f190ee008ee00a7211342e8e06c25d9f

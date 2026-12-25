@@ -1,0 +1,11 @@
+parameter,inferior,superior,unit,class,provenance
+G,0.1,2.0,normalized / tau when rate,assumed; physiologically unidentifiable,docs/phase4/PROTOCOLS/METABOLISM.md
+L,0.1,2.0,normalized / tau when rate,assumed; physiologically unidentifiable,docs/phase4/PROTOCOLS/METABOLISM.md
+Ntotal,0.2,2.0,normalized / tau when rate,assumed; physiologically unidentifiable,docs/phase4/PROTOCOLS/METABOLISM.md
+oxidized,0.2,0.9,normalized / tau when rate,assumed; physiologically unidentifiable,docs/phase4/PROTOCOLS/METABOLISM.md
+vG,0.1,1.0,normalized / tau when rate,assumed; physiologically unidentifiable,docs/phase4/PROTOCOLS/METABOLISM.md
+vL,0.1,1.0,normalized / tau when rate,assumed; physiologically unidentifiable,docs/phase4/PROTOCOLS/METABOLISM.md
+vO,0.1,1.0,normalized / tau when rate,assumed; physiologically unidentifiable,docs/phase4/PROTOCOLS/METABOLISM.md
+demand,0.05,0.5,normalized / tau when rate,assumed; physiologically unidentifiable,docs/phase4/PROTOCOLS/METABOLISM.md
+yield,1.0,3.0,normalized / tau when rate,assumed; physiologically unidentifiable,docs/phase4/PROTOCOLS/METABOLISM.md
+vR,0.01,0.2,normalized / tau when rate,assumed; physiologically unidentifiable,docs/phase4/PROTOCOLS/METABOLISM.md

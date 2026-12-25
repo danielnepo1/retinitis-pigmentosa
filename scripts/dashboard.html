@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en-US">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Retinitis Pigmentosa Research Library</title>
+<style>
+:root{--paper:#f4f7f6;--card:white;--text:#132f3c;--muted:#425d69;--border:#c5d4d5;--teal:#075e58;--link:#075ba1;--label:#def1ec;--warning:#8e4317;--size:18px}
+body.night{--paper:#081720;--card:#112732;--text:#fafbf6;--muted:#ccdde1;--border:#51717a;--teal:#8ee9d8;--link:#8ccaff;--label:#173c40;--warning:#ffcb86}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:var(--size)/1.54 system-ui,sans-serif;overflow-wrap:anywhere}
+header{background:#0c2d3c;color:white;border-bottom:5px solid #36c3ab}
+.wrap{width:min(1120px,92%);margin:auto}header .wrap{padding:1.65em 0 1.15em}
+.flex{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.55em}
+.badge{font-size:.81em;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:#ace9de}
+h1,h2{line-height:1.18;letter-spacing:-.025em}h1{font-size:clamp(2em,5vw,3.3em);margin:.4em 0 .2em}
+h2{font-size:1.28em;margin:.5em 0 .55em}p{max-width:82ch;margin:.45em 0 .65em}
+a{color:var(--link);font-weight:650;text-decoration-thickness:1px;text-underline-offset:.15em}
+button,select,input{font:inherit;color:var(--text);background:var(--card);border-radius:.42em;border:1px solid var(--border);padding:.57em .8em;max-width:100%;min-width:0}
+button,summary,select{cursor:pointer}button{font-weight:680}button[aria-pressed=true],button:hover{background:var(--teal);color:var(--card)}
+:focus-visible{outline:4px solid #f29739;outline-offset:3px}header button{font-size:.92em;background:transparent;border-color:#80aaa9;color:white}
+header button:hover{background:white;color:#0c2d3c}
+nav,.actions,.tags{display:flex;flex-wrap:wrap;gap:.45em}
+nav{margin:1.3em 0 1em}nav button{flex:auto}nav b{font-weight:450;margin-left:.5em}
+#search{display:grid;grid-template-columns:2fr 1fr auto;gap:.65em;align-items:end}label{font-size:.93em;font-weight:690}input,select{width:100%;margin-top:.28em;font-weight:400;font-size:1.06em}
+#hint,.muted,summary{color:var(--muted)}#hint,.muted{font-size:.94em}
+#total{font-weight:710;margin:1em 0 .5em}
+article,aside{background:var(--card);border:1px solid var(--border);border-radius:.72em;padding:1.15em 1.35em;margin-bottom:.85em}
+aside{border-left:5px solid var(--teal);margin-top:1.2em}
+.tag{font-weight:700;color:var(--teal);background:var(--label);border-radius:.34em;padding:.2em .55em;font-size:.86em}
+.alert{color:var(--warning);font-weight:700}summary{font-weight:680;text-decoration:underline;text-underline-offset:.18em;padding:.24em 0}
+details{margin-top:.55em}details p{font-size:.95em}
+.links{display:flex;flex-wrap:wrap;gap:.6em 1.05em;margin-top:.68em}footer{border-top:1px solid var(--border);margin-top:2em;padding:1em 0 3em}button:disabled{opacity:.5;cursor:auto}
+@media(max-width:720px){#search{grid-template-columns:1fr}article,aside{padding:.86em}nav button{flex:1 0 43%;font-size:.96em}nav b{display:block;margin:0}.actions{gap:.3em}}
+@media print{button,nav,#search{display:none}article{break-inside:avoid}}
+
+nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.42em}
+nav button{font-size:.93em;line-height:1.25;padding:.6em .38em}nav b{display:block;margin:0;font-size:.91em}
+header .wrap{padding:1em 0}h1{font-size:clamp(2em,4vw,2.7em);margin:.22em 0}
+button.jump{font-size:.9em;text-align:left;padding:.38em .6em;font-weight:620;line-height:1.28}
+article>button.jump{margin-top:.72em}.focus{background:var(--label);padding:.85em 1.1em;margin-top:.9em;border-radius:.6em;border-left:.25em solid var(--teal)}
+.focus h2{margin-top:.15em}.focus .alert{font-size:.92em;font-weight:570}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 1em;position:relative;padding-top:1em}
+.cols:before{content:'';position:absolute;left:50%;top:0;height:1em;border-left:2px solid var(--border)}
+.cols section{position:relative;padding:.95em .15em .75em;border-top:2px solid var(--border)}
+.cols section:before{position:absolute;top:-.31em;left:.25em;content:'';width:.55em;height:.55em;background:var(--teal);border-radius:50%}
+.cols h3{margin:.05em 0 .5em;font-size:.93em;color:var(--teal)}
+.barrow{display:grid;grid-template-columns:12.5em 1fr 10.5em;align-items:center;gap:.64em;font-variant-numeric:tabular-nums;font-size:.9em;padding:.18em 0}
+.track{display:block;background:var(--label);border-radius:5px;overflow:hidden}.track span{background:var(--teal);display:block;height:.65em}
+@media(max-width:860px){nav{grid-template-columns:repeat(2,minmax(0,1fr))}nav button{font-size:.89em}nav b{display:inline;margin-left:.32em}.cols{grid-template-columns:1fr}.barrow{grid-template-columns:1fr auto;gap:.1em}.track{grid-row:2;grid-column:1 / -1;margin-bottom:.45em}}
+@media(max-width:380px){nav button{font-size:.8em}}
+</style>
+<header><div class="wrap"><div class="flex"><span class="badge">Research library &nbsp; / &nbsp; Dec 24, 2026</span>
+<div class="actions"><button id="topic">Dark mode</button><button id="smaller" aria-label="Decrease text size">A−</button><button id="larger" aria-label="Increase text size">A+</button></div></div>
+<h1>Retinitis pigmentosa</h1><p>26,169 publications and 341 study records. Explore connections on the map or choose a collection. Search works offline.</p></div></header>
+<main class="wrap"><aside><strong>Is there a cure?</strong>
+<p>Treatment is available for a subgroup with variants in both copies of RPE65 and sufficient viable retinal cells. None of the evidence reviewed demonstrates a cure for all forms of retinitis pigmentosa.</p>
+<details><summary>How to interpret this research</summary><p>Restoring function, slowing degeneration and rebuilding lost circuits are distinct goals. A research priority is to determine whether protecting cones adds lasting benefit to treatment of the underlying cause while the retina still functions. Clinical efficacy of this combination has not been established.</p><p>The index includes 16,589 records from the main search, 1,970 from the supplementary search and 270 background references. The expanded search added 7,340 publications and 11 records on other diseases. The 38 evidence summaries cover selected studies, including reviews and animal research. Trial registration alone does not establish efficacy or availability. Check the original registry for current status.</p>
+<a href="https://www.gov.br/anvisa/pt-br/assuntos/sangue/terapias-avancadas/ensaios-clinicos-autorizados/cartas-de-aprovacao/carta-de-aprovacao-luxturna.pdf/@@download/file" rel="noopener noreferrer" target="_blank">ANVISA letter (PDF, Portuguese)</a></details></aside>
+__PHASE5__
+__PHASE3__
+<nav aria-label="Collections" id="tabs"></nav>
+<div id="search"><label>Search this collection<input id="q" type="search" autocomplete="off"></label><label>Filter by <span id="label"></span><select id="f"></select></label><button id="clear">Clear</button></div>
+<p id="hint"></p><div id="total" aria-live="polite"></div>
+<div id="list"></div><div class="flex"><button id="previous">← Previous</button><button id="top">Back to search</button><button id="next">Next →</button></div>
+<footer><p>Public sources include PubMed, ClinicalTrials.gov, Orphadata, UniProt, GEO, CELLxGENE, HGNC, PubChem and ChEMBL. No personal patient data. See the report and methods in the repository for limitations.</p></footer>
+<noscript>Open this file in a browser with JavaScript enabled or consult the CSV files in the repository.</noscript></main>
+<script id="base" type="application/json">__DATA__</script>
+<script id="phase2" type="application/json">__EXTRA__</script>
+<script>
+const $=x=>document.getElementById(x),data=JSON.parse($('base').textContent),fmt=n=>n.toLocaleString('en-US');
+const types=['Evidence','Genes','Studies','Publications'],labels=['topic','module','status','collection'];
+const tips=['Read the design and limitations of each study. Several papers may describe the same participants.','The 98 Orphanet entries include two candidates. Each gene belongs to a working module. GO terms describe functions without proving causation.','This broad search includes related conditions. A study with no tabulated results may have a publication. Search for Brazil to find studies with sites in that country.','Search by title, first author, journal, year, type, DOI, PMID or NCT. Original publication titles are preserved. Twenty records carry retraction flags. Some 2027 issues were already available in 2026.'];
+const examples=['e.g. RPE65, cones, jCell, PIONEER','e.g. USH2A, cilium, RNU4-2','e.g. NCT05537220, RPGR, Brazil','e.g. retinitis pigmentosa, 28712537'];
+const status={COMPLETED:'Completed',TERMINATED:'Terminated early',WITHDRAWN:'Withdrawn',ACTIVE_NOT_RECRUITING:'Active, not recruiting',RECRUITING:'Recruiting',NOT_YET_RECRUITING:'Not yet recruiting',ENROLLING_BY_INVITATION:'By invitation only',SUSPENDED:'Suspended',UNKNOWN:'Unknown status',APPROVED_FOR_MARKETING:'Marketing approval recorded',NO_LONGER_AVAILABLE:'No longer available',primary:'Main search',supplementary:'Supplementary search',reference:'Related references'};
+const normal=s=>s.toString().normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+let tab=0,page=0,size=18,indices=[],texts=[],lim=12;
+function node(tag,parent,txt,cls){let n=document.createElement(tag);if(txt!=null)n.textContent=txt;if(cls)n.className=cls;parent.append(n);return n}
+function field(p,label,v){if(!v)return;let q=node('p',p);node('strong',q,label+' ');q.append(document.createTextNode(v))}
+function details(p,t){let d=node('details',p);node('summary',d,t);return d}
+function link(p,u,t){if(!/^https:\/\//.test(u))return;let a=node('a',p,t);a.href=u;a.target='_blank';a.rel='noopener noreferrer'}
+function pmid(n){return 'https://pubmed.ncbi.nlm.nih.gov/'+n+'/'}
+function tag(p,t){if(t)node('span',p,t,'tag')}
+function pmids(p,ids){if(!ids)return;let r=node('div',p,null,'links');for(const n of ids.match(/\d+/g)||[])if(n!=='28442540')link(r,pmid(n),'PMID '+n)}
+__MAP__
+function card(x){
+ let c=node('article',$('list')),r=node('div',c,null,'tags'),d;
+ if(tab>=4)cardExtra(c,r,x);
+ if(tab===0){tag(r,x.id);tag(r,x.topic);tag(r,x.design);node('h2',c,x.study);node('p',c,x.finding);field(c,'Limitation',x.limit);field(c,'Population',x.population);field(c,'Outcome',x.outcome);
+ let l=node('div',c,null,'links');for(let u of x.source.split(' '))link(l,u,u.includes('pubmed.')?'PMID '+u.split('/')[3]:u.includes('clinicaltrials.gov')?u.split('/')[4]:'External report')}
+ if(tab===1){tag(r,x.module);node('h2',c,x.symbol+' · '+x.name);if(x.relationship.startsWith('Candidate'))node('p',c,'Orphanet candidate. Check the primary evidence.','alert');field(c,'Module hypothesis',x.hypothesis);field(c,'Limitation',x.limit);
+ node('p',c,x.main_titles+' title(s) with this exact symbol in the main search, excluding flagged retractions.','muted');
+ d=details(c,'Functions and references');field(d,'Original classification',x.relationship);field(d,'GO processes',x.GO_process);field(d,'GO location',x.GO_location);field(d,'GO functions',x.GO_function);
+ if(x.symbol==='AHI1')node('p',d,'PMID 28442540 listed by Orphanet could not be retrieved.');
+ if(x.symbol==='IDH3A')node('p',d,'The linked publication reports causal evidence despite the candidate label in the database.');
+ link(d,x.url,x.uniprot?'UniProt '+x.uniprot:'Orphanet');if(x.pmid_orphanet){node('p',d,'Source listed by Orphanet');pmids(d,x.pmid_orphanet)}node('p',d,'Module references');pmids(d,x.references)}
+ if(tab===2){tag(r,status[x.state]||x.state);tag(r,x.phase);tag(r,x.type);node('h2',c,x.title);field(c,'Interventions',x.interventions);field(c,'Results tabulated in the registry',x.results==='yes'?'Yes':'No');field(c,'Updated',x.updated);field(c,'Related summaries',x.evidence);
+ d=details(c,'Outcomes, design and references');field(d,'Primary outcomes',x.primary);field(d,'Participants',x.enrollment+' '+x.count);field(d,'Allocation',x.allocation);field(d,'Masking',x.masking);field(d,'Conditions',x.conditions);field(d,'Sponsor',x.sponsor);field(d,'Countries',x.countries);field(d,'Reason for termination',x.reason_stopped);
+ if(x.pmid){node('p',d,'Automatic links may include protocols or animal models.');pmids(d,x.pmid)}link(node('div',c,null,'links'),x.url,x.nct+' ↗')}
+ if(tab===3){let [id,year,web,t,author,j,pt,doi,cat,ret,nct,pmc]=x;tag(r,year);tag(r,status[cat]);if(pt.includes('Preprint'))tag(r,'Preprint');if(ex.themes[id])field(c,'Topic',ex.themes[id].replaceAll('_',' '));if(web&&web!==year)tag(r,'Online in '+web);if(ret==='yes')node('strong',c,'Retraction flagged. Do not infer efficacy from this record.','alert');node('h2',c,t);node('p',c,[author,j,pt].filter(Boolean).join(' · '),'muted');field(c,'Registry records mentioned',nct);
+ let l=node('div',c,null,'links');link(l,pmid(id),'PMID '+id);if(doi)link(l,'https://doi.org/'+doi,doi);if(pmc)link(l,'https://pmc.ncbi.nlm.nih.gov/articles/'+pmc+'/',pmc)}
+}
+function filterKey(x){return [x.topic,x.module,x.state,x[8],x.objective,x.evidence,x.area,x.group,x.result,x.type][tab]}
+function renderCards(){
+ let start=page*lim,n=indices.length;$('total').textContent=n?fmt(start+1)+' to '+fmt(Math.min(start+lim,n))+' of '+fmt(n)+' results':'No results. Try a shorter term or clear the filter.';
+ $('list').replaceChildren();if(tab===9){mapCard();return}$('previous').parentElement.hidden=false;$('previous').parentElement.style.display='';indices.slice(start,start+lim).forEach(i=>card(data[tab][i]));$('previous').disabled=!page;$('next').disabled=start+lim>=n}
+function search(){page=0;let f=$('f').value,terms=normal($('q').value).trim().split(/\s+/);indices=[];data[tab].forEach((x,i)=>{if((!f||filterKey(x)===f)&&terms.every(t=>texts[i].includes(t)))indices.push(i)});renderCards()}
+function selectTab(i){tab=i;$('q').value='';$('q').placeholder=examples[i];$('label').textContent=labels[i];$('hint').textContent=tips[i];
+ [...$('tabs').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(+b.dataset.tab===i)));let sel=$('f');sel.replaceChildren(new Option('All',''));[...new Set(data[i].map(filterKey))].sort().forEach(s=>sel.add(new Option(status[s]||s,s)));
+ texts=data[i].map(x=>normal(Object.values(x).join(' ')+' '+(i===3?(ex.themes[x[0]]||''):i===9?nameFor(x)+' '+(titles.get(x.name)||''):'')));search()}
+[9,4,5,6,7,0,1,2,3,8].forEach(i=>{let b=node('button',$('tabs'),types[i]);b.dataset.tab=i;node('b',b,fmt(data[i].length));b.onclick=()=>selectTab(i)});
+$('q').oninput=search;$('f').onchange=search;$('clear').onclick=()=>{selectTab(tab);$('q').focus()};
+$('topic').onclick=()=>{$('topic').textContent=document.body.classList.toggle('night')?'Light mode':'Dark mode'};
+for(let [id,k] of [['smaller',-2],['larger',2]])$(id).onclick=()=>{size=Math.max(16,Math.min(32,size+k));document.body.style.setProperty('--size',size+'px')};
+$('top').onclick=()=>{$('q').focus();$('tabs').scrollIntoView()};
+for(let [id,k] of [['previous',-1],['next',1]])$(id).onclick=()=>{page+=k;renderCards();$('total').tabIndex=-1;$('total').focus();$('total').scrollIntoView()};
+selectTab(9);
+</script></html>

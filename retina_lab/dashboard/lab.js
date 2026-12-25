@@ -3,13 +3,23 @@ const $ = (q) => document.querySelector(q);
 const main = $("main"),
   modal = $("dialog");
 const pages = {
-  bancada: ["Bancada", "microscope"],
-  projetos: ["Projetos", "folders"],
-  experimentos: ["Experimentos", "flask-conical"],
-  analises: ["Análises", "chart-no-axes-combined"],
-  caderno: ["Caderno", "notebook-text"],
+  bench: ["Bench", "microscope"],
+  projects: ["Projects", "folders"],
+  experiments: ["Experiments", "flask-conical"],
+  analyses: ["Analyses", "chart-no-axes-combined"],
+  notebook: ["Notebook", "notebook-text"],
 };
 const icons = {
+  "Sample preparation": "pipette",
+  "Culture and organoids": "blend",
+  Proteins: "scan",
+  Microscopy: "microscope",
+  Metabolism: "activity",
+  "Genomics and RNA": "dna",
+  Electrophysiology: "activity",
+  "Retinal imaging": "scan-eye",
+  "Functional vision": "orbit",
+  "Scientific computing": "cpu",
   "Preparação de amostras": "pipette",
   "Cultura e organoides": "blend",
   Proteínas: "scan",
@@ -22,18 +32,18 @@ const icons = {
   "Computação científica": "cpu",
 };
 const names = {
-  trafego: "Tráfego",
-  sinal: "Sinalização",
-  abundancia: "Abundância",
+  trafego: "Trafficking",
+  sinal: "Signaling",
+  abundancia: "Abundance",
   A: "ATP",
-  N: "Fração NAD+",
-  marcador: "Marcador",
-  sobrevivencia: "Sobrevivência",
-  cenario: "Cenário",
+  N: "NAD+ fraction",
+  marcador: "Marker",
+  sobrevivencia: "Survival",
+  cenario: "Scenario",
   rival: "Rival",
-  controle: "Controle",
+  controle: "Control",
 };
-const labels = { A: "Rodopsina", B: "Energia", C: "Glia" };
+const labels = { A: "Rhodopsin", B: "Energy", C: "Glia" };
 const colors = { cenario: "#00897b", controle: "#637289", rival: "#8657c9" };
 const esc = (x) =>
   String(x)
@@ -42,7 +52,7 @@ const esc = (x) =>
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
 const fmt = (n) =>
-  n == null ? "—" : n.toLocaleString("pt-BR", { maximumFractionDigits: 5 });
+  n == null ? "—" : n.toLocaleString("en-US", { maximumFractionDigits: 5 });
 const icon = (name) =>
   `<svg class="ic" aria-hidden="true"><use href="icons.svg#${name}"/></svg>`;
 const btn = (text, action, img = "arrow-right", cl = "btn", id = "") =>
@@ -51,20 +61,28 @@ const go = (text, path) =>
   `<a class="link" href="#${path}">${text} ${icon("arrow-right")}</a>`;
 const raw = (title, data) =>
   `<details><summary>${title}</summary><pre>${esc(JSON.stringify(data, null, 2))}</pre></details>`;
-const statusTag = (s) =>
-  `<span class="status ${s === "BLOQUEADO" ? "block" : s === "SINTÉTICO" ? "syn" : ""}">${s[0] + s.slice(1).toLowerCase()}</span>`;
+const statusTag = (status) => {
+  const s = {
+    BLOQUEADO: "BLOCKED",
+    SINTÉTICO: "SYNTHETIC",
+    EXPLORATÓRIO: "EXPLORATORY",
+    REANÁLISE: "REANALYSIS",
+  }[status] ?? status;
+  return `<span class="status ${s === "BLOCKED" ? "block" : s === "SYNTHETIC" ? "syn" : ""}">${esc(s[0] + s.slice(1).toLowerCase())}</span>`;
+};
 const section = (title, right = "") =>
   `<div class="section"><h2>${title}</h2>${right}</div>`;
 const head = (title, subtitle, right = "") =>
   `<div class="topline"><div><h1>${title}</h1><p>${subtitle}</p></div>${right}</div>`;
+const factorNames = { lacuna: "Gap", discriminacao: "Discrimination", dados: "Data", economia: "Savings", reproducao: "Reproducibility" };
 const dl = (pairs) =>
   `<dl>${Object.entries(pairs)
-    .map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v ?? "Não definido")}</dd>`)
+    .map(([k, v]) => `<dt>${esc(factorNames[k] || k)}</dt><dd>${esc(v ?? "Undefined")}</dd>`)
     .join("")}</dl>`;
-const newButton = () => btn("Novo experimento", "design", "plus");
+const newButton = () => btn("New experiment", "design", "plus");
 let db,
   timer,
-  filter = "Todos",
+  filter = "All",
   version = 0,
   queue = [],
   busy = false;
@@ -78,13 +96,13 @@ async function api(route = "", body) {
   const options = body
     ? {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: { "X-Retina-English": "1", "Content-Type": "application/json" },
         body: JSON.stringify(body),
       }
-    : {};
+    : { headers: { "X-Retina-English": "1" } };
   const response = await fetch("/api" + route, options);
   const data = await response.json();
-  if (!response.ok) throw Error(data.error || "Falha na execução");
+  if (!response.ok) throw Error(data.error || "Run failed");
   return data;
 }
 function fail(error) {
@@ -92,7 +110,7 @@ function fail(error) {
   else notify(error.message);
 }
 function openDialog(title, html) {
-  modal.innerHTML = `<div class="topline"><h2 id="modal-title">${title}</h2><button aria-label="Fechar" data-action="close" class="iconBtn">${icon("x")}</button></div>${html}<p role="alert" class="error"></p>`;
+  modal.innerHTML = `<div class="topline"><h2 id="modal-title">${title}</h2><button aria-label="Close" data-action="close" class="iconBtn">${icon("x")}</button></div>${html}<p role="alert" class="error"></p>`;
   if (!modal.open) modal.showModal();
   modal.scrollTop = 0;
 }
@@ -105,10 +123,10 @@ function hero() {
       <g opacity=".85"><circle cx="896" cy="125" r="35"/><circle cx="896" cy="125" r="43" stroke-dasharray="1 4" stroke-width="3"/>
       <path d="M921 101l48-48h69m-333 125-37 37h-59"/><circle cx="1038" cy="53" r="3" fill="white"/><circle cx="609" cy="215" r="3" fill="white"/></g>
     </svg>
-    <div class="label"><i class="led"></i>Projeto ativo</div>
-    <h1>Retinose pigmentar</h1>
-    <div class="stats"><span>${icon("dna")}${keys.length} linhas de pesquisa</span><span>${icon("microscope")}${db.instruments.filter((i) => i.operational).length} instrumentos ativos</span><span>${icon("database")}${db.ledger.registro.length} registros</span></div>
-    <div class="actions">${btn("Novo experimento", "design", "plus", "btn light")}<a class="btn ghost" href="#projetos">Ver projeto ${icon("arrow-up-right")}</a></div>
+    <div class="label"><i class="led"></i>Active project</div>
+    <h1>Retinitis pigmentosa</h1>
+    <div class="stats"><span>${icon("dna")}${keys.length} research areas</span><span>${icon("microscope")}${db.instruments.filter((i) => i.operational).length} active instruments</span><span>${icon("database")}${db.ledger.registro.length} records</span></div>
+    <div class="actions">${btn("New experiment", "design", "plus", "btn light")}<a class="btn ghost" href="#projects">View project ${icon("arrow-up-right")}</a></div>
   </section>`;
 }
 function cards() {
@@ -116,10 +134,10 @@ function cards() {
     .map(
       (k) => `
   <button class="card" data-action="line" data-id="${k}" style="--accent:var(--${{ A: "teal", B: "blue", C: "violet" }[k]})">
-    <img alt="" class="art" src="${k}.webp"><span class="tag">Experimento ${k}</span>
+    <img alt="" class="art" src="${k}.webp"><span class="tag">Experiment ${k}</span>
     <div><h3>${db.lines[k].title} ${icon("arrow-up-right")}</h3>
     <p>${db.lines[k].hypothesis}</p>
-    <span class="meta">${icon("microscope")}${db.protocols[k].instrument_ids.length} instrumentos <b>·</b> ${icon("file-text")}Protocolo v1.0</span></div>
+    <span class="meta">${icon("microscope")}${db.protocols[k].instrument_ids.length} instruments <b>·</b> ${icon("file-text")}Protocol v1.0</span></div>
   </button>`,
     )
     .join("")}</div>`;
@@ -128,9 +146,9 @@ function instruments() {
   const search = $("#search").value.toLowerCase();
   const list = db.instruments.filter(
     (i) =>
-      (filter === "Todos" ||
-        (filter === "Ativos" && i.operational) ||
-        (filter === "Bloqueados" && !i.operational)) &&
+      (filter === "All" ||
+        (filter === "Active" && i.operational) ||
+        (filter === "Blocked" && !i.operational)) &&
       (i.name + " " + i.station + " " + i.observable)
         .toLowerCase()
         .includes(search),
@@ -139,22 +157,22 @@ function instruments() {
     list
       .map(
         (i) => `<button class="listRow" data-action="device" data-id="${i.id}">
-    <span class="symbol">${icon(icons[i.station])}</span><div><strong>${i.name}</strong><small>${i.station}</small></div>
+    <span class="symbol">${icon(icons[i.station] || "microscope")}</span><div><strong>${i.name}</strong><small>${i.station}</small></div>
     ${statusTag(i.status)}${icon("chevron-right")}</button>`,
       )
-      .join("") || '<div class="pad">Nenhum instrumento encontrado.</div>';
+      .join("") || '<div class="pad">No instruments found.</div>';
 }
 function bench() {
   main.innerHTML =
     hero() +
-    section("Linhas de pesquisa", go("Ver experimentos", "experimentos")) +
+    section("Research areas", go("View experiments", "experiments")) +
     cards() +
     section(
-      "Instrumentos virtuais",
-      `<div class="tabs">${["Todos", "Ativos", "Bloqueados"].map((f) => btn(f, "filter", "", f === filter ? "active" : "", f)).join("")}</div>`,
+      "Virtual instruments",
+      `<div class="tabs">${["All", "Active", "Blocked"].map((f) => btn(f, "filter", "", f === filter ? "active" : "", f)).join("")}</div>`,
     ) +
-    `<div class="filters"><input id="search" type="search" aria-label="Buscar instrumentos" placeholder="Buscar instrumento ou estação"></div><div class="panel" id="catalog"></div>
-   <p style="margin-top:14px"><small>As ilustrações são conceituais. A estação de computação e a fila ficam em Experimentos.</small></p>`;
+    `<div class="filters"><input id="search" type="search" aria-label="Search instruments" placeholder="Search instruments or stations"></div><div class="panel" id="catalog"></div>
+   <p style="margin-top:14px"><small>Conceptual illustrations. Find the computing station and the queue under Experiments.</small></p>`;
   $("#search").oninput = instruments;
   instruments();
 }
@@ -164,46 +182,46 @@ function device(id) {
   let action = "";
   if (key)
     action = btn(
-      "Configurar experimento " + key,
+      "Configure experiment " + key,
       "design",
       "settings-2",
       "btn",
       key,
     );
   else if (i.operational)
-    action = `<a class="btn" href="#analises/${{ rous: "A", ratio: "B", rna: "C" }[id]}">Ver reanálise ${icon("arrow-right")}</a>`;
+    action = `<a class="btn" href="#analyses/${{ rous: "A", ratio: "B", rna: "C" }[id]}">View reanalysis ${icon("arrow-right")}</a>`;
   openDialog(
     i.name,
     `${statusTag(i.status)}<p>${i.station}</p>
    ${
      i.operational
        ? dl({
-           Observável: names[i.observable] || i.observable,
-           Unidade: i.unit,
-           Capacidade: i.capacity + (key ? " amostras" : " registros"),
-           Resolução: i.resolution,
-           Faixa: i.dynamic_range?.join(" a "),
-           "Limite de detecção": i.lod,
-           "Erro máximo": i.uncertainty,
-           "Duração virtual": i.duration
-             ? i.duration + " turno por lote"
-             : "Leitura de arquivo",
+           Observable: names[i.observable] || i.observable,
+           Unit: i.unit,
+           Capacity: i.capacity + (key ? " samples" : " records"),
+           Resolution: i.resolution,
+           Range: i.dynamic_range?.join(" to "),
+           "Limit of detection": i.lod,
+           "Maximum error": i.uncertainty,
+           "Virtual duration": i.duration
+             ? i.duration + " shift per batch"
+             : "File input",
          })
        : ""
    }
-   <strong>${i.operational ? "Fonte e configuração" : "Requisito para ativação"}</strong><p style="overflow-wrap:anywhere">${i.source}</p>${action}`,
+   <strong>${i.operational ? "Source and configuration" : "Activation requirement"}</strong><p style="overflow-wrap:anywhere">${i.source}</p>${action}`,
   );
 }
 function evidence(k) {
   const line = db.lines[k];
-  return `<p><strong>${line.hypothesis}</strong></p>${dl({ "A favor": line.support, "Em contrário": line.against, Lacuna: line.missing })}
-    <div class="actions">${btn("Configurar simulação", "design", "settings-2", "btn", k)}${go("Ver reanálise", "analises/" + k)}</div>`;
+  return `<p><strong>${line.hypothesis}</strong></p>${dl({ "Supporting evidence": line.support, "Contrary evidence": line.against, Gap: line.missing })}
+    <div class="actions">${btn("Configure simulation", "design", "settings-2", "btn", k)}${go("View reanalysis", "analyses/" + k)}</div>`;
 }
 function projects() {
   main.innerHTML =
     head(
-      "Retinose pigmentar",
-      "Projeto ativo · Evidências e hipóteses das Fases 1 a 5",
+      "Retinitis pigmentosa",
+      "Active project · Evidence and hypotheses from Phases 1–5",
       newButton(),
     ) +
     keys
@@ -212,29 +230,29 @@ function projects() {
           `<article class="panel pad"><h3>${k} · ${db.lines[k].title}</h3>${evidence(k)}</article>`,
       )
       .join("") +
-    section("Próximas investigações") +
-    `<div class="panel pad"><p>Prioridade de investigação em 30 pontos. Cada fator recebe de 0 a 3. Um valor maior em economia indica menor custo. A pontuação não mede eficácia.</p>${raw("Pesos da soma", db.weights)}
+    section("Next investigations") +
+    `<div class="panel pad"><p>Research priority out of 30 points. Each factor scores 0–3. A higher savings score indicates lower cost. The score does not measure efficacy.</p>${raw("Weights in the sum", db.weights)}
    ${db.planner.map((r) => `<details><summary>${r.score}/30 · ${r.title}</summary><p>${statusTag(r.status)} ${r.reason}</p>${dl(r.factors)}</details>`).join("")}</div>` +
-    section("Hipóteses históricas") +
+    section("Earlier hypotheses") +
     `<div class="panel pad">${db.ledger.hipoteses.map((h) => `<details><summary>${h.id}</summary><p>${h.motivo}</p><small>PMID · ${h.pmids}</small></details>`).join("")}</div>`;
 }
 function design(k = "A", p = null) {
   p = p || db.protocols[k];
   openDialog(
-    "Novo experimento",
+    "New experiment",
     `<form id="design">
-    <label>Linha de pesquisa<select id="key">${keys.map((id) => `<option value="${id}" ${k === id ? "selected" : ""}>${id} · ${db.lines[id].title}</option>`).join("")}</select></label>
-    ${statusTag("SINTÉTICO")}<p>${p.research_question}</p>
-    ${k === "B" ? `<label>Mecanismo<select id="mech">${["M0 · Simples", "M1 · Carbono", "M2 · Redox", "M3 · Combinado", "M4 · Capacidade"].map((v, i) => `<option value="M${i}" ${p.mechanism === "M" + i ? "selected" : ""}>${v}</option>`).join("")}</select></label>` : ""}
-    <label>${p.intervention_or_parameter_change.name} (0 a ${k === "B" ? "1" : "0,5"})<input id="strength" type="number" step="any" min="0" max="${k === "B" ? 1 : 0.5}" required value="${p.intervention_or_parameter_change.strength}"></label>
-    <div class="duo"><label>Réplicas virtuais<input type="number" min="2" max="32" id="replicas" value="${p.resource_budget.replicas}" required></label>
-    <label>Semente<input type="number" min="0" max="2147483647" id="seed" value="${p.seed}" required></label></div>
-    <label>Observações em tempo virtual
+    <label>Research area<select id="key">${keys.map((id) => `<option value="${id}" ${k === id ? "selected" : ""}>${id} · ${db.lines[id].title}</option>`).join("")}</select></label>
+    ${statusTag("SYNTHETIC")}<p>${p.research_question}</p>
+    ${k === "B" ? `<label>Mechanism<select id="mech">${["M0 · Simple", "M1 · Carbon", "M2 · Redox", "M3 · Combined", "M4 · Capacity"].map((v, i) => `<option value="M${i}" ${p.mechanism === "M" + i ? "selected" : ""}>${v}</option>`).join("")}</select></label>` : ""}
+    <label>${p.intervention_or_parameter_change.name} (0 to ${k === "B" ? "1" : "0.5"})<input id="strength" type="number" step="any" min="0" max="${k === "B" ? 1 : 0.5}" required value="${p.intervention_or_parameter_change.strength}"></label>
+    <div class="duo"><label>Virtual replicates<input type="number" min="2" max="32" id="replicas" value="${p.resource_budget.replicas}" required></label>
+    <label>Seed<input type="number" min="0" max="2147483647" id="seed" value="${p.seed}" required></label></div>
+    <label>Observations in virtual time
     <select id="schedule">${[...new Set([p.observation_schedule.join(","), "0,1,2,3,4", "0,2,4", "0,4"])].map((x) => `<option value="${x}">${x.split(",").join(" · ")} τ</option>`).join("")}</select></label>
-    <small>Controle pareado · ${p.instrument_ids.length} instrumentos</small>
-    <div class="tip">${p.falsification_criterion} As réplicas não aumentam a amostra real.</div>
-    <details><summary>Plano e parâmetros fixos</summary><pre id="frozen"></pre></details>
-    <button class="btn" type="submit">${icon("play")}Executar simulação</button>
+    <small>Matched control · ${p.instrument_ids.length} instruments</small>
+    <div class="tip">${p.falsification_criterion} Replicates do not increase the real sample size.</div>
+    <details><summary>Fixed plan and parameters</summary><pre id="frozen"></pre></details>
+    <button class="btn" type="submit">${icon("play")}Run simulation</button>
     </form>`,
   );
   function protocol() {
@@ -257,8 +275,26 @@ function design(k = "A", p = null) {
     processQueue();
   };
 }
+// Send the original protocol, not its display translation. The engine checks
+// all fixed fields, including scientific text, for exact equality.
+let sourceProtocols;
+async function sourceProtocol(draft) {
+  if (!sourceProtocols) {
+    const response = await fetch("/api", { cache: "no-store" });
+    if (!response.ok) throw new Error("Could not retrieve original protocols.");
+    sourceProtocols = (await response.json()).protocols;
+  }
+  const p = structuredClone(sourceProtocols[draft.model_id]);
+  p.seed = draft.seed;
+  p.resource_budget.replicas = draft.resource_budget.replicas;
+  p.intervention_or_parameter_change.strength =
+    draft.intervention_or_parameter_change.strength;
+  p.observation_schedule = draft.observation_schedule;
+  if (draft.model_id === "B") p.mechanism = draft.mechanism;
+  return p;
+}
 async function processQueue() {
-  location.hash = "experimentos";
+  location.hash = "experiments";
   if (busy) {
     experiments();
     return;
@@ -268,7 +304,7 @@ async function processQueue() {
   while (queue.length) {
     experiments();
     try {
-      last = await api("/run", queue[0]);
+      last = await api("/run", await sourceProtocol(queue[0]));
       db.history = await api("/history");
     } catch (e) {
       fail(e);
@@ -276,29 +312,29 @@ async function processQueue() {
     queue.shift();
   }
   busy = false;
-  if (location.hash === "#experimentos") {
-    if (last) location.hash = "experimentos/" + last.manifest.id;
+  if (location.hash === "#experiments") {
+    if (last) location.hash = "experiments/" + last.manifest.id;
     else experiments();
   }
 }
 const stamp = (h) =>
-  new Date(h.utc).toLocaleString("pt-BR", {
+  new Date(h.utc).toLocaleString("en-US", {
     dateStyle: "short",
     timeStyle: "short",
   });
 const config = (p) =>
-  `${p.model_id === "B" ? p.mechanism + " · " : ""}Δ ${fmt(p.intervention_or_parameter_change.strength)} · ${p.resource_budget.replicas} réplicas · ${p.observation_schedule.length} etapas · Semente ${p.seed}`;
+  `${p.model_id === "B" ? p.mechanism + " · " : ""}Δ ${fmt(p.intervention_or_parameter_change.strength)} · ${p.resource_budget.replicas} replicates · ${p.observation_schedule.length} steps · Seed ${p.seed}`;
 function history() {
   return `<div class="panel">${
     db.history
       .map(
         (
           h,
-        ) => `<a class="listRow" href="#experimentos/${h.id}"><img class="mini" alt="" src="${h.protocol.model_id}.webp">
-  <div><strong>${db.lines[h.protocol.model_id].title}</strong><small>${config(h.protocol)}</small><small>${stamp(h)} · ${h.id.slice(0, 10)}</small></div>${statusTag(h.completed ? "CONCLUÍDO" : "PAUSADO")}${icon("chevron-right")}</a>`,
+        ) => `<a class="listRow" href="#experiments/${h.id}"><img class="mini" alt="" src="${h.protocol.model_id}.webp">
+  <div><strong>${db.lines[h.protocol.model_id].title}</strong><small>${config(h.protocol)}</small><small>${stamp(h)} · ${h.id.slice(0, 10)}</small></div>${statusTag(h.completed ? "COMPLETED" : "PAUSED")}${icon("chevron-right")}</a>`,
       )
       .join("") ||
-    '<div class="pad"><h3>Nenhuma execução registrada</h3><p>Configure um cenário para iniciar o histórico local.</p>' +
+    '<div class="pad"><h3>No recorded runs</h3><p>Configure a scenario to start your local history.</p>' +
       newButton() +
       "</div>"
   }</div>`;
@@ -306,15 +342,15 @@ function history() {
 function experiments() {
   main.innerHTML =
     head(
-      "Experimentos",
-      "Simulações sintéticas com protocolos versionados.",
+      "Experiments",
+      "Synthetic simulations with versioned protocols.",
       newButton(),
     ) +
-    `<div class="panel pad"><div class="row">${icon("cpu")}<strong>Fila de execução</strong> ${statusTag(queue.length ? "EM EXECUÇÃO" : "LIVRE")}</div><p>Um trabalho por vez · Até 32 réplicas · 1.024 leituras por trabalho</p>
-   ${queue.map((p, i) => `<p>${i ? "Na fila" : "Executando"} · ${db.lines[p.model_id].title} · ${config(p)}</p>`).join("")}</div>` +
-    section("Histórico de simulações") +
+    `<div class="panel pad"><div class="row">${icon("cpu")}<strong>Run queue</strong> ${statusTag(queue.length ? "RUNNING" : "IDLE")}</div><p>One job at a time · Up to 32 replicates · 1,024 readings per job</p>
+   ${queue.map((p, i) => `<p>${i ? "Queued" : "Running"} · ${db.lines[p.model_id].title} · ${config(p)}</p>`).join("")}</div>` +
+    section("Simulation history") +
     history() +
-    section("Protocolos disponíveis") +
+    section("Available protocols") +
     cards();
 }
 function plot(job, obs) {
@@ -341,7 +377,7 @@ function plot(job, obs) {
     })
     .join("");
   $("#plot").innerHTML =
-    `<svg class="chart" role="img" aria-label="Média e intervalo empírico de ${names[obs]} em unidades arbitrárias" viewBox="0 0 592 280">
+    `<svg class="chart" role="img" aria-label="Mean and empirical interval for ${names[obs]} in arbitrary units" viewBox="0 0 592 280">
     ${[0, 1, 2, 3, 4]
       .map(
         (t) => `<path d="M52 ${Y(t / 4)}H556" stroke="#d8e4e6"/>
@@ -350,8 +386,8 @@ function plot(job, obs) {
       )
       .join("")}${lines}</svg>
     <div class="legend">${p.comparison_groups.map((g) => `<span><i style="background:${colors[g]}"></i>${names[g]}</span>`).join("")}</div>
-    <small>Médias e intervalo empírico de 95% em u.a. · Tempo virtual τ. Lacunas indicam leituras indisponíveis ou censuradas.</small>
-    <details><summary>Leituras por etapa</summary><div class="scroll"><table><thead><tr><th>Grupo</th><th>τ</th><th>Média</th><th>2,5%</th><th>97,5%</th><th>n</th></tr></thead><tbody>
+    <small>Means and empirical 95% intervals in a.u. · Virtual time τ. Gaps indicate unavailable or censored readings.</small>
+    <details><summary>Readings by step</summary><div class="scroll"><table><thead><tr><th>Group</th><th>τ</th><th>Mean</th><th>2.5%</th><th>97.5%</th><th>n</th></tr></thead><tbody>
     ${rows.map((r) => `<tr><td>${names[r.group]}</td><td>${r.time}</td><td>${fmt(r.mean)}</td><td>${fmt(r.low)}</td><td>${fmt(r.high)}</td><td>${r.n}</td></tr>`).join("")}</tbody></table></div></details>`;
 }
 async function result(uid, token) {
@@ -364,38 +400,38 @@ async function result(uid, token) {
     (h) => h.id !== uid && h.completed && h.protocol.model_id === k,
   );
   main.innerHTML =
-    `<div class="actions" style="margin-bottom:20px">${go("Experimentos", "experimentos")}${statusTag("SINTÉTICO")}<code>${uid.slice(0, 12)}</code></div>` +
+    `<div class="actions" style="margin-bottom:20px">${go("Experiments", "experiments")}${statusTag("SYNTHETIC")}<code>${uid.slice(0, 12)}</code></div>` +
     head(
       db.lines[k].title,
       config(p),
-      `<div class="actions">${btn("Alterar configuração", "edit", "settings-2", "btn neutral", uid)}
-    ${btn(job.completed ? "Reexecutar" : "Retomar", job.completed ? "replay" : "resume", "rotate-ccw", "btn", uid)}</div>`,
+      `<div class="actions">${btn("Edit configuration", "edit", "settings-2", "btn neutral", uid)}
+    ${btn(job.completed ? "Replay" : "Resume", job.completed ? "replay" : "resume", "rotate-ccw", "btn", uid)}</div>`,
     );
   if (!a) {
-    main.innerHTML += `<p>Checkpoint em τ = ${job.events.at(-1).time}. Análise disponível após a última etapa.</p>`;
+    main.innerHTML += `<p>Checkpoint at τ = ${job.events.at(-1).time}. Analysis will be available after the last step.</p>`;
     return;
   }
-  main.innerHTML += `<div class="duo split"><article class="panel pad"><div class="result" style="margin-top:0"><h3>Observações</h3>
-    <select id="obs" aria-label="Observável">${Object.keys(a.contrasts)
+  main.innerHTML += `<div class="duo split"><article class="panel pad"><div class="result" style="margin-top:0"><h3>Observations</h3>
+    <select id="obs" aria-label="Observable">${Object.keys(a.contrasts)
       .map(
         (x) =>
           `<option value="${x}" ${x === a.endpoint ? "selected" : ""}>${names[x]}</option>`,
       )
       .join("")}</select></div><div id="plot"></div></article>
-    <article class="panel pad" style="margin-top:0"><h3>${a.decision}</h3><p>${p.research_question}</p><strong>Δ final · Cenário menos ${k === "C" ? "rival" : "controle"}</strong>
-    ${dl(Object.fromEntries(Object.entries(a.contrasts).map(([key, v]) => [names[key], v.n ? `${fmt(v.mean)} [${fmt(v.low)}, ${fmt(v.high)}] · n=${v.n}` : "Sem pares válidos"])))}
-    <div class="tip">${a.interpretation} ${p.falsification_criterion}</div>${go("Confrontar com evidências", "analises/" + k)}</article></div>
-    ${section("Comparar configurações")}<div class="panel pad">
+    <article class="panel pad" style="margin-top:0"><h3>${a.decision}</h3><p>${p.research_question}</p><strong>Final Δ · Scenario minus ${k === "C" ? "rival" : "control"}</strong>
+    ${dl(Object.fromEntries(Object.entries(a.contrasts).map(([key, v]) => [names[key], v.n ? `${fmt(v.mean)} [${fmt(v.low)}, ${fmt(v.high)}] · n=${v.n}` : "No valid pairs"])))}
+    <div class="tip">${a.interpretation} ${p.falsification_criterion}</div>${go("Check against evidence", "analyses/" + k)}</article></div>
+    ${section("Compare configurations")}<div class="panel pad">
     ${
       others.length
-        ? `<label>Segunda execução<select id="other">${others.map((h) => `<option value="${h.id}">${config(h.protocol)} · ${h.id.slice(0, 8)}</option>`).join("")}</select></label>
-    ${btn("Comparar", "compare", "git-compare-arrows", "btn", uid)}<div id="diff"></div>`
-        : `<p>Execute outra configuração desta linha para comparar os contrastes finais.</p>${btn("Criar variação", "edit", "plus", "btn neutral", uid)}`
+        ? `<label>Second run<select id="other">${others.map((h) => `<option value="${h.id}">${config(h.protocol)} · ${h.id.slice(0, 8)}</option>`).join("")}</select></label>
+    ${btn("Compare", "compare", "git-compare-arrows", "btn", uid)}<div id="diff"></div>`
+        : `<p>Run another configuration in this research area to compare final contrasts.</p>${btn("Create variation", "edit", "plus", "btn neutral", uid)}`
     }</div>
-    ${section("Registro de execução", `<a class="btn neutral" href="/api/export/${uid}.zip" download="retina-${uid.slice(0, 10)}.zip">${icon("download")} Exportar pacote</a>`)}
-    <div class="panel pad"><p>${job.events.length} etapas · ${job.clock} turnos virtuais · ${job.readings.length} leituras</p>
-    ${raw("Protocolo congelado", p)}${raw("Eventos e dependências", job.events)}${raw("Medições e controle de qualidade", job.readings)}
-    ${raw("Identidade, ambiente e hashes", { ...job.manifest, sha256: job.sha256 })}</div>`;
+    ${section("Run record", `<a class="btn neutral" href="/api/export/${uid}.zip" download="retina-${uid.slice(0, 10)}.zip">${icon("download")} Export package</a>`)}
+    <div class="panel pad"><p>${job.events.length} steps · ${job.clock} virtual shifts · ${job.readings.length} readings</p>
+    ${raw("Frozen protocol", p)}${raw("Events and dependencies", job.events)}${raw("Measurements and quality control", job.readings)}
+    ${raw("Identity, environment and hashes", { ...job.manifest, sha256: job.sha256 })}</div>`;
   $("#obs").onchange = (e) => plot(job, e.target.value);
   plot(job, a.endpoint);
 }
@@ -407,11 +443,11 @@ async function analyses(k, token) {
     maxima[m.unit] = Math.max(maxima[m.unit] || 0, Math.abs(m.value));
   main.innerHTML =
     head(
-      "Análises",
-      "Reanálises exploratórias de dados publicados. Escalas separadas por unidade.",
+      "Analyses",
+      "Exploratory reanalyses of published data. Each unit uses a separate scale.",
     ) +
     `<div class="tabs" style="margin-bottom:18px">${keys.map((id) => btn(labels[id], "analysis", "", k === id ? "active" : "", id)).join("")}</div>
-    <div class="panel pad"><div class="row"><h2>${db.lines[k].title}</h2>${statusTag("EXPLORATÓRIO")}</div>
+    <div class="panel pad"><div class="row"><h2>${db.lines[k].title}</h2>${statusTag("EXPLORATORY")}</div>
     <p>${esc(data.summary)}</p>
     <div class="bars">${data.metrics
       .map((m) => {
@@ -420,28 +456,28 @@ async function analyses(k, token) {
         return `<span>${esc(m.label)}</span><div><i style="width:${width}%;background:${m.value < 0 ? "#9269cb" : "var(--teal)"}"></i></div><strong>${fmt(m.value)}<br><small>${esc(m.unit)}</small></strong>`;
       })
       .join("")}</div>
-    <small>Barras em magnitude por unidade. Roxo indica valor negativo. Para erro absoluto, menor é melhor.</small>
-    ${section("Limitações e resultados negativos")}
+    <small>Bars show magnitude by unit. Purple indicates a negative value. Lower absolute error is better.</small>
+    ${section("Limitations and negative results")}
     <ul>${data.limitations.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>
     <div class="tip">${db.lines[k].missing}</div>
-    ${raw("Controles, previsões e incerteza", data.details)}${raw("Leitor e fontes verificadas", { ...data.reader, hashes: data.dataset_hashes })}
-    <div class="actions">${btn("Recalcular análise", "analysis", "rotate-ccw", "btn neutral", k)}${btn("Simular cenário", "design", "play", "btn", k)}</div></div>`;
+    ${raw("Controls, predictions and uncertainty", data.details)}${raw("Reader and verified sources", { ...data.reader, hashes: data.dataset_hashes })}
+    <div class="actions">${btn("Recalculate analysis", "analysis", "rotate-ccw", "btn neutral", k)}${btn("Simulate scenario", "design", "play", "btn", k)}</div></div>`;
 }
 function notebook() {
   main.innerHTML =
     head(
-      "Caderno de laboratório",
-      "Protocolos, referências e histórico local",
-      go("Ver análises", "analises"),
+      "Lab notebook",
+      "Protocols, references and local history",
+      go("View analyses", "analyses"),
     ) +
-    `<div class="panel pad"><h3>Retina Lab Engine · ${db.version}</h3><p>Base de evidências · <code>${db.base}</code></p>
+    `<div class="panel pad"><h3>Retina Lab Engine · ${db.version}</h3><p>Evidence base · <code>${db.base}</code></p>
     ${keys.map((k) => raw(k + " · " + db.lines[k].title + " · v1.0", db.protocols[k])).join("")}</div>` +
-    section("Registro de evidências") +
-    `<div class="panel pad"><input type="search" id="lookup" aria-label="Filtrar registros" placeholder="Filtrar por gene, estudo ou estado"><div id="records"></div>
-    ${raw("Atlas mutacional e referências estruturais", { genes: db.ledger.atlas, estrutura: db.ledger.estrutura })}
-    ${raw("IDUA · EPR e cobertura", db.ledger.idua)}
-    ${raw("PIONEER · limites de concordância", db.ledger.recuperacao)}</div>` +
-    section("Histórico") +
+    section("Evidence registry") +
+    `<div class="panel pad"><input type="search" id="lookup" aria-label="Filter records" placeholder="Filter by gene, study or status"><div id="records"></div>
+    ${raw("Mutation atlas and structural references", { genes: db.ledger.atlas, structure: db.ledger.estrutura })}
+    ${raw("IDUA · RPE and coverage", db.ledger.idua)}
+    ${raw("PIONEER · limits of agreement", db.ledger.recuperacao)}</div>` +
+    section("History") +
     history();
   $("#lookup").oninput = () => {
     const records = db.ledger.registro.filter((r) =>
@@ -450,17 +486,28 @@ function notebook() {
         .includes($("#lookup").value.toLowerCase()),
     );
     $("#records").innerHTML = raw(
-      records.length + " registros · abrir lista",
+      records.length + " records · open list",
       records,
     );
   };
   $("#lookup").oninput();
 }
+const oldRoutes = {
+  bancada: "bench",
+  projetos: "projects",
+  experimentos: "experiments",
+  analises: "analyses",
+  caderno: "notebook",
+};
 async function route() {
   if (modal.open) modal.close();
   const token = ++version;
   let [page, id] = location.hash.slice(1).split("/");
-  if (!Object.hasOwn(pages, page)) page = "bancada";
+  if (Object.hasOwn(oldRoutes, page)) {
+    page = oldRoutes[page];
+    window.history.replaceState(null, "", "#" + page + (id ? "/" + id : ""));
+  }
+  if (!Object.hasOwn(pages, page)) page = "bench";
   document.title = "Retina Lab · " + pages[page][0];
   $("nav").innerHTML = Object.entries(pages)
     .map(
@@ -469,12 +516,12 @@ async function route() {
     )
     .join("");
   window.scrollTo(0, 0);
-  if (page === "bancada") return bench();
-  if (page === "projetos") return projects();
-  if (page === "caderno") return notebook();
-  if (page === "experimentos" && !id) return experiments();
-  main.innerHTML = "<p>Verificando fontes e resultados…</p>";
-  if (page === "analises") return analyses(keys.includes(id) ? id : "A", token);
+  if (page === "bench") return bench();
+  if (page === "projects") return projects();
+  if (page === "notebook") return notebook();
+  if (page === "experiments" && !id) return experiments();
+  main.innerHTML = "<p>Checking sources and results…</p>";
+  if (page === "analyses") return analyses(keys.includes(id) ? id : "A", token);
   if (!/^[0-9a-f]{64}$/.test(id)) return experiments();
   return result(id, token);
 }
@@ -482,12 +529,12 @@ async function action(type, id, b) {
   switch (type) {
     case "guide":
       return openDialog(
-        "Guia do laboratório",
-        `<p>Na bancada, selecione uma linha para consultar a hipótese ou abrir o formulário. As imagens são ilustrações conceituais.</p>
-    <p><b>Experimentos</b> executa cenários sintéticos em tempo virtual. Varie um parâmetro, mantenha a semente e compare duas execuções.</p>
-    <p><b>Análises</b> recalcula resultados a partir dos arquivos publicados. Os testes bloqueados aguardam evidências.</p>
-    <p><b>Caderno</b> reúne protocolos, fontes e histórico. Abra um resultado para reexecutar ou baixar o pacote. Mesmas entradas reutilizam o mesmo registro.</p>
-    <small>Uso exclusivo em pesquisa computacional. Nenhum cenário demonstra eficácia terapêutica.</small>`,
+        "Lab guide",
+        `<p>On the bench, select a research area to view the hypothesis or open the form. The illustrations are conceptual.</p>
+    <p><b>Experiments</b> run synthetic scenarios in virtual time. Vary one parameter, keep the same seed and compare two runs.</p>
+    <p><b>Analyses</b> recalculate results from published files. Blocked tests await further evidence.</p>
+    <p><b>Notebook</b> collects protocols, sources and history. Open a result to replay it or download the package. Identical inputs reuse the same record.</p>
+    <small>For computational research only. No scenario demonstrates therapeutic efficacy.</small>`,
       );
     case "close":
       return modal.close();
@@ -503,10 +550,10 @@ async function action(type, id, b) {
     case "design":
       return design(id || "A");
     case "analysis":
-      if (location.hash === "#analises/" + id) {
+      if (location.hash === "#analyses/" + id) {
         await route();
-        notify("Análise recalculada com fontes verificadas.");
-      } else location.hash = "analises/" + id;
+        notify("Analysis recalculated with verified sources.");
+      } else location.hash = "analyses/" + id;
       return;
     case "edit": {
       const p = db.history.find((h) => h.id === id).protocol;
@@ -517,17 +564,17 @@ async function action(type, id, b) {
       return processQueue();
     case "replay":
       await api("/replay", { id });
-      return notify("Reprodução idêntica · SHA-256 conferido.");
+      return notify("Identical replay · SHA-256 verified.");
     case "compare": {
       const data = await api("/compare", { a: id, b: $("#other").value });
       $("#diff").innerHTML =
-        "<p>Diferença dos contrastes finais em u.a. · segunda menos atual</p>" +
+        "<p>Difference in final contrasts in a.u. · second minus current</p>" +
         dl(
           Object.fromEntries(
             Object.entries(data.difference).map(([k, v]) => [names[k], fmt(v)]),
           ),
         ) +
-        raw("O que mudou", data.changes);
+        raw("What changed", data.changes);
     }
   }
 }
@@ -554,6 +601,6 @@ api()
     return route();
   })
   .catch((e) => {
-    $(".connect").textContent = "Motor indisponível";
-    main.textContent = "Erro ao iniciar o laboratório. " + e.message;
+    $(".connect").textContent = "Engine unavailable";
+    main.textContent = "Could not start the lab. " + e.message;
   });

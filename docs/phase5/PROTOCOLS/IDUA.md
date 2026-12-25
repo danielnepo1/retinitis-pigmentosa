@@ -1,0 +1,13 @@
+# IDUA · version 1 · 24/12/2026
+
+We know the question, Lin's summary and the abstracts located by IDUA and retinal degeneration. The document review will extract only assay metrics by allele and aggregate phenotypes of public articles. Distinguish cDNA translation, RNA processing in genomic context and in vivo activity. Do not estimate clinical cut. Compare independent studies regarding lineage, provenance of samples and phenotype, without adding uncertain overlapping cohorts. Store the original version of the atlas and register a cured extension with separate scope.
+
+## Auxiliary hypothesis prior to opening of matrices
+
+Is there a concentration of IDUA transcripts in photoreceptors in healthy human retina? It's a simple explanation test by preferential expression. It does not measure susceptibility, activity, extracellular uptake or lysosomal storage. Test in both atlases of gene-expression/matrices.csv (Menon and Yan). Also examine GUSB, HEXA, PPT1, TPP1 and CLN3 as lysosomal processing comparators, RHO and ARR3 as an annotation controls. Validate mapping by symbol and Ensembl when available. Preserve classes specific to each study, not equate macroglia and Müller. Include normal primary cells and whole raw IMU counts, complete library by donor × class following scripts/expression.py. Require ≥20 cells and ≥2 donors by class, record fraction of cells with detection, zeros, median and quartiles of CPM, sensitivity ≥50 cells. Use the entire sample, repeat it on the periphery when possible.
+
+Compare by log2 donor[(CPM+1)/(CPM of bipolar cells+1)] in rod and cones, only eligible pairs. Bipolars were chosen for abundance and proximity in signal transmission. Calculate the median, amplitude and number with positive signal separately in each study. A general preference of both types requires strictly positive medians in both studies, appropriate controls and stable direction with the filter. Opposite sign replicated for a class weakens that preference. Low detection, absence of region or few pairs require caution. No population inference from cells or selection by posterior ordering. No individual data on Git.
+
+## Resources
+
+Outer public cache. Start with macula0 (54.7 MB, ~20 A thousand cells). Test sparse reading and memory before the six additional H5AD of the other cohort (788 MB, maximum 302 MB per file, seven in total). If feasible, process one at a time, check SHA-256 and counts and keep only aggregates. Prediction <1 GB of data disk and few minutes local CPU without payment. If there is no access, use a compact public source and document the change and its exploratory range before changing the test.

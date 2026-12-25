@@ -1,4 +1,4 @@
-"""Console v2 e compatibilidade com a bancada congelada em /v1."""
+"""v2 console and compatibility with frozen bench in /v1."""
 
 import base64
 import hmac
@@ -42,10 +42,10 @@ class Handler(Legacy):
             or self.headers.get("X-Retina") != "2"
             or self.headers.get_content_type() != "application/json"
         ):
-            raise ValueError("Requisição inválida.")
+            raise ValueError("Invalid request.")
         obj = json.loads(self.rfile.read(size))
         if not isinstance(obj, dict):
-            raise ValueError("Objeto JSON esperado.")
+            raise ValueError("JSON object expected.")
         return obj
 
     def do_GET(self):
@@ -127,19 +127,19 @@ class Handler(Legacy):
                     or not 2 <= len(data["ids"]) <= 3
                     or any(not isinstance(i, str) for i in data["ids"])
                 ):
-                    raise ValueError("Compare duas ou três campanhas.")
+                    raise ValueError("Compare two or three campaigns.")
                 return self.send(compare([store.get(i) for i in data["ids"]]))
             match = re.fullmatch(
                 "/v2/campaigns/([a-f0-9]{32})/(pause|resume|cancel|replay|review)", self.path
             )
             if not match:
-                raise ValueError("Ação desconhecida.")
+                raise ValueError("Unknown action.")
             uid, act = match.groups()
             if act == "replay":
                 uid = store.create(store.get(uid)["plan"], parent=uid)
             elif act == "review":
                 if data["stage"] not in ("approved", "rejected"):
-                    raise ValueError("O parecer técnico é registrado pelo revisor na CLI.")
+                    raise ValueError("The technical opinion is registered by the reviewer at CLI.")
                 store.review(uid, data["proposal"], data["stage"], data["actor"], data["note"])
             else:
                 store.command(uid, act)
@@ -151,9 +151,9 @@ class Handler(Legacy):
 def serve(store, host, port, external_worker=False, private_preview=False):
     credentials = os.environ.get("RETINA_AUTH")
     if credentials and (":" not in credentials or len(credentials.split(":", 1)[1]) < 16):
-        raise ValueError("RETINA_AUTH requer usuário e senha de pelo menos 16 caracteres.")
+        raise ValueError("RETINA_AUTH requires user and password of at least 16 characters.")
     if host not in ("127.0.0.1", "localhost") and not credentials and not private_preview:
-        raise ValueError("Exige RETINA_AUTH ou uma prévia privada autenticada.")
+        raise ValueError("Requires RETINA_AUTH or an authenticated private preview.")
     with ThreadingHTTPServer((host, port), Handler) as srv:
         srv.store = store
         srv.auth = b"Basic " + base64.b64encode(credentials.encode()) if credentials else None

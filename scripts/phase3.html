@@ -1,0 +1,154 @@
+<style>
+#phase3{margin-top:1em;background:var(--card);border:1px solid var(--border);border-radius:.6em;overflow:hidden}
+#phase3>summary{background:var(--teal);color:var(--card);padding:1em;text-decoration:none}
+#phase3 .inner{padding:1em}
+#phase3 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(13em,100%),1fr));gap:.65em}
+#phase3 h3{font-size:1em}
+#phase3 .mini{font-size:.88em;color:var(--muted)}
+#phase3 .numbers{display:flex;flex-wrap:wrap;gap:.75em;margin:.9em 0}
+#phase3 .numbers div{flex:1 1 9em;padding:.7em;background:var(--label);font-size:.88em;border-radius:.35em}
+#phase3 .numbers b{color:var(--teal);display:block;font-size:1.56em}
+#phase3 .hist{display:flex;align-items:flex-end;gap:.25em;height:8em;border-bottom:2px solid var(--teal);margin:1.4em 0 .8em}
+#phase3 .hist button{flex:auto;border:0;border-radius:3px 3px 0 0;padding:0;position:relative;background:var(--teal);min-height:4px}
+#phase3 .hist button[aria-pressed=true]{background:var(--warning)}
+#phase3 .hist button span{position:absolute;left:50%;transform:translateX(-50%);top:-1.6em;font-size:.73em;color:var(--text)}
+#phase3 .choices{display:flex;gap:.5em;margin-bottom:.9em;flex-wrap:wrap}
+#phase3 .choices button{flex:auto;font-size:.93em}
+#phase3 .rline{display:grid;grid-template-columns:4em 1fr 6em;align-items:center;gap:.42em;font-variant-numeric:tabular-nums}
+#phase3 .rline span:last-child{text-align:right}
+#phase3 .track3{position:relative;height:1.35em;background:var(--paper);border-radius:.2em}
+#phase3 .track3 span{position:absolute;top:.5em;height:.4em;background:var(--teal);opacity:.6}
+#phase3 .track3 b{position:absolute;border-radius:50%;height:.9em;width:.9em;top:.23em;transform:translateX(-50%);background:var(--teal)}
+#phase3 .track3 i{position:absolute;top:0;bottom:0;border-left:2px dashed var(--warning)}
+#phase3 .callout{border-left:4px solid var(--teal);padding:.5em .8em;background:var(--label);margin-top:.9em}
+#phase3 .scroll{overflow-x:auto}
+#phase3 table{font-size:.89em;width:100%;text-align:left;border-collapse:collapse}
+#phase3 th,#phase3 td{padding:.55em .25em;border-bottom:1px solid var(--border);overflow-wrap:normal}
+#phase3 .pmlinks{display:flex;flex-wrap:wrap;gap:.5em 1em;margin-top:.7em}
+@media(max-width:600px){#phase3 .inner{padding:.65em}#phase3 .hist{gap:.12em}#phase3 .rline{font-size:.85em}}
+</style>
+<details id="phase3">
+<summary>Phase 3 &nbsp; · &nbsp; Explore simulations and patterns across 96 genes</summary>
+<div class="inner">
+<div class="choices" id="paths3"></div>
+<div id="selection3" class="grid"></div>
+<div id="output3" aria-live="polite"></div>
+</div>
+</details>
+<script id="data3" type="application/json">__DATA3__</script>
+<script>
+(()=>{
+const $=key=>document.getElementById(key),d=JSON.parse($('data3').textContent),out=$('output3'),form=$('selection3'),buttons=$('paths3');
+const el=(p,t,s,c)=>{const e=document.createElement(t);if(s!=null)e.textContent=s;if(c)e.className=c;p.append(e);return e};
+const fmt=(x,n=2)=>Number(x).toLocaleString('en-US',{maximumFractionDigits:n});
+const clinvar=(p,x)=>{const a=el(p,'a',x);a.href='https://www.ncbi.nlm.nih.gov/clinvar/variation/'+x+'/';a.target='_blank';a.rel='noopener noreferrer'};
+function opt(name,label,values,initial){
+ const e=el(el(form,'label',label),'select');e.id='f3'+name;
+ for(let x of values){let [id,s]=typeof x==='string'?[x,x]:x;e.add(new Option(s,id))}if(initial)e.value=initial;
+ e.onchange=render
+}
+const current=k=>$('f3'+k).value;
+const title=s=>el(out,'h2',s),txt=(s,c)=>el(out,'p',s,c);
+function metrics(vals){let m=el(out,'div',null,'numbers');for(const [num,key] of vals){const c=el(m,'div');el(c,'b',num);el(c,'span',key)}}
+function grid(head,rows){
+ const t=el(el(out,'div',null,'scroll'),'table');const h=el(t,'tr');
+ for(const k of head)el(h,'th',k);
+ for(const row of rows){let r=el(t,'tr');for(const s of row)el(r,'td',s)}
+}
+function priorities(){
+ const goal=current('obj'),a=d.priorities.filter(x=>x.objective===goal);
+ title('Research priorities');
+ txt('Ranking assumes equal unknown safety and durability scores. The range shows the effect of varying both from 0 to 4. All proposals have critical evidence gaps.','mini');
+ grid(['Rank','Question','Priority range out of 100'],a.map(x=>[x.rank,x.id+' · '+x.title,fmt(x.score_min)+' to '+fmt(x.score_max)]));
+ txt(a[0].rationale,'callout');
+ txt(goal==='Preservation'?'H05 applies only to eligible USH2A variants. H01 takes priority for investigating cone protection across genotypes.':goal==='Recovery'?'Assisted recovery (H10) and cell replacement (H09 and H08) have different success criteria.':'Both approaches act on gene products. Neither demonstrates permanent DNA correction.');
+ txt('This editorial score measures neither the probability of a cure nor the magnitude of clinical benefit.','alert')
+}
+function scenarios(){
+ const id=current('id'),stage=current('stage'),kind=current('kind');
+ const select=x=>x.id===id&&x.stage===stage&&x.scenario===kind;
+ const a=d.scenarios.filter(select);title(id+' · '+id.split('+').map(k=>d.titles[k]).join(' + '));
+ txt('Difference from the same trajectory without intervention. The line shows the central 95% of '+fmt(a[0].n)+' simulations. The dot marks the median and the dashed line marks zero.','mini');
+ const lim=Math.max(.01,...a.flatMap(x=>[Math.abs(x.p025),Math.abs(x.p975)])),f=x=>50+47*Number(x)/lim;
+ for(const x of a){
+  const r=el(out,'div',null,'rline');el(r,'span',x.year+(x.year==='1'?' year':' years'));
+  const v=el(r,'div',null,'track3');el(v,'i').style.left='50%';
+  const line=el(v,'span');line.style.left=f(x.p025)+'%';line.style.width=f(x.p975)-f(x.p025)+'%';
+  el(v,'b').style.left=f(x.median)+'%';el(r,'span',fmt(x.median,3));
+ }
+ const both=d.interactions.filter(select);
+ grid(['Year','P2.5','Median','P97.5',...(both.length?['Interaction']:[])],a.map((x,i)=>[x.year,fmt(x.p025,3),fmt(x.median,3),fmt(x.p975,3),...(both.length?[fmt(both[i].median,3)]:[])]));
+ txt(({persistent:'The hypothetical effect stays constant.',transient:'Intensity halves every two years.','with cost':'The model adds 0.02 units of damage per year for each component in the circuit.',null:'The intervention is off. All differences must be zero.'})[kind],'callout');
+ if(both.length)txt('Interaction is the median of the combined gain minus the sum of individual gains in each simulation. It does not establish pharmacologic synergy.');
+ txt('Theoretical index from 0 to 100 without conversion to human vision. A positive difference may reflect slower loss alone. The 20-year horizon is exploratory.','alert');
+ id.split('+').forEach(k=>txt(d.rationales[k],'mini'))
+}
+function variants(){
+ const g=current('gene'),x=d.genes.find(y=>y.gene===g),pairs=d.controls[g];
+ const sites=d.sites.filter(y=>y[0]===g),miss=sites.filter(y=>y[2]==='missense');
+ title(g+' · '+x.group);
+ txt(x.hgnc+' · '+x.mane+(+x.aa?' · '+fmt(x.aa)+' amino acids':' · noncoding RNA'),'mini');
+ metrics([[fmt(x.total),'total annotations'],[x.strict_rp,'RP subset'],[x.missense_rp,'missense substitutions'],[pairs.pairs_primary,'comparison pairs']]);
+ if(miss.length){
+  txt('Positions of missense substitutions along the protein. Choose a range to view records.');
+  const bins=Array.from({length:10},()=>[]);
+  miss.forEach(r=>bins[Math.floor((+r[3]-1)*10/x.aa)].push(r));
+  const hist=el(out,'div',null,'hist'),status=el(out,'p',null,'mini'),links=el(out,'div',null,'pmlinks');
+  const max=Math.max(...bins.map(v=>v.length));
+  function show(i){
+    [...hist.children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+    status.textContent='Positions '+(Math.ceil(i*x.aa/10)+1)+' to '+Math.ceil((i+1)*x.aa/10)+' · '+bins[i].length+' variants linked to ClinVar';
+    links.replaceChildren();
+    for(const a of bins[i].slice().sort((x,y)=>x[3]-y[3])){const link=el(links,'a',a[4]);link.href='https://www.ncbi.nlm.nih.gov/clinvar/variation/'+a[1]+'/';link.target='_blank';link.rel='noopener noreferrer';link.title='ClinVar '+a[1]}
+  }
+  bins.forEach((v,i)=>{const b=el(hist,'button');b.style.height=(v.length*90/max)+'%';b.setAttribute('aria-label','Range '+(i+1)+', '+v.length+' variants');el(b,'span',v.length);b.onclick=()=>show(i)});
+  show(bins.findIndex(v=>v.length===max));
+ }else txt('No eligible missense substitution. This does not rule out involvement in disease.','callout');
+ const spatial=d.spatial.filter(r=>r.gene===g);
+ if(spatial.length){
+  el(out,'h3','Distribution along the protein');
+  const names={window:'Largest within-window contrast',gaps:'Spacing between positions',spectrum:'Largest peak between 2 and 40 residues'};
+  grid(['Test','Extreme','q'],spatial.map(r=>[names[r.test],r.extreme||'—',fmt(r.q,6)]));
+  const signal=spatial.filter(x=>Number(x.q)<.05).map(x=>x.test);
+  txt((signal.includes('gaps')?'RP variants are closer together on the logarithmic scale. ':'Spacing did not survive adjustment. ')+(signal.includes('window')?'A difference appeared in the highlighted window. ':'')+'No regular cycle was confirmed. The extreme marks the largest difference, even when inconclusive.','callout');
+  if(g==='RHO')txt('Expanding the period range shifted the maximum from 40 to 55. Neither predicted trafficking at the 256 positions held out for verification.','mini');
+ }else txt('Fewer than ten pairs for this gene. Clustering and periodicity were not tested.','mini');
+ if(sites.length>miss.length){
+  const detail=el(out,'details');el(detail,'summary','Other records and variant classes');
+  const refs=el(detail,'div',null,'pmlinks');for(const r of sites.filter(a=>a[2]!=='missense')){const p=el(refs,'span',r[2]+' ');clinvar(p,r[1])}
+ }
+ txt('Each entry is a public variant record. Counts depend on coverage and classification. They do not indicate participant numbers or prevalence.','mini')
+}
+function patterns(){
+ let a=d.stats.filter(x=>x.group===current('group')&&x.panel===current('panel'));
+ title('What distinguishes the amino acid substitutions?');
+ txt('Each pair contains an RP-associated variant and a reference from the same gene. Delta is the mean difference. The q column corrects for multiple testing. Values below 0.05 warrant investigation and do not establish causality.','mini');
+ const desc={domain:'Domain boundaries',pause:'Relative downstream codon usage',codon:'Change in codon usage',grantham:'Grantham distance',charge:'Change in charge',hydrophobicity:'Hydrophobicity distance',cysteine:'Substitution involving cysteine',junction:'Near a junction',third:'Third base'};
+ grid(['Metric','Pairs','Delta','q'],a.map(x=>[desc[x.metric],x.pairs,x.delta===''?'—':fmt(x.delta,4),x.q===''?'—':fmt(x.q,6)]));
+ txt('We examined 96 genes. Of these, 46 have pairs and eight have data for spatial tests. Discovery uses RHO, USH2A and EYS. The holdout set checks other eligible genes internally. Tests here require 20 pairs. The first panel uses rare gnomAD substitutions matched for base change and CpG status. The alternative panels test sensitivity.','mini');
+ txt('Codon usage is a proxy. We did not measure ribosome speed. The apparent 40-residue cycle in RHO failed additional checks.','callout')
+}
+let active=0;
+const views=['Priorities','Simulations','Variants','Patterns'];
+function render(){out.replaceChildren();[priorities,scenarios,variants,patterns][active]()}
+function switchView(i){
+ active=i;form.replaceChildren();[...buttons.children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ if(i===0)opt('obj','Objective',[...new Set(d.priorities.map(x=>x.objective))],'Preservation');
+ if(i===1){
+  opt('id','Hypothesis or combination',[...new Set(d.scenarios.map(x=>x.id))].map(x=>[x,x+(d.titles[x]?' · '+d.titles[x]:'')]));
+  opt('stage','Stage',['early','intermediate','advanced'],'intermediate');
+  opt('kind','Scenario',['persistent','transient','with cost','null']);
+ }
+ if(i===2)opt('gene','Atlas gene',d.genes.map(x=>x.gene),'RHO');
+ if(i===3){opt('panel','Matching',[['primary','Primary'],['3','3 bases'],['5','5 bases'],['7','7 bases'],['aa','Amino acid and codon base'],['benign','ClinVar benign']]);opt('group','Group',['all','discovery','holdout'])}
+ render()
+}
+views.forEach((s,i)=>el(buttons,'button',s).onclick=()=>switchView(i));switchView(0);
+for (const id of ['phase3','phase5']) {
+ if ([id,id.replace('phase','fase')].includes(location.hash.slice(1))) {
+  $(id).open=true;
+  $(id).scrollIntoView();
+ }
+}
+})();
+</script>

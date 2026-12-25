@@ -1,0 +1,20 @@
+query,identity,cid,inchikey,chembl,pubchem,registry_chembl
+metformin,Metformin,4091,XZWYZXLIPXDOLR-UHFFFAOYSA-N,CHEMBL1431,https://pubchem.ncbi.nlm.nih.gov/compound/4091,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1431
+acetylcysteine,N-Acetyl-L-Cysteine,12035,PWKSKIMOESPYIA-BYPYZUCNSA-N,CHEMBL600,https://pubchem.ncbi.nlm.nih.gov/compound/12035,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL600
+tauroursodeoxycholic acid,Tauroursodeoxycholic acid,9848818,BHTRKEVKTKCXOH-LBSADWJPSA-N,CHEMBL272427,https://pubchem.ncbi.nlm.nih.gov/compound/9848818,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL272427
+olaparib,Olaparib,23725625,FDLYAMZZIXQODN-UHFFFAOYSA-N,CHEMBL521686,https://pubchem.ncbi.nlm.nih.gov/compound/23725625,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL521686
+vorinostat,Vorinostat,5311,WAEXFXRVDQXREF-UHFFFAOYSA-N,CHEMBL98,https://pubchem.ncbi.nlm.nih.gov/compound/5311,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL98
+nicotinamide,Nicotinamide,936,DFPAKSUCGFBDDF-UHFFFAOYSA-N,CHEMBL1140,https://pubchem.ncbi.nlm.nih.gov/compound/936,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1140
+sodium pyruvate,Sodium pyruvate,23662274,DAEPDZWVDSPTHF-UHFFFAOYSA-M,CHEMBL181886,https://pubchem.ncbi.nlm.nih.gov/compound/23662274,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL181886
+disulfiram,Disulfiram,3117,AUZONCFQVSMFAP-UHFFFAOYSA-N,CHEMBL964,https://pubchem.ncbi.nlm.nih.gov/compound/3117,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL964
+ferrostatin-1,Ferrostatin-1,4068248,UJHBVMHOBZBWMX-UHFFFAOYSA-N,CHEMBL3633556,https://pubchem.ncbi.nlm.nih.gov/compound/4068248,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3633556
+valproic acid,Valproic Acid,3121,NIJJYAXOARWZEE-UHFFFAOYSA-N,CHEMBL109,https://pubchem.ncbi.nlm.nih.gov/compound/3121,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL109
+minocycline,Minocycline,54675783,FFTVPQUHLQBXQZ-KVUCHLLUSA-N,,https://pubchem.ncbi.nlm.nih.gov/compound/54675783,
+ambroxol,Ambroxol,2132,JBDGDEWWOUBZPM-UHFFFAOYSA-N,CHEMBL1477775,https://pubchem.ncbi.nlm.nih.gov/compound/2132,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1477775
+deferiprone,Deferiprone,2972,TZXKOCQBRNJULO-UHFFFAOYSA-N,CHEMBL70927,https://pubchem.ncbi.nlm.nih.gov/compound/2972,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL70927
+sulforaphane,Sulforaphane,5350,SUVMJBTUFCVSAD-UHFFFAOYSA-N,CHEMBL48802,https://pubchem.ncbi.nlm.nih.gov/compound/5350,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL48802
+ursodeoxycholic acid,Ursodeoxycholic Acid,31401,RUDATBOHQWOJDD-UZVSRGJWSA-N,CHEMBL1551,https://pubchem.ncbi.nlm.nih.gov/compound/31401,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1551
+dasatinib,Dasatinib,3062316,ZBNZXTGUTAYRHI-UHFFFAOYSA-N,CHEMBL1421,https://pubchem.ncbi.nlm.nih.gov/compound/3062316,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1421
+quercetin,Quercetin,5280343,REFJWTPEDVJJIY-UHFFFAOYSA-N,CHEMBL50,https://pubchem.ncbi.nlm.nih.gov/compound/5280343,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL50
+halofantrine,Halofantrine,37393,FOHHNHSLJDZUGQ-UHFFFAOYSA-N,CHEMBL1107,https://pubchem.ncbi.nlm.nih.gov/compound/37393,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1107
+idebenone,Idebenone,3686,JGPMMRGNQUBGND-UHFFFAOYSA-N,CHEMBL252556,https://pubchem.ncbi.nlm.nih.gov/compound/3686,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL252556

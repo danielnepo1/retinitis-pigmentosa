@@ -1,4 +1,4 @@
-"""Tabela OCT local, por volume e método. A saída CSV contém dados de avaliação restritos."""
+"""Local OCT Table, by volume and method. CSV output contains restricted evaluation data."""
 
 import argparse
 from collections import Counter
@@ -14,11 +14,11 @@ from .validation import check
 
 def _partition(samples):
     codes = [v.code for v in samples]
-    check(len(codes) == 20 and len(set(codes)) == 20, "Volumes ausentes ou repetidos.")
+    check(len(codes) == 20 and len(set(codes)) == 20, "Missing or duplicate volumes.")
     groups = oct._folds(codes)
     check(
         len(groups) == 5 and all(len(g) == 4 for g in groups) and set().union(*groups) == set(codes),
-        "Partição por volume inválida.",
+        "Partition by volume is invalid.",
     )
     return {code: i for i, g in enumerate(groups, 1) for code in g}
 
@@ -27,9 +27,9 @@ def _measure(pred, ref, graders):
     check(
         pred.shape == ref.shape and pred.ndim == 3 and pred.shape[-1] in (2, 5), "Grade incompatível."
     )
-    check(np.isfinite(pred).all() and np.all(np.diff(pred, axis=-1) >= 0), "Previsão inválida.")
+    check(np.isfinite(pred).all() and np.all(np.diff(pred, axis=-1) >= 0), "Invalid prediction.")
     valid = np.isfinite(ref).all(axis=-1)
-    check(valid.any() and np.array_equal(np.isnan(ref).all(axis=-1), ~valid), "Referência inválida.")
+    check(valid.any() and np.array_equal(np.isnan(ref).all(axis=-1), ~valid), "Invalid reference.")
     observed = oct._distance(ref)[valid]
     predicted = oct._distance(pred)[valid]
     delta = predicted - observed
@@ -44,7 +44,7 @@ def _measure(pred, ref, graders):
         p95_px=float(np.quantile(abs(delta), 0.95)),
     )
     for i, grader in enumerate(graders, 1):
-        check(np.isfinite(oct._distance(grader)).any(), "Avaliador sem medidas.")
+        check(np.isfinite(oct._distance(grader)).any(), "No measurements from this grader.")
         stats[f"grader_{i}_mae_px"] = oct._loss(pred, grader)
     errors = np.abs(pred[valid] - ref[valid])
     for i, name in enumerate(oct.LAYERS):
@@ -90,7 +90,7 @@ def _verify(rows, expected):
     for mode, methods in expected.items():
         for method, target in methods.items():
             group = [r for r in rows if r["mode"] == mode and r["method"] == method]
-            check(len(group) == len({r["volume"] for r in group}) == 20, "Cobertura incompleta.")
+            check(len(group) == len({r["volume"] for r in group}) == 20, "Incomplete coverage.")
             anchors = method == "anchors"
             check(
                 sum(r["cuts"] for r in group) == (275 if anchors else 255)
@@ -100,7 +100,7 @@ def _verify(rows, expected):
             for metric in ("mae", "bias", "p95"):
                 if metric in target:
                     mean = np.mean([r[metric + "_px"] for r in group]).round(6)
-                    check(mean == target[metric], "Erro agregado divergente.")
+                    check(mean == target[metric], "Aggregate error mismatch.")
             check(
                 sum(r["projected"] for r in group) == target.get("projected", 0),
                 "Projeções divergentes.",
@@ -108,7 +108,7 @@ def _verify(rows, expected):
 
 
 def evaluate(zip_path, originals=None):
-    """Validar primeiro a tabela inteira, sem produzir uma saída parcial."""
+    """First validate the entire table without producing a partial output."""
     expected = {"manual": release.published("oct")["metrics"]}
     images = None
     if originals is not None:

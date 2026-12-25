@@ -5,7 +5,7 @@ export function createVolume(host, onLayer) {
   canvas.tabIndex = 0;
   canvas.setAttribute(
     "aria-label",
-    "Volume OCT. Arraste para girar, use as setas, + e − para zoom e Home para restaurar.",
+    "OCT volume. Drag to rotate or use arrow keys. Use + and − to zoom and Home to reset.",
   );
   host.appendChild(canvas);
   const scene = new T.Scene(),

@@ -1,0 +1,126 @@
+{
+  "atlas": {
+    "genes": 96,
+    "strict": 73,
+    "ids": 2700,
+    "missense": 481,
+    "substitutions": 478,
+    "positions": 426
+  },
+  "rho": {
+    "rp": {
+      "alleles": 59,
+      "positions": 40,
+      "substitutions": 58,
+      "repeated": {
+        "K296N": 2
+      },
+      "ge070": 19,
+      "trafficking": 0.47619463,
+      "background": 0.65680556,
+      "deviation": -0.18061092
+    },
+    "ref": {
+      "alleles": 59,
+      "positions": 55,
+      "substitutions": 58,
+      "repeated": {
+        "F9L": 2
+      },
+      "ge070": 54,
+      "trafficking": 0.99630763,
+      "background": 0.9441711,
+      "deviation": 0.05213652
+    }
+  },
+  "spatial_q_below_005": {
+    "gaps": [
+      "EYS",
+      "PRPH2",
+      "RHO",
+      "USH2A"
+    ],
+    "spectrum": [],
+    "window": [
+      "PRPH2",
+      "RHO"
+    ]
+  },
+  "unique_pmids": 26169,
+  "shared_pmids": 1295,
+  "without_doi": 3491,
+  "duplicate_dois": {
+    "10.3928/15428877-20101124-10": {
+      "pmids": [
+        "22785536",
+        "21117575"
+      ],
+      "same_title": true
+    },
+    "10.1002/humu.1380070202": {
+      "pmids": [
+        "8829641",
+        "8829640"
+      ],
+      "same_title": false
+    }
+  },
+  "inputs": {
+    "data/publications.csv": {
+      "rows": 18829,
+      "sha256": "6f7b3d57c6763a0b535287173afc93f73ff64f99dcb2b7b2a07e238b985927db"
+    },
+    "literature/index.csv": {
+      "rows": 8635,
+      "sha256": "fbd7130fabd4337aa2e29ba3720812f5519e5c45c6d7eb845b79b72c35887627"
+    },
+    "mutation-atlas/rp.csv": {
+      "rows": 2700,
+      "sha256": "9372d3faee63f307624f3c5b18706bc789fcfac881e0c00c7d803cd198f592cc"
+    },
+    "mutation-atlas/coverage.csv": {
+      "rows": 96,
+      "sha256": "d9d961a59dcf0b87006ae6234fda9e6839a8cdb93cec662da1ac28b1a111a88d"
+    },
+    "findings/rho_pairs.csv": {
+      "rows": 118,
+      "sha256": "1c6de0beae2b7325aa360f44ecfb6631aec6810af3f14693b969449379ee306a"
+    },
+    "findings/rho_summary.csv": {
+      "rows": 8,
+      "sha256": "a84b66942f74b11f9c7000616fd8afc08f27343724c6542a18df7c22c5db7caa"
+    },
+    "mathematical-patterns/dna/space.csv": {
+      "rows": 24,
+      "sha256": "1993bcff547c4ec7616e8ed6c7738b50a6026dc2baf38def4f015bc589779bf5"
+    },
+    "mutation-atlas/uniprot.csv": {
+      "rows": 91,
+      "sha256": "efb3bfb11b8b5e6b211a7aac9bf02d2746c726b970355438ffbd79011e7687b7"
+    },
+    "mathematical-patterns/dna/pairs.csv": {
+      "rows": 1872,
+      "sha256": "95106f8baa12bad7b1316a0f9c787cbd93c5fa87930cc1223cd243bc365fed74"
+    },
+    "mathematical-patterns/dna/tests.csv": {
+      "rows": 27,
+      "sha256": "3e78717e100695ee9717b53ac18138181726050de9f0f7ad8092cfd0a52b4516"
+    },
+    "mathematical-patterns/dna/sensitivity.csv": {
+      "rows": 135,
+      "sha256": "913d2cab15bd94bc763e3a40ae67b5d790d11430380fdffd3f40bd8855afc474"
+    },
+    "gene-expression/geo.csv": {
+      "rows": 4,
+      "sha256": "c73105c90e7584ac7e9005b68b1e9f1774bff1513a6f1e7ad03eda36a0e5a97c"
+    },
+    "gene-expression/rdh12_sources.csv": {
+      "rows": 2,
+      "sha256": "b3cfd88a2b4065485d761662ee16d8a6022c091085c9ad7ead4220439ebcd368"
+    },
+    "mechanisms/genes.csv": {
+      "rows": 184,
+      "sha256": "5903e9932976d1933886cdc7f081c2e383a5073e4029024c9fe42328cca4b029"
+    }
+  }
+}

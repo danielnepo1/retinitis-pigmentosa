@@ -1,4 +1,4 @@
-"""O painel de origens serve somente a publicação autenticada e íntegra."""
+"""The source panel only serves authenticated and full publication."""
 
 from hashlib import sha256
 from http.client import HTTPConnection
@@ -17,11 +17,11 @@ from retina_matrix import server as matrix
 class OriginsMatrixTest(unittest.TestCase):
     def setUp(self):
         self.root = Path(self.enterContext(TemporaryDirectory())).resolve()
-        self.panel = self.root / "manifests/origins/painel.json"
+        self.panel = self.root / "manifests/origins/dashboard.json"
         self.panel.parent.mkdir(parents=True)
         self.raw = '{"campaigns":[{"id":"P1","pergunta":"Investigação?"}]}\n'.encode()
         self.panel.write_bytes(self.raw)
-        self.files = {"manifests/origins/painel.json": sha256(self.raw).hexdigest()}
+        self.files = {"manifests/origins/dashboard.json": sha256(self.raw).hexdigest()}
         self.enterContext(patch.object(matrix, "ROOT", self.root))
         self.index = self.enterContext(
             patch.object(matrix.release, "index", return_value={"files": self.files})
@@ -53,7 +53,7 @@ class OriginsMatrixTest(unittest.TestCase):
                 self.assertEqual(headers["WWW-Authenticate"], 'Basic realm="Retina Lab"')
                 self.assertEqual(body, b"")
         self.request(405, method="POST")
-        self.request(404, route="/v4/origins/painel.json")
+        self.request(404, route="/v4/origins/dashboard.json")
         self.index.assert_not_called()
         headers, body = self.request(200)
         self.assertEqual(headers.get_content_type(), "application/json")

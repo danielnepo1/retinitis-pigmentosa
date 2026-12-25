@@ -1,0 +1,42 @@
+table,colony,substitution,signal,observation
+S5.2,Empty1,VETOR,1.5,control
+S5.2,Empty2,VETOR,1.5,control
+S5.2,WT1,WT,5.8,plasmideo
+S5.2,WT2,WT,9.9,plasmideo
+S5.2,R1P4-11,A164V,1.7,
+S5.2,R1P4-9,A82T,2.2,
+S5.2,R1P5-7,T118I,5.4,
+S5.2,R1P6-11,I133M,6.1,
+S5.2,R1P6-3,T336I,6.3,
+S5.2,R1P7-8,F115L,7.2,
+S5.2,R1P7-1,M216T,9.7,
+S5.3,Empty,VETOR,1.10,control
+S5.3,WT,WT,8.99,plasmideo
+S5.3,CR3P5-6,I75T,2.37,low growth
+S5.3,CR3P5-4,I256L,4.08,mistura
+S5.3,CR3P6-5,N111I,5.20,low growth
+S5.3,CR3P5-12,K67T,5.98,
+S5.3,CR3P5-3,N2S,7.47,
+S5.3,CR3P5-1,F91Y,8.73,
+S5.4,Empty2,VETOR,1.29,control
+S5.4,Empty1,VETOR,1.42,control
+S5.4,WT1,WT,10.7,plasmideo
+S5.4,WT2,WT,11.2,plasmideo
+S5.4,BR1P4-1,K248N,4.48,
+S5.4,BR1P4-3,G106R,7.23,mistura
+S5.4,BR1P5-14,V130G,7.4,
+S5.4,BR1P5-2,R69L,8.36,
+S5.4,BR1P4-17,A299T,9.48,
+S5.4,BR1P5-21,F56L,9.84,
+S5.4,BR1P5-10,E25K,13.6,
+S5.4,BR1P6-1,M216T,14.3,Constitutive activity annotated
+S5.4,BR1P6-14,T92I,16.5,Constitutive activity annotated
+S5.5,Empty,VETOR,1.63,control
+S5.5,WT,WT,7.71,plasmideo
+S5.5,BR2P3-1,N15S,1.15,
+S5.5,BR2P6-12,G101E,4.18,
+S5.5,BR2P5-10,V138M,4.24,
+S5.5,BR2P6-2,G188E,5.055,
+S5.5,BR2P6-4,G188E,5.59,
+S5.5,BR2P6-1,G188E,5.805,
+S5.5,BR2P6-9,G188E,6.14,

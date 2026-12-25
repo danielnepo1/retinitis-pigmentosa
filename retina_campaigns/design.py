@@ -1,4 +1,4 @@
-"""Projetos candidatos a partir de medições, nunca do estado oculto."""
+"""Candidate projects from measurements, never from the hidden state."""
 
 from collections import defaultdict
 
@@ -43,7 +43,7 @@ def settings(data):
         or not isinstance(data.get("mission"), str)
         or data["mission"] not in MISSIONS
     ):
-        raise ValueError("Escolha A, B, C ou D.")
+        raise ValueError("Choose A, B, C or D.")
     k = data["mission"]
     p = dict(
         mission=k,
@@ -56,10 +56,10 @@ def settings(data):
         memory_mb=512,
     )
     if set(data) - set(p):
-        raise ValueError("Campos não permitidos no plano")
+        raise ValueError("Fields not allowed in the plan")
     p.update(data)
     if not isinstance(p["policy"], str) or p["policy"] not in POLICIES:
-        raise ValueError("Estratégia desconhecida")
+        raise ValueError("Unknown strategy")
     for field, a, b in [
         ("limit", 1, 100),
         ("replicas", 2, 32),
@@ -69,7 +69,7 @@ def settings(data):
         ("memory_mb", 128, 2048),
     ]:
         if type(p[field]) is not int or not a <= p[field] <= b:
-            raise ValueError(f"{field} deve estar entre {a} e {b}.")
+            raise ValueError(f"{field} deve estar entre {a} and {b}.")
     return p
 
 
@@ -108,11 +108,11 @@ def by_level(history, key):
 
 
 def choose(p, key, done):
-    """Escolha de intervalo. Limitar a influência de uma medição atípica."""
+    """Choose range. Limit the influence of an atypical measurement."""
     available = sorted(set(range(GRID + 1)) - set(done))
     if not available:
         return None
-    # O nível máximo fica reservado à avaliação dos candidatos.
+    # The maximum level shall be reserved for the evaluation of the candidates.
     if not done:
         return GRID, "Reserva sintética independente da seleção do próximo desenho."
     if p["policy"] == "random":
@@ -145,7 +145,7 @@ def choose(p, key, done):
 
 
 def next_design(p, history):
-    """Uma rodada reúne mecanismos no mesmo incremento. Só usar rodadas anteriores para decidir."""
+    """A round brings together mechanisms in the same increment, only use previous rounds to decide."""
     groups = keys(p["mission"])
     width = sum(len(MODELS[k]) for k in groups)
     index = len(history) % width
@@ -161,7 +161,7 @@ def next_design(p, history):
         return None
     j, reason = selection
     u = j / GRID * LIMITS[k]
-    # Hipótese secundária prospectiva em nova intensidade. Convexidade local vs constância.
+    # Prospective secondary hypothesis in new intensity. Local convexity vs constancy.
     lower = [i for i in complete if i < j]
     upper = [i for i in complete if j < i < GRID]
     obs = OBS[k]

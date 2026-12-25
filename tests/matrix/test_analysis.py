@@ -1,4 +1,4 @@
-"""Verificação independente por contrastes instrumentais com solução conhecida."""
+"""Independent verification of instrumental contrasts with known solution."""
 
 from unittest import TestCase
 
@@ -47,7 +47,7 @@ class AnalysisTest(TestCase):
         rows = run["readings"]
         rows[0].update(value=None, status="ausente")
         rows[2]["value"] = rows[3]["value"] = 0.8
-        # Lote 1 = (0,6 + 0,8)/2 − 0,2, pesos iguais apesar da perda técnica.
+        # Lot 1 = (0.6 + 0.8)/2 − 0.2, equal weights despite technical loss.
         result = analyze(p, run, arms)
         self.assertEqual(result["verdict"], "CORROBORADO_IN_SILICO")
         self.assertEqual(result["n"], {"treatment": 6, "negative": 6})
@@ -100,7 +100,7 @@ class AnalysisTest(TestCase):
         result = analyze(p, run, arms)
         self.assertGreater(result["ci"][0], p["primary"]["margin"])
         self.assertEqual(result["verdict"], "INCONCLUSIVO")
-        # Uma divergência restrita a um lote impede a conclusão.
+        # A divergence restricted to a lot prevents the conclusion.
         varying = analyze(*fixture((0.95, 0.2, 0.2)))
         self.assertEqual(varying["verdict"], "INCONCLUSIVO")
         self.assertLess(varying["baseline"]["gain"], 0)

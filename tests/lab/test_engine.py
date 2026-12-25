@@ -77,12 +77,12 @@ class Engine(unittest.TestCase):
     def test_no_future_readout_or_stale_code(self):
         p = template("C")
         job = s.run(p, self.path)
-        with self.assertRaisesRegex(ValueError, "ultrapassou"):
+        with self.assertRaisesRegex(ValueError, "already exceeded"):
             s.run(p, self.path, until=0)
         with patch("retina_lab.core.identity.LOADED", {}):
-            with self.assertRaisesRegex(ValueError, "Reinicie"):
+            with self.assertRaisesRegex(ValueError, "Restart"):
                 s.freeze(p)
-            with self.assertRaisesRegex(ValueError, "Reinicie"):
+            with self.assertRaisesRegex(ValueError, "Restart"):
                 analyze("C")
         self.assertEqual(job, s.read(job["manifest"]["id"], self.path))
 

@@ -1,0 +1,5 @@
+structure,metric,positions,pairs,positions_permutable,estimate,mean_null,p_bilateral,q_bh,permutations
+AlphaFold v6,Contacts and chemical penalty,313,1278,230,0.22581944,0.00033785,0.0199398,0.04863951,100000
+AlphaFold v6,I de Moran do trafficking,313,1278,230,0.05872051,-0.0129141,0.08599914,0.11135889,100000
+5W0P,Contacts and chemical penalty,331,1168,246,0.21249245,-0.00018033,0.02431976,0.04863951,100000
+5W0P,I de Moran do trafficking,331,1168,246,0.06119689,-0.01030682,0.11135889,0.11135889,100000

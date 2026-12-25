@@ -1,4 +1,4 @@
-"""Identidade por conteúdo e fluxos de aleatoriedade endereçáveis."""
+"""Identity by addressable content and randomness flows."""
 
 import hashlib
 import json
@@ -25,8 +25,8 @@ def stream(seed, experiment, *address):
     return random.Random(int(digest(encode([seed, experiment, *address])), 16))
 
 
-def hashes(paths):
-    return {str(p): digest((ROOT / p).read_bytes()) for p in sorted(set(map(str, paths)))}
+def hashes(paths, root=ROOT):
+    return {str(p): digest((root / p).read_bytes()) for p in sorted(set(map(str, paths)))}
 
 
 def environment():
@@ -50,17 +50,18 @@ LOADED = source_hashes()
 
 def require_current_source():
     if source_hashes() != LOADED:
-        raise ValueError("O código mudou. Reinicie o motor para usar a nova versão.")
+        raise ValueError('Code changed. Restart engine to use new version.')
 
 
 def manifest(protocol, inputs):
     require_current_source()
+    from retina_english import source
     payload = dict(
         engine_version=VERSION,
         protocol=protocol,
         base=BASE,
         code=LOADED.copy(),
         environment_lock=environment(),
-        dataset_hashes=hashes(inputs),
+        dataset_hashes=hashes(inputs, source()),
     )
     return {"id": digest(encode(payload)), **payload}

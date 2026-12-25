@@ -1,0 +1,18 @@
+pmid,gene,measure,loss_annual_pct,ic_inf_pct,ic_sup_pct,subset
+30582903,PRPF31,Area of the visual field III,8.1,5.6,10.6,RP manifesta
+30582903,PRPF31,Cones ERG Amplitude,7.3,5.4,9.1,RP manifesta
+30582903,PRPF31,Area of the ellipsoid zone,5.4,3.7,7.1,RP manifesta
+12202526,RHO,Visual field area,2.6,,,RP dominante
+12202526,RHO,Visual field area,7.4,,,C-terminal
+12202526,RHO,Visual field area,1.7,,,Globular domain
+12202526,RHO,Visual field area,1.1,,,Region plug
+12202526,RHO,ERG Amplitude,8.7,,,RP dominante
+40157442,USH2A,Volume of total field VTOT,8.6,7.2,10.0,RUSH2A
+40157442,USH2A,Volume of central field V30,6.4,5.3,7.5,RUSH2A
+40157442,USH2A,Volume of peripheral field VPERIPH,13.6,10.4,16.7,RUSH2A
+40157442,USH2A,Kinetic perimetry III4e,12.1,8.1,15.9,RUSH2A
+37261916,EYS,ERG width of cones at 30 Hz,16.0,13.1,18.9,Supplemental Table 2
+37261916,PRPF31,ERG width of cones at 30 Hz,9.6,7.4,11.8,Supplemental Table 2
+37261916,RHO,ERG width of cones at 30 Hz,6.8,5.3,8.3,Supplemental Table 2
+37261916,RPGR,ERG width of cones at 30 Hz,9.0,7.2,10.8,Supplemental Table 2
+37261916,USH2A,ERG width of cones at 30 Hz,15.0,13.5,16.5,Supplemental Table 2

@@ -1,61 +1,61 @@
-# RHO · A previsão de superfície se transfere para outras posições?
+# RHO · Does the surface forecast transfer to other positions?
 
-**F2 · Reanálise retrospectiva.** O ganho por adicionar a resposta a YC-001 permanece sem demonstração. A calibração física de superfície exige controles de referência repetidos por lote. As leituras de levedura de Scott medem outro sinal. O [teste primário de atividade sob luz](../fase4/PROTOCOLOS/RHO.md) continua aguardando S02 final de Chen. Nenhuma das medidas estabelece função visual.
+**F2 · Retrospective review.** The gain by adding the response to YC-001 remains unproven. Physical surface calibration requires repeated reference controls per batch. Scott's yeast readings measure a different signal. The [primary activity test under light](../phase4/PROTOCOLS/RHO.md) still awaits Chen's final S02. None of the measures establishes visual function.
 
-## Reproduzir
+## Reproduce
 
-Na raiz do projeto, com NumPy 2.3.5 e Python 3.12, use
+At the project root, with NumPy 2.3.5 and Python 3.12, use
 
 ~~~sh
 python -m retina_matrix.rho
 python -m unittest discover -s tests/matrix -p test_rho.py -v
 ~~~
 
-O primeiro comando executa os ajustes e imprime um relatório JSON. O [relatório versionado](../../manifests/matrix/rho.json) guarda os resultados agregados. O [teste](../../tests/matrix/test_rho.py) verifica o relatório, os grupos de retenção, perturbações dos alvos e a integridade das entradas.
+The first command fits the models and prints a JSON report. The [report version](../../manifests/matrix/rho.json) keeps the aggregate results. The [test](../../tests/matrix/test_rho.py) checks the report, holdout groups, target perturbations and input integrity.
 
-Os dados são os [pares](../../resultados/fase5/rho/pares.csv) da Fase 5 com nove casas decimais. A [matriz](../../resultados/fase4/rho/matriz.csv) fornece apenas a identidade da troca, posição e segmento. Os [arquivos de origem e direitos](../../manifests/fase5/rho_idua_fontes.csv) documentam [Manian](https://pubmed.ncbi.nlm.nih.gov/42525778/), [McKee](https://pubmed.ncbi.nlm.nih.gov/34756884/) e [Roushar](https://pubmed.ncbi.nlm.nih.gov/35850308/). O programa exige os hashes da edição avaliada, interrompe em ausências indevidas, sobreposição ou mudança de versão e não carrega dados por rede.
+The data consist of [pairs](../../results/phase5/rho/pairs.csv) from Phase 5 with nine decimal places. The [matrix](../../results/phase4/rho/matrix.csv) provides only the substitution identity, position and segment. The [source files and rights](../../manifests/phase5/rho_idua_sources.csv) document [Manian](https://pubmed.ncbi.nlm.nih.gov/42525778/), [McKee](https://pubmed.ncbi.nlm.nih.gov/34756884/) and [Roushar](https://pubmed.ncbi.nlm.nih.gov/35850308/). The program requires hashes of the evaluated edition, halts on unexpected missing data, overlap or version changes and does not load data by network.
 
-## Reprodução do protocolo congelado
+## Reproduction of the frozen protocol
 
-No ensaio de superfície em células HEK293T, o alvo é log₂ da intensidade com 9-cis-retinal dividida pela intensidade de referência Apo. O [protocolo](../fase5/PROTOCOLOS/RHO.md) define M0 como média no treino. B usa dois basais de Manian, MEE e veículo, e seus quadrados. A acrescenta a diferença YC-001 menos veículo. Uma troca sem os preditores medidos exigidos fica fora do domínio. A penalização ridge é 1, com intercepto livre e padronização por treino. O ajuste dá peso igual às trocas.
+In the HEK293T surface assay, the target is log₂ of the ratio of intensity with 9-cis-retinal to Apo reference intensity. The [protocol](../phase5/PROTOCOLS/RHO.md) defines M0 as the training mean. B uses two Manian baseline predictors, MEE and vehicle, and their squares. A adds the difference between YC-001 and vehicle. Substitutions missing required measurements fall outside the domain. Fitting uses ridge penalty 1, a free intercept, training-set standardization and equal weights per substitution.
 
-- Em McKee, 653 das 660 trocas têm entradas completas em 47 posições. Omitimos a cada vez todas as trocas de uma posição e, na sensibilidade, de um segmento. Há três segmentos representados.
-- Em Roushar, das 119 trocas, excluímos da transferência 12 em posições de McKee, incluindo qualquer posição de McKee com covariáveis ausentes. Outras cinco têm entradas incompletas. Restam 102 em 74 posições disjuntas.
-- Os diagnósticos incluem o ajuste apenas com MEE e MEE² como basais, o recorte por posição em Roushar completo e a razão de temperatura de McKee, com seus respectivos alvos. Roushar interno tem função descritiva e não determina o modelo de transferência.
+- In McKee, 653 of 660 substitutions have complete data at 47 positions. We hold out all substitutions at a position together. The sensitivity analysis holds out an entire segment at a time. Three segments are represented.
+- In Roushar, of 119 substitutions, we excluded from the transfer 12 in McKee positions, including any McKee position with missing covariates. Five more have incomplete entries. 102 remain in 74 disjoint positions.
+- Diagnostics include a fit with only MEE and MEE² as baseline predictors, a position-wise split of the full Roushar panel and the McKee temperature ratio, each with its own target. Internal Roushar results are descriptive and do not determine the transfer model.
 
-Os resultados usam erros absolutos das trocas agregados por posição antes de calcular a média (MAE). O viés é a média do resíduo observado menos previsto, com os mesmos pesos. A raiz do erro quadrático médio usa a mesma ponderação no quadrado do resíduo. A correlação de Spearman usa as trocas e fica ausente se uma variável é constante. Os pontos do gráfico agregam cada eixo por posição. A distância entre médias pode ocultar erros individuais, portanto o MAE não é calculado a partir do gráfico.
+The results use absolute substitution errors aggregated by position before calculating the mean (MAE). The bias is the mean of residuals (observed minus predicted), with the same weights. The root mean squared error uses the same weighting on the squared residuals. Spearman's correlation uses substitutions and is absent if a variable is constant. The points in the graph aggregate each axis by position. The distance between means can hide individual errors, so the MAE is not calculated from the graph.
 
-| Recorte com dois basais | MAE de M0 | MAE de B | MAE de A | Ganho B − A e IC nominal de 95% |
+| Split with two baseline predictors | M0 MAE | B-MAE | A-MAE | Gain B − A and nominal 95% CI |
 |---|---:|---:|---:|---|
-| McKee por posição | 0,22833 | 0,20453 | 0,20091 | +0,00362 [−0,00231 a +0,00952] |
-| McKee por segmento | 0,29982 | 0,30264 | 0,29843 | +0,00422 [−0,00126 a +0,00978] |
-| Transferência para Roushar | 0,55806 | 0,39983 | 0,42132 | −0,02148 [−0,04586 a +0,00202] |
+| McKee by position | 0.22833 | 0.20453 | 0.20091 | +0.00362 [−0.00231 to +0.00952] |
+| McKee by segment | 0.29982 | 0.30264 | 0.29843 | +0.00422 [−0.00126 to +0.00978] |
+| Transfer to Roushar | 0.55806 | 0.39983 | 0.42132 | −0.02148 [−0.04586 to +0.00202] |
 
-Os intervalos usam 10.000 reamostragens pareadas de posições com previsões fixas e semente 4701. O ganho na transferência teve intervalo de −0,07067 a +0,00481 ao reamostrar separadamente posições de treino e teste e refazer cada ajuste 2.000 vezes, semente 5105. Ambos usam PCG64. O protocolo exige limite inferior positivo no teste por posição e na transferência, direção positiva por segmento e desempenho de A melhor que M0 nos três. Os intervalos principais cruzam zero.
+Intervals use 10,000 paired position resamples with fixed predictions and seed 4701. Separately resampling training and test positions and refitting each model 2,000 times with seed 5105 gave a transfer gain interval of −0.07067 to +0.00481. Both analyses use PCG64. The protocol requires positive lower bounds in the position and transfer tests, positive gain by segment and A outperforming M0 in all three. The main intervals cross zero.
 
-Depois dos cálculos, o programa coteja as 4.350 linhas de [previsões históricas](../../resultados/fase5/rho/predicoes.csv), três previsões por linha, os [30 registros de modelos](../../resultados/fase5/rho/desempenho.csv) e os [dez contrastes](../../resultados/fase5/rho/contrastes.csv). A divergência máxima arredondada foi de 10⁻⁹, dentro da tolerância de 10⁻⁷ para arredondamento dos derivados.
+After the calculations, the program compares the 4,350 rows of [historical forecasts](../../results/phase5/rho/predictions.csv), three forecasts per line, [30 model records](../../results/phase5/rho/performance.csv) and [ten contrasts](../../results/phase5/rho/contrasts.csv). The maximum rounded divergence was 10⁻⁹, within the tolerance of 10⁻⁷ for rounding of derivatives.
 
-## Diagnósticos novos e exploratórios
+## New exploratory diagnostics
 
-**Mudança de distribuição.** Em McKee, 549 de 653 razões em log₂ são negativas, frente a 4 de 102 na transferência. Apenas duas das 102 trocas têm algum preditor fora dos extremos individuais de treino, ambas em MEE. A verificação marginal não detecta toda extrapolação conjunta nem diferenças sistemáticas na resposta. O viés de B é +0,39964 e o de A +0,41665. A correlação de 0,730 para A coexiste com essa subestimação.
+**Distribution shift.** In McKee, 549 out of 653 log2 ratios are negative, compared to 4 out of 102 in the transfer. Only two of the 102 substitutions have some predictor outside the individual training extremes, both in MEE. The marginal verification does not detect any joint extrapolation or systematic differences in the response. B bias is +0.39964 and A bias is +0.41665. The correlation of 0.730 for A coexists with this underestimation.
 
-| Faixa de MEE segundo quartis do treino | Trocas de teste | Posições | MAE de B | MAE de A |
+| MEE range by training quartile | Test substitutions | Positions | B-MAE | A-MAE |
 |---|---:|---:|---:|---:|
-| Q1 | 59 | 43 | 0,37135 | 0,40731 |
-| Q2 | 15 | 13 | 0,46949 | 0,48343 |
-| Q3 | 17 | 15 | 0,45708 | 0,45849 |
-| Q4 | 11 | 10 | 0,41258 | 0,40786 |
+| Q1 | 59 | 43 | 0.37135 | 0.40731 |
+| Q2 | 15 | 13 | 0.46949 | 0.48343 |
+| Q3 | 17 | 15 | 0.45708 | 0.45849 |
+| Q4 | 11 | 10 | 0.41258 | 0.40786 |
 
-As faixas têm limites superiores fechados. Uma posição pode ter trocas em várias faixas. Os indicadores são diagnósticos, sem seleção posterior de subgrupos para reivindicar ganho.
+Ranges include their upper bounds. A position may have substitutions in several ranges. The indicators are diagnostic, without subsequent selection of subgroups to claim gain.
 
-**Intervalos preditivos exploratórios.** Este segundo ajuste divide as 47 posições de McKee em 28 para treinar (383 trocas) e 19 para calibrar (270 trocas), por permutação das posições ordenadas, PCG64 3103. Cada posição de calibração fornece o máximo erro absoluto dentre suas trocas. Para cobertura simultânea nominal de 90% de uma nova posição, usamos como raio o 18º menor dos 19 máximos, arredondando para cima 0,90 × (19 + 1). O modelo treinado nas 28 posições permanece fixo. Os centros dos intervalos diferem das previsões do protocolo histórico, ajustadas nas 47 posições.
+**Exploratory predictive intervals.** This second adjustment divides McKee's 47 positions into 28 to train (383 substitutions) and 19 to calibrate (270 substitutions), by permutation of ordered positions, PCG64 3103. Each calibration position provides the maximum absolute error among its substitutions. For a 90% nominal simultaneous coverage of a new position, we use the 18th smallest radius of the 19 maximums, rounding up 0.90 × (19 + 1). The model trained in 28 positions remains fixed. The interval centers differ from the historical protocol forecasts, adjusted in 47 positions.
 
-| Modelo | Posições com todas as trocas cobertas | Cobertura | Largura total em log₂ |
+| Model | Positions with all covered substitutions | Coverage | Total width in log2 |
 |---|---:|---:|---:|
-| M0 | 59/74 | 79,7% | 1,602 |
-| B | 71/74 | 95,9% | 1,629 |
-| A | 72/74 | 97,3% | 1,603 |
+| M0 | 59/74 | 79.7% | 1.602 |
+| B | 71/74 | 95.9% | 1.629 |
+| A | 72/74 | 97.3% | 1.603 |
 
-Os intervalos são amplos. McKee tem muito mais trocas por posição que Roushar. A mudança de seleção, número de trocas, escala e distribuição do alvo compromete a hipótese de intercambiabilidade entre posições de calibração e teste. Não há garantia de cobertura futura. Os intervalos de Wilson no relatório para as proporções são apenas descritivos sob independência das posições.
+The intervals are wide. McKee has many more substitutions per position than Roushar. The change in selection, number of substitutions, scale and distribution of the target compromises the hypothesis of exchangeability between calibration and test positions. There's no guarantee of future coverage. Wilson's intervals in the report for proportions are only descriptive under independence from positions.
 
-**Isolamento da informação.** A função de transferência aceita somente medições de treino, posições de ambos os painéis, preditores e chaves das trocas de teste. Grava no relatório o SHA-256 de uma representação JSON canônica (números arredondados a nove casas) dos dados permitidos, protocolo, parâmetros, partição de calibração, intervalos e previsões. A perturbação de todos os alvos de teste em memória altera os erros e a cobertura, preservando o selo. Como as fontes já são conhecidas e compartilham plataforma e pesquisadores, essa verificação de software não equivale a avaliação cega. Uma revisão independente exige novas observações em armazenamento separado e parâmetros congelados antes da avaliação.
+**Isolation of information.** The transfer function accepts only training measurements, positions of both panels, predictors and keys of test substitutions. Record in the report the SHA-256 of a canonical JSON representation (rounded to nine decimal places) of the allowed data, protocol, parameters, calibration partition, ranges and predictions. The disturbance of all test targets in memory alters errors and coverage, preserving the seal. As the sources are already known and share platform and researchers, this software verification does not equal blind evaluation. An independent review requires further observations in separate storage and frozen parameters prior to evaluation.

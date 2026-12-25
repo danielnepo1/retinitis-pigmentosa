@@ -1,4 +1,4 @@
-"""Contratos de observação. Todos os limites numéricos do simulador são sintéticos."""
+"""Observing contracts. All numerical limits of the simulator are synthetic."""
 
 from dataclasses import asdict, dataclass
 from math import isfinite
@@ -27,17 +27,17 @@ class Instrument:
         if self.status == "BLOQUEADO":
             raise ValueError(self.source)
         if observable != self.observable or unit != self.unit or not 0 < count <= self.capacity:
-            raise ValueError("Observável, unidade ou capacidade incompatível")
+            raise ValueError("Observable, incompatible unit or capacity")
 
     def calibrate(self, blank=0.0, standard=1.0):
         if self.status != "SINTÉTICO" or not 0 <= blank < standard <= 1:
-            raise ValueError("Referências inadequadas para calibração sintética")
+            raise ValueError("Inadequate references for synthetic calibration")
         return {"blank": blank, "gain": 1 / (standard - blank)}
 
     def execute(self, state, rng, calibration, failure=False):
         self.validate_setup(self.observable, self.unit, 1)
         if self.status != "SINTÉTICO":
-            raise ValueError("Leitor de arquivo não aceita estado simulado")
+            raise ValueError("File reader does not accept simulated state")
         signal = state.get(self.observable)
         if self.id == "nad" and signal is not None:
             signal /= signal + state["H"]
@@ -45,11 +45,11 @@ class Instrument:
 
     def measure(self, signal, rng, calibration, failure=False):
         if self.status != "SINTÉTICO":
-            raise ValueError("Medição indisponível")
+            raise ValueError("Measurement unavailable")
         if failure or signal is None:
             return self.export_result(None, "falha" if failure else "ausente")
         if not isfinite(signal) or not 0 <= signal <= 1:
-            raise ValueError("Estado fora do domínio")
+            raise ValueError("State outside the domain")
         raw = (signal - calibration["blank"]) * calibration["gain"] + rng.uniform(
             -self.uncertainty, self.uncertainty
         )
@@ -61,9 +61,9 @@ class Instrument:
 
     def quality_control(self, raw):
         if self.status != "SINTÉTICO" or not isfinite(raw):
-            raise ValueError("Sinal ou instrumento inválido")
-        # Zero: leitura quantizada na resolução coincide com o branco.
-        # Abaixo do LD: leitura não nula, inferior ao limite de detecção.
+            raise ValueError("Invalid sign or instrument")
+        # Zero: Quantized reading in resolution coincides with white.
+        # Below the LD: non-zero reading, below the detection limit.
         quantized = round(raw / self.resolution) * self.resolution
         if quantized == 0:
             return "zero"
