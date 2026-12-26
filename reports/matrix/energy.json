@@ -4,7 +4,7 @@
   "calibrated": false,
   "summary": "Mean ATeam1.03 curves in WT mouse rods. Transfer uses only the P23H/+ baseline and a clock in minutes.",
   "limitations": [
-    "Graphical readings of published means. There are no series linked by animal or individual forecasting intervals.",
+    "Graphical readings of published means. There are no series linked by animal or individual prediction intervals.",
     "The increase in fluorescence life span follows the fall of ATP. Conversion to concentration is blocked.",
     "The groups differ in age and genetic background, not assigning the difference to the isolated mutation or inferring visual function.",
     "Adjusting an aggregate curve does not validate the metabolic rates of the v1 engine."

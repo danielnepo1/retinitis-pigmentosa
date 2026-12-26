@@ -127,8 +127,8 @@
         "sha256": "d68700df4f34674b5ba9b6a86d148f6aeb5b63f542bbe20db828f52c5a4ac6f2"
       },
       "synthetic": {
-        "id": "4bbf90cf672fc905dd0b51ac719d8fafb21e2b89fefd27094517b86fd1802334",
-        "sha256": "3aca1dbad01abcd8ead9a63b7557807c59b66d794863644f345c5d32c491b2f2",
+        "id": "f921c90d61c8b9b683e9d8485e0edd7fa424d4442e65739774857d7a9c44790a",
+        "sha256": "2abddc2f12a9187a5239512af74e1a68562236cdd2347fc9845999400f7870dd",
         "events": 5,
         "readings": 240,
         "decision": "Tráfego e sinal discordam.",
@@ -221,8 +221,8 @@
         "sha256": "e6df50536bd37213144f7e6ed325b83acc9c5836ffbda2ef1d9672dbe1a56227"
       },
       "synthetic": {
-        "id": "a8fd3d92a306e57fa77076a69026f161ae365e670444dd7a10fa0372b9330d0e",
-        "sha256": "3b9b7e5bce0fa01a1d0185b719532ae795f94bf9fe3a40887dde008eba7cc9f4",
+        "id": "3df1cfd33b986133c4c3477d5ec0945d1add2fbe04f3d9067813b476d8330358",
+        "sha256": "44be3c4e940af4030dc33ed556742eed6caa5898732fe484d2cb8bef62750d17",
         "events": 5,
         "readings": 160,
         "decision": "Ganho acima do limiar não demonstrado.",
@@ -303,8 +303,8 @@
         "sha256": "71c7caf1766a41b2e3962d5e014d27172dcf4b9afe0ba31ee9f82a2f59102cb3"
       },
       "synthetic": {
-        "id": "24c6177c314258c1a0da0a19d21ec86ee1b1e7c238b91c993687f95c17ca5174",
-        "sha256": "3f8852cca8900d0385bea2f875cf611244c34a6cd14051e614cc8cf3cfebbc54",
+        "id": "e66110040bce5598a9a3f15eec63601c7a0b490f6451248e76be90e88081d330",
+        "sha256": "4392d67fa3a2e034dbaeeebf5c430578acad8738cceb07d7b4c8011b9aeaaa68",
         "events": 5,
         "readings": 240,
         "decision": "O marcador não distingue os cenários.",

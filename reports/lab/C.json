@@ -62,8 +62,8 @@
   ],
   "primary_endpoint": "marcador",
   "analysis_plan": "Final paired differences in τ=4, mean and empirical quantis 2.5–97.5%. Reference Δ=0.",
-  "calibration_date": "Synthetic scale 0–1. No biological adjustment.",
-  "held_out_validation_date": "No paired functional validation. RPRG and PRPF31 separated.",
+  "calibration_data": "Synthetic scale 0–1. No biological adjustment.",
+  "held_out_validation_data": "No paired functional validation. RPRG and PRPF31 separated.",
   "falsification_criterion": "If 0.04, insufficient marker in the scenario.",
   "uncertainty_plan": "Uniform initial variation ±0.02 per unit. Uniform independent reading error ±0.01. No imputation.",
   "resource_budget": {
@@ -72,7 +72,7 @@
   },
   "seed": 42,
   "solver_config": {
-    "method": "exact match",
+    "method": "exact affine",
     "step": 1,
     "atol": 1e-10,
     "rtol": 0

@@ -67,7 +67,7 @@ class Handler(BaseHTTPRequestHandler):
             name = path[1:] or "index.html"
             if name in {p.name for p in ASSETS.iterdir() if p.is_file()}:
                 return self.send((ASSETS / name).read_bytes(), mimetypes.guess_type(name)[0])
-            self.send({"error": "Página ausente"}, status=404)
+            self.send({"error": "Missing page"}, status=404)
         except (ValueError, OSError, ArithmeticError, KeyError) as e:
             self.send({"error": str(e)}, status=400)
 
@@ -87,7 +87,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send(s.replay(data["id"]))
             if self.path == "/api/compare":
                 return self.send(s.compare(s.read(data["a"]), s.read(data["b"])))
-            self.send({"error": "Operação desconhecida"}, status=404)
+            self.send({"error": "Unknown operation"}, status=404)
         except (ValueError, TypeError, OSError, ArithmeticError, KeyError, RecursionError) as e:
             self.send({"error": str(e)}, status=400)
 
