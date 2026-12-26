@@ -3,12 +3,11 @@
 import json
 import math
 import tempfile
-from zipfile import ZipFile
 
 from retina_lab import ROOT, VERSION
 from retina_lab.analysis.planner import rank
 from retina_lab.core.experiment import template
-from retina_lab.core.identity import BASE, digest, encode, environment, hashes, source_hashes
+from retina_lab.core.identity import BASE, digest, encode, environment, hashes
 from retina_lab.core.scheduler import replay, run
 from retina_lab.evidence.registry import analyze
 
@@ -53,50 +52,23 @@ def match(actual, expected):
     return actual == expected
 
 
-def portuguese_lab_sources():
-    archive = ROOT / "archive/pt-9dd0de9.zip"
-    with ZipFile(archive) as sealed:
-        return {
-            name: digest(sealed.read(name))
-            for name in sealed.namelist()
-            if name.startswith("retina_lab/") and name.endswith(".py")
-        }
-
-
-def same_code_edition():
-    return source_hashes() == portuguese_lab_sources()
-
-
-def strip_environment_hashes(record):
-    del record["environment"]
-    for data in record["experiments"].values():
-        del data["synthetic"]["id"], data["synthetic"]["sha256"], data["reanalysis"]["sha256"]
-
-
 def main():
     pinned = json.loads((ROOT / "manifests/lab/release.json").read_bytes())
     if hashes(pinned) != pinned:
         raise ValueError("Distinguished distribution files")
     expected = json.loads((ROOT / "results/lab/reference.json").read_bytes())
     current = report()
-    same_environment = expected["environment"] == current["environment"]
-    same_edition = same_code_edition()
-    strict = same_environment and same_edition
-    if not strict:
-        # Hash identity includes environment and retina_lab sources. Keep the
-        # published summaries when either the runtime or the code edition differs.
+    same = expected["environment"] == current["environment"]
+    if not same:
+        # Between environments, only compare the published metrics and decisions.
         for row in (expected, current):
-            strip_environment_hashes(row)
-    equivalent = encode(current) == encode(expected) if strict else match(current, expected)
+            del row["environment"]
+            for data in row["experiments"].values():
+                del data["synthetic"]["id"], data["synthetic"]["sha256"], data["reanalysis"]["sha256"]
+    equivalent = encode(current) == encode(expected) if same else match(current, expected)
     if not equivalent:
         raise ValueError("Diversifying reproduction")
-    if strict:
-        status = "identical hashes"
-    elif not same_edition:
-        status = "code edition differs from the Portuguese reference; equivalent summaries (atol 1e-10)"
-    else:
-        status = "equivalent summaries (atol 1e-10)"
-    print("PASS · A/B/C ·", status)
+    print("PASS · A/B/C ·", "identical hashes" if same else "equivalent summaries (atol 1e-10)")
 
 
 if __name__ == "__main__":
