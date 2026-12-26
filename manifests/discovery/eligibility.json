@@ -1,0 +1,50 @@
+{
+  "study": "D02",
+  "retrieved_utc": "2026-12-26",
+  "scope": "Targeted metadata and methods review. Unverified prerequisites remain open. No outcome screening, exhaustive search or reservation.",
+  "excluded": ["GSE169527", "GSE334684"],
+  "margin": null,
+  "sample_size_rule": null,
+  "candidates": [
+    {
+      "id": "GSE183206",
+      "project": "PRJNA759613",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183206",
+      "methods": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9006580/",
+      "modality": "cell_rna",
+      "design": "Mouse retinal single-cell RNA at P21. Two rd10 and two wild-type mice, both retinas combined per mouse.",
+      "reason": "OCT used other littermates. Cell recovery fractions cannot supply independent regional rod and cone counts.",
+      "use": "Separate exploratory D03 on relative RNA within cell types. Exclude from a fresh test."
+    },
+    {
+      "id": "GSE296646",
+      "project": "PRJNA1260435",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296646",
+      "methods": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296646&targ=self&form=text&view=full",
+      "modality": "cell_rna",
+      "design": "Mouse optic cup single-cell RNA. At P18 there is one GSM each for rd10 and wild type. The other mutant is RHO P347S.",
+      "reason": "Independent replication at P18 and linkage to regional counts are unverified. P347S cannot stand in for P23H.",
+      "use": "Development candidate for age and tissue checks only."
+    },
+    {
+      "id": "PRJNA707351",
+      "project": "PRJNA707351",
+      "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA707351",
+      "methods": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8639781/",
+      "modality": "cell_rna",
+      "design": "Mouse retinal single-cell RNA in heterozygous P23H and littermate wild type at PW7. ENA lists four labels per arm, two libraries per label.",
+      "reason": "Technical libraries cannot increase the animal count. Linkage to regional counts and bulk RNA from the same animals is unverified.",
+      "use": "Development candidate for stage and library grouping checks only."
+    },
+    {
+      "id": "GSE281959",
+      "project": "PRJNA1186154",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE281959",
+      "methods": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8633565&targ=self&form=text&view=brief",
+      "modality": "bulk_rna",
+      "design": "Mouse retinal bulk RNA in heterozygous P23H and wild type at 1, 3 and 6 months. Three GSM records per genotype and age.",
+      "reason": "A GSM is a sample record. Animal linkage, independent rod and cone counts and cell-resolved RNA are unverified.",
+      "use": "Leave unopened for a possible separate bulk study. No reserve established."
+    }
+  ]
+}

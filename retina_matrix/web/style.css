@@ -1189,3 +1189,51 @@ details {
   .ds-grid summary span { float: none; }
   .ds-grid select { max-width: 100%; min-width: 0; }
 }
+
+/* Captured-class contrasts share a fixed zero and scale across QC choices. */
+.ds-tabs { flex-wrap: wrap; row-gap: 0; }
+.ds-grid .ds-caution {
+  margin: 12px 0;
+  border-left: 3px solid #c48a39;
+  border-radius: 0 10px 10px 0;
+  padding: 14px 16px;
+  background: #fff6e5;
+  color: #744a15;
+}
+.ds-effect {
+  margin-top: 14px;
+  border-block: 1px solid var(--line);
+  font-variant-numeric: tabular-nums;
+  padding: 14px 0 6px;
+}
+.ds-effect figcaption { font-weight: 640; }
+.ds-effect small { color: var(--sub); }
+.ds-measure {
+  display: grid;
+  grid-template-columns: 54px minmax(0,1fr) 61px;
+  gap: 9px;
+  align-items: center;
+  min-height: 29px;
+  font-size: 13px;
+}
+.ds-measure strong { text-align: right; font-weight: 520; }
+.ds-measure div { position: relative; background: #f3f6f8; height: 8px; border-radius: 3px; }
+.ds-measure div:before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -11px;
+  height: 30px;
+  border-left: 1px solid #a0b3be;
+}
+.ds-measure i { height: 100%; position: absolute; background: var(--teal); border-radius: 2px; }
+.ds-measure.cone i { background: var(--blue); }
+.ds-total, .ds-total strong { font-weight: 700; font-size: 14px; }
+.ds-total { margin-top: 15px; }
+.ds-total div { height: 13px; }
+.ds-missing { display: block; margin-top: 16px; color: #815416; }
+.ds-scale { display: flex; justify-content: space-between; margin: 10px 70px 0 63px; }
+.ds-design span, .ds-design output { font-variant-numeric: tabular-nums; }
+.ds-design output { display: block; margin: 16px 0 0; font-weight: 700; }
+.ds-design label:first-child { margin-top: 0; }
+.ds-grid .ds-design input[type="range"] { display: block; padding: 0; }

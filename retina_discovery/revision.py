@@ -6,6 +6,7 @@ import re
 from . import DATA, ROOT
 
 BASE = {
+    "manifests/discovery/release.sha256": "322c017ebef6b1d8480e62c55b1a6b89eed2a367b0dcac54b430405f87028a42",
     "manifests/lab/release.json": "a80c965f28ce941055387e2c2d5c6357dfe935890c4a3bbeea50831b14f9f0c2",
     "migration/edition.sha256": "0cd49d870422151efb1213a73d1844faabbb5e8128ac63b50cda1965f03ecbc8",
     "manifests/matrix/release.json": "c6a311aadadd21909e2a3bdd685ce728738d203bf3377b31a49d7367f44e2713",
@@ -40,8 +41,47 @@ def parse_updates(lines):
     return updates
 
 
+# Cycle two can only supersede these code, test and prose entries in the first receipt.
+# Enumerate every addition too, so that an earlier scientific record cannot be relabeled.
+REPLACE = {
+    ".claude/tools/claims.json", "README.md", "docs/discovery/README.md",
+    "retina_discovery/__main__.py", "retina_discovery/catalog.py", "retina_discovery/history.py",
+    "retina_discovery/revision.py", "retina_matrix/web/discovery.js", "retina_matrix/web/style.css",
+    "tests/discovery/test_history.py", "tests/discovery/test_revision.py", "tests/matrix/browser.py",
+}
+ADDITIONS = {
+    "docs/discovery/COMPOSITION.md", "docs/discovery/CYCLE2.md", "docs/discovery/D03_PROTOCOL.md",
+    "docs/discovery/HETEROGENEITY.md", "docs/discovery/SELECTIVITY.md",
+    "manifests/discovery/d03_question.json", "manifests/discovery/d03_result.json",
+    "manifests/discovery/d03_sources.json", "manifests/discovery/eligibility.json",
+    "manifests/discovery/heterogeneity.json", "manifests/discovery/selectivity.json",
+    "manifests/discovery/history/000005.json", "manifests/discovery/history/000006.json",
+    "manifests/discovery/history/000007.json",
+    "retina_discovery/composition.py", "retina_discovery/heterogeneity.py",
+    "retina_discovery/selectivity.py", "retina_discovery/single_cell.py", "scripts/d03_review.py",
+    "tests/discovery/test_composition.py", "tests/discovery/test_heterogeneity.py",
+    "tests/discovery/test_single_cell.py",
+}
+
+
+def extend(previous, lines):
+    if not REPLACE.issubset(previous) or ADDITIONS.intersection(previous):
+        raise ValueError("Unexpected first Discovery inventory")
+    current = {}
+    for line in lines:
+        checksum, name = line.split("  ", 1)
+        if (not re.fullmatch("[0-9a-f]{64}", checksum) or name in current
+                or name not in REPLACE | ADDITIONS):
+            raise ValueError(f"Invalid cycle two entry for {name}")
+        current[name] = checksum
+    if current.keys() != REPLACE | ADDITIONS:
+        raise ValueError("Incomplete cycle two receipt")
+    return previous | current
+
+
 def updates():
     for name, expected in BASE.items():
         if hashlib.sha256((ROOT / name).read_bytes()).hexdigest() != expected:
             raise ValueError(f"Changed historical inventory {name}")
-    return parse_updates((DATA / "release.sha256").read_text().splitlines())
+    first = parse_updates((DATA / "release.sha256").read_text().splitlines())
+    return extend(first, (DATA / "cycle2.sha256").read_text().splitlines())

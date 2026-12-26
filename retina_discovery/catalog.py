@@ -7,11 +7,11 @@ from retina_matrix.validation import check, digest
 from retina_origins.registry import registry
 
 from . import DATA, DOCS, read, transfer
-from . import design, network, priorities
+from . import composition, design, heterogeneity, network, priorities, selectivity, single_cell
 from .history import read_history
 from .extract import extract
 
-HISTORY_HEAD = "27af0336e6b553f3190c01f8c47288ad2ce62d92be78f1cb56b2dca8f95d02c3"
+HISTORY_HEAD = "11469fd144fa611c338b111b18c6d4d2cdfac93902d56be0b19f6318bd0580ef"
 
 
 def replay(rd10, p23h):
@@ -41,21 +41,32 @@ def verify_summary(prediction, result):
 def dossier():
     prediction, result = read("prediction"), read("result")
     verify_summary(prediction, result)
-    questions = read("questions")
+    questions = read("questions") | {"D03": read("d03_question")}
+    cells = read("d03_result")
+    single_cell.verify(cells)
+    sources = single_cell.sources()
     history = read_history(DATA / "history", expected_head=HISTORY_HEAD)
-    artifacts = {("D01", "FROZEN"): prediction, ("D01", result["verdict"]): result}
+    artifacts = {("D01", "FROZEN"): prediction, ("D01", result["verdict"]): result,
+                 ("D03", "EXPLORATORY"): sources, ("D03", "REPORTED"): cells}
     artifacts.update({(key, "PROPOSED"): q for key, q in questions.items()})
     check(len(history) == len(artifacts), "Incomplete decision history")
     for event in history:
         key, status = event["id"], event["status"]
         check(event["question"] == questions[key]["qid"] and
               event["artifact"] == digest(artifacts[(key, status)]), "Unlinked decision")
+        if status == "EXPLORATORY":
+            check(event["inputs"] == [sources["series"]], "Exploratory partition mismatch")
         if status == "FROZEN":
             check(event["inputs"] == [prediction["train"]] and
                   event["targets"] == [prediction["test"]], "Partition mismatch")
     states = {event["id"]: event["status"] for event in history}
     studies = {key: dict(q, status=states[key]) for key, q in questions.items()}
-    return dict(studies=studies, result=result, history=history)
+    bulk, extra = read("heterogeneity"), read("selectivity")
+    heterogeneity.verify(bulk)
+    selectivity.verify(extra, cells)
+    return dict(studies=studies, result=result, history=history, heterogeneity=bulk,
+                single_cell=cells, selectivity=extra, composition=composition.screen(),
+                single_cell_sources=sources)
 
 
 def panel():

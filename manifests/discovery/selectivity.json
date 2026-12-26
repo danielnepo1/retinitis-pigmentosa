@@ -1,0 +1,80 @@
+{
+  "clinical_n": 0,
+  "eligible": false,
+  "level": "F2",
+  "parent_sha256": "5d0ef5493bbde2ee8586519336b14411ed6a40cac6ca8914b02a5e23ffb4c8e5",
+  "protocol_sha256": "0688473d432d8f10afa718e1405cb73896197abfc6a6acca97b52544da1268bd",
+  "scope": "post_hoc",
+  "scores": {
+    "assignment": {
+      "cone": -0.9609208028840182,
+      "rod": -0.04297608817806431
+    },
+    "primary": {
+      "cone": -0.9618190550574819,
+      "rod": -0.04310663422883376
+    },
+    "scaling": {
+      "cone": -0.9618190550574823,
+      "rod": -0.04310663422883465
+    },
+    "strict": {
+      "cone": null,
+      "rod": -0.010108681129569419
+    },
+    "veto": {
+      "cone": null,
+      "rod": -0.04943877182139378
+    }
+  },
+  "study": "D03-E1",
+  "veto": {
+    "cone": {
+      "opposing": {
+        "WT": {
+          "Gngt1": 167,
+          "Nr2e3": 0,
+          "Nrl": 0
+        },
+        "rd10": {
+          "Gngt1": 561,
+          "Nr2e3": 1,
+          "Nrl": 1
+        }
+      },
+      "retained": {
+        "WT": 0,
+        "rd10": 7
+      },
+      "status": "below cell floor"
+    },
+    "rod": {
+      "delta": -0.7895967707468549,
+      "genes": {
+        "Cnga1": -1.1234860600371022,
+        "Gnat1": -0.8225559519611174,
+        "Pde6a": -0.4227483002423451
+      },
+      "opposing": {
+        "WT": {
+          "Arr3": 349,
+          "Opn1mw": 438,
+          "Opn1sw": 691,
+          "Rxrg": 5
+        },
+        "rd10": {
+          "Arr3": 728,
+          "Opn1mw": 562,
+          "Opn1sw": 926,
+          "Rxrg": 24
+        }
+      },
+      "retained": {
+        "WT": 13889,
+        "rd10": 8834
+      },
+      "sex_check": "both negative",
+      "status": "available"
+    }
+  }
+}

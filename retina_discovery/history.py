@@ -9,6 +9,11 @@ from retina_matrix.validation import check, digest, encode, exact, parse, text
 FINAL = {"REFUTED", "INDETERMINATE", "SUPPORTED_IN_COMPARISON", "BLOCKED"}
 
 
+CLOSED = FINAL | {"REPORTED"}
+NEXT = {"PROPOSED": {"FROZEN", "EXPLORATORY", "BLOCKED"},
+        "FROZEN": FINAL, "EXPLORATORY": {"REPORTED", "BLOCKED"}}
+
+
 def _validate(events):
     """Validate the whole chain, including studies with abandoned predictions."""
     latest, used, reserved = {}, set(), set()
@@ -25,16 +30,20 @@ def _validate(events):
         if prior is None:
             check(status == "PROPOSED", "Register the question first")
             rev = event["revision"]
-            check(rev is None or (rev in latest and latest[rev]["status"] in FINAL),
+            check(rev is None or (rev in latest and latest[rev]["status"] in CLOSED),
                   "Revision needs a closed predecessor")
             check(not event["inputs"] and not event["targets"], "Record sources at freeze")
         else:
             check(all(event[k] == prior[k] for k in ("revision", "question")),
                   "Revision requires a new study")
-            check((prior["status"] == "PROPOSED" and status in ("FROZEN", "BLOCKED")) or
-                  (prior["status"] == "FROZEN" and status in FINAL), "Invalid transition")
-        if status == "FROZEN":
-            for ids in (event["inputs"], event["targets"]):
+            check(status in NEXT.get(prior["status"], ()), "Invalid transition")
+        if status in ("FROZEN", "EXPLORATORY"):
+            partitions = [event["inputs"]]
+            if status == "FROZEN":
+                partitions.append(event["targets"])
+            else:
+                check(event["targets"] == [], "Exploration cannot reserve a target")
+            for ids in partitions:
                 check(isinstance(ids, list) and ids
                       and all(text(k) and re.fullmatch(r"GSE[1-9][0-9]*", k) for k in ids)
                       and len(set(ids)) == len(ids), "Expected unique canonical GEO series IDs")

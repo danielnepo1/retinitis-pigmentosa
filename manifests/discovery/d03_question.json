@@ -1,0 +1,13 @@
+{
+  "qid": "Q08",
+  "title": "Does relative phototransduction RNA differ within captured rod and cone classes at P21?",
+  "rationale": "The D01 bulk contrast conflates composition, capture and transcription. D02 lacks paired counts.",
+  "mechanism": "Stressed surviving rods may have a lower relative abundance of phototransduction transcripts.",
+  "rival": "Changes in the cells captured or classified, or in other RNA, can shift the same relative readout.",
+  "observable": "Mean log₂ pooled CPM of three class-specific targets per mouse, rd10 minus WT, separately for rods and cones.",
+  "prediction": "Explore a negative rod contrast. No directional expectation for cones.",
+  "falsifier": "A nonnegative rod contrast conflicts with the expectation in this sample. Sign changes across checks weaken it.",
+  "limitations": "Two mice per genotype. Marker-defined classes and relative counts cannot identify absolute transcription or anatomical abundance.",
+  "next": "Replicate with independent cell labels and matched regional counts. Keep D02 open.",
+  "pmids": ["35413909"]
+}

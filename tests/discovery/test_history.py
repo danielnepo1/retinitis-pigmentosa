@@ -22,12 +22,29 @@ class Notebook(TestCase):
         self.assertEqual(read_history(self.path), self.events)
         with self.assertRaisesRegex(ValueError, "transition"):
             append(self.path, self.events[2] | dict(status="SUPPORTED_IN_COMPARISON"))
-        for old in ("GSE169527", "GSE334684"):
+        for old in ("GSE169527", "GSE334684", "GSE183206"):
             record = self.events[1] | dict(id="D02", revision="D01", targets=[old])
             with self.assertRaisesRegex(ValueError, "already exposed"):
                 append(self.path, record)
         append(self.path, record | dict(targets=["GSE999999"]))
-        self.assertEqual(read_history(self.path)[:4], self.events)
+        self.assertEqual(read_history(self.path)[:-1], self.events)
+
+    def test_no_promoting_exploration_or_reusing_sealed_data(self):
+        first, freeze = self.events[:2]
+        proposal, inspect, report = self.events[-3:]
+        for event in (first, freeze, proposal):
+            append(self.path, event)
+        for change in (dict(inputs=freeze["targets"]), dict(inputs=[]),
+                       dict(targets=["GSE98765"]), dict(inputs=["GSE001"])):
+            with self.assertRaises(ValueError):
+                append(self.path, inspect | change)
+        append(self.path, inspect)
+        for status in ("SUPPORTED_IN_COMPARISON", "REFUTED", "FROZEN"):
+            with self.assertRaisesRegex(ValueError, "transition"):
+                append(self.path, report | dict(status=status))
+        append(self.path, report)
+        with self.assertRaisesRegex(ValueError, "transition"):
+            append(self.path, self.events[2] | dict(status="REPORTED"))
 
     def test_concurrent_studies_cannot_train_on_open_targets(self):
         proposal, freeze, close = self.events[:3]
@@ -56,11 +73,11 @@ class Notebook(TestCase):
         for event in self.events:
             append(self.path, event)
         self.assertEqual(read_history(self.path, expected_head=head), self.events)
-        last = self.path / "000004.json"
+        last = self.path / f"{len(self.events):06d}.json"
         last.unlink()
         with self.assertRaisesRegex(ValueError, "head"):
             read_history(self.path, expected_head=head)
-        last.write_bytes(encode(self.events[-1] | dict(revision=None)))
+        last.write_bytes(encode(self.events[-1] | dict(note="modified")))
         with self.assertRaisesRegex(ValueError, "head"):
             read_history(self.path, expected_head=head)
 

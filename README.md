@@ -30,6 +30,8 @@ Open [Matrix](http://127.0.0.1:3000/). For historical commands and exact reprodu
 
 A prediction frozen on rd10 retinal RNA at postnatal day 24 gave −2.291 log₂ units for the rod-to-cone transcript contrast in P23H at day 18. The observed contrast was −0.276. A zero prediction had lower absolute error. This retrospective comparison leaves the cause unresolved. Discovery links the study to competing explanations, the Origins evidence, a four-scale schematic atlas, an experimental rhodopsin trace and the measurements needed next. No clinical validation.
 
+[Cycle two](docs/discovery/CYCLE2.md) is an exploratory F2 reanalysis of relative RNA within captured photoreceptor classes in rd10 mice. The rod panel was lower across checks. The strict cone comparison lacked enough captures. [D02 remains open](docs/discovery/COMPOSITION.md) pending independent cell counts and controls for capture bias.
+
 Run `python -m retina_discovery verify` and `python -m unittest discover -s tests/discovery` with the environment above. The original eight suites retain their historical scope.
 
 ## Retina Origins · causal investigation

@@ -4,6 +4,12 @@ A contrast trained in rd10 mouse retina overpredicted the relative loss of rod R
 
 [Audit and priorities](PLAN.md) · [Frozen protocol](PROTOCOL.md) · [F2 result](RESULT.md) · [Second calculation](REVIEW.md) · [F1 design](DESIGN.md) · [Atlas](NETWORK.md) · [Structure](STRUCTURE.md) · [Next experiments](PRIORITIES.md) · [Checkpoint](CHECKPOINT.md)
 
+## Cycle two · separate follow-ups
+
+[Checkpoint and replay](CYCLE2.md) · [Bulk marker families](HETEROGENEITY.md) · [D02 data requirements](COMPOSITION.md) · [D03 rules](D03_PROTOCOL.md) · [Opposing markers](SELECTIVITY.md)
+
+In Discovery, **Cell RNA** compares alternative filters and **Composition** shows unverified prerequisites and a synthetic example of differential capture bias. D02 remains PROPOSED. D03 uses an exposed source for retrospective exploration only. The original audit and checkpoint describe the first edition. The [cycle two receipt](../../manifests/discovery/cycle2.sha256) supplements the first file inventory.
+
 ## Inspect the evidence locally
 
 Use Linux, the [pinned interpreter](../../.python-version) and the [unified requirements](../../ENGLISH_EDITION.md) in an external virtual environment. From the project root run
@@ -58,12 +64,12 @@ A mismatch requires investigation of the input edition or environment. Repeating
 | Visualization | `catalog.panel` joins aggregate data, scientific limits and provenance. `structure.load` supplies a filtered experimental Cα trace. | test_panel, test_structure, tests/matrix/browser.py |
 | Memory and distribution | `history.append` writes a single event to a separate folder. `read_history` checks links and transitions. `revision.updates` restricts the new checksum receipt. | test_history, test_revision |
 
-The [events](../../manifests/discovery/history) were assembled after scoring to index the original decisions. They are not evidence of prior registration. Begin new work in a separate directory using a verified copy of the chain. An event links a question and artifact digest. A revision requires a new identifier and a closed predecessor. The allowed states are PROPOSED → FROZEN → terminal decision, or PROPOSED → BLOCKED. New target series cannot already have been used in this chain. Series IDs alone cannot exclude repeated samples under different accessions. Check BioProjects, animals, batches, aliquots and independent custody before declaring a new reserve. The release dossier has a pinned chain head and explicitly binds D01 and D02 artifacts. A future release must add those bindings for new studies.
+The first [events](../../manifests/discovery/history) index D01 and D02 retrospectively. They are not evidence of prior registration. Begin new work in a separate directory using a verified copy of the chain. An event links a question and artifact digest. A revision requires a new identifier and a closed predecessor. The allowed paths are PROPOSED → FROZEN → terminal decision, PROPOSED → BLOCKED, and PROPOSED → EXPLORATORY → REPORTED or BLOCKED. Exploratory sources are exposed permanently and can never be reserved as a fresh target. New target series cannot already have been used in this chain. Series IDs alone cannot exclude repeated samples under different accessions. Check BioProjects, animals, batches, aliquots and independent custody before declaring a new reserve. The release dossier has a pinned chain head and explicitly binds D01, D02 and D03 artifacts. A future release must add those bindings for new studies.
 
 The original [English](../../migration/edition.sha256), [Lab](../../manifests/lab/release.json) and [Matrix](../../manifests/matrix/release.json) inventories describe the base. The [additional receipt](../../manifests/discovery/release.sha256) lists changed code, documentation and new artifacts. The checks pin all three original inventories and restrict replacement checksums to the [listed paths](../../retina_discovery/revision.py). Historical data, models, study seals and results cannot be replaced through this layer. The Lab verifier is itself part of Lab's code identity. New simulation identifiers will therefore differ. [Historical replay](../lab/README.md#discovery-release-check) uses the archived verifiers and a separate interpreter. The updated code compares each trajectory and reanalysis in full with that original execution. Use an archived base checkout for direct checks of its old file list. Local receipts do not establish authorship or independent custody.
 
 ~~~sh
-sha256sum -c manifests/discovery/release.sha256 --quiet
+sha256sum -c manifests/discovery/cycle2.sha256 --quiet
 python -m retina_english verify
 python -m retina_lab verify
 python -m retina_matrix verify
