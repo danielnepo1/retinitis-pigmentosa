@@ -1,0 +1,4806 @@
+{
+  "composition": {
+    "candidates": [
+      {
+        "design": "Mouse retinal single-cell RNA at P21. Two rd10 and two wild-type mice, both retinas combined per mouse.",
+        "eligible": false,
+        "id": "GSE183206",
+        "methods": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9006580/",
+        "missing": [
+          "Bulk retinal RNA",
+          "Independent regional rod and cone counts",
+          "Bulk and cell-resolved RNA linked to counts by animal, region, genotype and age",
+          "Litter, pooling and batch information for independent replication",
+          "Specificity controls and an independent bound on differential capture bias",
+          "Repeatability data, prespecified equivalence margin and sample-size rule",
+          "Independent custody and a new test cohort disjoint from development and calibration"
+        ],
+        "modality": "cell_rna",
+        "project": "PRJNA759613",
+        "reason": "OCT used other littermates. Cell recovery fractions cannot supply independent regional rod and cone counts.",
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183206",
+        "use": "Separate exploratory D03 on relative RNA within cell types. Exclude from a fresh test."
+      },
+      {
+        "design": "Mouse optic cup single-cell RNA. At P18 there is one GSM each for rd10 and wild type. The other mutant is RHO P347S.",
+        "eligible": false,
+        "id": "GSE296646",
+        "methods": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296646&targ=self&form=text&view=full",
+        "missing": [
+          "Bulk retinal RNA",
+          "Independent regional rod and cone counts",
+          "Bulk and cell-resolved RNA linked to counts by animal, region, genotype and age",
+          "Litter, pooling and batch information for independent replication",
+          "Specificity controls and an independent bound on differential capture bias",
+          "Repeatability data, prespecified equivalence margin and sample-size rule",
+          "Independent custody and a new test cohort disjoint from development and calibration"
+        ],
+        "modality": "cell_rna",
+        "project": "PRJNA1260435",
+        "reason": "Independent replication at P18 and linkage to regional counts are unverified. P347S cannot stand in for P23H.",
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296646",
+        "use": "Development candidate for age and tissue checks only."
+      },
+      {
+        "design": "Mouse retinal single-cell RNA in heterozygous P23H and littermate wild type at PW7. ENA lists four labels per arm, two libraries per label.",
+        "eligible": false,
+        "id": "PRJNA707351",
+        "methods": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8639781/",
+        "missing": [
+          "Bulk retinal RNA",
+          "Independent regional rod and cone counts",
+          "Bulk and cell-resolved RNA linked to counts by animal, region, genotype and age",
+          "Litter, pooling and batch information for independent replication",
+          "Specificity controls and an independent bound on differential capture bias",
+          "Repeatability data, prespecified equivalence margin and sample-size rule",
+          "Independent custody and a new test cohort disjoint from development and calibration"
+        ],
+        "modality": "cell_rna",
+        "project": "PRJNA707351",
+        "reason": "Technical libraries cannot increase the animal count. Linkage to regional counts and bulk RNA from the same animals is unverified.",
+        "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA707351",
+        "use": "Development candidate for stage and library grouping checks only."
+      },
+      {
+        "design": "Mouse retinal bulk RNA in heterozygous P23H and wild type at 1, 3 and 6 months. Three GSM records per genotype and age.",
+        "eligible": false,
+        "id": "GSE281959",
+        "methods": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8633565&targ=self&form=text&view=brief",
+        "missing": [
+          "Cell-resolved retinal RNA",
+          "Independent regional rod and cone counts",
+          "Bulk and cell-resolved RNA linked to counts by animal, region, genotype and age",
+          "Litter, pooling and batch information for independent replication",
+          "Specificity controls and an independent bound on differential capture bias",
+          "Repeatability data, prespecified equivalence margin and sample-size rule",
+          "Independent custody and a new test cohort disjoint from development and calibration"
+        ],
+        "modality": "bulk_rna",
+        "project": "PRJNA1186154",
+        "reason": "A GSM is a sample record. Animal linkage, independent rod and cone counts and cell-resolved RNA are unverified.",
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE281959",
+        "use": "Leave unopened for a possible separate bulk study. No reserve established."
+      }
+    ],
+    "eligible": false,
+    "excluded": [
+      "GSE169527",
+      "GSE334684"
+    ],
+    "gate": "BLOCKED",
+    "margin": null,
+    "missing": [
+      "Independent regional rod and cone counts",
+      "Bulk and cell-resolved RNA linked to counts by animal, region, genotype and age",
+      "Litter, pooling and batch information for independent replication",
+      "Specificity controls and an independent bound on differential capture bias",
+      "Repeatability data, prespecified equivalence margin and sample-size rule",
+      "Independent custody and a new test cohort disjoint from development and calibration"
+    ],
+    "model": {
+      "bulk_rank": 1,
+      "clinical_n": 0,
+      "columns": [
+        "C",
+        "R",
+        "B"
+      ],
+      "counts_rank": 2,
+      "designs": {
+        "bias_control": {
+          "identified": [
+            "C",
+            "R",
+            "B"
+          ],
+          "rank": 3,
+          "rows": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "bulk": {
+          "identified": [],
+          "rank": 1,
+          "rows": [
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        "counts": {
+          "identified": [
+            "C"
+          ],
+          "rank": 2,
+          "rows": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        "per_cell": {
+          "identified": [
+            "C",
+            "R",
+            "B"
+          ],
+          "rank": 3,
+          "rows": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        "repeat_bulk": {
+          "identified": [],
+          "rank": 1,
+          "rows": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        "shared_bias": {
+          "identified": [
+            "C"
+          ],
+          "rank": 2,
+          "rows": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      "eligible": false,
+      "equation": "Y = C + R + B + e",
+      "example": {
+        "B": 0,
+        "C": -0.5,
+        "Y": -1.0,
+        "residual": -0.5
+      },
+      "joint_rank": 3,
+      "level": "F1",
+      "sensitivity": {
+        "bias": [
+          -0.25,
+          0.25
+        ],
+        "bounds": [
+          -0.875,
+          -0.125
+        ],
+        "clinical_n": 0,
+        "controls_passed": false,
+        "eligible": false,
+        "level": "F1",
+        "margin": null,
+        "paired_interval": [
+          -0.625,
+          -0.375
+        ],
+        "state": "BLOCKED"
+      },
+      "unit": "log2 contrast"
+    },
+    "retrieved_utc": "2026-12-26",
+    "sample_size_rule": null,
+    "scope": "Targeted metadata and methods review. Unverified prerequisites remain open. No outcome screening, exhaustive search or reservation.",
+    "status": "PROPOSED",
+    "study": "D02"
+  },
+  "design": {
+    "ages": [
+      "early",
+      "late"
+    ],
+    "bulk_rank": 1,
+    "clinical_n": 0,
+    "designs": {
+      "bulk": {
+        "condition_2": null,
+        "error_factors": null,
+        "rank": 1,
+        "rows": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "counts": {
+        "condition_2": 2.61803399,
+        "error_factors": [
+          1.0,
+          2.0
+        ],
+        "rank": 2,
+        "rows": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "near_duplicate": {
+        "condition_2": 38.07373517,
+        "error_factors": [
+          19.0,
+          20.0
+        ],
+        "rank": 2,
+        "rows": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0.9
+          ]
+        ]
+      },
+      "per_cell": {
+        "condition_2": 2.61803399,
+        "error_factors": [
+          2.0,
+          1.0
+        ],
+        "rank": 2,
+        "rows": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "repeat_bulk": {
+        "condition_2": null,
+        "error_factors": null,
+        "rank": 1,
+        "rows": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    "eligible": false,
+    "examples": {
+      "cancellation": {
+        "bulk": [
+          0.0,
+          0.0
+        ],
+        "cell_ratio": [
+          -1,
+          -2
+        ],
+        "per_cell": [
+          1,
+          2
+        ]
+      },
+      "composition": {
+        "bulk": [
+          -1.0,
+          -2.0
+        ],
+        "cell_ratio": [
+          -1,
+          -2
+        ],
+        "per_cell": [
+          0,
+          0
+        ]
+      },
+      "expression": {
+        "bulk": [
+          -1.0,
+          -2.0
+        ],
+        "cell_ratio": [
+          0,
+          0
+        ],
+        "per_cell": [
+          -1,
+          -2
+        ]
+      },
+      "null": {
+        "bulk": [
+          0.0,
+          0.0
+        ],
+        "cell_ratio": [
+          0,
+          0
+        ],
+        "per_cell": [
+          0,
+          0
+        ]
+      }
+    },
+    "joint_rank": 2,
+    "level": "F1",
+    "next": "Match regional rod and cone counts with cell-resolved RNA at each stage. Measure electrical response separately.",
+    "unit": "log2 contrast"
+  },
+  "heterogeneity": {
+    "causal": "INDETERMINATE",
+    "clinical_n": 0,
+    "contrasts": {
+      "P18_minus_P12": {
+        "ci": [
+          -0.14213586643803697,
+          0.34983251729736065
+        ],
+        "families": [
+          -0.3134397096226271,
+          -0.3217351912411912,
+          -0.5345218569385977
+        ],
+        "h": 0.11468881446726731,
+        "omit_library": [
+          0.0360830142416424,
+          0.21152301222942382
+        ],
+        "stable": false,
+        "without_suffix": 0.07010098884692173
+      },
+      "P23H_P12": {
+        "ci": [
+          -0.061213755147538594,
+          0.3875818012869586
+        ],
+        "families": [
+          0.2171955188646253,
+          -0.06735206063046295,
+          0.19211899119401243
+        ],
+        "h": 0.15481205358284988,
+        "omit_library": [
+          0.05797785582069337,
+          0.2334178538084748
+        ],
+        "stable": false,
+        "without_suffix": null
+      },
+      "P23H_P18": {
+        "ci": [
+          0.17295997161355417,
+          0.3557205913614767
+        ],
+        "families": [
+          -0.09624419075800184,
+          -0.38908725187165416,
+          -0.3424028657445852
+        ],
+        "h": 0.2695008680501172,
+        "omit_library": [
+          0.2458912750028599,
+          0.30210419437096014
+        ],
+        "stable": true,
+        "without_suffix": 0.22491304242977161
+      },
+      "rd10_P24": {
+        "ci": [
+          -0.2563333713085816,
+          0.12290820341513076
+        ],
+        "families": [
+          -2.359414523324251,
+          -2.387471389889571,
+          -2.1271115059555945
+        ],
+        "h": -0.10212307540166865,
+        "omit_library": [
+          -0.21463871481006835,
+          -0.042070935641116414
+        ],
+        "stable": false,
+        "without_suffix": null
+      }
+    },
+    "draws": 10000,
+    "eligible": false,
+    "level": "F2",
+    "marker_order": [
+      "Gnat1/Gnat2",
+      "Cnga1/Cnga3",
+      "Pde6a/Pde6c"
+    ],
+    "n_libraries": {
+      "P23H12": 6,
+      "P23H18": 6,
+      "WT12": 5,
+      "WT18": 5,
+      "WT24": 2,
+      "rd10": 3
+    },
+    "parent_sha256": "e755a400a9c9fbfb485a5607c4ae9c04ec86e7eeddbe00046cf176f7f5ac6b7e",
+    "protocol_sha256": "f28ae409f3cfe8e2def3371fa95c16486cd3fac0009b02f21d49eef6be06a043",
+    "scope": "post_hoc",
+    "seed": 4702,
+    "sources": {
+      "GSE169527": "c23b941a43cbafd45c6b7bddffb7b06adfae18d7d4826c47f6238b6b9e33a030",
+      "GSE334684": "34a179c6410fa449e28acb3ca55f82d6d0f81b00a5f6a0dfdcc7eae7287af26f"
+    },
+    "study": "D01-E1",
+    "unit": "log2 contrast"
+  },
+  "history": [
+    {
+      "artifact": "f5756810674c1310b8cdf5da6810731302120b989e4c04a04138c588d794c57a",
+      "id": "D01",
+      "inputs": [],
+      "note": "Protocol 9c9d220 specified a direct transfer against zero.",
+      "previous": null,
+      "question": "Q08",
+      "revision": null,
+      "status": "PROPOSED",
+      "targets": []
+    },
+    {
+      "artifact": "85f8d8f87f4983bf72419ff1bac579bee759949527353104fba593d21adf8e6b",
+      "id": "D01",
+      "inputs": [
+        "GSE169527"
+      ],
+      "note": "Commit e2b5f94 fixed the numerical forecast before test retrieval.",
+      "previous": "985abd71aa7903e022a842e8ee3ff279c9fd915b1d18d40dbe11496dfbb4a82a",
+      "question": "Q08",
+      "revision": null,
+      "status": "FROZEN",
+      "targets": [
+        "GSE334684"
+      ]
+    },
+    {
+      "artifact": "e755a400a9c9fbfb485a5607c4ae9c04ec86e7eeddbe00046cf176f7f5ac6b7e",
+      "id": "D01",
+      "inputs": [],
+      "note": "Transfer lost to zero. The registered comparison closed without fitting the target.",
+      "previous": "09d6f6ec783bf5e1cb6c7f640224de1db6e6ad28031826325f0ae4a53e2338d4",
+      "question": "Q08",
+      "revision": null,
+      "status": "REFUTED",
+      "targets": []
+    },
+    {
+      "artifact": "8c928abb40b381cd887c469719f38aff4579bae8a0dbb71e2e052bedc40cf1e6",
+      "id": "D02",
+      "inputs": [],
+      "note": "Independent measurements are needed to separate the competing explanations.",
+      "previous": "e9ac81285ad154b408aacc1bdb99aee10ab0abdd61dd93d607063b4d37d6b859",
+      "question": "Q08",
+      "revision": "D01",
+      "status": "PROPOSED",
+      "targets": []
+    },
+    {
+      "artifact": "878b6dce967583f53a9344729557e9c32b36e80e447dbc9ac760a9ac7361fc56",
+      "id": "D03",
+      "inputs": [],
+      "note": "Study relative RNA within captured photoreceptor classes separately from D02.",
+      "previous": "27af0336e6b553f3190c01f8c47288ad2ce62d92be78f1cb56b2dca8f95d02c3",
+      "question": "Q08",
+      "revision": null,
+      "status": "PROPOSED",
+      "targets": []
+    },
+    {
+      "artifact": "2c41b55933ed357de8dcbe900c64334e16d4dc69b1dc0a982667a351ad664567",
+      "id": "D03",
+      "inputs": [
+        "GSE183206"
+      ],
+      "note": "GSE183206 is exposed. The article was known before analysis. No held-out target.",
+      "previous": "1c268e93a694b1548b7afbae028f43621c94258ba3475c74affa1c929f82ffaa",
+      "question": "Q08",
+      "revision": null,
+      "status": "EXPLORATORY",
+      "targets": []
+    },
+    {
+      "artifact": "5d0ef5493bbde2ee8586519336b14411ed6a40cac6ca8914b02a5e23ffb4c8e5",
+      "id": "D03",
+      "inputs": [],
+      "note": "F2 exploration found a lower rod panel across checks. The strict cone comparison lacked enough captures. D02 remains open.",
+      "previous": "5a5520681e595e8290da766c2263d75784f067ecd2d883e1ff8ef25bd58ffc04",
+      "question": "Q08",
+      "revision": null,
+      "status": "REPORTED",
+      "targets": []
+    }
+  ],
+  "network": {
+    "conflicts": [],
+    "edges": [
+      {
+        "against": "A164V diverges, V209M responds",
+        "alternative": "Reduced active pigment or altered coupling could lower signaling after delivery.",
+        "claim": "hypothesis",
+        "confidence": "indirect",
+        "context": "Human missense RHO variants in HEK cells and yeast after expression",
+        "delay": 1,
+        "design": "associative",
+        "falsifier": "Weak signal despite preserved active pigment and localization refutes sufficiency",
+        "id": "E01",
+        "limitations": "WT ratio, CI by substitution, distinct hosts",
+        "pmids": [
+          "30514708",
+          "42525778"
+        ],
+        "process": "RHO delivery increases signaling",
+        "questions": [
+          "Q01",
+          "Q02"
+        ],
+        "sign": "+",
+        "source": "S",
+        "support": "Partial agreement",
+        "target": "B"
+      },
+      {
+        "against": "F45L recovery preserved, F220C forms dimers in cells",
+        "alternative": "Pigment kinetics could vary independently of oligomerization.",
+        "claim": "hypothesis",
+        "confidence": "unresolved",
+        "context": "Mouse F45L, F220C in heterologous membrane, after light exposure",
+        "delay": 0,
+        "design": "experimental",
+        "falsifier": "Altered native organization without altered kinetics weakens necessity",
+        "id": "E02",
+        "limitations": "Current and FRET without joint uncertainty estimates",
+        "pmids": [
+          "27694816",
+          "34006992",
+          "36823167"
+        ],
+        "process": "RHO organization and recovery",
+        "questions": [
+          "Q02"
+        ],
+        "sign": "?",
+        "source": "S",
+        "support": "Monomers in reconstitution",
+        "target": "B"
+      },
+      {
+        "against": "Closure also changes disc counts",
+        "alternative": "Delayed closure can increase the number of open discs at constant input.",
+        "claim": "hypothesis",
+        "confidence": "limited",
+        "context": "Maturing Rpgr mutant mice",
+        "delay": 1,
+        "design": "perturbational",
+        "falsifier": "Preserved input before initial loss",
+        "id": "E03",
+        "limitations": "Length in µm with conflicting sample sizes",
+        "pmids": [
+          "38773095",
+          "37991486"
+        ],
+        "process": "Ciliary delivery supplies discs",
+        "questions": [
+          "Q01",
+          "Q05"
+        ],
+        "sign": "+",
+        "source": "B",
+        "support": "Altered PRCD and morphology",
+        "target": "S"
+      },
+      {
+        "against": "Slow degradation also leads to accumulation",
+        "alternative": "Slower phagosome degradation could explain the daytime peak.",
+        "claim": "hypothesis",
+        "confidence": "indirect",
+        "context": "WT mice at light onset",
+        "delay": 1,
+        "design": "temporal",
+        "falsifier": "More discs shed without greater uptake by competent RPE",
+        "id": "E04",
+        "limitations": "Phagosomes per unit length, strain effects",
+        "pmids": [
+          "36012733"
+        ],
+        "process": "Shedding increases phagocytic load",
+        "questions": [
+          "Q05"
+        ],
+        "sign": "+",
+        "source": "S",
+        "support": "Daytime peak",
+        "target": "E"
+      },
+      {
+        "against": "Competing intrinsic ciliary defect",
+        "alternative": "An intrinsic photoreceptor ciliary defect could drive loss despite preserved clearance.",
+        "claim": "hypothesis",
+        "confidence": "indirect",
+        "context": "Human PRPF31, derived RPE and organoids",
+        "delay": 1,
+        "design": "associative",
+        "falsifier": "Restoring clearance leaves progression unchanged despite intact delivery",
+        "id": "E05",
+        "limitations": "Relative phagocytosis without shared follow-up",
+        "pmids": [
+          "30315276"
+        ],
+        "process": "Clearance supports rods",
+        "questions": [
+          "Q03",
+          "Q04",
+          "Q05"
+        ],
+        "sign": "+",
+        "source": "E",
+        "support": "RPE dysfunction",
+        "target": "B"
+      },
+      {
+        "against": "Ex vivo lactate fails to maintain direction at 90 s",
+        "alternative": "Slower removal of labeled lactate could mimic increased production.",
+        "claim": "hypothesis",
+        "confidence": "limited",
+        "context": "Pde6b H620Q mice, P21",
+        "delay": 1,
+        "design": "perturbational",
+        "falsifier": "Unchanged export despite verified production",
+        "id": "E06",
+        "limitations": "m+3 in pmol/µg, SD without sample linkage",
+        "pmids": [
+          "39932789",
+          "28901286"
+        ],
+        "process": "Glycolysis increases lactate export",
+        "questions": [
+          "Q08",
+          "Q10",
+          "Q16"
+        ],
+        "sign": "+",
+        "source": "B",
+        "support": "Increased in vivo labeling",
+        "target": "X"
+      },
+      {
+        "against": "Mixed tissue and negative mouse HIF2A result",
+        "alternative": "Substrate competition in isolated culture may depend on the supplied medium.",
+        "claim": "hypothesis",
+        "confidence": "limited",
+        "context": "Cultured human RPE exposed to substrates",
+        "delay": 1,
+        "design": "experimental",
+        "falsifier": "Lactate removal leaves epithelial use unchanged within assay range",
+        "id": "E07",
+        "limitations": "Labeled glucose, cross-species extrapolation",
+        "pmids": [
+          "28901286",
+          "39932789"
+        ],
+        "process": "Lactate reduces epithelial glucose consumption",
+        "questions": [
+          "Q10"
+        ],
+        "sign": "−",
+        "source": "X",
+        "support": "Glucose sparing in culture",
+        "target": "E"
+      },
+      {
+        "against": "RPE with choroid, tissues separated",
+        "alternative": "Composition of the RPE and choroid sample could alter labeling independently of transport.",
+        "claim": "hypothesis",
+        "confidence": "limited",
+        "context": "Pde6b H620Q mice, P21",
+        "delay": 1,
+        "design": "perturbational",
+        "falsifier": "Basal-to-apical transport preserved despite higher consumption at fixed supply",
+        "id": "E08",
+        "limitations": "3PG m+3 in pmol/µg, small sample",
+        "pmids": [
+          "39932789"
+        ],
+        "process": "Epithelial consumption restricts supply to rods",
+        "questions": [
+          "Q10"
+        ],
+        "sign": "−",
+        "source": "E",
+        "support": "Reciprocal signs",
+        "target": "B"
+      },
+      {
+        "against": "Density and ERG may diverge",
+        "alternative": "Oxygen exposure or redox changes could limit cone survival despite glucose uptake.",
+        "claim": "hypothesis",
+        "confidence": "limited",
+        "context": "Mouse models of rod loss, secondary phase",
+        "delay": 1,
+        "design": "experimental",
+        "falsifier": "Preserved function without additional uptake in comparable cones",
+        "id": "E09",
+        "limitations": "Relative uptake and density without joint uncertainty estimates",
+        "pmids": [
+          "25957687",
+          "41384792"
+        ],
+        "process": "RdCVF supports glucose uptake in cones",
+        "questions": [
+          "Q06",
+          "Q08",
+          "Q09",
+          "Q16"
+        ],
+        "sign": "+",
+        "source": "B",
+        "support": "Uptake pathway described",
+        "target": "C"
+      },
+      {
+        "against": "Hypoxia also changes metabolism",
+        "alternative": "Lower oxygen may affect metabolic demand as well as oxidative stress.",
+        "claim": "hypothesis",
+        "confidence": "limited",
+        "context": "rd10 mice after rod loss",
+        "delay": 1,
+        "design": "perturbational",
+        "falsifier": "Equal injury despite a verified local pO₂ change",
+        "id": "E10",
+        "limitations": "O₂ and redox markers, regional heterogeneity",
+        "pmids": [
+          "36736930",
+          "39932789"
+        ],
+        "process": "Hyperoxia increases oxidative injury",
+        "questions": [
+          "Q08",
+          "Q14"
+        ],
+        "sign": "+",
+        "source": "X",
+        "support": "Changing oxygenation alters phenotype",
+        "target": "M"
+      },
+      {
+        "against": "High ATP with low Arr3",
+        "alternative": "Carbon for membrane renewal or redox balance could limit function despite abundant ATP.",
+        "claim": "hypothesis",
+        "confidence": "unresolved",
+        "context": "WT mouse explants at P9–15",
+        "delay": 0,
+        "design": "associative",
+        "falsifier": "Normalizing cone ATP fails to restore response despite intact structure",
+        "id": "E11",
+        "limitations": "Relative ATP and Arr3/100 µm, unpaired means",
+        "pmids": [
+          "38739438",
+          "25798619"
+        ],
+        "process": "Energy reserve and cone function",
+        "questions": [
+          "Q06",
+          "Q08",
+          "Q09"
+        ],
+        "sign": "?",
+        "source": "M",
+        "support": "Plausible nutrient dependence",
+        "target": "C"
+      },
+      {
+        "against": "Clearance also protects",
+        "alternative": "Irreversible injury before contact could account for apparent loss of viable rods.",
+        "claim": "hypothesis",
+        "confidence": "limited",
+        "context": "Degenerating rd10 mice",
+        "delay": 1,
+        "design": "experimental",
+        "falsifier": "All targets irreversibly damaged before contact",
+        "id": "E12",
+        "limitations": "Labeled cells, incomplete fate tracking",
+        "pmids": [
+          "26139610",
+          "31209071"
+        ],
+        "process": "Engulfing viable rods reduces reserve",
+        "questions": [
+          "Q08",
+          "Q11",
+          "Q12"
+        ],
+        "sign": "−",
+        "source": "G",
+        "support": "Live targets observed",
+        "target": "B"
+      },
+      {
+        "against": "Viable targets also removed",
+        "alternative": "Complement effects independent of debris removal could alter survival.",
+        "claim": "hypothesis",
+        "confidence": "limited",
+        "context": "Degenerating rd10 mice",
+        "delay": 1,
+        "design": "perturbational",
+        "falsifier": "Selective debris reduction leaves neighboring damage unchanged",
+        "id": "E13",
+        "limitations": "Thickness and debris, pleiotropic effects",
+        "pmids": [
+          "31209071",
+          "26139610"
+        ],
+        "process": "Clearing apoptotic cells limits injury to neighbors",
+        "questions": [
+          "Q08",
+          "Q12"
+        ],
+        "sign": "+",
+        "source": "G",
+        "support": "Loss of clearance increases injury",
+        "target": "B"
+      },
+      {
+        "against": "Bipolar output may limit recovery",
+        "alternative": "Preservation of existing cells could explain a response without new synapses.",
+        "claim": "hypothesis",
+        "confidence": "unresolved",
+        "context": "Mice with injury or RP after reprogramming",
+        "delay": 1,
+        "design": "perturbational",
+        "falsifier": "Selective silencing of descendants leaves the recovered response intact",
+        "id": "E14",
+        "limitations": "Cells and evoked function, uncertain duration",
+        "pmids": [
+          "40133314",
+          "39060177"
+        ],
+        "process": "Müller glial fate change restores transmission",
+        "questions": [
+          "Q13",
+          "Q15"
+        ],
+        "sign": "?",
+        "source": "U",
+        "support": "PROX1 transfer blockade",
+        "target": "I"
+      },
+      {
+        "against": "Remodeling limits gain",
+        "alternative": "Bipolar output or downstream remodeling could limit transmission at fixed cone input.",
+        "claim": "hypothesis",
+        "confidence": "indirect",
+        "context": "rd1 and rd10 mice, repeated responses",
+        "delay": 1,
+        "design": "experimental",
+        "falsifier": "Preserved input with reduced output refutes sufficiency",
+        "id": "E15",
+        "limitations": "Spike reliability without joint human recordings",
+        "pmids": [
+          "39060177"
+        ],
+        "process": "Cone input determines inner retinal output (indirect test)",
+        "questions": [
+          "Q06",
+          "Q15"
+        ],
+        "sign": "+",
+        "source": "C",
+        "support": "Residual circuits respond to bipolar stimulation",
+        "target": "I"
+      },
+      {
+        "against": "High cGMP despite delayed loss",
+        "alternative": "Parallel PKG or lysosomal pathways could permit injury despite reduced current.",
+        "claim": "hypothesis",
+        "confidence": "unresolved",
+        "context": "Postnatal rd1 mice with or without Cngb1",
+        "delay": 1,
+        "design": "perturbational",
+        "falsifier": "Cost and injury unchanged after verified current change",
+        "id": "E16",
+        "limitations": "% labeled ONL, different stages",
+        "pmids": [
+          "21149284",
+          "35327647",
+          "19084410",
+          "23392176"
+        ],
+        "process": "CNG activity modulates cost and injury",
+        "questions": [
+          "Q01",
+          "Q07",
+          "Q11",
+          "Q16"
+        ],
+        "sign": "?",
+        "source": "B",
+        "support": "Blocking influx changes the trajectory",
+        "target": "M"
+      }
+    ],
+    "nodes": [
+      {
+        "description": "The neural retina contains photoreceptors and downstream circuits. Whole-retina RNA mixes cell abundance and transcription.",
+        "edges": [
+          "E09",
+          "E14",
+          "E15",
+          "E16"
+        ],
+        "id": "retina",
+        "label": "Retina",
+        "questions": [
+          "Q01",
+          "Q06",
+          "Q07",
+          "Q08",
+          "Q09",
+          "Q11",
+          "Q13",
+          "Q15",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "anatomical"
+      },
+      {
+        "description": "Human central region. Mouse models lack a macula and cannot directly establish regional effects here.",
+        "edges": [
+          "E09",
+          "E10"
+        ],
+        "id": "macula",
+        "label": "Macula",
+        "questions": [
+          "Q06",
+          "Q08",
+          "Q09",
+          "Q14",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "anatomical"
+      },
+      {
+        "description": "Cone-rich center of the human macula. The central foveola lacks rods.",
+        "edges": [
+          "E09",
+          "E15"
+        ],
+        "id": "fovea",
+        "label": "Fovea",
+        "questions": [
+          "Q06",
+          "Q08",
+          "Q09",
+          "Q15",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "anatomical"
+      },
+      {
+        "description": "Region outside the central retina. Comparisons across locations cannot establish a time course.",
+        "edges": [
+          "E09",
+          "E10"
+        ],
+        "id": "periphery",
+        "label": "Peripheral retina",
+        "questions": [
+          "Q06",
+          "Q08",
+          "Q09",
+          "Q14",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "anatomical"
+      },
+      {
+        "description": "Vascular tissue adjacent to the RPE. A combined RPE and choroid assay mixes these compartments.",
+        "edges": [
+          "E07",
+          "E08"
+        ],
+        "id": "choroid",
+        "label": "Choroid",
+        "questions": [
+          "Q10"
+        ],
+        "representation": "schematic",
+        "scale": "anatomical"
+      },
+      {
+        "description": "Retinal vessels and choroidal supply represent different sources of oxygen. Local delivery needs spatial measurements.",
+        "edges": [
+          "E10"
+        ],
+        "id": "vessels",
+        "label": "Retinal vasculature",
+        "questions": [
+          "Q08",
+          "Q14"
+        ],
+        "representation": "schematic",
+        "scale": "anatomical"
+      },
+      {
+        "description": "The RPE interfaces with outer segments and the choroid. Uptake and degradation can both change phagosome counts.",
+        "edges": [
+          "E04",
+          "E05",
+          "E07",
+          "E08"
+        ],
+        "id": "E",
+        "label": "Retinal pigment epithelium",
+        "questions": [
+          "Q03",
+          "Q04",
+          "Q05",
+          "Q10"
+        ],
+        "representation": "schematic",
+        "scale": "anatomical"
+      },
+      {
+        "description": "Local oxygen and substrates can change with perfusion or demand.",
+        "edges": [
+          "E06",
+          "E07",
+          "E10"
+        ],
+        "id": "X",
+        "label": "Extracellular environment and supply",
+        "questions": [
+          "Q08",
+          "Q10",
+          "Q14",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "anatomical"
+      },
+      {
+        "description": "Rod function and abundance can change separately during degeneration.",
+        "edges": [
+          "E01",
+          "E02",
+          "E03",
+          "E05",
+          "E06",
+          "E08",
+          "E09",
+          "E12",
+          "E13",
+          "E16"
+        ],
+        "id": "B",
+        "label": "Rods",
+        "questions": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q05",
+          "Q06",
+          "Q07",
+          "Q08",
+          "Q09",
+          "Q10",
+          "Q11",
+          "Q12",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "cellular"
+      },
+      {
+        "description": "Secondary cone degeneration may follow rod loss. Counts and electrical responses can diverge.",
+        "edges": [
+          "E09",
+          "E11",
+          "E15"
+        ],
+        "id": "C",
+        "label": "Cones",
+        "questions": [
+          "Q06",
+          "Q08",
+          "Q09",
+          "Q15",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "cellular"
+      },
+      {
+        "description": "Changes of fate raise separate questions about support and neuronal integration.",
+        "edges": [
+          "E14"
+        ],
+        "id": "U",
+        "label": "Müller glia",
+        "questions": [
+          "Q13",
+          "Q15"
+        ],
+        "representation": "schematic",
+        "scale": "cellular"
+      },
+      {
+        "description": "Engulfment of viable cells and clearance of apoptotic debris have different consequences.",
+        "edges": [
+          "E12",
+          "E13"
+        ],
+        "id": "G",
+        "label": "Microglia",
+        "questions": [
+          "Q08",
+          "Q11",
+          "Q12"
+        ],
+        "representation": "schematic",
+        "scale": "cellular"
+      },
+      {
+        "description": "Neuronal remodeling can change transmission downstream of photoreceptors.",
+        "edges": [
+          "E14",
+          "E15"
+        ],
+        "id": "I",
+        "label": "Inner retinal circuits",
+        "questions": [
+          "Q06",
+          "Q13",
+          "Q15"
+        ],
+        "representation": "schematic",
+        "scale": "cellular"
+      },
+      {
+        "description": "Retinal output can be assessed by spike reliability.",
+        "edges": [
+          "E15"
+        ],
+        "id": "ganglion",
+        "label": "Ganglion cells",
+        "questions": [
+          "Q06",
+          "Q15"
+        ],
+        "representation": "schematic",
+        "scale": "cellular"
+      },
+      {
+        "description": "Relay neurons connect photoreceptor input to inner retinal circuits.",
+        "edges": [
+          "E14",
+          "E15"
+        ],
+        "id": "bipolar",
+        "label": "Bipolar cells",
+        "questions": [
+          "Q06",
+          "Q13",
+          "Q15"
+        ],
+        "representation": "schematic",
+        "scale": "cellular"
+      },
+      {
+        "description": "Lateral interactions shape outer retinal input. This map lacks an isolated effect estimate.",
+        "edges": [
+          "E15"
+        ],
+        "id": "horizontal",
+        "label": "Horizontal cells",
+        "questions": [
+          "Q06",
+          "Q15"
+        ],
+        "representation": "schematic",
+        "scale": "cellular"
+      },
+      {
+        "description": "Interneurons modulate downstream responses. This map lacks an isolated effect estimate.",
+        "edges": [
+          "E15"
+        ],
+        "id": "amacrine",
+        "label": "Amacrine cells",
+        "questions": [
+          "Q06",
+          "Q15"
+        ],
+        "representation": "schematic",
+        "scale": "cellular"
+      },
+      {
+        "description": "Oxidative stress and energy demand may interact. Whole-retina ATP cannot localize mitochondrial dysfunction.",
+        "edges": [
+          "E10",
+          "E11",
+          "E16"
+        ],
+        "id": "M",
+        "label": "Metabolism and mitochondria",
+        "questions": [
+          "Q01",
+          "Q06",
+          "Q07",
+          "Q08",
+          "Q09",
+          "Q11",
+          "Q14",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "subcellular"
+      },
+      {
+        "description": "Origins combines two structures. Transport and renewal need separate measurements.",
+        "edges": [
+          "E01",
+          "E02",
+          "E03",
+          "E04"
+        ],
+        "id": "S",
+        "label": "Outer segment and connecting cilium",
+        "questions": [
+          "Q01",
+          "Q02",
+          "Q05"
+        ],
+        "representation": "schematic",
+        "scale": "subcellular"
+      },
+      {
+        "description": "Respiration and redox balance require measurements beyond total ATP.",
+        "edges": [
+          "E10",
+          "E11",
+          "E16"
+        ],
+        "id": "mitochondria",
+        "label": "Mitochondria",
+        "questions": [
+          "Q01",
+          "Q06",
+          "Q07",
+          "Q08",
+          "Q09",
+          "Q11",
+          "Q14",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "subcellular"
+      },
+      {
+        "description": "Route for intracellular transport between inner and outer segments.",
+        "edges": [
+          "E03"
+        ],
+        "id": "cilium",
+        "label": "Connecting cilium",
+        "questions": [
+          "Q01",
+          "Q05"
+        ],
+        "representation": "schematic",
+        "scale": "subcellular"
+      },
+      {
+        "description": "Protein folding and quality control can limit delivery of mature pigment.",
+        "edges": [
+          "E01"
+        ],
+        "id": "er",
+        "label": "Endoplasmic reticulum",
+        "questions": [
+          "Q01",
+          "Q02"
+        ],
+        "representation": "schematic",
+        "scale": "subcellular"
+      },
+      {
+        "description": "Site of phototransduction. Length depends on addition and removal of material.",
+        "edges": [
+          "E01",
+          "E03",
+          "E04"
+        ],
+        "id": "outer",
+        "label": "Outer segment",
+        "questions": [
+          "Q01",
+          "Q02",
+          "Q05"
+        ],
+        "representation": "schematic",
+        "scale": "subcellular"
+      },
+      {
+        "description": "Biosynthesis and energy supply contribute to photoreceptor maintenance.",
+        "edges": [
+          "E03",
+          "E11"
+        ],
+        "id": "inner",
+        "label": "Inner segment",
+        "questions": [
+          "Q01",
+          "Q05",
+          "Q06",
+          "Q08",
+          "Q09"
+        ],
+        "representation": "schematic",
+        "scale": "subcellular"
+      },
+      {
+        "description": "Membrane localization and channel current describe different measurements.",
+        "edges": [
+          "E01",
+          "E02",
+          "E16"
+        ],
+        "id": "membrane",
+        "label": "Membranes and ion channels",
+        "questions": [
+          "Q01",
+          "Q02",
+          "Q07",
+          "Q11",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "subcellular"
+      },
+      {
+        "description": "Counts of open discs depend on both entry rate and time to closure.",
+        "edges": [
+          "E03",
+          "E04"
+        ],
+        "id": "discs",
+        "label": "Photoreceptor discs",
+        "questions": [
+          "Q01",
+          "Q05"
+        ],
+        "representation": "schematic",
+        "scale": "subcellular"
+      },
+      {
+        "description": "Nuclear labeling alone cannot identify cell fate or a time of irreversible loss.",
+        "edges": [
+          "E12",
+          "E13",
+          "E16"
+        ],
+        "id": "nucleus",
+        "label": "Cell nucleus",
+        "questions": [
+          "Q01",
+          "Q07",
+          "Q08",
+          "Q11",
+          "Q12",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "subcellular"
+      },
+      {
+        "description": "Photoreceptor output must reach downstream neurons for a circuit response.",
+        "edges": [
+          "E14",
+          "E15"
+        ],
+        "id": "synapse",
+        "label": "Synaptic terminals",
+        "questions": [
+          "Q06",
+          "Q13",
+          "Q15"
+        ],
+        "representation": "schematic",
+        "scale": "subcellular"
+      },
+      {
+        "description": "Examples include RHO and PDE6B. Transcript abundance alone leaves protein activity unresolved.",
+        "edges": [
+          "E01",
+          "E16"
+        ],
+        "id": "genes",
+        "label": "Genes",
+        "questions": [
+          "Q01",
+          "Q02",
+          "Q07",
+          "Q11",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "molecular"
+      },
+      {
+        "description": "Variant identity and host matter. A substitution cannot stand for all mutations at a position.",
+        "edges": [
+          "E01",
+          "E02",
+          "E03",
+          "E16"
+        ],
+        "id": "variants",
+        "label": "Genetic variants",
+        "questions": [
+          "Q01",
+          "Q02",
+          "Q05",
+          "Q07",
+          "Q11",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "molecular"
+      },
+      {
+        "description": "Rhodopsin abundance and the fraction of active pigment may differ.",
+        "edges": [
+          "E01",
+          "E02"
+        ],
+        "id": "proteins",
+        "label": "Proteins",
+        "questions": [
+          "Q01",
+          "Q02"
+        ],
+        "representation": "schematic",
+        "scale": "molecular"
+      },
+      {
+        "description": "An apparent interaction can depend on membrane preparation and assay.",
+        "edges": [
+          "E02"
+        ],
+        "id": "interactions",
+        "label": "Molecular interactions",
+        "questions": [
+          "Q02"
+        ],
+        "representation": "schematic",
+        "scale": "molecular"
+      },
+      {
+        "description": "Light signaling involves pigment and cGMP-gated channels. RNA markers do not measure current.",
+        "edges": [
+          "E01",
+          "E02",
+          "E16"
+        ],
+        "id": "phototransduction",
+        "label": "Phototransduction",
+        "questions": [
+          "Q01",
+          "Q02",
+          "Q07",
+          "Q11",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "molecular"
+      },
+      {
+        "description": "Glycolysis and lactate exchange require distinct flux measurements.",
+        "edges": [
+          "E06",
+          "E07",
+          "E08",
+          "E09",
+          "E11"
+        ],
+        "id": "metabolism",
+        "label": "Metabolic pathways",
+        "questions": [
+          "Q06",
+          "Q08",
+          "Q09",
+          "Q10",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "molecular"
+      },
+      {
+        "description": "Rod-derived cone viability factor is a candidate link between rod loss and cone glucose use.",
+        "edges": [
+          "E09"
+        ],
+        "id": "signaling",
+        "label": "Cell signaling",
+        "questions": [
+          "Q06",
+          "Q08",
+          "Q09",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "molecular"
+      },
+      {
+        "description": "Changes in calcium influx do not uniquely determine intracellular calcium or fate.",
+        "edges": [
+          "E16"
+        ],
+        "id": "calcium",
+        "label": "Calcium homeostasis",
+        "questions": [
+          "Q01",
+          "Q07",
+          "Q11",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "molecular"
+      },
+      {
+        "description": "An alternative injury pathway in rd10. The rd1 channel comparison does not isolate lysosomal flux.",
+        "edges": [
+          "E16"
+        ],
+        "id": "autophagy",
+        "label": "Autophagy",
+        "questions": [
+          "Q01",
+          "Q07",
+          "Q11",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "molecular"
+      },
+      {
+        "description": "Protein folding and clearance can affect the amount of active pigment.",
+        "edges": [
+          "E01",
+          "E02"
+        ],
+        "id": "proteostasis",
+        "label": "Proteostasis",
+        "questions": [
+          "Q01",
+          "Q02"
+        ],
+        "representation": "schematic",
+        "scale": "molecular"
+      },
+      {
+        "description": "Immune effects can depend on which cells are removed and when.",
+        "edges": [
+          "E12",
+          "E13"
+        ],
+        "id": "inflammation",
+        "label": "Neuroinflammation",
+        "questions": [
+          "Q08",
+          "Q11",
+          "Q12"
+        ],
+        "representation": "schematic",
+        "scale": "molecular"
+      },
+      {
+        "description": "Phagocytosis and damage markers alone do not resolve the last reversible state.",
+        "edges": [
+          "E12",
+          "E13",
+          "E16"
+        ],
+        "id": "death",
+        "label": "Cell death",
+        "questions": [
+          "Q01",
+          "Q07",
+          "Q08",
+          "Q11",
+          "Q12",
+          "Q16"
+        ],
+        "representation": "schematic",
+        "scale": "cellular"
+      }
+    ]
+  },
+  "priorities": [
+    {
+      "factors": {
+        "compute_economy": 1,
+        "evidence": 2,
+        "falsifiability": 3,
+        "feasibility": 0,
+        "information": 3,
+        "originality": 0,
+        "plausibility": 2,
+        "relevance": 3,
+        "translation": 1,
+        "uncertainty": 3
+      },
+      "id": "D02",
+      "next": "Match regional rod and cone counts with cell-resolved RNA at each stage. Measure electrical response separately.",
+      "question": "Q08",
+      "rationale": "D01 failed direct transfer. Bulk RNA alone cannot distinguish the two terms. New matched measurements in independent animals are missing.",
+      "score": 30,
+      "status": "BLOCKED",
+      "title": "Cell composition versus per-cell RNA"
+    },
+    {
+      "factors": {
+        "compute_economy": 1,
+        "evidence": 2,
+        "falsifiability": 3,
+        "feasibility": 0,
+        "information": 3,
+        "originality": 0,
+        "plausibility": 2,
+        "relevance": 2,
+        "translation": 1,
+        "uncertainty": 3
+      },
+      "id": "P4",
+      "next": "Measure transepithelial glucose flux, lactate export and redox status per paired unit while varying substrates separately.",
+      "question": "Q10",
+      "rationale": "Prior exploratory F2 analysis. INDETERMINATE. The means contradict a uniform prediction. Still needed — Exchange across intact compartments, oxidation and redox controls.",
+      "score": 29,
+      "status": "BLOCKED",
+      "title": "Glucose supply versus exchange and oxidation"
+    },
+    {
+      "factors": {
+        "compute_economy": 0,
+        "evidence": 2,
+        "falsifiability": 2,
+        "feasibility": 0,
+        "information": 3,
+        "originality": 0,
+        "plausibility": 3,
+        "relevance": 3,
+        "translation": 2,
+        "uncertainty": 3
+      },
+      "id": "P3",
+      "next": "Align local cone response, structure, carbon utilization, pO₂ and engulfment before and after rod loss.",
+      "question": "Q08",
+      "rationale": "Prior exploratory F2 analysis. INDETERMINATE. This contrast cannot apportion effects among three pathways. Still needed — Function and mediators by region, cone subtype and stage.",
+      "score": 28,
+      "status": "BLOCKED",
+      "title": "Metabolic support versus oxygen and inflammation"
+    },
+    {
+      "factors": {
+        "compute_economy": 2,
+        "evidence": 2,
+        "falsifiability": 3,
+        "feasibility": 0,
+        "information": 2,
+        "originality": 0,
+        "plausibility": 2,
+        "relevance": 3,
+        "translation": 1,
+        "uncertainty": 2
+      },
+      "id": "P1",
+      "next": "Measure active pigment, basal activity, transducin activation per molecule, recovery and oligomerization in the same system.",
+      "question": "Q02",
+      "rationale": "Prior exploratory F2 analysis. INDETERMINATE. The interval for the gain from adding the dark signal includes zero. The negative transfer result stands. Still needed — Chen’s final S02 and measurements of active pigment, transducin and recovery in the same preparation.",
+      "score": 27,
+      "status": "BLOCKED",
+      "title": "Active pigment versus signaling and recovery"
+    },
+    {
+      "factors": {
+        "compute_economy": 1,
+        "evidence": 2,
+        "falsifiability": 2,
+        "feasibility": 0,
+        "information": 3,
+        "originality": 0,
+        "plausibility": 2,
+        "relevance": 2,
+        "translation": 1,
+        "uncertainty": 3
+      },
+      "id": "P2",
+      "next": "Label new discs and measure closure, distal shedding and RPE clearance at matched circadian phases.",
+      "question": "Q05",
+      "rationale": "Prior exploratory F2 analysis. INDETERMINATE. Counts alone cannot identify renewal rates. Still needed — Time series of formation, closure, transport and shedding per animal.",
+      "score": 26,
+      "status": "BLOCKED",
+      "title": "Disc formation versus later breakdown"
+    },
+    {
+      "factors": {
+        "compute_economy": 0,
+        "evidence": 1,
+        "falsifiability": 2,
+        "feasibility": 0,
+        "information": 3,
+        "originality": 0,
+        "plausibility": 2,
+        "relevance": 3,
+        "translation": 2,
+        "uncertainty": 3
+      },
+      "id": "P5",
+      "next": "Link ionic and lysosomal signals, withdrawal, electrical recovery and fate in the same cell across multiple genotypes.",
+      "question": "Q11",
+      "rationale": "Prior exploratory F2 analysis. INDETERMINATE. The means fail to support obligatory simultaneity. Still needed — Within-cell sequence, function before and after withdrawal, and cell fate.",
+      "score": 26,
+      "status": "BLOCKED",
+      "title": "Shared injury threshold versus genotype-specific recovery"
+    }
+  ],
+  "questions": {
+    "Q01": {
+      "evidence": "Different models show trafficking and ciliary phenotypes. Their relative timing is unknown.",
+      "falsifier": "Abnormal kinetics precede misfolding with a sensitive control in the same genotype.",
+      "observable": "Bound pigment, ER stress, electrical kinetics, ciliary cargo and discs before nuclear loss.",
+      "pmids": [
+        "42525778",
+        "38773095",
+        "21149284"
+      ],
+      "rationale": "Detection order depends on assay sensitivity.",
+      "rivals": "Primary misfolding versus impaired phototransduction, ciliary transport or renewal.",
+      "title": "What is the first measurable abnormality?"
+    },
+    "Q02": {
+      "evidence": "Scott and Manian show discordant results. Oligomerization depends on preparation.",
+      "falsifier": "Reproducible differences per molecule at equal active pigment levels.",
+      "observable": "Surface expression, pigment, dark activity, transducin, response and recovery.",
+      "pmids": [
+        "30514708",
+        "42525778",
+        "27694816",
+        "34006992",
+        "36823167"
+      ],
+      "rationale": "Total abundance can mask inactive pigment.",
+      "rivals": "Active pigment quantity versus dark or light-evoked signaling versus molecular organization and recovery.",
+      "title": "Does adequate trafficking ensure RHO function?"
+    },
+    "Q03": {
+      "evidence": "Small PRPF31 series suggest associations with expression and modifiers.",
+      "falsifier": "Restoring dosage leaves the phenotype unchanged in matched genetic backgrounds.",
+      "observable": "Allele-specific expression, MSR1, cilia and function by family and age.",
+      "pmids": [
+        "34680937",
+        "30315276"
+      ],
+      "rationale": "Asymptomatic carriers help distinguish protection from delayed onset.",
+      "rivals": "Intact allele dosage versus independent modifiers or baseline reserve.",
+      "title": "Why does penetrance vary for the same variant?"
+    },
+    "Q04": {
+      "evidence": "Distinct phenotypes involving splicing and residual enzyme activity.",
+      "falsifier": "Preserved RPE before injury and rescue confined to photoreceptors after ruling out enzyme transfer.",
+      "observable": "Splice junctions, enzyme activity, substrate storage, polarity and response by cell type.",
+      "pmids": [
+        "30315276",
+        "42838055",
+        "36601751"
+      ],
+      "rationale": "Broad expression does not identify the limiting process.",
+      "rivals": "RPE demand versus photoreceptor-autonomous defects or systemic reserve.",
+      "title": "Why can PRPF31 or IDUA predominantly affect the retina?"
+    },
+    "Q05": {
+      "evidence": "PRPH2/ROM1, RPGR and EYS phenotypes vary by species.",
+      "falsifier": "Normal initial formation and closure followed by accelerated loss.",
+      "observable": "Ciliary delivery, open discs, label displacement, integrity and phagosomes by time of day.",
+      "pmids": [
+        "37991486",
+        "38773095",
+        "25805137",
+        "27737822"
+      ],
+      "rationale": "Length reflects both production and removal.",
+      "rivals": "Defective formation versus imbalanced renewal versus delayed breakdown.",
+      "title": "Does the outer segment fail to form or degenerate later?"
+    },
+    "Q06": {
+      "evidence": "Stage-dependent reactivation in animals.",
+      "falsifier": "The tracked lineage disappears before the overall signal returns.",
+      "observable": "Nucleus, outer segment, photocurrent and synapse in the same cell.",
+      "pmids": [
+        "20576849",
+        "27050517"
+      ],
+      "rationale": "Loss of a marker may precede death.",
+      "rivals": "Reversible dormancy versus cell loss or disconnection.",
+      "title": "Can a cone without an outer segment regain function?"
+    },
+    "Q07": {
+      "evidence": "Energy budgets estimated in rods. Applicability to mutants remains open.",
+      "falsifier": "Cost stays constant after a verified current reduction with renewal maintained.",
+      "observable": "Current, O₂ consumption, ATP/ADP and adaptation.",
+      "pmids": [
+        "19084410",
+        "21149284"
+      ],
+      "rationale": "Consumption may change at constant supply.",
+      "rivals": "Dominant dark current cost versus maintenance or recovery demand.",
+      "title": "How does light affect the cost of phototransduction across genotypes?"
+    },
+    "Q08": {
+      "evidence": "Preclinical interventions support several pathways.",
+      "falsifier": "Carbon utilization remains intact while deficits track only the O₂ gradient.",
+      "observable": "RdCVF, labeled carbon, pO₂, oxidative damage, phagocytosis, outer segments and photopic ERG.",
+      "pmids": [
+        "25957687",
+        "36736930",
+        "25798619",
+        "39932789",
+        "31209071"
+      ],
+      "rationale": "A window for intervention may persist after rod dysfunction.",
+      "rivals": "Metabolic support loss versus hyperoxia or inflammation.",
+      "title": "What accelerates secondary cone loss?"
+    },
+    "Q09": {
+      "evidence": "Discordant ATP, NAD and Arr3 measurements in explants.",
+      "falsifier": "Restoring ATP/ADP fails to restore function, but restoring lipid incorporation at constant ATP restores the response.",
+      "observable": "ATP/ADP, NADPH/NADP⁺, lipid incorporation and response.",
+      "pmids": [
+        "38739438",
+        "34878972",
+        "25798619"
+      ],
+      "rationale": "Total ATP can diverge from cone signaling.",
+      "rivals": "Energy versus carbon for membranes, substrate, NADPH or redox status.",
+      "title": "Which resource limits cone function and renewal?"
+    },
+    "Q10": {
+      "evidence": "Labeling changes after rod perturbation. Mediation remains unresolved.",
+      "falsifier": "The effect persists when glucose supply is matched and transport verified.",
+      "observable": "Glucose transport, lactate export, isotopologues, redox state and O₂.",
+      "pmids": [
+        "28901286",
+        "39932789",
+        "38739438"
+      ],
+      "rationale": "Tissue averages can conceal opposing fluxes.",
+      "rivals": "Glucose supply versus lactate exchange and RPE consumption versus mitochondrial limitation.",
+      "title": "When does the RPE compete for substrates?"
+    },
+    "Q11": {
+      "evidence": "Responses to channel and PARP perturbations diverge.",
+      "falsifier": "Documented death after sustained marker normalization with viable controls.",
+      "observable": "cGMP, Ca²⁺, PKG, PARP, calpain, lysosomal flux, response after withdrawal and cell fate.",
+      "pmids": [
+        "21149284",
+        "25501597",
+        "25392995",
+        "35327647"
+      ],
+      "rationale": "A damage marker alone cannot identify the last window for recovery.",
+      "rivals": "Reversible damage versus a threshold versus genotype-specific trajectories.",
+      "title": "Is there a shared irreversible transition?"
+    },
+    "Q12": {
+      "evidence": "In rd10, microglia remove living rods and clear apoptotic cells.",
+      "falsifier": "Less engulfment preserves viable cells and function at equal debris burden.",
+      "observable": "Prior viability, debris and function after modifying clearance.",
+      "pmids": [
+        "26139610",
+        "31209071"
+      ],
+      "rationale": "Target state changes the expected effect.",
+      "rivals": "Protective clearance versus removal of recoverable cells.",
+      "title": "When do microglia protect or harm photoreceptors?"
+    },
+    "Q13": {
+      "evidence": "Animal findings leave sustained maturation unresolved.",
+      "falsifier": "Early neuronal differentiation without signal transmission or with loss of support.",
+      "observable": "Lineage, synapses, evoked response and glial homeostasis.",
+      "pmids": [
+        "40133314",
+        "39060177"
+      ],
+      "rationale": "Reprogramming alone cannot establish integration.",
+      "rivals": "A single barrier versus a need for maturation, synapses and continued support.",
+      "title": "Is removing the PROX1 barrier sufficient for Müller glia-mediated regeneration?"
+    },
+    "Q14": {
+      "evidence": "Human OCT shows a transition zone in cross-section.",
+      "falsifier": "Regions with matching architecture diverge according to pre-injury perfusion.",
+      "observable": "Repeated, spatially registered OCT, density, vasculature, exposure and local sensitivity.",
+      "pmids": [
+        "20720228",
+        "36736930"
+      ],
+      "rationale": "Spatial boundaries cannot establish a time course.",
+      "rivals": "Architecture and density versus perfusion, illumination or local support.",
+      "title": "Why do rates of degeneration vary across regions?"
+    },
+    "Q15": {
+      "evidence": "Animal models show bipolar cell dysfunction during degeneration.",
+      "falsifier": "Equal input yields reduced ganglion cell output with the defect localized downstream of the photoreceptor.",
+      "observable": "Photocurrent, bipolar output, amacrine modulation and ganglion cell reliability.",
+      "pmids": [
+        "39060177",
+        "20576849"
+      ],
+      "rationale": "Signal transmission can fail.",
+      "rivals": "Photoreceptor loss alone versus bipolar, amacrine or ganglion cell remodeling.",
+      "title": "Which circuits limit recovery?"
+    },
+    "Q16": {
+      "evidence": "Preclinical benefits despite persistent mutation, with limited follow-up.",
+      "falsifier": "Return to the control trajectory after withdrawal or progression despite normalization of the proposed process.",
+      "observable": "Genotype and slopes of functional and structural change before, during and after support.",
+      "pmids": [
+        "39932789",
+        "25798619",
+        "21149284"
+      ],
+      "rationale": "Slower decline may differ from sustained stability after withdrawal.",
+      "rivals": "A self-sustaining secondary process versus ongoing primary damage or a transient delay.",
+      "title": "Can degeneration stop without correcting the variant?"
+    }
+  },
+  "result": {
+    "age_change": -0.38989891926747156,
+    "age_change_ci": [
+      -0.5777902611048509,
+      -0.21516502720550806
+    ],
+    "attenuated_error": 0.869754800403489,
+    "causal": "INDETERMINATE",
+    "clinical_n": 0,
+    "eligible": false,
+    "error": 2.0154210369317247,
+    "forecast_sha256": "85f8d8f87f4983bf72419ff1bac579bee759949527353104fba593d21adf8e6b",
+    "gain": -1.739509600806978,
+    "gain_ci": [
+      -1.9030359890418533,
+      -1.5785418933773
+    ],
+    "gain_sign_stable": true,
+    "level": "F2",
+    "n_libraries": {
+      "P23H12": 6,
+      "P23H18": 6,
+      "WT12": 5,
+      "WT18": 5,
+      "WT24": 2,
+      "rd10": 3
+    },
+    "observed": -0.2759114361247468,
+    "observed_ci": [
+      -0.35639528983958574,
+      -0.194148242007309
+    ],
+    "p12": 0.11398748314272478,
+    "p12_ci": [
+      -0.03785872016095393,
+      0.2818205905848381
+    ],
+    "prediction": -2.2913324730564715,
+    "reference_error": 0.2759114361247468,
+    "refit_gain_ci": [
+      -1.9799652842251354,
+      -1.4854748054379683
+    ],
+    "sensitivity": {
+      "omit_family": {
+        "Cnga1/Cnga3": {
+          "gain": -1.8046159581373376,
+          "observed": -0.21932352825129264,
+          "prediction": -2.243263014639923
+        },
+        "Gnat1/Gnat2": {
+          "gain": -1.5258013303063431,
+          "observed": -0.3657450588081197,
+          "prediction": -2.2572914479225825
+        },
+        "Pde6a/Pde6c": {
+          "gain": -1.888111513977257,
+          "observed": -0.2426657213148271,
+          "prediction": -2.3734429566069113
+        }
+      },
+      "omit_library_gain": [
+        -1.8497572601567054,
+        -1.662014377410065
+      ]
+    },
+    "study": "D01",
+    "test_sha256": "35f5877e7af19fb227ecb87cf4726648ff6f92c01d32b3acc9bbe5e9dd23fb5b",
+    "verdict": "REFUTED"
+  },
+  "selectivity": {
+    "clinical_n": 0,
+    "eligible": false,
+    "level": "F2",
+    "parent_sha256": "5d0ef5493bbde2ee8586519336b14411ed6a40cac6ca8914b02a5e23ffb4c8e5",
+    "protocol_sha256": "0688473d432d8f10afa718e1405cb73896197abfc6a6acca97b52544da1268bd",
+    "scope": "post_hoc",
+    "scores": {
+      "assignment": {
+        "cone": -0.9609208028840182,
+        "rod": -0.04297608817806431
+      },
+      "primary": {
+        "cone": -0.9618190550574819,
+        "rod": -0.04310663422883376
+      },
+      "scaling": {
+        "cone": -0.9618190550574823,
+        "rod": -0.04310663422883465
+      },
+      "strict": {
+        "cone": null,
+        "rod": -0.010108681129569419
+      },
+      "veto": {
+        "cone": null,
+        "rod": -0.04943877182139378
+      }
+    },
+    "study": "D03-E1",
+    "veto": {
+      "cone": {
+        "opposing": {
+          "WT": {
+            "Gngt1": 167,
+            "Nr2e3": 0,
+            "Nrl": 0
+          },
+          "rd10": {
+            "Gngt1": 561,
+            "Nr2e3": 1,
+            "Nrl": 1
+          }
+        },
+        "retained": {
+          "WT": 0,
+          "rd10": 7
+        },
+        "status": "below cell floor"
+      },
+      "rod": {
+        "delta": -0.7895967707468549,
+        "genes": {
+          "Cnga1": -1.1234860600371022,
+          "Gnat1": -0.8225559519611174,
+          "Pde6a": -0.4227483002423451
+        },
+        "opposing": {
+          "WT": {
+            "Arr3": 349,
+            "Opn1mw": 438,
+            "Opn1sw": 691,
+            "Rxrg": 5
+          },
+          "rd10": {
+            "Arr3": 728,
+            "Opn1mw": 562,
+            "Opn1sw": 926,
+            "Rxrg": 24
+          }
+        },
+        "retained": {
+          "WT": 13889,
+          "rd10": 8834
+        },
+        "sex_check": "both negative",
+        "status": "available"
+      }
+    }
+  },
+  "single_cell": {
+    "barcodes": 35264,
+    "clinical_n": 0,
+    "eligible": false,
+    "level": "F2",
+    "n_per_group": 2,
+    "scope": "exploratory",
+    "sensitivity": {
+      "cone": {
+        "complete": false,
+        "omit": {
+          "Cnga3": -0.7205656461932382,
+          "Gnat2": -0.20336769612698413,
+          "Pde6c": -0.647988801118212
+        },
+        "stable": false
+      },
+      "rod": {
+        "complete": true,
+        "omit": {
+          "Cnga1": -0.7033214603279587,
+          "Gnat1": -0.8558825242637704,
+          "Pde6a": -1.051550222428416
+        },
+        "stable": true
+      }
+    },
+    "source_sha256": "2c41b55933ed357de8dcbe900c64334e16d4dc69b1dc0a982667a351ad664567",
+    "study": "D03",
+    "unit": "log2 relative RNA, rd10 minus WT",
+    "variants": {
+      "assignment": {
+        "cone": {
+          "delta": -0.5032390722767746,
+          "genes": {
+            "Cnga3": -0.11724719981980503,
+            "Gnat2": -1.14385294086612,
+            "Pde6c": -0.24861707614439865
+          },
+          "sex_check": "both negative",
+          "status": "available"
+        },
+        "flow": {
+          "WT": {
+            "cone": 166,
+            "mixed": 179,
+            "qc": 16613,
+            "rod": 15340,
+            "total": 17473,
+            "unassigned": 928
+          },
+          "rd10": {
+            "cone": 558,
+            "mixed": 666,
+            "qc": 16631,
+            "rod": 10958,
+            "total": 17791,
+            "unassigned": 4449
+          }
+        },
+        "rod": {
+          "delta": -0.8675280935639739,
+          "genes": {
+            "Cnga1": -1.2014737919137524,
+            "Gnat1": -0.8961788190160167,
+            "Pde6a": -0.5049316697621524
+          },
+          "sex_check": "both negative",
+          "status": "available"
+        },
+        "rod_minus_cone": -0.3642890212871993
+      },
+      "primary": {
+        "cone": {
+          "delta": -0.5239740478128114,
+          "genes": {
+            "Cnga3": -0.13079085105195798,
+            "Gnat2": -1.165186751184466,
+            "Pde6c": -0.2759445412020103
+          },
+          "sex_check": "both negative",
+          "status": "available"
+        },
+        "flow": {
+          "WT": {
+            "cone": 167,
+            "mixed": 179,
+            "qc": 16613,
+            "rod": 15344,
+            "total": 17473,
+            "unassigned": 923
+          },
+          "rd10": {
+            "cone": 570,
+            "mixed": 666,
+            "qc": 16631,
+            "rod": 10974,
+            "total": 17791,
+            "unassigned": 4421
+          }
+        },
+        "rod": {
+          "delta": -0.8702514023400484,
+          "genes": {
+            "Cnga1": -1.2041112863642276,
+            "Gnat1": -0.8989891584926042,
+            "Pde6a": -0.5076537621633133
+          },
+          "sex_check": "both negative",
+          "status": "available"
+        },
+        "rod_minus_cone": -0.34627735452723696
+      },
+      "scaling": {
+        "cone": {
+          "delta": -0.5282280275287251,
+          "genes": {
+            "Cnga3": -0.1350448307678711,
+            "Gnat2": -1.16944073090038,
+            "Pde6c": -0.2801985209179243
+          },
+          "sex_check": "both negative",
+          "status": "available"
+        },
+        "flow": {
+          "WT": {
+            "cone": 167,
+            "mixed": 179,
+            "qc": 16613,
+            "rod": 15344,
+            "total": 17473,
+            "unassigned": 923
+          },
+          "rd10": {
+            "cone": 570,
+            "mixed": 666,
+            "qc": 16631,
+            "rod": 10974,
+            "total": 17791,
+            "unassigned": 4421
+          }
+        },
+        "rod": {
+          "delta": -0.8770756801395022,
+          "genes": {
+            "Cnga1": -1.2109355641636839,
+            "Gnat1": -0.9058134362920587,
+            "Pde6a": -0.5144780399627642
+          },
+          "sex_check": "both negative",
+          "status": "available"
+        },
+        "rod_minus_cone": -0.3488476526107771
+      },
+      "strict": {
+        "cone": {
+          "status": "below cell floor"
+        },
+        "flow": {
+          "WT": {
+            "cone": 19,
+            "mixed": 46,
+            "qc": 8942,
+            "rod": 8570,
+            "total": 17473,
+            "unassigned": 307
+          },
+          "rd10": {
+            "cone": 133,
+            "mixed": 192,
+            "qc": 9286,
+            "rod": 7138,
+            "total": 17791,
+            "unassigned": 1823
+          }
+        },
+        "rod": {
+          "delta": -0.6735368557955965,
+          "genes": {
+            "Cnga1": -1.0239590137295629,
+            "Gnat1": -0.6802759765486428,
+            "Pde6a": -0.3163755771085839
+          },
+          "sex_check": "both negative",
+          "status": "available"
+        },
+        "rod_minus_cone": null
+      }
+    }
+  },
+  "single_cell_sources": {
+    "bioproject": "PRJNA759613",
+    "credit": "Karademir and Grimm, NCBI GEO GSE183206. See PMID 35413909. External research inputs only.",
+    "matrix": {
+      "bytes": 67524013,
+      "sha256": "daa8700921db912300a378596ad7e452913243ea55e62c693debdeae3d927e51",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183206/suppl/GSE183206_aggr_filtered_counts_matrix.h5"
+    },
+    "metadata": {
+      "bytes": 2289,
+      "sha256": "7f3b150b9bf90a0dd3c9967b688588050abfc7e43dd0f5117c7c8644a0dd206b",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183206/matrix/GSE183206_series_matrix.txt.gz"
+    },
+    "pmid": "35413909",
+    "preprocessing": "Cell Ranger aggr 3.0.1 · filtered counts with sequencing depth normalization · GRCm38.p5 release 91",
+    "protocol_sha256": "ff1ee5cd924ae2826559e5597dd34c4a5bbd946ceba0d6eced34317fe6bd5064",
+    "question_sha256": "370733b714dc76cdaf775bd965fd6c3702d4ca160afd9c72d00840532403bcae",
+    "scope": "exploratory",
+    "series": "GSE183206",
+    "study": "D03"
+  },
+  "structure": {
+    "chain": "A",
+    "description": "Engineered human rhodopsin bound to visual arrestin · X-ray, 3.01 Å · Cα trace in Å. Pro23 is present. No P23H structure or functional prediction.",
+    "pdb": "5W0P",
+    "points": [
+      [
+        3,
+        "G",
+        -32.495,
+        17.982,
+        196.639
+      ],
+      [
+        4,
+        "T",
+        -35.873,
+        19.045,
+        195.317
+      ],
+      [
+        5,
+        "E",
+        -36.769,
+        22.502,
+        196.598
+      ],
+      [
+        6,
+        "G",
+        -40.495,
+        23.209,
+        196.624
+      ],
+      [
+        7,
+        "P",
+        -42.162,
+        26.466,
+        197.688
+      ],
+      [
+        8,
+        "N",
+        -43.656,
+        25.041,
+        200.911
+      ],
+      [
+        9,
+        "F",
+        -41.148,
+        22.227,
+        201.508
+      ],
+      [
+        10,
+        "Y",
+        -37.719,
+        20.713,
+        200.898
+      ],
+      [
+        11,
+        "V",
+        -37.2,
+        17.023,
+        200.12
+      ],
+      [
+        12,
+        "P",
+        -33.634,
+        15.663,
+        200.432
+      ],
+      [
+        13,
+        "F",
+        -33.86,
+        13.673,
+        197.183
+      ],
+      [
+        14,
+        "S",
+        -33.027,
+        14.262,
+        193.512
+      ],
+      [
+        15,
+        "N",
+        -35.928,
+        14.631,
+        191.056
+      ],
+      [
+        16,
+        "A",
+        -33.678,
+        13.498,
+        188.172
+      ],
+      [
+        17,
+        "T",
+        -35.463,
+        10.133,
+        188.249
+      ],
+      [
+        18,
+        "G",
+        -38.749,
+        12.05,
+        188.398
+      ],
+      [
+        19,
+        "V",
+        -40.225,
+        10.204,
+        191.376
+      ],
+      [
+        20,
+        "V",
+        -40.274,
+        13.17,
+        193.784
+      ],
+      [
+        21,
+        "R",
+        -43.742,
+        14.35,
+        194.857
+      ],
+      [
+        22,
+        "S",
+        -45.15,
+        16.74,
+        197.485
+      ],
+      [
+        23,
+        "P",
+        -45.053,
+        15.535,
+        201.118
+      ],
+      [
+        24,
+        "F",
+        -48.472,
+        17.149,
+        201.722
+      ],
+      [
+        25,
+        "E",
+        -50.208,
+        15.226,
+        198.921
+      ],
+      [
+        26,
+        "Y",
+        -48.33,
+        12.011,
+        198.014
+      ],
+      [
+        27,
+        "P",
+        -46.397,
+        9.285,
+        199.963
+      ],
+      [
+        28,
+        "Q",
+        -42.645,
+        9.699,
+        200.568
+      ],
+      [
+        29,
+        "Y",
+        -41.68,
+        5.979,
+        200.508
+      ],
+      [
+        30,
+        "Y",
+        -39.038,
+        6.578,
+        197.783
+      ],
+      [
+        31,
+        "L",
+        -36.831,
+        8.243,
+        200.425
+      ],
+      [
+        32,
+        "A",
+        -36.249,
+        5.172,
+        202.599
+      ],
+      [
+        33,
+        "E",
+        -37.52,
+        1.586,
+        202.864
+      ],
+      [
+        34,
+        "P",
+        -41.211,
+        1.418,
+        203.978
+      ],
+      [
+        35,
+        "W",
+        -40.411,
+        -0.539,
+        207.172
+      ],
+      [
+        36,
+        "Q",
+        -38.618,
+        2.532,
+        208.576
+      ],
+      [
+        37,
+        "F",
+        -41.891,
+        4.51,
+        208.512
+      ],
+      [
+        38,
+        "S",
+        -43.652,
+        1.884,
+        210.648
+      ],
+      [
+        39,
+        "M",
+        -40.479,
+        1.901,
+        212.764
+      ],
+      [
+        40,
+        "L",
+        -40.954,
+        5.629,
+        213.384
+      ],
+      [
+        41,
+        "A",
+        -44.662,
+        5.01,
+        214.002
+      ],
+      [
+        42,
+        "A",
+        -43.7,
+        2.474,
+        216.676
+      ],
+      [
+        43,
+        "Y",
+        -41.112,
+        4.896,
+        218.079
+      ],
+      [
+        44,
+        "M",
+        -43.434,
+        7.923,
+        218.117
+      ],
+      [
+        45,
+        "F",
+        -46.134,
+        5.761,
+        219.716
+      ],
+      [
+        46,
+        "L",
+        -43.676,
+        4.766,
+        222.45
+      ],
+      [
+        47,
+        "L",
+        -42.983,
+        8.429,
+        223.275
+      ],
+      [
+        48,
+        "I",
+        -46.737,
+        8.999,
+        223.672
+      ],
+      [
+        49,
+        "V",
+        -47.133,
+        5.909,
+        225.873
+      ],
+      [
+        50,
+        "L",
+        -44.208,
+        6.878,
+        228.135
+      ],
+      [
+        51,
+        "G",
+        -44.286,
+        10.667,
+        227.811
+      ],
+      [
+        52,
+        "F",
+        -47.936,
+        11.507,
+        228.42
+      ],
+      [
+        53,
+        "P",
+        -48.424,
+        9.692,
+        231.773
+      ],
+      [
+        54,
+        "I",
+        -45.055,
+        10.753,
+        233.248
+      ],
+      [
+        55,
+        "N",
+        -45.69,
+        14.433,
+        232.549
+      ],
+      [
+        56,
+        "F",
+        -49.419,
+        14.237,
+        233.37
+      ],
+      [
+        57,
+        "L",
+        -48.718,
+        12.561,
+        236.724
+      ],
+      [
+        58,
+        "T",
+        -46.363,
+        15.422,
+        237.62
+      ],
+      [
+        59,
+        "L",
+        -49.272,
+        17.844,
+        237.234
+      ],
+      [
+        60,
+        "Y",
+        -51.939,
+        15.49,
+        238.639
+      ],
+      [
+        61,
+        "V",
+        -50.07,
+        14.71,
+        241.865
+      ],
+      [
+        62,
+        "T",
+        -49.219,
+        18.374,
+        242.556
+      ],
+      [
+        63,
+        "V",
+        -52.94,
+        19.199,
+        242.512
+      ],
+      [
+        64,
+        "Q",
+        -53.606,
+        16.435,
+        245.056
+      ],
+      [
+        65,
+        "H",
+        -50.628,
+        17.097,
+        247.348
+      ],
+      [
+        66,
+        "K",
+        -50.351,
+        20.649,
+        248.692
+      ],
+      [
+        67,
+        "K",
+        -46.813,
+        19.813,
+        249.861
+      ],
+      [
+        68,
+        "L",
+        -45.452,
+        20.03,
+        246.312
+      ],
+      [
+        69,
+        "R",
+        -46.911,
+        23.469,
+        245.78
+      ],
+      [
+        70,
+        "T",
+        -43.894,
+        25.746,
+        246.27
+      ],
+      [
+        71,
+        "P",
+        -42.437,
+        28.705,
+        244.349
+      ],
+      [
+        72,
+        "L",
+        -39.307,
+        26.712,
+        243.44
+      ],
+      [
+        73,
+        "N",
+        -41.25,
+        23.747,
+        242.023
+      ],
+      [
+        74,
+        "Y",
+        -43.195,
+        26.076,
+        239.693
+      ],
+      [
+        75,
+        "I",
+        -40.336,
+        25.861,
+        237.16
+      ],
+      [
+        76,
+        "L",
+        -40.439,
+        22.034,
+        237.294
+      ],
+      [
+        77,
+        "L",
+        -44.198,
+        22.124,
+        236.677
+      ],
+      [
+        78,
+        "N",
+        -43.551,
+        24.263,
+        233.598
+      ],
+      [
+        79,
+        "L",
+        -41.315,
+        21.44,
+        232.318
+      ],
+      [
+        80,
+        "A",
+        -44.199,
+        18.957,
+        232.586
+      ],
+      [
+        81,
+        "V",
+        -46.507,
+        21.269,
+        230.624
+      ],
+      [
+        82,
+        "A",
+        -43.703,
+        21.872,
+        228.107
+      ],
+      [
+        83,
+        "D",
+        -43.154,
+        18.17,
+        227.465
+      ],
+      [
+        84,
+        "L",
+        -46.918,
+        17.609,
+        227.143
+      ],
+      [
+        85,
+        "F",
+        -47.16,
+        20.03,
+        224.194
+      ],
+      [
+        86,
+        "M",
+        -44.523,
+        17.935,
+        222.423
+      ],
+      [
+        87,
+        "V",
+        -46.487,
+        14.744,
+        223.084
+      ],
+      [
+        88,
+        "L",
+        -50.006,
+        16.087,
+        222.534
+      ],
+      [
+        89,
+        "G",
+        -49.438,
+        18.469,
+        219.64
+      ],
+      [
+        90,
+        "G",
+        -46.236,
+        17.093,
+        218.154
+      ],
+      [
+        91,
+        "F",
+        -45.937,
+        13.332,
+        218.61
+      ],
+      [
+        92,
+        "T",
+        -49.639,
+        12.46,
+        218.206
+      ],
+      [
+        93,
+        "S",
+        -49.819,
+        14.143,
+        214.799
+      ],
+      [
+        94,
+        "T",
+        -46.347,
+        12.845,
+        213.853
+      ],
+      [
+        95,
+        "L",
+        -47.597,
+        9.347,
+        214.713
+      ],
+      [
+        96,
+        "Y",
+        -50.594,
+        9.614,
+        212.382
+      ],
+      [
+        97,
+        "T",
+        -48.437,
+        10.856,
+        209.487
+      ],
+      [
+        98,
+        "S",
+        -45.809,
+        8.148,
+        210.013
+      ],
+      [
+        99,
+        "L",
+        -48.688,
+        5.65,
+        209.81
+      ],
+      [
+        100,
+        "H",
+        -49.654,
+        6.637,
+        206.275
+      ],
+      [
+        101,
+        "G",
+        -46.096,
+        7.535,
+        205.269
+      ],
+      [
+        102,
+        "Y",
+        -46.595,
+        11.21,
+        204.414
+      ],
+      [
+        103,
+        "F",
+        -47.93,
+        14.431,
+        205.915
+      ],
+      [
+        104,
+        "V",
+        -51.718,
+        14.265,
+        205.691
+      ],
+      [
+        105,
+        "F",
+        -52.685,
+        17.453,
+        207.544
+      ],
+      [
+        106,
+        "G",
+        -51.098,
+        19.829,
+        205.016
+      ],
+      [
+        107,
+        "P",
+        -49.215,
+        23.132,
+        205.556
+      ],
+      [
+        108,
+        "T",
+        -51.804,
+        24.189,
+        208.154
+      ],
+      [
+        109,
+        "G",
+        -51.118,
+        21.074,
+        210.208
+      ],
+      [
+        110,
+        "C",
+        -47.381,
+        21.412,
+        209.576
+      ],
+      [
+        111,
+        "N",
+        -47.314,
+        24.936,
+        211.024
+      ],
+      [
+        112,
+        "L",
+        -49.143,
+        23.972,
+        214.229
+      ],
+      [
+        114,
+        "G",
+        -43.926,
+        22.579,
+        214.13
+      ],
+      [
+        115,
+        "F",
+        -45.08,
+        25.344,
+        216.468
+      ],
+      [
+        116,
+        "F",
+        -45.96,
+        23.086,
+        219.423
+      ],
+      [
+        117,
+        "A",
+        -42.883,
+        20.873,
+        218.927
+      ],
+      [
+        118,
+        "T",
+        -40.631,
+        23.943,
+        218.895
+      ],
+      [
+        119,
+        "L",
+        -42.502,
+        25.717,
+        221.704
+      ],
+      [
+        120,
+        "G",
+        -42.723,
+        22.606,
+        223.89
+      ],
+      [
+        121,
+        "G",
+        -39.023,
+        21.99,
+        223.361
+      ],
+      [
+        122,
+        "E",
+        -37.974,
+        25.605,
+        223.9
+      ],
+      [
+        123,
+        "I",
+        -40.075,
+        25.974,
+        227.07
+      ],
+      [
+        124,
+        "A",
+        -38.487,
+        22.769,
+        228.366
+      ],
+      [
+        125,
+        "L",
+        -35.066,
+        24.219,
+        227.518
+      ],
+      [
+        126,
+        "W",
+        -35.357,
+        27.54,
+        229.368
+      ],
+      [
+        127,
+        "S",
+        -37.159,
+        25.838,
+        232.254
+      ],
+      [
+        128,
+        "L",
+        -33.955,
+        23.926,
+        232.999
+      ],
+      [
+        129,
+        "V",
+        -31.99,
+        27.166,
+        232.603
+      ],
+      [
+        130,
+        "V",
+        -34.17,
+        29.038,
+        235.104
+      ],
+      [
+        131,
+        "L",
+        -34.088,
+        25.945,
+        237.33
+      ],
+      [
+        132,
+        "A",
+        -30.273,
+        26.036,
+        237.223
+      ],
+      [
+        133,
+        "I",
+        -30.301,
+        29.75,
+        238.094
+      ],
+      [
+        134,
+        "E",
+        -32.894,
+        29.303,
+        240.847
+      ],
+      [
+        135,
+        "R",
+        -31.057,
+        26.34,
+        242.417
+      ],
+      [
+        136,
+        "Y",
+        -27.762,
+        28.263,
+        242.35
+      ],
+      [
+        137,
+        "V",
+        -29.004,
+        31.428,
+        244.077
+      ],
+      [
+        138,
+        "V",
+        -31.395,
+        29.851,
+        246.606
+      ],
+      [
+        139,
+        "V",
+        -28.999,
+        27.276,
+        248.105
+      ],
+      [
+        140,
+        "C",
+        -25.814,
+        29.383,
+        248.193
+      ],
+      [
+        141,
+        "K",
+        -27.492,
+        32.438,
+        249.696
+      ],
+      [
+        142,
+        "P",
+        -30.117,
+        31.581,
+        252.346
+      ],
+      [
+        143,
+        "M",
+        -31.345,
+        35.2,
+        252.382
+      ],
+      [
+        144,
+        "S",
+        -32.655,
+        34.749,
+        248.837
+      ],
+      [
+        145,
+        "N",
+        -35.164,
+        32.108,
+        250.016
+      ],
+      [
+        146,
+        "F",
+        -37.018,
+        34.842,
+        251.83
+      ],
+      [
+        147,
+        "R",
+        -36.874,
+        37.132,
+        248.821
+      ],
+      [
+        148,
+        "F",
+        -38.014,
+        34.326,
+        246.553
+      ],
+      [
+        149,
+        "G",
+        -41.802,
+        34.292,
+        246.513
+      ],
+      [
+        150,
+        "E",
+        -44.505,
+        33.42,
+        243.998
+      ],
+      [
+        151,
+        "N",
+        -43.684,
+        36.631,
+        242.128
+      ],
+      [
+        152,
+        "H",
+        -40.079,
+        35.594,
+        241.476
+      ],
+      [
+        153,
+        "A",
+        -41.184,
+        32.101,
+        240.401
+      ],
+      [
+        154,
+        "I",
+        -43.86,
+        33.499,
+        238.071
+      ],
+      [
+        155,
+        "M",
+        -41.161,
+        35.802,
+        236.695
+      ],
+      [
+        156,
+        "G",
+        -39.128,
+        32.682,
+        235.872
+      ],
+      [
+        157,
+        "V",
+        -42.017,
+        30.819,
+        234.225
+      ],
+      [
+        158,
+        "A",
+        -43.109,
+        33.884,
+        232.232
+      ],
+      [
+        159,
+        "F",
+        -39.532,
+        34.522,
+        231.066
+      ],
+      [
+        160,
+        "T",
+        -39.509,
+        30.938,
+        229.776
+      ],
+      [
+        161,
+        "W",
+        -42.612,
+        31.493,
+        227.633
+      ],
+      [
+        162,
+        "V",
+        -41.233,
+        34.789,
+        226.316
+      ],
+      [
+        163,
+        "M",
+        -37.994,
+        33.144,
+        225.17
+      ],
+      [
+        164,
+        "A",
+        -39.991,
+        30.131,
+        223.941
+      ],
+      [
+        165,
+        "L",
+        -42.164,
+        32.31,
+        221.714
+      ],
+      [
+        166,
+        "A",
+        -39.004,
+        34.124,
+        220.571
+      ],
+      [
+        167,
+        "C",
+        -37.99,
+        30.848,
+        218.898
+      ],
+      [
+        168,
+        "A",
+        -41.443,
+        29.441,
+        218.045
+      ],
+      [
+        169,
+        "A",
+        -43.376,
+        32.452,
+        216.667
+      ],
+      [
+        170,
+        "P",
+        -41.047,
+        33.857,
+        213.917
+      ],
+      [
+        171,
+        "P",
+        -41.285,
+        30.799,
+        211.585
+      ],
+      [
+        172,
+        "L",
+        -45.043,
+        31.393,
+        211.689
+      ],
+      [
+        173,
+        "A",
+        -44.532,
+        35.148,
+        211.194
+      ],
+      [
+        174,
+        "G",
+        -42.28,
+        34.396,
+        208.204
+      ],
+      [
+        175,
+        "W",
+        -38.715,
+        34.666,
+        209.528
+      ],
+      [
+        176,
+        "S",
+        -37.43,
+        31.222,
+        208.508
+      ],
+      [
+        177,
+        "R",
+        -40.227,
+        28.595,
+        208.32
+      ],
+      [
+        178,
+        "Y",
+        -41.81,
+        25.304,
+        209.406
+      ],
+      [
+        179,
+        "I",
+        -41.312,
+        22.453,
+        206.903
+      ],
+      [
+        180,
+        "P",
+        -41.342,
+        18.632,
+        207.006
+      ],
+      [
+        181,
+        "E",
+        -37.932,
+        17.345,
+        208.139
+      ],
+      [
+        182,
+        "G",
+        -36.208,
+        14.006,
+        207.589
+      ],
+      [
+        183,
+        "L",
+        -38.706,
+        11.513,
+        206.178
+      ],
+      [
+        184,
+        "Q",
+        -41.15,
+        14.46,
+        205.883
+      ],
+      [
+        185,
+        "C",
+        -43.685,
+        12.913,
+        208.273
+      ],
+      [
+        186,
+        "S",
+        -42.521,
+        15.282,
+        211.007
+      ],
+      [
+        187,
+        "C",
+        -42.459,
+        19.076,
+        210.779
+      ],
+      [
+        188,
+        "G",
+        -39.807,
+        21.302,
+        212.353
+      ],
+      [
+        189,
+        "I",
+        -37.804,
+        24.515,
+        211.904
+      ],
+      [
+        190,
+        "D",
+        -35.842,
+        24.88,
+        208.69
+      ],
+      [
+        191,
+        "Y",
+        -32.165,
+        24.652,
+        209.64
+      ],
+      [
+        192,
+        "Y",
+        -30.927,
+        22.839,
+        206.54
+      ],
+      [
+        193,
+        "T",
+        -32.387,
+        24.793,
+        203.599
+      ],
+      [
+        194,
+        "L",
+        -30.942,
+        28.234,
+        202.91
+      ],
+      [
+        195,
+        "K",
+        -33.836,
+        30.434,
+        201.827
+      ],
+      [
+        196,
+        "P",
+        -32.965,
+        34.141,
+        201.422
+      ],
+      [
+        197,
+        "E",
+        -36.629,
+        35.262,
+        201.36
+      ],
+      [
+        198,
+        "V",
+        -37.365,
+        34.045,
+        204.895
+      ],
+      [
+        199,
+        "N",
+        -33.705,
+        34.556,
+        205.918
+      ],
+      [
+        200,
+        "N",
+        -32.738,
+        31.168,
+        207.382
+      ],
+      [
+        201,
+        "E",
+        -29.204,
+        32.58,
+        207.669
+      ],
+      [
+        202,
+        "S",
+        -29.983,
+        34.956,
+        210.522
+      ],
+      [
+        203,
+        "F",
+        -32.438,
+        32.598,
+        212.247
+      ],
+      [
+        204,
+        "V",
+        -29.988,
+        29.698,
+        212.581
+      ],
+      [
+        205,
+        "I",
+        -27.302,
+        32.015,
+        213.987
+      ],
+      [
+        206,
+        "Y",
+        -29.992,
+        33.417,
+        216.285
+      ],
+      [
+        207,
+        "M",
+        -30.877,
+        29.834,
+        217.258
+      ],
+      [
+        208,
+        "F",
+        -27.271,
+        28.747,
+        217.732
+      ],
+      [
+        209,
+        "V",
+        -26.233,
+        31.721,
+        219.891
+      ],
+      [
+        210,
+        "V",
+        -29.38,
+        32.795,
+        221.82
+      ],
+      [
+        211,
+        "H",
+        -31.363,
+        29.559,
+        222.031
+      ],
+      [
+        212,
+        "F",
+        -28.436,
+        27.137,
+        222.39
+      ],
+      [
+        213,
+        "T",
+        -25.09,
+        28.639,
+        223.456
+      ],
+      [
+        214,
+        "I",
+        -26.548,
+        30.914,
+        226.153
+      ],
+      [
+        215,
+        "P",
+        -28.581,
+        28.112,
+        227.825
+      ],
+      [
+        216,
+        "M",
+        -25.454,
+        25.926,
+        227.575
+      ],
+      [
+        217,
+        "I",
+        -23.225,
+        28.481,
+        229.309
+      ],
+      [
+        218,
+        "I",
+        -25.743,
+        29.361,
+        232.038
+      ],
+      [
+        219,
+        "I",
+        -26.585,
+        25.752,
+        232.96
+      ],
+      [
+        220,
+        "F",
+        -22.932,
+        24.642,
+        233.009
+      ],
+      [
+        221,
+        "F",
+        -22.012,
+        27.816,
+        234.922
+      ],
+      [
+        222,
+        "C",
+        -24.766,
+        27.497,
+        237.535
+      ],
+      [
+        223,
+        "Y",
+        -24.424,
+        23.77,
+        238.256
+      ],
+      [
+        224,
+        "G",
+        -20.654,
+        24.108,
+        237.832
+      ],
+      [
+        225,
+        "Q",
+        -20.399,
+        26.863,
+        240.444
+      ],
+      [
+        226,
+        "L",
+        -22.94,
+        24.95,
+        242.547
+      ],
+      [
+        227,
+        "V",
+        -20.633,
+        21.938,
+        242.925
+      ],
+      [
+        228,
+        "F",
+        -17.672,
+        24.299,
+        243.413
+      ],
+      [
+        229,
+        "T",
+        -19.462,
+        25.924,
+        246.356
+      ],
+      [
+        230,
+        "V",
+        -20.487,
+        22.61,
+        247.943
+      ],
+      [
+        231,
+        "K",
+        -16.971,
+        21.222,
+        247.429
+      ],
+      [
+        232,
+        "E",
+        -15.642,
+        24.245,
+        249.327
+      ],
+      [
+        233,
+        "A",
+        -18.268,
+        23.876,
+        252.083
+      ],
+      [
+        234,
+        "A",
+        -17.656,
+        20.147,
+        252.583
+      ],
+      [
+        235,
+        "A",
+        -13.914,
+        20.855,
+        252.746
+      ],
+      [
+        236,
+        "Q",
+        -14.496,
+        23.18,
+        255.711
+      ],
+      [
+        237,
+        "Q",
+        -16.527,
+        20.65,
+        257.666
+      ],
+      [
+        238,
+        "Q",
+        -14.986,
+        17.219,
+        257.215
+      ],
+      [
+        239,
+        "E",
+        -16.335,
+        16.108,
+        260.588
+      ],
+      [
+        240,
+        "S",
+        -19.98,
+        16.055,
+        259.516
+      ],
+      [
+        241,
+        "A",
+        -20.494,
+        12.851,
+        257.519
+      ],
+      [
+        242,
+        "T",
+        -23.96,
+        13.902,
+        256.335
+      ],
+      [
+        243,
+        "T",
+        -22.505,
+        16.914,
+        254.51
+      ],
+      [
+        244,
+        "Q",
+        -19.964,
+        14.599,
+        252.845
+      ],
+      [
+        245,
+        "K",
+        -22.463,
+        12.13,
+        251.346
+      ],
+      [
+        246,
+        "A",
+        -24.565,
+        15.035,
+        250.034
+      ],
+      [
+        247,
+        "E",
+        -21.592,
+        16.369,
+        248.053
+      ],
+      [
+        248,
+        "K",
+        -21.391,
+        12.871,
+        246.547
+      ],
+      [
+        249,
+        "E",
+        -25.076,
+        13.0,
+        245.535
+      ],
+      [
+        250,
+        "V",
+        -24.62,
+        16.557,
+        244.262
+      ],
+      [
+        251,
+        "T",
+        -21.728,
+        15.696,
+        241.938
+      ],
+      [
+        252,
+        "R",
+        -23.661,
+        12.65,
+        240.71
+      ],
+      [
+        253,
+        "M",
+        -26.826,
+        14.458,
+        239.661
+      ],
+      [
+        254,
+        "V",
+        -24.994,
+        17.41,
+        238.079
+      ],
+      [
+        255,
+        "I",
+        -23.059,
+        15.029,
+        235.816
+      ],
+      [
+        256,
+        "I",
+        -26.425,
+        13.481,
+        234.895
+      ],
+      [
+        258,
+        "V",
+        -24.834,
+        17.66,
+        231.937
+      ],
+      [
+        259,
+        "I",
+        -25.289,
+        14.34,
+        230.124
+      ],
+      [
+        260,
+        "A",
+        -29.056,
+        14.938,
+        229.832
+      ],
+      [
+        261,
+        "F",
+        -28.496,
+        18.381,
+        228.309
+      ],
+      [
+        262,
+        "L",
+        -25.659,
+        17.227,
+        226.032
+      ],
+      [
+        263,
+        "I",
+        -27.497,
+        14.182,
+        224.644
+      ],
+      [
+        264,
+        "C",
+        -30.529,
+        16.378,
+        223.906
+      ],
+      [
+        265,
+        "W",
+        -29.293,
+        19.56,
+        222.225
+      ],
+      [
+        266,
+        "V",
+        -25.806,
+        18.71,
+        220.859
+      ],
+      [
+        267,
+        "P",
+        -27.151,
+        16.531,
+        217.975
+      ],
+      [
+        268,
+        "Y",
+        -29.116,
+        19.515,
+        216.629
+      ],
+      [
+        269,
+        "A",
+        -26.263,
+        21.931,
+        217.332
+      ],
+      [
+        270,
+        "S",
+        -23.753,
+        19.64,
+        215.617
+      ],
+      [
+        271,
+        "V",
+        -25.924,
+        18.791,
+        212.601
+      ],
+      [
+        272,
+        "A",
+        -27.409,
+        22.241,
+        211.881
+      ],
+      [
+        273,
+        "F",
+        -23.954,
+        23.858,
+        212.246
+      ],
+      [
+        274,
+        "Y",
+        -22.398,
+        21.151,
+        210.059
+      ],
+      [
+        275,
+        "I",
+        -25.121,
+        21.684,
+        207.443
+      ],
+      [
+        276,
+        "F",
+        -24.659,
+        25.471,
+        207.573
+      ],
+      [
+        277,
+        "T",
+        -20.898,
+        25.174,
+        206.986
+      ],
+      [
+        278,
+        "H",
+        -21.08,
+        22.181,
+        204.598
+      ],
+      [
+        279,
+        "Q",
+        -24.27,
+        23.304,
+        202.736
+      ],
+      [
+        280,
+        "G",
+        -22.652,
+        22.395,
+        199.395
+      ],
+      [
+        281,
+        "S",
+        -22.613,
+        18.772,
+        200.573
+      ],
+      [
+        283,
+        "F",
+        -27.464,
+        14.851,
+        203.403
+      ],
+      [
+        284,
+        "G",
+        -30.162,
+        12.172,
+        203.51
+      ],
+      [
+        285,
+        "P",
+        -33.46,
+        12.055,
+        205.455
+      ],
+      [
+        286,
+        "I",
+        -31.989,
+        9.662,
+        208.037
+      ],
+      [
+        287,
+        "F",
+        -29.26,
+        12.221,
+        208.775
+      ],
+      [
+        288,
+        "M",
+        -31.916,
+        14.626,
+        210.116
+      ],
+      [
+        289,
+        "T",
+        -33.793,
+        11.874,
+        211.985
+      ],
+      [
+        290,
+        "I",
+        -30.831,
+        11.119,
+        214.282
+      ],
+      [
+        291,
+        "P",
+        -30.981,
+        14.522,
+        216.053
+      ],
+      [
+        292,
+        "A",
+        -34.783,
+        14.265,
+        215.973
+      ],
+      [
+        293,
+        "F",
+        -34.427,
+        11.015,
+        217.935
+      ],
+      [
+        294,
+        "F",
+        -32.633,
+        12.593,
+        220.907
+      ],
+      [
+        295,
+        "A",
+        -34.659,
+        15.813,
+        221.26
+      ],
+      [
+        296,
+        "K",
+        -37.933,
+        13.879,
+        221.117
+      ],
+      [
+        297,
+        "S",
+        -36.39,
+        11.406,
+        223.578
+      ],
+      [
+        298,
+        "A",
+        -35.742,
+        14.322,
+        225.956
+      ],
+      [
+        299,
+        "A",
+        -39.523,
+        14.468,
+        226.478
+      ],
+      [
+        300,
+        "I",
+        -38.98,
+        11.238,
+        228.435
+      ],
+      [
+        301,
+        "Y",
+        -35.64,
+        11.353,
+        230.265
+      ],
+      [
+        302,
+        "N",
+        -35.646,
+        15.064,
+        231.224
+      ],
+      [
+        303,
+        "P",
+        -38.876,
+        14.52,
+        233.199
+      ],
+      [
+        304,
+        "V",
+        -37.266,
+        11.429,
+        234.769
+      ],
+      [
+        305,
+        "I",
+        -33.851,
+        12.954,
+        235.497
+      ],
+      [
+        306,
+        "Y",
+        -35.136,
+        16.297,
+        236.833
+      ],
+      [
+        307,
+        "I",
+        -38.4,
+        15.203,
+        238.526
+      ],
+      [
+        308,
+        "M",
+        -38.391,
+        11.44,
+        239.174
+      ],
+      [
+        309,
+        "M",
+        -34.853,
+        11.627,
+        240.617
+      ],
+      [
+        310,
+        "N",
+        -35.909,
+        14.347,
+        243.072
+      ],
+      [
+        311,
+        "K",
+        -36.794,
+        12.796,
+        246.423
+      ],
+      [
+        312,
+        "Q",
+        -39.907,
+        14.798,
+        247.297
+      ],
+      [
+        313,
+        "F",
+        -41.482,
+        14.15,
+        243.878
+      ],
+      [
+        314,
+        "R",
+        -40.452,
+        10.49,
+        243.851
+      ],
+      [
+        315,
+        "N",
+        -42.089,
+        9.854,
+        247.238
+      ],
+      [
+        316,
+        "C",
+        -45.388,
+        11.557,
+        246.402
+      ],
+      [
+        317,
+        "M",
+        -45.646,
+        9.688,
+        243.09
+      ],
+      [
+        318,
+        "L",
+        -45.22,
+        6.421,
+        244.965
+      ],
+      [
+        319,
+        "T",
+        -48.097,
+        7.336,
+        247.297
+      ],
+      [
+        320,
+        "T",
+        -50.239,
+        7.845,
+        244.183
+      ],
+      [
+        321,
+        "I",
+        -49.661,
+        4.294,
+        242.933
+      ],
+      [
+        322,
+        "C",
+        -50.071,
+        3.259,
+        246.576
+      ],
+      [
+        323,
+        "C",
+        -53.316,
+        5.295,
+        246.605
+      ],
+      [
+        324,
+        "G",
+        -52.654,
+        6.91,
+        249.997
+      ],
+      [
+        330,
+        "D",
+        -46.519,
+        9.277,
+        262.332
+      ],
+      [
+        331,
+        "D",
+        -50.31,
+        9.588,
+        262.176
+      ],
+      [
+        332,
+        "E",
+        -50.731,
+        6.881,
+        264.823
+      ],
+      [
+        333,
+        "A",
+        -48.746,
+        8.705,
+        267.5
+      ],
+      [
+        334,
+        "S",
+        -49.024,
+        12.288,
+        266.364
+      ],
+      [
+        335,
+        "A",
+        -48.092,
+        13.372,
+        269.899
+      ],
+      [
+        337,
+        "V",
+        -45.699,
+        17.804,
+        273.817
+      ],
+      [
+        339,
+        "K",
+        -44.296,
+        19.154,
+        280.039
+      ],
+      [
+        340,
+        "T",
+        -43.005,
+        20.882,
+        283.181
+      ],
+      [
+        341,
+        "E",
+        -42.65,
+        20.08,
+        286.905
+      ],
+      [
+        342,
+        "T",
+        -40.89,
+        21.795,
+        289.83
+      ],
+      [
+        343,
+        "S",
+        -38.609,
+        19.899,
+        292.229
+      ]
+    ]
+  },
+  "studies": {
+    "D01": {
+      "falsifier": "The upper bound of the nominal 95% bootstrap interval for gain is below zero.",
+      "limitations": "Different genotypes, ages and pipelines. The P23H animal and litter keys are unknown. One test contrast cannot estimate performance across studies.",
+      "mechanism": "A shared loss of rod contributions relative to cones produces the same bulk RNA contrast.",
+      "next": "Separate cell composition from transcription with independent paired measurements in D02.",
+      "observable": "Mean log₂ count ratio across Gnat1/Gnat2, Cnga1/Cnga3 and Pde6a/Pde6c, mutant minus WT.",
+      "pmids": [
+        "34193554",
+        "42757827"
+      ],
+      "prediction": "Transfer the rd10 P24 contrast directly to P23H at P18. Absolute error should beat zero.",
+      "qid": "Q08",
+      "rationale": "Two genetic insults to rods could converge on a similar imbalance in phototransduction transcripts.",
+      "rival": "The contrast depends on stage, cellular mixture or per-cell regulation. An unchanged balance predicts zero.",
+      "status": "REFUTED",
+      "title": "Does the rod-to-cone RNA contrast transfer between mouse models?"
+    },
+    "D02": {
+      "falsifier": "A reproducible residual outside a prespecified repeatability margin in independent animals would contradict this model.",
+      "limitations": "No matched series or independently measured repeatability margin yet. The two-term model assumes cell-specific markers and proportional capture.",
+      "mechanism": "A shift in the local rod-to-cone count ratio accounts for the whole change in the RNA panel.",
+      "next": "Obtain paired controls, estimate measurement repeatability, then lock a margin and a sample-size rule before any new test.",
+      "observable": "Regional cell counts and cell-resolved RNA linked by animal, age and genotype. Electrical responses remain a separate outcome.",
+      "pmids": [
+        "34193554",
+        "42757827"
+      ],
+      "prediction": "Under the composition-only model the bulk log₂ contrast minus the count log₂ contrast equals zero.",
+      "qid": "Q08",
+      "rationale": "D01 missed the magnitude. Repeating the same bulk measurement cannot separate two additive causes.",
+      "rival": "The relative per-cell transcript abundance also changes at a matched stage.",
+      "status": "PROPOSED",
+      "title": "Can changing cell composition alone explain the RNA imbalance?"
+    },
+    "D03": {
+      "falsifier": "A nonnegative rod contrast conflicts with the expectation in this sample. Sign changes across checks weaken it.",
+      "limitations": "Two mice per genotype. Marker-defined classes and relative counts cannot identify absolute transcription or anatomical abundance.",
+      "mechanism": "Stressed surviving rods may have a lower relative abundance of phototransduction transcripts.",
+      "next": "Replicate with independent cell labels and matched regional counts. Keep D02 open.",
+      "observable": "Mean log₂ pooled CPM of three class-specific targets per mouse, rd10 minus WT, separately for rods and cones.",
+      "pmids": [
+        "35413909"
+      ],
+      "prediction": "Explore a negative rod contrast. No directional expectation for cones.",
+      "qid": "Q08",
+      "rationale": "The D01 bulk contrast conflates composition, capture and transcription. D02 lacks paired counts.",
+      "rival": "Changes in the cells captured or classified, or in other RNA, can shift the same relative readout.",
+      "status": "REPORTED",
+      "title": "Does relative phototransduction RNA differ within captured rod and cone classes at P21?"
+    }
+  },
+  "weights": {
+    "compute_economy": 1,
+    "evidence": 1,
+    "falsifiability": 3,
+    "feasibility": 1,
+    "information": 3,
+    "originality": 1,
+    "plausibility": 1,
+    "relevance": 1,
+    "translation": 1,
+    "uncertainty": 1
+  }
+}

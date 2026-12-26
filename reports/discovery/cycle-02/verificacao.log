@@ -1,0 +1,221 @@
+Sat Dec 26 22:16:54 UTC 2026
+Python 3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]
+ldd (Debian GLIBC 2.41-12+deb13u4) 2.41
+No broken requirements found.
+PASS cycle2 receipt
+Verifying english
+{"status": "PASS", "tables": 235, "rows": 164533}
+Verifying lab
+Historical Lab · PASS · A/B/C · equivalent summaries (atol 1e-10)
+Current Lab · PASS · identical trajectories and reanalyses · distinct code IDs
+Verifying origins
+{
+  "campaigns": 5,
+  "edges": 16,
+  "questions": 16,
+  "replay": "PASS",
+  "status": "PASS"
+}
+Verifying discovery
+{
+  "D02": "BLOCKED",
+  "D03": "REPORTED",
+  "cone_checks_complete": false,
+  "conflicts": [],
+  "follow_ups": 6,
+  "history": 7,
+  "scope": "aggregate only",
+  "status": "PASS",
+  "study": "D01",
+  "topics": 40,
+  "verdict": "REFUTED"
+}
+{
+  "edition": "PASS",
+  "skipped": [],
+  "recomputed": [
+    {
+      "key": "oct",
+      "status": "PASS",
+      "sha256": "947a2bf76924a9901c449ac39f622852f880572bc531cb37e88a7501b60ee2f0"
+    },
+    {
+      "key": "oct_auto",
+      "status": "PASS",
+      "sha256": "0171472c27dfbdd2d46bbd775e769405a41e7ca545dfb803e9b6a6758ce17df5"
+    },
+    {
+      "key": "rho",
+      "status": "PASS",
+      "sha256": "635b778b87c136e61bfeb47cca0b1b1024a2beafd560cf0f1af9db7ca08aa942"
+    },
+    {
+      "key": "energy",
+      "status": "PASS",
+      "sha256": "915ebe2e966d3d870a3f733b3f6ea5affeb26f0cc22297129b08049ff5cb2c8a"
+    },
+    {
+      "key": "erg",
+      "status": "PASS",
+      "sha256": "43d1ce6c03661201718bf2853b137fdebecbbeadc8680464699d632255ee0841"
+    },
+    {
+      "key": "tissue",
+      "status": "PASS",
+      "sha256": "b1c9fcefa40994e63c7548a9017eb1ffa1d489f02ee50e70af0b59a1178d795f"
+    },
+    {
+      "key": "progression",
+      "status": "PASS",
+      "sha256": "0b0cf6a4f251bb8b7327db2fd8111d0296b31ba23e275d9010c721a2b3cf2a05"
+    }
+  ]
+}
+Suite phase4
+----------------------------------------------------------------------
+Ran 33 tests in 0.512s
+
+OK
+Suite phase5
+----------------------------------------------------------------------
+Ran 24 tests in 0.315s
+
+OK
+Suite phase5_ext
+----------------------------------------------------------------------
+Ran 33 tests in 0.210s
+
+OK
+Suite lab
+----------------------------------------------------------------------
+Ran 31 tests in 1.129s
+
+OK
+Suite campaigns
+----------------------------------------------------------------------
+Ran 37 tests in 14.770s
+
+OK
+Suite matrix
+127.0.0.1 - - [26/Dec/2026 22:18:32] "GET /v4/studies HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 22:18:32] "POST /v4/evaluate HTTP/1.1" 405 -
+127.0.0.1 - - [26/Dec/2026 22:18:32] "GET /v4/studies HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 22:18:32] "GET /v4/studies HTTP/1.1" 401 -
+127.0.0.1 - - [26/Dec/2026 22:18:32] "GET /matrix/scientist.js HTTP/1.1" 401 -
+127.0.0.1 - - [26/Dec/2026 22:18:32] "POST /v4/studies HTTP/1.1" 401 -
+127.0.0.1 - - [26/Dec/2026 22:18:32] "GET /v4/studies/raw HTTP/1.1" 404 -
+127.0.0.1 - - [26/Dec/2026 22:18:32] "POST /v4/studies HTTP/1.1" 405 -
+127.0.0.1 - - [26/Dec/2026 22:18:32] "GET /v4/studies HTTP/1.1" 200 -
+----------------------------------------------------------------------
+Ran 102 tests in 61.149s
+
+OK
+Suite origins
+127.0.0.1 - - [26/Dec/2026 22:18:51] "GET /v4/origins HTTP/1.1" 401 -
+127.0.0.1 - - [26/Dec/2026 22:18:51] "POST /v4/origins HTTP/1.1" 401 -
+127.0.0.1 - - [26/Dec/2026 22:18:51] "GET /v4/origins HTTP/1.1" 401 -
+127.0.0.1 - - [26/Dec/2026 22:18:51] "POST /v4/origins HTTP/1.1" 401 -
+127.0.0.1 - - [26/Dec/2026 22:18:51] "POST /v4/origins HTTP/1.1" 405 -
+127.0.0.1 - - [26/Dec/2026 22:18:51] "GET /v4/origins/dashboard.json HTTP/1.1" 404 -
+127.0.0.1 - - [26/Dec/2026 22:18:51] "GET /v4/origins HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 22:18:51] "GET /v4/origins HTTP/1.1" 400 -
+127.0.0.1 - - [26/Dec/2026 22:18:51] "GET /v4/origins HTTP/1.1" 400 -
+127.0.0.1 - - [26/Dec/2026 22:18:51] "GET /v4/origins HTTP/1.1" 400 -
+----------------------------------------------------------------------
+Ran 21 tests in 0.810s
+
+OK
+Suite english
+----------------------------------------------------------------------
+Ran 9 tests in 1.784s
+
+OK
+{"status": "PASS", "tables": 235, "rows": 164533}
+Suite discovery
+127.0.0.1 - - [26/Dec/2026 22:18:55] "GET /v4/discovery HTTP/1.1" 401 -
+127.0.0.1 - - [26/Dec/2026 22:18:55] "POST /v4/discovery HTTP/1.1" 405 -
+127.0.0.1 - - [26/Dec/2026 22:18:55] "GET /v4/discovery HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 22:18:55] "GET /v4/discovery HTTP/1.1" 400 -
+----------------------------------------------------------------------
+Ran 51 tests in 1.203s
+
+OK
+OK mobile Canvas aggregates
+OK desktop WebGL originals
+D01 raw
+Verified 5 inputs, 27 unique GSM records and 81 marker ratios.
+Means (WT, mutant), log2 contrast and nominal 95% interval
+rd10 P24 training 5.296320 3.004987 -2.291332 -2.457233 -2.070837
+P23H P18 primary 5.033490 4.757578 -0.275911 -0.356395 -0.194148
+P23H P12 secondary 4.570607 4.684595 0.113987 -0.037859 0.281821
+Errors (full, zero, half), gain, fixed and refitted intervals 2.015421 0.275911 0.869755 -1.739510 -1.903036 -1.578542 -1.979965 -1.485475
+secondary P18 minus P12 contrast -0.389899 -0.577790 -0.215165
+Gains omitting Gnat, Cnga, Pde6 followed by leave-one-library range -1.525801 -1.804616 -1.888112 -1.849757 -1.662014
+Negative gain for every resample (D/2, minimum Y, maximum D) -1.145666 -0.454951 -2.030099
+Post hoc P18 contrast and gain excluding D2 and D3 -0.264308 -1.762717
+Apparent suffix | WT n | P23H n | P18 contrast
+235L7WLT4_L4 | 3 | 1 | -0.323164
+235L7WLT4_L5 | 1 | 2 | -0.236842
+235L7WLT4_L6 | 1 | 1 | -0.332262
+PASS · D01 transfer gain REFUTED. Retrospective F2. Causality remains indeterminate.
+PASS D01 raw + RHO 5W0P
+PASS D01-E1 raw
+PASS D02 4 BLOCKED
+D03 inspect [26078, 35264] {'WT': {'cone': 167, 'mixed': 179, 'qc': 16613, 'rod': 15344, 'total': 17473, 'unassigned': 923}, 'rd10': {'cone': 570, 'mixed': 666, 'qc': 16631, 'rod': 10974, 'total': 17791, 'unassigned': 4421}}
+PASS D03 raw hash seed 3
+PASS D03 raw hash seed 17
+PASS D03-E1 raw
+D03 sensitivity {'cone': {'complete': False, 'omit': {'Cnga3': -0.7205656461932382, 'Gnat2': -0.20336769612698413, 'Pde6c': -0.647988801118212}, 'stable': False}, 'rod': {'complete': True, 'omit': {'Cnga1': -0.7033214603279587, 'Gnat1': -0.8558825242637704, 'Pde6a': -1.051550222428416}, 'stable': True}}
+PASS · D03 F2. Two input hashes, four aggregate flows, RNA contrasts and sensitivity checks.
+PASS · D03-E1 post hoc F2. Opposing markers, veto counts, gene shifts and selectivity.
+54 of 54 claims match
+MATCH      counts_with_results          stated=41 recomputed=41  data/counts.json
+PASS Origins raw
+Historical Lab · PASS · A/B/C · identical hashes
+Current Lab · PASS · identical trajectories and reanalyses · distinct code IDs
+{
+  "clinical_n": 0,
+  "domain": "Synthetic F1 · Limited to the registered scenario, time window and instruments. No biological calibration.",
+  "evaluation_sha256": "39fd1a3040d63bdb91db86aee36b7f01a840d52c16be7212387a0a8c1ace7ec1",
+  "evidence": "F1",
+  "files": 5,
+  "id": "energia-pulso",
+  "notice": "Computational research · Not for clinical use",
+  "sha256": "336da432b8f0deab37d7abcf95bd3e023d8d842773e6fb395f947c8cad23cae9",
+  "status": "PASS"
+}
+{
+  "clinical_n": 0,
+  "domain": "Synthetic F1 · Limited to the registered scenario, time window and instruments. No biological calibration.",
+  "evaluation_sha256": "3b829e8e8ca611c423e50b4d76757151e58d626a80df11f427e96dafbbe750da",
+  "evidence": "F1",
+  "files": 5,
+  "id": "estrutura-deriva",
+  "notice": "Computational research · Not for clinical use",
+  "sha256": "7d567ac86f2d65439b2f3ebfda71aa115b0e94d3f64b16e1364a53f20fde4d20",
+  "status": "PASS"
+}
+{
+  "clinical_n": 0,
+  "domain": "Synthetic F1 · Limited to the registered scenario, time window and instruments. No biological calibration.",
+  "evaluation_sha256": "f8b03f1e434bc60c84a046c06900e97667839fa4d1ed88c92bd740886131bc32",
+  "evidence": "F1",
+  "files": 5,
+  "id": "glia-cruzada",
+  "notice": "Computational research · Not for clinical use",
+  "sha256": "6f659c0d31401732c83c015371960d21a961e739a4042c82b8623fe7e596442e",
+  "status": "PASS"
+}
+{
+  "clinical_n": 0,
+  "domain": "Synthetic F1 · Limited to the registered scenario, time window and instruments. No biological calibration.",
+  "evaluation_sha256": "8272ab141ad4240f5031b793396b3fd5171c0ea087e89940371567dae815a9ad",
+  "evidence": "F1",
+  "files": 5,
+  "id": "rho-janela",
+  "notice": "Computational research · Not for clinical use",
+  "sha256": "b078f7a6b89d338c14000f966810ab2db6f455d0602e1d6069216daac739f6e5",
+  "status": "PASS"
+}
+PASS all requested local checks
+Sat Dec 26 22:19:59 UTC 2026
