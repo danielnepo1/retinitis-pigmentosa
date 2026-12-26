@@ -65,15 +65,45 @@ class Candidates(TestCase):
 
     def test_no_extrapolation_or_imputation(self):
         rows = samples()
-        rows.pop(-2)
+        rows.pop(3)  # Missing training time, not a missing test observation.
         root = c.propose("B", rows, 0)[0]
         self.assertNotIn(3, root["times"])
+        self.assertNotIn(3, root["test_times"])
         with self.assertRaises(ValueError):
             c.predict(root, [dict(strength=0.1, time=3)])
         rows = samples(lambda x, u: 0.1 + 1.6 * x * u, levels=(0, 0.1, 0.2, 0.3))
         root = c.propose("B", rows, 1)[0]
         self.assertTrue(root["blocked"])
         self.assertIsNone(root["dsl"])
+
+    def test_missing_test_time_does_not_change_fit(self):
+        rows = samples()
+        full = c.propose("B", rows, 0)
+        rows.pop(-2)  # Only the reserved level lacks time 3.
+        for original, partial in zip(full, c.propose("B", rows, 0), strict=True):
+            for field in ("id", "times", "trace", "dsl", "train_sha256", "sensitivity"):
+                self.assertEqual(original[field], partial[field])
+            self.assertNotEqual(original["test_sha256"], partial["test_sha256"])
+            self.assertEqual(partial["test_times"], [0, 1, 2, 4])
+            self.assertEqual(partial["residuals"], original["residuals"][:3] + original["residuals"][4:])
+            point = [dict(strength=1.0, time=3)]
+            self.assertEqual(c.predict(original, point), c.predict(partial, point))
+
+    def test_no_post_baseline_holdout_blocks_score_only(self):
+        rows = samples()
+        full = c.propose("B", rows, 0)
+        for keep in (0, 1):
+            missing = c.propose("B", rows[:20 + keep], 0, reserved=1.0)
+            for original, blocked in zip(full, missing, strict=True):
+                for field in ("id", "train", "held_out", "train_sha256", "trace", "dsl"):
+                    self.assertEqual(original[field], blocked[field])
+                self.assertEqual(blocked["test_times"], [0] if keep else [])
+                self.assertTrue(blocked["blocked"])
+                self.assertIsNone(blocked["mae"])
+                self.assertEqual(blocked["status"], "INCONCLUSIVO")
+        for invalid in (True, 0.5, 1.1, float("nan")):
+            with self.assertRaises(ValueError):
+                c.propose("B", rows, 0, reserved=invalid)
 
     def test_inputs_and_dsl(self):
         for change in (

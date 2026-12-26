@@ -1,0 +1,1 @@
+{"artifact":"85f8d8f87f4983bf72419ff1bac579bee759949527353104fba593d21adf8e6b","id":"D01","inputs":["GSE169527"],"note":"Commit e2b5f94 fixed the numerical forecast before test retrieval.","previous":"985abd71aa7903e022a842e8ee3ff279c9fd915b1d18d40dbe11496dfbb4a82a","question":"Q08","revision":null,"status":"FROZEN","targets":["GSE334684"]}

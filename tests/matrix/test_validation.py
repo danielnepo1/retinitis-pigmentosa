@@ -144,6 +144,42 @@ class GateTest(TestCase):
         with self.assertRaises(ValueError):
             v.audit(self.db, uid)
 
+    def test_partial_overlap_across_plans(self):
+        original = v.freeze(self.db, self.plan)["id"]
+        # Change all sample IDs, both file commitments and the study name.
+        # The aliases of independent units alone reveal any overlap.
+        second = deepcopy(self.plan)
+        second.update(study="other", source_hash="3" * 64, target_hash="4" * 64)
+        for p in second["predictions"]:
+            p.update(sample="new-" + p["sample"], group="new-" + p["group"])
+        for group in ("A", "D", "u6"):
+            with self.subTest(old_unit_in_new_test=group):
+                overlap = deepcopy(second) | dict(train=["F"], calibration=["G"])
+                overlap["predictions"][0].update(group=group)
+                v.validate(overlap)
+                with self.assertRaisesRegex(ValueError, "held-out unit"):
+                    v.freeze(self.db, overlap)
+        v.score(self.db, original, self.file)
+        for role in ("train", "calibration"):
+            with self.subTest(old_test_in_new_partition=role):
+                with self.assertRaisesRegex(ValueError, "held-out unit"):
+                    v.freeze(self.db, second | {role: ["u0"]})
+        # Shared development data are allowed with a fresh independent test.
+        uid = v.freeze(self.db, second)["id"]
+        self.assertEqual(v.audit(self.db, uid)["status"], "SELADO")
+        self.assertEqual(v.audit(self.db, original)["score"]["groups"], 7)
+
+    def test_abstention_does_not_release_unit(self):
+        for prediction in self.plan["predictions"]:
+            if prediction["group"] == "u1":
+                prediction.update(prediction=None, low=None, high=None, reason="missing input")
+        v.freeze(self.db, self.plan)
+        second = deepcopy(self.plan)
+        second.update(study="other", source_hash="3" * 64, target_hash="4" * 64)
+        second["predictions"] = [p for p in second["predictions"] if p["group"] == "u1"]
+        with self.assertRaisesRegex(ValueError, "held-out unit"):
+            v.freeze(self.db, second)
+
     def test_strict_json_and_extremes(self):
         with self.assertRaises(ValueError):
             v.parse('{"samples":[{"value":1,"value":2}]}')

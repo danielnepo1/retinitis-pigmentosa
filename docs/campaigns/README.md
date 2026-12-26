@@ -16,7 +16,7 @@ python -m retina_campaigns serve
 Open the [local dashboard](http://127.0.0.1:3000/). Select **New campaign** and choose **Photoreceptor energy**. The defaults allow up to 30 simulations across five models. View the queue in **Campaigns**. Closing the tab leaves the process active while the service runs. A fresh copy starts with no history. To load the six examples from the report in a separate directory, stop the other server or choose a different port and run these commands.
 
 ~~~sh
-python tests/campaigns/reference.py --populate retina_campaigns/runtime/examples
+python tests/campaigns/reference.py --print-json --populate retina_campaigns/runtime/examples
 python -m retina_campaigns --home retina_campaigns/runtime/examples serve --port 3001
 ~~~
 
@@ -86,8 +86,20 @@ After reloading the page, another person registers approval or rejection with ju
 python -m unittest discover -s tests/lab -q
 python -m unittest discover -s tests/campaigns -q
 python tests/campaigns/restart.py
-python tests/campaigns/reference.py
+python tests/campaigns/reference.py --print-json
 python tests/campaigns/benchmark.py
 ~~~
+
+### Reproduce the six historical campaigns
+
+`--print-json` runs the six plans in this edition and prints their results. The strict comparison without this flag checks the complete historical record, including code and environment identities. The [reference](../../manifests/campaigns/reference.json) belongs to commit `f5bc61f472635c2163e1f017805d669d3b6659de`. Use a clean, separate copy of that commit on the pinned environment for the strict check.
+
+~~~sh
+original=$(mktemp -d)
+git archive f5bc61f472635c2163e1f017805d669d3b6659de | tar -x -C "$original"
+(cd "$original" && python tests/campaigns/reference.py)
+~~~
+
+The strict replay passed for all 148 simulations at that commit. The later instrument change in `e228052` classified zero after quantization. On the English baseline `2af15ea`, each of the three B plans and the D plan had 36 more usable readings than the historical reference. Comparing that baseline with the [holdout correction](CANDIDATES.md) reproduced every field in the six-plan summary except `seal` and `checksum`, which include the code identity. The historical file remains unchanged.
 
 The additional test `python tests/campaigns/browser.py` uses local Playwright and Chromium. The interface distributes Three.js, Lucide icons and Inter font with licenses in [web](../../retina_campaigns/web) and [dashboard](../../retina_lab/dashboard). Running the lab does not require Playwright.

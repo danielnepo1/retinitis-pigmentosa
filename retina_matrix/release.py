@@ -60,6 +60,11 @@ def make_index():
                     "core/identity.py", "biology/state.py", "adapters/energy.py"
                 )]
                 + list((ROOT / "retina_matrix/web").glob("*"))
+                + list((ROOT / "retina_discovery").glob("*.py"))
+                + list((ROOT / "manifests/discovery").rglob("*.json"))
+                + list((ROOT / "manifests/discovery").glob("*.csv"))
+                + list((ROOT / "manifests/discovery/base").glob("*.txt"))
+                + list((ROOT / "docs/discovery").glob("*.md"))
                 + list((ROOT / "retina_origins").glob("*.py"))
                 + list((ROOT / "manifests/origins").glob("*.json"))
                 + list((ROOT / "manifests/origins").glob("*.csv"))
@@ -82,6 +87,8 @@ def make_index():
 
 
 def index():
+    from retina_discovery.revision import updates
+
     data = json.loads((DATA / "release.json").read_bytes())
     check(
         data["version"] == VERSION
@@ -89,6 +96,12 @@ def index():
         and set(data["reports"]) == set(KEYS),
         "Versão de dados divergente.",
     )
+    # Only extend the file inventory. No change to a report or its hash.
+    for name, checksum in updates().items():
+        if name in data["files"] or name.startswith((
+            "retina_discovery/", "manifests/discovery/", "docs/discovery/", "retina_matrix/web/"
+        )):
+            data["files"][name] = checksum
     return data
 
 

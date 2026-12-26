@@ -4,7 +4,7 @@ from collections import Counter
 from statistics import fmean
 
 from . import candidates
-from .design import OBS, MODELS, NAMES, candidate_rows, findings, keys, by_level, fingerprint
+from .design import LIMITS, OBS, MODELS, NAMES, candidate_rows, findings, keys, by_level, fingerprint
 from .evidence import assess, library
 
 
@@ -80,9 +80,10 @@ def diagnose(p, history, approved):
                     scope="Comparação sintética, possível sobreposição com o ajuste.",
                 )
             )
-        if len({r["strength"] for r in rows}) < 3:
+        # The design reserves the top level even if none of its readings survive QC.
+        if len({r["strength"] for r in rows} - {LIMITS[k]}) < 2:
             continue
-        for model in candidates.propose(k, rows, p["seed"]):
+        for model in candidates.propose(k, rows, p["seed"], reserved=LIMITS[k]):
             item = {**model, "line": k, "mechanism": m, "observable": OBS[k]}
             item["proposal"] = fingerprint(item)
             models.append(item)

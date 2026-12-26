@@ -1,13 +1,12 @@
 """Reprodução em armazenamento descartável. Nunca atualiza a referência."""
 
-import json
 import math
 import tempfile
 
-from retina_lab import ROOT, VERSION
+from retina_lab import VERSION
 from retina_lab.analysis.planner import rank
 from retina_lab.core.experiment import template
-from retina_lab.core.identity import BASE, digest, encode, environment, hashes
+from retina_lab.core.identity import BASE, digest, encode, environment
 from retina_lab.core.scheduler import replay, run
 from retina_lab.evidence.registry import analyze
 
@@ -53,22 +52,9 @@ def match(actual, expected):
 
 
 def main():
-    pinned = json.loads((ROOT / "manifests/lab/release.json").read_bytes())
-    if hashes(pinned) != pinned:
-        raise ValueError("Distinguished distribution files")
-    expected = json.loads((ROOT / "results/lab/reference.json").read_bytes())
-    current = report()
-    same = expected["environment"] == current["environment"]
-    if not same:
-        # Between environments, only compare the published metrics and decisions.
-        for row in (expected, current):
-            del row["environment"]
-            for data in row["experiments"].values():
-                del data["synthetic"]["id"], data["synthetic"]["sha256"], data["reanalysis"]["sha256"]
-    equivalent = encode(current) == encode(expected) if same else match(current, expected)
-    if not equivalent:
-        raise ValueError("Diversifying reproduction")
-    print("PASS · A/B/C ·", "identical hashes" if same else "equivalent summaries (atol 1e-10)")
+    from retina_discovery.lab_release import verify
+
+    verify()
 
 
 if __name__ == "__main__":

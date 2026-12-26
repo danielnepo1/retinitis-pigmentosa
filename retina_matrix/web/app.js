@@ -1,10 +1,12 @@
 import { createVolume, palette } from "./volume.js";
+import { renderDiscovery } from "./discovery.js";
 import { renderStudies } from "./scientist.js";
 const $ = (s) => document.querySelector(s),
   $$ = (s) => [...document.querySelectorAll(s)];
 const main = $("main"),
   tabs = {
     anatomy: "Anatomy",
+    discovery: "Discovery",
     rho: "RHO",
     energy: "Energy",
     function: "Retinal Function",
@@ -748,7 +750,7 @@ async function navigate() {
     location.replace("/v2" + location.hash);
     return;
   }
-  const version = name === "scientist" || name === "origins" ? "4.0" : "3.0";
+  const version = ["scientist", "origins", "discovery"].includes(name) ? "4.0" : "3.0";
   $(".lab b").textContent = version;
   $(".edition").textContent = "Retina Lab · Matrix " + version;
   document.title = `Matrix ${version} · Retina Lab`;
@@ -764,6 +766,11 @@ async function navigate() {
   main.innerHTML = '<div class="waiting">Checking release data…</div>';
   window.scrollTo(0, 0);
   try {
+    if (name === "discovery") {
+      const report = await api("discovery", false, 4);
+      if (ticket === seq) renderDiscovery(main, report);
+      return;
+    }
     if (name === "origins") {
       const origins = await api("origins", false, 4);
       if (ticket === seq) renderOrigins(origins);

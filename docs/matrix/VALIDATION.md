@@ -4,7 +4,7 @@ A reserve is a set of outcomes kept out of development until the predictions are
 
 ## Responsibilities before opening
 
-1. **- Custodian.** Check permission, provenance, scale, instrument, population and identity of independent units. Assign stable alias identifiers. Keep both eyes together, visits and cuts from the same person when the unit is the person. Separate training, calibration and testing before any adjustment. Do the same for lots or centers when this independence is part of the scientific question.
+1. **Custodian.** Check permission, provenance, scale, instrument, population and identity of independent units. Assign a stable, anonymous unit identifier across the entire ledger. Keep both eyes, visits and cuts from the same person together when the unit is the person. Separate training, calibration and testing before any adjustment. Do the same for batches or centers when this independence is part of the scientific question.
 2. **Model team.** Set before the test the outcome, the comparator, repeatability, sample size, limits and when abstaining. Use training to adjust and calibration to build 90% predictive intervals. Deliver the plan with predictions and references for all test samples, without outcomes. Keep the research agent without access to the reservation and the database.
 3. **- Custodian.** Generates commitment to `commitment` in a private environment. Complete the plan with the hash, check the other artifacts, execute `freeze` and externally archive the plan and its identifier. Use `score` once. Register negative results and abstentions. New adjustments require another independent reserve.
 4. **Reviewers.** One person checks the methods and another decides on the application in the field. Both need Unix accounts different from the account you have executed `freeze` and each other. The rejection may occur directly after the evaluation or after the technical opinion.
@@ -23,6 +23,14 @@ Use JSON objects in UTF-8, with unique field names and exactly the fields of the
 | `train`, `calibration` | Non-empty lists of unique identifiers of independent units. The test groups come from `predictions`. The three partitions must be disjoint. |
 | `predictions` | One line by `sample` single, with `group`, comparator forecast in `reference`, `low ≤ prediction ≤ high` and `reason` empty. For abstaining, use `null` in `prediction`, `low` and `high`, report `reason` And keep the numerical reference. |
 | `observations` | Private file only. A line with `sample`, `group` and `value` for forecasting, including for abstentions. No sample can be missing, left over or changed groups. |
+
+### Independence between registrations
+
+Use the same unit identifier in `train`, `calibration` or `predictions[].group` whenever the same unit occurs across collections. Identifiers are compared as exact strings, including case. Use distinct identifiers for unrelated units even if local study codes coincide. Keep the correspondence table in private custody. The `sample` identifier distinguishes measurements within one study.
+
+At `freeze`, a single SQLite write transaction checks the candidate against every earlier sealed plan, including plans registered by earlier versions. A new test group cannot occur anywhere in an earlier plan. An earlier test group cannot enter a new training or calibration set. This includes abstentions and registrations awaiting scoring. Changing a study name, source digest or sample identifiers does not release the group. Development units may be reused across studies. Within each study the three partitions remain disjoint.
+
+The check applies to new registrations. It leaves historical plans and decisions unchanged. Audit overlaps between older plans separately before relying on them. The standalone Python function `evaluate` calculates metrics without checking a commitment or ledger. Use `freeze`, `score` and `audit` for a recorded evaluation.
 
 ## Reproducible test with synthetic data
 
@@ -138,5 +146,5 @@ Use the outcome unit for gain, error and width. Coverage and abstention are frac
 
 - Use a private folder outside the application, public folder and repository. The database is created with mode `0600`. The review of different accounts requires control of managed access to the database and the folder in which SQLite creates transactional files. Even `audit` opens a writing transaction. Keep outcomes in separate directory, exclusive to the custodian. Avoid credentials and personal information in arguments, notes, history and logs.
 - The database keeps the full plan, metadata, identifiers, aggregated results and opinions. The outcome file remains in external custody. A hash doesn't anonymize data. It also keeps the commitment in restricted access.
-- Within the same database, the system blocks repeat study, source or commitment of targets, and a second successful score. It does not detect all partial overlaps between collections, exchange identifiers, restorations or parallel databases. It is up to the custodian to keep a unique record and to verify these situations.
+- Within one database, the system also blocks a repeated study, source or target commitment and a second successful score. Renamed aliases, unrecorded related units, restored backups and parallel databases can still conceal overlap. The custodian must keep a single register and verify independence.
 - The booking identifier includes the Matrix version and the plan. File the exact software review, dependencies, protocol, authorization, identifier, `score_hash` and opinions in external registration with control of changes. Local hashes detect inconsistencies, but those who control storage can rewrite the history. Unix identity distinguishes accounts and depends on their administration. There's no digital signature, automatic database encryption, or automatic scientific independence verification.

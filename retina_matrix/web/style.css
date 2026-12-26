@@ -710,7 +710,7 @@ details {
     --gap: 14px;
   }
 }
-@media (max-width: 1260px) {
+@media (max-width: 1430px) {
   .head {
     flex-wrap: wrap;
     padding-top: 11px;
@@ -1087,4 +1087,105 @@ details {
   display: flex;
   flex-wrap: wrap;
   gap: 6px 14px;
+}
+
+/* Discovery uses one contrast axis across studies and a separate structural view. */
+.ds-tabs, .ds-verdict, .ds-route, .ds-row {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.ds-tabs {
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+  gap: 24px;
+}
+.ds-tabs button {
+  padding: 10px 0;
+  color: var(--sub);
+  font-weight: 580;
+  border-bottom: 3px solid transparent;
+}
+.ds-tabs button[aria-pressed="true"] {
+  color: var(--teal);
+  border-color: currentColor;
+}
+.ds-grid {
+  display: grid;
+  grid-template-columns: minmax(0,1.32fr) minmax(0,1fr);
+  gap: var(--gap);
+  align-items: start;
+}
+.ds-grid > * { min-width: 0; }
+.ds-tag {
+  display: block;
+  color: var(--teal);
+  font-size: 11px;
+  font-weight: 680;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 9px;
+}
+.ds-grid h2 { max-width: 43ch; margin-bottom: 14px; }
+.ds-grid h3, .ds-grid .btn, .ds-grid label, .ds-grid canvas,
+.ds-grid > div > .card + .card { margin-top: 18px; }
+.ds-grid > .pad + .pad { margin-top: 0; }
+.ds-grid label { display: block; font-weight: 600; }
+.ds-grid select, .ds-grid input { width: 100%; margin-top: 6px; }
+.ds-grid input { accent-color: var(--teal); }
+.ds-grid canvas {
+  display: block;
+  width: 100%;
+  background: #0d3141;
+  border-radius: 12px;
+}
+.ds-grid dl { margin: 14px 0; }
+.ds-grid dt { font-size: 13px; font-weight: 660; margin-top: 12px; }
+.ds-grid dd { margin: 2px 0 0; color: var(--sub); }
+.ds-grid .caption { margin-top: 20px; }
+.ds-grid details { border-top: 1px solid var(--line); padding: 13px 0; }
+.ds-grid details:first-of-type { margin-top: 18px; }
+.ds-grid summary { font-weight: 600; cursor: pointer; }
+.ds-grid summary span { float: right; margin-left: 5px; }
+.ds-event { border-left: 2px solid #accfc9; padding: 0 14px; margin: 20px 0; }
+.ds-verdict { margin: 18px 0; line-height: 1.35; }
+.ds-design, .ds-route {
+  background: #eaf7f4;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 18px 0;
+}
+.ds-route { justify-content: center; }
+.ds-route button { min-height: 28px; }
+.ds-chart {
+  --label: 105px;
+  --value: 60px;
+  border-block: 1px solid var(--line);
+  padding: 17px 0;
+  font-variant-numeric: tabular-nums;
+}
+.ds-chart figcaption { font-weight: 620; margin-bottom: 13px; }
+.ds-row { font-size: 13px; min-height: 36px; }
+.ds-row span { width: var(--label); }
+.ds-row strong { width: var(--value); text-align: right; }
+.ds-track { flex: 1; position: relative; height: 1px; background: var(--line); color: var(--teal); }
+.ds-row:first-of-type .ds-track { color: var(--blue); }
+.ds-row:nth-of-type(2) .ds-track { color: var(--sub); }
+.ds-track:before, .ds-track b, .ds-track i, .ds-axis small { position: absolute; }
+.ds-track:before { content: ""; height: 36px; top: -18px; left: var(--zero); border-left: 1px dashed #9cafb5; }
+.ds-track b { height: 11px; width: 11px; border-radius: 50%; background: currentColor; transform: translate(-50%, -50%); }
+.ds-track i { height: 4px; top: -2px; background: currentColor; border-radius: 2px; }
+.ds-axis { position: relative; margin: 6px calc(var(--value) + 14px) 0 calc(var(--label) + 14px); height: 29px; }
+.ds-axis small { transform: translateX(-50%); }
+@media (max-width: 960px) {
+  .ds-grid { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width: 530px) {
+  .ds-tabs { gap: 14px; font-size: 12px; }
+  .ds-chart { --label: 70px; --value: 46px; }
+  .ds-axis small, .ds-row { font-size: 11px; }
+  .ds-axis small:nth-child(odd) { display: none; }
+  .ds-grid .top { gap: 7px; }
+  .ds-grid summary span { float: none; }
+  .ds-grid select { max-width: 100%; min-width: 0; }
 }
