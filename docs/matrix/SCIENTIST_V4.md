@@ -12,10 +12,10 @@ Each study starts with four independent simulated batches, three animals per arm
 
 | F1 report | Primary hypothesis | Effect and CI in a.u. | Verdict |
 |---|---|---|---|
-| [RHO in bounded window](../../reports/scientist/rho-janela/report.md) | Increase above 0.06 in 3 τ | +0.17383 [0.15458, 0.19630] | `CORROBORATED_IN_SILICO` |
-| [Cross-channel glial response](../../reports/scientist/glia-cruzada/report.md) | Increase above 0.08 in 2 τ | +0.02325 [0.00491, 0.04150] | `REFUTED` |
+| [RHO in bounded window](../../reports/scientist/rho-janela/report.md) | Increase above 0.06 at 3 τ | +0.17383 [0.15458, 0.19630] | `CORROBORATED_IN_SILICO` |
+| [Cross-channel glial response](../../reports/scientist/glia-cruzada/report.md) | Increase above 0.08 at 2 τ | +0.02325 [0.00491, 0.04150] | `REFUTED` |
 | [Energy after pulse](../../reports/scientist/energia-pulso/report.md) | Decrease greater than 0.06 at 3 τ | −0.01350 [−0.03730, 0.00613] | `INCONCLUSIVE` |
-| [Structural integrity with drift](../../reports/scientist/estrutura-deriva/report.md) | Decrease greater than 0.06 in 4 τ | No unblinding | `BLOCKED_BY_DATA` |
+| [Structural integrity with drift](../../reports/scientist/estrutura-deriva/report.md) | Decrease greater than 0.06 at 4 τ | No unblinding | `BLOCKED_BY_DATA` |
 
 **Why refute a positive difference?** In `glia-cruzada`, the simulator has no causal link between chaperone and glial marker. Even so, the sample CI was above zero. The positive control separated from vehicle, but even the upper bound for the test contrast fell below the registered minimum of 0.08 a.u. Sensitivity analyses also excluded this magnitude. The verdict concerns the prespecified minimum effect. This false positive for a nonzero effect illustrates the danger of changing the question after seeing the result.
 

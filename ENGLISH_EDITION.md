@@ -4,9 +4,10 @@ This working edition includes Retina Lab, Campaigns, Matrix, Scientist, Retina O
 
 ## Reproduce and compare
 
-Run from the project root on Linux, using Python 3.12 and the pinned dependencies in the [Matrix guide](docs/matrix/README.md). Run the numerical checks without Python optimization.
+Run from the project root on Linux. The single reference environment where Origins, Scientist, and all 8 suites pass cleanly is CPython 3.12.14 on Linux x86-64 glibc 2.41. The repository pin is [`.python-version`](.python-version). Install the unified dependencies for every suite, including `tests/phase5` and `tests/phase5_ext`. Run the numerical checks without Python optimization.
 
 ```sh
+python3 -m pip install -r retina_matrix/requirements.txt -r scripts/phase5/requirements.txt -r retina_lab/requirements.txt
 python3 -m retina_english verify
 python3 -m retina_lab verify
 python3 -m retina_matrix verify
@@ -16,6 +17,8 @@ do
     python3 -m unittest discover -s "tests/$suite" || exit 1
 done
 ```
+
+Do not combine `scripts/requirements.txt` (`h5py==3.16.0`) with `scripts/phase5/requirements.txt` (`h5py==3.15.1`).
 
 For strict Matrix verification supply authorized OCT, image and ERG inputs separately. The distribution does not include those external files.
 

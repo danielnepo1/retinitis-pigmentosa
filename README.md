@@ -14,6 +14,14 @@ python -m retina_matrix verify
 python -m retina_matrix serve --port 3000
 ~~~
 
+The single reference environment where Origins, Scientist, and all 8 suites pass cleanly is CPython 3.12.14 on Linux x86-64 glibc 2.41. The repository pin is [`.python-version`](.python-version). Install the unified dependencies for every suite, including `tests/phase5` and `tests/phase5_ext`:
+
+~~~sh
+python -m pip install -r retina_matrix/requirements.txt -r scripts/phase5/requirements.txt -r retina_lab/requirements.txt
+~~~
+
+Do not combine `scripts/requirements.txt` (`h5py==3.16.0`) with `scripts/phase5/requirements.txt` (`h5py==3.15.1`).
+
 Open [Matrix](http://127.0.0.1:3000/). For historical commands and exact reproduction of archived results, run `python3 -m retina_english restore ../original` from the repository root and follow the original instructions in the restored directory.
 
 ## Retina Origins · causal investigation
