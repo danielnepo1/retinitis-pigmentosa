@@ -76,7 +76,7 @@ python -m unittest discover -s tests/lab -v
 python -m retina_lab verify
 ~~~
 
-The second command verifies [distribution files](../../manifests/lab/release.json), re-analyzes A–C in temporary storage, runs simulations and replay and compares with the reference. In an equal environment, it requires identical hashes. Between environments, compare metrics, decisions and numerical summaries with absolute tolerance of 10⁻¹⁰. This equivalence does not test each point of the trajectory. The parity between different platforms has not been demonstrated. Use Python 3.12.14 on Linux x86_64 glibc 2.41 for reference.
+The second command verifies [distribution files](../../manifests/lab/release.json), re-analyzes A–C in temporary storage, runs simulations and replay and compares with the reference. In an equal environment, it requires identical hashes. Between environments, compare metrics, decisions and numerical summaries with absolute tolerance of 10⁻¹⁰. This equivalence does not test each point of the trajectory. The parity between different platforms has not been demonstrated. The numeric reference in [results/lab/reference.json](../../results/lab/reference.json) records CPython 3.12.3, Linux x86_64, glibc 2.39, matching the current English edition's hashes on that environment. On other environments, such as CPython 3.12.14 / glibc 2.41, `retina_lab verify` validates equivalent summaries and decisions at `atol 1e-10`.
 
 Optional test `PYTHONPATH=. python tests/lab/browser.py` uses Playwright 1.62.0 and Chromium on a temporary port. Previous regressions follow the [rapid procedure](../phase5/continuation/REPRODUCE.md). The logs document the execution without regeneration of the original studies.
 
