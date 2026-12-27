@@ -1,0 +1,41 @@
+id,scale,label,description,topics
+retina,anatomical,Retina,The neural retina contains photoreceptors and downstream circuits. Whole-retina RNA mixes cell abundance and transcription.,E09 E14 E15 E16
+macula,anatomical,Macula,Human central region. Mouse models lack a macula and cannot directly establish regional effects here.,E09 E10
+fovea,anatomical,Fovea,Cone-rich center of the human macula. The central foveola lacks rods.,E09 E15
+periphery,anatomical,Peripheral retina,Region outside the central retina. Comparisons across locations cannot establish a time course.,E09 E10
+choroid,anatomical,Choroid,Vascular tissue adjacent to the RPE. A combined RPE and choroid assay mixes these compartments.,E07 E08
+vessels,anatomical,Retinal vasculature,Retinal vessels and choroidal supply represent different sources of oxygen. Local delivery needs spatial measurements.,E10
+E,anatomical,Retinal pigment epithelium,The RPE interfaces with outer segments and the choroid. Uptake and degradation can both change phagosome counts.,
+X,anatomical,Extracellular environment and supply,Local oxygen and substrates can change with perfusion or demand.,
+B,cellular,Rods,Rod function and abundance can change separately during degeneration.,
+C,cellular,Cones,Secondary cone degeneration may follow rod loss. Counts and electrical responses can diverge.,
+U,cellular,Müller glia,Changes of fate raise separate questions about support and neuronal integration.,
+G,cellular,Microglia,Engulfment of viable cells and clearance of apoptotic debris have different consequences.,
+I,cellular,Inner retinal circuits,Neuronal remodeling can change transmission downstream of photoreceptors.,
+ganglion,cellular,Ganglion cells,Retinal output can be assessed by spike reliability.,E15
+bipolar,cellular,Bipolar cells,Relay neurons connect photoreceptor input to inner retinal circuits.,E14 E15
+horizontal,cellular,Horizontal cells,Lateral interactions shape outer retinal input. This map lacks an isolated effect estimate.,E15
+amacrine,cellular,Amacrine cells,Interneurons modulate downstream responses. This map lacks an isolated effect estimate.,E15
+M,subcellular,Metabolism and mitochondria,Oxidative stress and energy demand may interact. Whole-retina ATP cannot localize mitochondrial dysfunction.,
+S,subcellular,Outer segment and connecting cilium,Origins combines two structures. Transport and renewal need separate measurements.,
+mitochondria,subcellular,Mitochondria,Respiration and redox balance require measurements beyond total ATP.,E10 E11 E16
+cilium,subcellular,Connecting cilium,Route for intracellular transport between inner and outer segments.,E03
+er,subcellular,Endoplasmic reticulum,Protein folding and quality control can limit delivery of mature pigment.,E01
+outer,subcellular,Outer segment,Site of phototransduction. Length depends on addition and removal of material.,E01 E03 E04
+inner,subcellular,Inner segment,Biosynthesis and energy supply contribute to photoreceptor maintenance.,E03 E11
+membrane,subcellular,Membranes and ion channels,Membrane localization and channel current describe different measurements.,E01 E02 E16
+discs,subcellular,Photoreceptor discs,Counts of open discs depend on both entry rate and time to closure.,E03 E04
+nucleus,subcellular,Cell nucleus,Nuclear labeling alone cannot identify cell fate or a time of irreversible loss.,E12 E13 E16
+synapse,subcellular,Synaptic terminals,Photoreceptor output must reach downstream neurons for a circuit response.,E14 E15
+genes,molecular,Genes,Examples include RHO and PDE6B. Transcript abundance alone leaves protein activity unresolved.,E01 E16
+variants,molecular,Genetic variants,Variant identity and host matter. A substitution cannot stand for all mutations at a position.,E01 E02 E03 E16
+proteins,molecular,Proteins,Rhodopsin abundance and the fraction of active pigment may differ.,E01 E02
+interactions,molecular,Molecular interactions,An apparent interaction can depend on membrane preparation and assay.,E02
+phototransduction,molecular,Phototransduction,Light signaling involves pigment and cGMP-gated channels. RNA markers do not measure current.,E01 E02 E16
+metabolism,molecular,Metabolic pathways,Glycolysis and lactate exchange require distinct flux measurements.,E06 E07 E08 E09 E11
+signaling,molecular,Cell signaling,Rod-derived cone viability factor is a candidate link between rod loss and cone glucose use.,E09
+calcium,molecular,Calcium homeostasis,Changes in calcium influx do not uniquely determine intracellular calcium or fate.,E16
+autophagy,molecular,Autophagy,An alternative injury pathway in rd10. The rd1 channel comparison does not isolate lysosomal flux.,E16
+proteostasis,molecular,Proteostasis,Protein folding and clearance can affect the amount of active pigment.,E01 E02
+inflammation,molecular,Neuroinflammation,Immune effects can depend on which cells are removed and when.,E12 E13
+death,cellular,Cell death,Phagocytosis and damage markers alone do not resolve the last reversible state.,E12 E13 E16

@@ -63,7 +63,7 @@ def _point(row, key):
     return _num(row.get("strength"), DOMAIN[key]), row["time"]
 
 
-def _dataset(key, rows):
+def _dataset(key, rows, reserved):
     if type(key) is not str or key not in DOMAIN or type(rows) is not list or len(rows) > 500:
         raise ValueError("Invalid input set")
     measurements = defaultdict(list)
@@ -80,7 +80,15 @@ def _dataset(key, rows):
     # A mean by co-ordinate and equal weights.
     data = [(x, t, math.fsum(v) / len(v)) for (x, t), v in sorted(measurements.items())]
     levels = sorted({x for x, _, _ in data})
-    times = sorted(t for t in range(5) if levels and all((x, t) in measurements for x in levels))
+    if reserved is not None:
+        reserved = _num(reserved, DOMAIN[key])
+        if levels and levels[-1] > reserved:
+            raise ValueError("The reserved intensity must be the highest planned level.")
+        if reserved not in levels:
+            levels.append(reserved)
+    # A missing reading at the reserved level must not remove a training time.
+    training = levels[:-1]
+    times = [t for t in range(5) if training and all((x, t) in measurements for x in training)]
     return mechanism, levels, times, [s for s in data if s[1] in times]
 
 
@@ -164,13 +172,12 @@ def _score(row, test, baseline, parent_mae):
     )
 
 
-def propose(key, rows, seed):
-    """It proposes and evaluates a family and a mutation from observations of the scenario."""
-    mechanism, levels, times, data = _dataset(key, rows)
+def propose(key, rows, seed, *, reserved=None):
+    """Fit without the reserved level. Standalone calls default to the largest observed level."""
+    mechanism, levels, times, data = _dataset(key, rows, reserved)
     if type(seed) is not int or not 0 <= seed < 2**31:
         raise ValueError("Invalid seed")
-    n_test = 1  # Book only the highest level, in full.
-    held = levels[-n_test:]
+    held = levels[-1:]
     train = [s for s in data if s[0] not in held]
     test = [s for s in data if s[0] in held]
     report = dict(
@@ -179,7 +186,8 @@ def propose(key, rows, seed):
         seed=seed,
         mode="SINTÉTICO",
         times=times,
-        train=levels[:-n_test],
+        test_times=[t for _, t, _ in test],
+        train=levels[:-1],
         held_out=held,
         train_sha256=_hash(train),
         test_sha256=_hash(test),
@@ -193,7 +201,7 @@ def propose(key, rows, seed):
     )
 
     def abstain(reason):
-        return [dict(report, id=_hash([key, mechanism, data, reason]), decision=reason)]
+        return [dict(report, id=_hash([key, mechanism, train, reason]), decision=reason)]
 
     if len(levels) < 3 or not any(times):
         return abstain("Requer três intensidades e ao menos um instante pós-basal comum.")
@@ -216,9 +224,13 @@ def propose(key, rows, seed):
                     id=_hash([key, mechanism, train, candidate["shape"]]),
                 )
             else:
-                row.update(dsl=candidate["model"], formula=_formula(candidate["model"]), blocked=False)
+                row.update(dsl=candidate["model"], formula=_formula(candidate["model"]))
                 row["id"] = _id(row)
-                _score(row, test, baseline, results[0]["mae"] if i else None)
+                if any(row["test_times"]):
+                    row["blocked"] = False
+                    _score(row, test, baseline, results[0]["mae"] if i else None)
+                else:
+                    row["decision"] = "No post-baseline holdout reading at a fitted time."
             results.append(row)
     except IsolationError as exc:
         return abstain(str(exc))

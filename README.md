@@ -24,6 +24,16 @@ Do not combine `scripts/requirements.txt` (`h5py==3.16.0`) with `scripts/phase5/
 
 Open [Matrix](http://127.0.0.1:3000/). For historical commands and exact reproduction of archived results, run `python3 -m retina_english restore ../original` from the repository root and follow the original instructions in the restored directory.
 
+## Retina Discovery · a prediction that failed across two mouse models
+
+[Open Discovery in Matrix](http://127.0.0.1:3000/#discovery) · [Study and reproduction](docs/discovery/README.md) · [Results](docs/discovery/RESULT.md) · [Independent calculation](docs/discovery/REVIEW.md) · [Checkpoint](docs/discovery/CHECKPOINT.md)
+
+A prediction frozen on rd10 retinal RNA at postnatal day 24 gave −2.291 log₂ units for the rod-to-cone transcript contrast in P23H at day 18. The observed contrast was −0.276. A zero prediction had lower absolute error. This retrospective comparison leaves the cause unresolved. Discovery links the study to competing explanations, the Origins evidence, a four-scale schematic atlas, an experimental rhodopsin trace and the measurements needed next. No clinical validation.
+
+[Cycle two](docs/discovery/CYCLE2.md) is an exploratory F2 reanalysis of relative RNA within captured photoreceptor classes in rd10 mice. The rod panel was lower across checks. The strict cone comparison lacked enough captures. [D02 remains open](docs/discovery/COMPOSITION.md) pending independent cell counts and controls for capture bias.
+
+Run `python -m retina_discovery verify` and `python -m unittest discover -s tests/discovery` with the environment above. The original eight suites retain their historical scope.
+
 ## Retina Origins · causal investigation
 
 [Scientific report](docs/origins/SCIENTIFIC_REPORT.md) · [16 questions](docs/origins/QUESTIONS.md) · [Causal map](docs/origins/CAUSAL_MAP.md) · [Protocols](docs/origins/PROTOCOLS.md) · [Reproduction](docs/origins/REPRODUCE.md) · [Audit](docs/origins/AUDIT.md)

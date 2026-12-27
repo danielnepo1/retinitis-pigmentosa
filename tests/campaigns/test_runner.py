@@ -224,6 +224,16 @@ class RunnerTest(unittest.TestCase):
             self.assertEqual(original["dsl"], altered["dsl"])
             self.assertNotEqual(original["mae"], altered["mae"])
 
+        # Total loss of the reserved observations cannot move the holdout.
+        changed[0]["analysis"]["series"] = []
+        missing, _, _ = research.diagnose(first["plan"], changed, [])
+        for original, unscored in zip(first["report"]["proposals"], missing, strict=True):
+            self.assertEqual(original["id"], unscored["id"])
+            self.assertEqual(unscored["held_out"], [0.5])
+            self.assertEqual(unscored["test_times"], [])
+            self.assertTrue(unscored["blocked"])
+            self.assertIsNone(unscored["mae"])
+
     def test_corrupt_pending_design_or_checkpoint(self):
         # Even disk error cannot be solved by deleting the record and repeating the step.
         for change in ("planned", "checkpoint"):

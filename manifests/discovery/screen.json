@@ -1,0 +1,60 @@
+{
+  "retrieved_utc": "2026-12-26",
+  "scope": "Targeted search. Local retrieval log only, no independent timestamp or exhaustive screening.",
+  "github": {
+    "query": "repo:danielnepo1/retinitis-pigmentosa is:issue",
+    "issues": []
+  },
+  "pubmed": {
+    "query": "(P23H OR rd10) AND (retina OR photoreceptor) AND (\"single-cell\" OR \"single-nucleus\" OR \"spatial transcriptomics\") AND (RNA OR transcriptome)",
+    "total_count": 17,
+    "pmids": [
+      "40138453",
+      "41324324",
+      "34799683",
+      "37979052",
+      "37440060",
+      "41690604",
+      "30126843",
+      "41629618",
+      "35413909",
+      "33937726",
+      "37935630",
+      "42288845",
+      "41545890",
+      "41153677",
+      "40715177",
+      "39804630",
+      "43067534"
+    ]
+  },
+  "selected_methods": [
+    {
+      "pmid": "34799683",
+      "pmcid": "PMC8639781",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/34799683/",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8639781/",
+      "locator": "Methods · single-cell suspensions",
+      "age": "PW7",
+      "context": "P23H and littermate WT mouse retinas"
+    },
+    {
+      "pmid": "35413909",
+      "pmcid": "PMC9006580",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/35413909/",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9006580/",
+      "locator": "Results · single-cell profiling and Additional file 1, Fig. S1",
+      "age": "P21",
+      "context": "rd10 and C57BL/6. OCT in separate littermates"
+    },
+    {
+      "pmid": "41324324",
+      "pmcid": "PMC12697692",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41324324/",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12697692/",
+      "locator": "Abstract · Methods",
+      "age": "one month",
+      "context": "P23H/Gnat2-null and Gnat2-null controls"
+    }
+  ]
+}

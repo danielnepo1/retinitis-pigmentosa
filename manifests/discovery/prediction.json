@@ -1,0 +1,74 @@
+{
+  "arms": {
+    "P23H12": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6"
+    ],
+    "P23H18": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "WT12": [
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6"
+    ],
+    "WT18": [
+      "C1",
+      "C2",
+      "C3",
+      "C5",
+      "C6"
+    ],
+    "WT24": [
+      "G764.01_B6_cont",
+      "G764.02_B6_cont"
+    ],
+    "rd10": [
+      "G764.06_rd10_cont",
+      "G764.07_rd10_cont",
+      "G764.08_rd10_cont"
+    ]
+  },
+  "attenuated": -1.1456662365282357,
+  "calibration": [],
+  "cones": [
+    "Gnat2",
+    "Cnga3",
+    "Pde6c"
+  ],
+  "controls": {
+    "equal_scaling": 0.0,
+    "rod_halving": -1.0
+  },
+  "draws": 10000,
+  "factor": 0.20428674825166077,
+  "level": "F2",
+  "model_sha256": "6f6045c5da5e463052aac63c0b5d8aacb5c5fc8372d3820fdef0f73e545a0d76",
+  "outcome": "P18 mutant minus WT, log2 rod/cone RNA balance",
+  "prediction": -2.2913324730564715,
+  "protocol_sha256": "551006b4e1eb5883a1738c5c597c19da57af59b04bee76465651aa1079ad0d9e",
+  "question": "Q08",
+  "reference": 0,
+  "rods": [
+    "Gnat1",
+    "Cnga1",
+    "Pde6a"
+  ],
+  "scope": "retrospective",
+  "seed": 4701,
+  "study": "D01",
+  "test": "GSE334684",
+  "train": "GSE169527",
+  "training_sha256": "a84d914cc9c949330a670c538948671726fbdcce8f61ce17acf04e7b81e0ba85"
+}

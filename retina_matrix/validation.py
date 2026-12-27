@@ -221,6 +221,28 @@ def ledger(path):
         con.close()
 
 
+def _partitions(plan):
+    """Unit aliases are global within this ledger, including abstained groups."""
+    development = set(plan["train"]) | set(plan["calibration"])
+    test = {p["group"] for p in plan["predictions"]}
+    return development, test
+
+
+def _check_reservation(con, plan):
+    # Check the original sealed plans inside the same write transaction as the
+    # insert. This also covers older ledgers without a separate group index.
+    development, test = _partitions(plan)
+    for row in con.execute("SELECT id FROM frozen"):
+        _, prior = read(con, row["id"])
+        prior_development, prior_test = _partitions(prior)
+        check(
+            test.isdisjoint(prior_development)
+            and test.isdisjoint(prior_test)
+            and development.isdisjoint(prior_test),
+            "A held-out unit overlaps another registration in this ledger.",
+        )
+
+
 def freeze(path, plan):
     validate(plan)
     uid = digest([VERSION, plan])
@@ -232,6 +254,7 @@ def freeze(path, plan):
             ).fetchone(),
             "Reserva já registrada. Novos ajustes exigem outra reserva.",
         )
+        _check_reservation(con, plan)
         con.execute(
             "INSERT INTO frozen(id,study,source,targets,plan,owner) VALUES(?,?,?,?,?,?)",
             (uid, plan["study"], plan["source_hash"], plan["target_hash"], encode(plan), os.getuid()),

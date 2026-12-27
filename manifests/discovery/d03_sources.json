@@ -1,0 +1,21 @@
+{
+  "study": "D03",
+  "series": "GSE183206",
+  "bioproject": "PRJNA759613",
+  "pmid": "35413909",
+  "scope": "exploratory",
+  "protocol_sha256": "ff1ee5cd924ae2826559e5597dd34c4a5bbd946ceba0d6eced34317fe6bd5064",
+  "question_sha256": "370733b714dc76cdaf775bd965fd6c3702d4ca160afd9c72d00840532403bcae",
+  "matrix": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183206/suppl/GSE183206_aggr_filtered_counts_matrix.h5",
+    "bytes": 67524013,
+    "sha256": "daa8700921db912300a378596ad7e452913243ea55e62c693debdeae3d927e51"
+  },
+  "metadata": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183206/matrix/GSE183206_series_matrix.txt.gz",
+    "bytes": 2289,
+    "sha256": "7f3b150b9bf90a0dd3c9967b688588050abfc7e43dd0f5117c7c8644a0dd206b"
+  },
+  "preprocessing": "Cell Ranger aggr 3.0.1 · filtered counts with sequencing depth normalization · GRCm38.p5 release 91",
+  "credit": "Karademir and Grimm, NCBI GEO GSE183206. See PMID 35413909. External research inputs only."
+}

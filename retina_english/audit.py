@@ -57,9 +57,15 @@ def verify():
         if original.suffix in (".csv", ".tsv") and target.name != "integrity.csv":
             rows += compare(original, target, "\t" if original.suffix == ".tsv" else ",")
             tables += 1
+    from retina_discovery.revision import updates
+
     receipt = ROOT / "migration/edition.sha256"
+    files = {}
     for entry in receipt.read_text().splitlines():
         digest, name = entry.split("  ", 1)
+        files[name] = digest
+    files.update(updates())
+    for name, digest in files.items():
         item = ROOT / name
         if not item.resolve().is_relative_to(ROOT) or sha256(item.read_bytes()).hexdigest() != digest:
             raise ValueError(f"Edition checksum mismatch for {name}")

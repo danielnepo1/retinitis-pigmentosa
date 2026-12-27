@@ -1,0 +1,28 @@
+{
+  "D01": {
+    "qid": "Q08",
+    "title": "Does the rod-to-cone RNA contrast transfer between mouse models?",
+    "rationale": "Two genetic insults to rods could converge on a similar imbalance in phototransduction transcripts.",
+    "mechanism": "A shared loss of rod contributions relative to cones produces the same bulk RNA contrast.",
+    "rival": "The contrast depends on stage, cellular mixture or per-cell regulation. An unchanged balance predicts zero.",
+    "observable": "Mean log₂ count ratio across Gnat1/Gnat2, Cnga1/Cnga3 and Pde6a/Pde6c, mutant minus WT.",
+    "prediction": "Transfer the rd10 P24 contrast directly to P23H at P18. Absolute error should beat zero.",
+    "falsifier": "The upper bound of the nominal 95% bootstrap interval for gain is below zero.",
+    "limitations": "Different genotypes, ages and pipelines. The P23H animal and litter keys are unknown. One test contrast cannot estimate performance across studies.",
+    "next": "Separate cell composition from transcription with independent paired measurements in D02.",
+    "pmids": ["34193554", "42757827"]
+  },
+  "D02": {
+    "qid": "Q08",
+    "title": "Can changing cell composition alone explain the RNA imbalance?",
+    "rationale": "D01 missed the magnitude. Repeating the same bulk measurement cannot separate two additive causes.",
+    "mechanism": "A shift in the local rod-to-cone count ratio accounts for the whole change in the RNA panel.",
+    "rival": "The relative per-cell transcript abundance also changes at a matched stage.",
+    "observable": "Regional cell counts and cell-resolved RNA linked by animal, age and genotype. Electrical responses remain a separate outcome.",
+    "prediction": "Under the composition-only model the bulk log₂ contrast minus the count log₂ contrast equals zero.",
+    "falsifier": "A reproducible residual outside a prespecified repeatability margin in independent animals would contradict this model.",
+    "limitations": "No matched series or independently measured repeatability margin yet. The two-term model assumes cell-specific markers and proportional capture.",
+    "next": "Obtain paired controls, estimate measurement repeatability, then lock a margin and a sample-size rule before any new test.",
+    "pmids": ["34193554", "42757827"]
+  }
+}

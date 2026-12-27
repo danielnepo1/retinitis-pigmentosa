@@ -1,0 +1,17 @@
+id,questions,alternative
+E01,Q01 Q02,Reduced active pigment or altered coupling could lower signaling after delivery.
+E02,Q02,Pigment kinetics could vary independently of oligomerization.
+E03,Q01 Q05,Delayed closure can increase the number of open discs at constant input.
+E04,Q05,Slower phagosome degradation could explain the daytime peak.
+E05,Q03 Q04 Q05,An intrinsic photoreceptor ciliary defect could drive loss despite preserved clearance.
+E06,Q08 Q10 Q16,Slower removal of labeled lactate could mimic increased production.
+E07,Q10,Substrate competition in isolated culture may depend on the supplied medium.
+E08,Q10,Composition of the RPE and choroid sample could alter labeling independently of transport.
+E09,Q06 Q08 Q09 Q16,Oxygen exposure or redox changes could limit cone survival despite glucose uptake.
+E10,Q08 Q14,Lower oxygen may affect metabolic demand as well as oxidative stress.
+E11,Q06 Q08 Q09,Carbon for membrane renewal or redox balance could limit function despite abundant ATP.
+E12,Q08 Q11 Q12,Irreversible injury before contact could account for apparent loss of viable rods.
+E13,Q08 Q12,Complement effects independent of debris removal could alter survival.
+E14,Q13 Q15,Preservation of existing cells could explain a response without new synapses.
+E15,Q06 Q15,Bipolar output or downstream remodeling could limit transmission at fixed cone input.
+E16,Q01 Q07 Q11 Q16,Parallel PKG or lysosomal pathways could permit injury despite reduced current.

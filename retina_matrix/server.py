@@ -80,6 +80,7 @@ class Handler(Campaigns):
                 "/matrix/app.js",
                 "/matrix/volume.js",
                 "/matrix/scientist.js",
+                "/matrix/discovery.js",
                 "/matrix/style.css",
             ):
                 return self.send(
@@ -100,6 +101,12 @@ class Handler(Campaigns):
                         "local": list_studies(self.server.store.path / "scientist"),
                     }
                 )
+            if route == "/v4/discovery":
+                from retina_discovery.catalog import panel
+
+                # Serve the published dossier only. Recheck files even on a warm server.
+                release.integrity()
+                return self.send(panel())
             if route == "/v4/origins":
                 expected = release.index()["files"][ORIGINS_PANEL]
                 path = ROOT / ORIGINS_PANEL
