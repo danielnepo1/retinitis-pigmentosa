@@ -23,7 +23,7 @@ class Revision(unittest.TestCase):
         first = revision.parse_updates((revision.DATA / "release.sha256").read_text().splitlines())
         lines = (revision.DATA / "cycle2.sha256").read_text().splitlines()
         latest = revision.extend(first, lines)
-        self.assertEqual(latest, revision.updates())
+        self.assertEqual(latest, revision.cycle_two())
         with self.assertRaisesRegex(ValueError, "Incomplete"):
             revision.extend(first, lines[:-1])
         for name in ("manifests/discovery/result.json", "manifests/discovery/history/000004.json",
@@ -50,3 +50,17 @@ class Revision(unittest.TestCase):
         with patch.object(lab_release, "trajectories", return_value={"A": "changed"}):
             with self.assertRaisesRegex(ValueError, "trajectories or reanalysis"):
                 lab_release.verify()
+
+    def test_guides_cannot_change_research_records(self):
+        current = revision.updates()
+        lines = [current[path] + "  " + path for path in sorted(revision.CONSULTATION)]
+        with self.assertRaisesRegex(ValueError, "Incomplete"):
+            revision.consultation(lines[1:])
+        for target in ("data/evidence.csv", "retina_matrix/web/discovery.js",
+                       "retina_discovery/catalog.py", "manifests/discovery/cycle2.sha256",
+                       "retina_matrix/web/../release.py", "retina_matrix/web/learn.js"):
+            with self.subTest(name=target), self.assertRaisesRegex(ValueError, "Invalid"):
+                revision.consultation(lines + ["0"*64 + "  " + target])
+        for path, value in revision.cycle_two().items():
+            if path not in revision.CONSULTATION:
+                self.assertEqual(current[path], value)

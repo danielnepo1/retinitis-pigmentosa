@@ -25,7 +25,7 @@ def exercise(p, address, original, mobile):
         page.on("pageerror", lambda e: errors.append(str(e)))
         page.on("response", lambda resp: errors.append(resp.url) if resp.status >= 400 else None)
         ref = page.locator
-        page.goto(address)
+        page.goto(address + "/#anatomy")
         expect(ref("#layers button")).to_have_count(5)
         expect(ref("#mesh")).to_have_attribute("data-mode", "canvas" if mobile else "webgl2")
         expect(ref("#cutLabel")).to_have_text("10 of 19")

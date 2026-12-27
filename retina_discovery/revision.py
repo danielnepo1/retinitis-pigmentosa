@@ -6,6 +6,7 @@ import re
 from . import DATA, ROOT
 
 BASE = {
+    "manifests/discovery/cycle2.sha256": "6dd3a1ec6944efe04325d0efafd232b473f5d3995e8f7e253488383f88f30fa9",
     "manifests/discovery/release.sha256": "322c017ebef6b1d8480e62c55b1a6b89eed2a367b0dcac54b430405f87028a42",
     "manifests/lab/release.json": "a80c965f28ce941055387e2c2d5c6357dfe935890c4a3bbeea50831b14f9f0c2",
     "migration/edition.sha256": "0cd49d870422151efb1213a73d1844faabbb5e8128ac63b50cda1965f03ecbc8",
@@ -79,9 +80,42 @@ def extend(previous, lines):
     return previous | current
 
 
-def updates():
+def cycle_two():
     for name, expected in BASE.items():
         if hashlib.sha256((ROOT / name).read_bytes()).hexdigest() != expected:
             raise ValueError(f"Changed historical inventory {name}")
     first = parse_updates((DATA / "release.sha256").read_text().splitlines())
     return extend(first, (DATA / "cycle2.sha256").read_text().splitlines())
+
+# A separate, closed list for education. It cannot override a scientific record.
+GUIDE_ASSETS = frozenset({
+    "learn.js", "learn.css", "learn-start.js", "learn-content.js", "learn-mark.svg",
+    "learn-guides.webp", "learn-eye.webp", "learn-serif.woff2", "learn-qr.js",
+    "learn-qr-LICENSE.txt", "learn-serif-LICENSE.txt", "learn-home.mp3",
+    "learn-vision.mp3", "learn-genetics.mp3", "learn-treatment.mp3",
+})
+CONSULTATION = {"retina_matrix/web/" + asset for asset in GUIDE_ASSETS} | {
+    "README.md", "retina_matrix/web/index.html", "retina_matrix/server.py",
+    "tests/matrix/browser.py", "retina_discovery/revision.py", "tests/discovery/test_revision.py",
+    "scripts/consultation_pilot.py", "tests/consultation/test_pilot.py",
+    "docs/consultation/Facilitator.html", "docs/consultation/PILOT.md",
+}
+
+
+def consultation(lines):
+    inventory = {}
+    for line in lines:
+        checksum, name = line.split("  ", 1)
+        if (not re.fullmatch("[0-9a-f]{64}", checksum) or name in inventory
+                or name not in CONSULTATION):
+            raise ValueError(f"Invalid consultation entry for {name}")
+        inventory[name] = checksum
+    if inventory.keys() != CONSULTATION:
+        raise ValueError("Incomplete consultation receipt")
+    return inventory
+
+
+def updates():
+    baseline = cycle_two()
+    receipt = ROOT / "docs/consultation/edition-1.sha256"
+    return baseline | consultation(receipt.read_text().splitlines())
