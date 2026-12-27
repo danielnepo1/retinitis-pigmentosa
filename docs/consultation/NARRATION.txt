@@ -1,0 +1,6 @@
+Retina Lab English narration
+The four tracks are synthetic, unaccompanied readings of the accompanying guide scripts. They were rendered locally with Hexgrad's Apache-2.0 Kokoro-82M v1.0, standard US English voice af_heart, using kokoro-onnx 0.7.0 and eSpeak NG phonemization. No voice cloning, network speech API, or personal records were used. Only the rendered audio is distributed.
+Model and license https://huggingface.co/hexgrad/Kokoro-82M
+Voice list https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+ONNX model and voice bundle https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
+Rendering used short sentence groups at 0.935 speed (0.88 for the middle group of the introduction), pauses, FFmpeg loudness normalization and mono 24 kHz MP3 at 64 kb/s. RP and RPE65 are spoken as individual letters and a number. Automated decoding and speech recognition checks do not establish listener comprehension. Check pronunciation and pace with volunteers and keep a visible transcript.

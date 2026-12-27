@@ -22,7 +22,13 @@ python -m pip install -r retina_matrix/requirements.txt -r scripts/phase5/requir
 
 Do not combine `scripts/requirements.txt` (`h5py==3.16.0`) with `scripts/phase5/requirements.txt` (`h5py==3.15.1`).
 
-Open [Matrix](http://127.0.0.1:3000/). For historical commands and exact reproduction of archived results, run `python3 -m retina_english restore ../original` from the repository root and follow the original instructions in the restored directory.
+Open the [Retina Lab homepage](http://127.0.0.1:3000/) or jump directly to [Matrix](http://127.0.0.1:3000/#anatomy). For historical commands and exact reproduction of archived results, run `python3 -m retina_english restore ../original` from the repository root and follow the original instructions in the restored directory.
+
+## English consultation guides · pilot edition
+
+Start with [everyday vision](http://127.0.0.1:3000/#vision), [genetic testing](http://127.0.0.1:3000/#genetics) or [treatment evidence](http://127.0.0.1:3000/#treatment). Use **Present** for a short discussion and **Print handout** for a take-home summary. Audio is local, with English transcripts. Guide links carry no patient data. A private preview requires the owner's account.
+
+The guides use fictional scenarios and published group findings. No volunteer results have been collected. See [the pilot protocol](docs/consultation/PILOT.md), [offline facilitator worksheet](docs/consultation/Facilitator.html) and [implementation notes](docs/consultation/README.md). Keep patient data out of the site, repository and pilot. Use the educational export for a supervised session. Never expose the research server publicly.
 
 ## Retina Discovery · a prediction that failed across two mouse models
 

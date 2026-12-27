@@ -14,6 +14,7 @@ from threading import Lock
 from urllib.parse import urlsplit
 
 from retina_campaigns.server import Handler as Campaigns, WEB as STUDIO
+from retina_discovery.revision import GUIDE_ASSETS
 from . import ROOT, VERSION
 from . import release
 
@@ -74,6 +75,11 @@ class Handler(Campaigns):
         try:
             if route == "/":
                 return self.send((WEB / "index.html").read_bytes(), "text/html; charset=utf-8")
+            if route.startswith("/matrix/") and route[8:] in GUIDE_ASSETS:
+                file = WEB / route[8:]
+                if file.resolve() != file:
+                    raise ValueError("Invalid guide asset.")
+                return self.send(file.read_bytes(), mimetypes.guess_type(file.name)[0])
             if route == "/v2":
                 return self.send((STUDIO / "index.html").read_bytes(), "text/html; charset=utf-8")
             if route in (

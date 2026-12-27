@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Consultation pilot • Retina Lab</title>
+  <style>
+    * { box-sizing: border-box }
+    :root { --ink:#201936; --accent:#5934b5; --pale:#f6f4ff; --line:#d8d2e7; --warn:#852c19 }
+    body { margin:0; color:var(--ink); font:1.0625rem/1.55 Arial,sans-serif; background:#fff }
+    main { width:min(61rem, 92%); margin:auto; padding:1.75rem 0 3rem }
+    h1,h2,h3,p,blockquote { margin:0 0 .65rem }
+    h1,h2,h3 { font:normal clamp(2.1rem,4.5vw,3.2rem)/1.1 Georgia,serif; text-wrap:balance }
+    h2 { font-size:2.05rem; margin-top:2rem }
+    h3 { font-size:1.4rem }
+    header,.controls { display:flex; flex-wrap:wrap; gap:1rem; align-items:center }
+    header { justify-content:space-between; margin-bottom:1.6rem; font-weight:bold }
+    .brand { display:flex; gap:.6rem; align-items:center; font-size:1.3rem }
+    .brand svg { color:var(--accent); width:2.1rem }
+    a { color:var(--accent); text-underline-offset:.2em }
+    .label { display:block; color:var(--accent); font-weight:bold; font-size:.84rem; letter-spacing:.08em; text-transform:uppercase; margin-bottom:.45rem }
+    blockquote,.notice { background:var(--pale); padding:1rem 1.2rem; border-left:.25rem solid var(--accent); margin:1rem 0 }
+    .stop { color:#66200e; border-left-color:var(--warn); background:#fff4ed }
+    article { padding:1.2rem 0 .7rem; border-top:1px solid var(--line); display:grid; grid-template-columns:1fr 2.6fr; gap:1.4rem }
+    .task { font-weight:bold }
+    .tip,small { font-size:.95rem; color:#4f4766 }
+    button,input { font:inherit; border:1px solid var(--accent); background:white; color:var(--ink); border-radius:.5rem; padding:.65rem .9rem; min-height:2.9rem }
+    button { color:var(--accent); font-weight:bold; cursor:pointer }
+    button:hover { background:var(--pale) }
+    button:disabled { cursor:not-allowed; color:#635974; border-color:var(--line) }
+    .primary { background:var(--accent); color:white }
+    .primary:hover { background:#402286 }
+    :focus-visible { outline:3px solid #215ee0; outline-offset:3px }
+    fieldset { margin:0; border:0; min-width:0; padding:0 }
+    legend { padding:0; font-size:1.05rem; font-weight:bold }
+    .tallies { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; margin-top:1.4rem }
+    label { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.25rem; margin:.55rem 0 }
+    input { width:5.5rem; text-align:center; font-size:1.1rem; padding:.45rem }
+    input:invalid { border:2px solid var(--warn) }
+    .result { font-weight:bold; color:var(--accent) }
+    .warn { color:var(--warn) }
+    #decision { margin-block:1.1rem; font-weight:bold }
+    .controls { margin:1rem 0 }
+    @media screen and (max-width:52rem) {
+      article,.tallies { grid-template-columns:1fr; gap:.3rem }
+      fieldset { margin-top:.65rem; border-top:1px solid var(--line); padding:.5rem 0 }
+      legend { padding-right:.75rem }
+    }
+    @media print {
+      @page { margin:14mm }
+      body { font-size:10pt; line-height:1.32 }
+      main { width:auto; margin:0; padding:0 }
+      header { margin-bottom:.8rem }
+      h1 { font-size:21pt }
+      h2 { font-size:17pt; margin-top:1rem }
+      h3 { font-size:13pt }
+      h1,h2,h3,p { margin-bottom:.4rem }
+      .tip,small { font-size:9pt }
+      .label { font-size:8pt; margin-bottom:.15rem }
+      article { padding:.65rem 0 .25rem; gap:.85rem; break-inside:avoid }
+      blockquote,.notice { padding:.6rem; margin:.6rem 0 }
+      #score { break-before:page }
+      .tallies { gap:1rem }
+      legend { font-size:11pt }
+      input { font-size:12pt; width:3.2rem; min-height:2rem; appearance:textfield; border:1px solid #444 }
+      input::-webkit-inner-spin-button { display:none }
+      header a,.controls,.screen { display:none }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6">
+        <circle cx="20" cy="20" r="18"/><circle cx="20" cy="20" r="12"/><circle cx="20" cy="20" r="5" fill="currentColor"/>
+      </svg> Retina Lab
+    </div>
+    <a href="#score">Jump to group totals</a>
+  </header>
+  <span class="label">Consultation pilot · Facilitator copy</span>
+  <h1>Can visitors explain what they learned?</h1>
+  <p>Use one fixed English version. Invite three separate groups of ten consenting adults each. Include volunteers with low vision who use magnification or screen readers. Obtain any required local ethics and accessibility review.</p>
+  <p>Open a fresh homepage for each volunteer. Check the guides and linked articles first. Keep this sheet out of their view. Offer audio, large print, keyboard access, breaks and their preferred assistive technology. Allow setup time.</p>
+  <blockquote>
+    <span class="label">Ask before starting</span>
+    “We are testing the website. Participation is voluntary and will not affect your care. We will use fictional examples. Please leave out personal information. We will tally only group counts, so we cannot retrieve an individual answer later. You may stop at any time. May we begin?”
+  </blockquote>
+  <p>Proceed only with consent. Read the prompt in <strong>bold</strong> for their group. Let them find the guide independently. Repeat the question if needed. Give no hints. Count success only if they find the guide and meet every criterion without coaching.</p>
+  <article>
+    <div><span class="label">Vision</span><h3>Adults with RP and relatives</h3></div>
+    <div>
+      <p class="task">“Someone can thread a needle under a bright lamp but misses a chair beside them in a dim restaurant. How would you explain that to a friend? What might a letter chart miss?”</p>
+      <p>In their own words they distinguish fine central detail, noticing objects off to the side and seeing in low light. They explain why a letter chart alone cannot settle the question. No medical terms required.</p>
+    </div>
+  </article>
+  <article>
+    <div><span class="label">Genetics</span><h3>Doctors and residents</h3></div>
+    <div>
+      <p class="task">“A family sees a variant of uncertain significance in a gene mentioned in a trial. They ask if that explains the condition and when reading will become difficult. Use the guide to explain it to them.”</p>
+      <p>Within two minutes of beginning the explanation, they explain uncertainty in plain language, distinguish a gene name from a confirmed genetic cause and explain why a personal timeline cannot be inferred.</p>
+    </div>
+  </article>
+  <article>
+    <div><span class="label">Treatment evidence</span><h3>Specialists and researchers</h3></div>
+    <div>
+      <p class="task">“An editor proposes the headline ‘Two gene therapies stop sight loss in RP.’ Check both studies against their original publications. What would you change?”</p>
+      <p>They locate both sources, identify each population, distinguish the one-year RPE65 mobility benefit from evidence of slowed decline, and separate the missed XIRIUS primary responder outcome from a secondary sensitivity signal. They reject generalization to all RP.</p>
+      <small>Facilitator key · PubMed 28712537 and 38423215</small>
+    </div>
+  </article>
+  <aside class="notice stop"><strong>Stop for safety.</strong> Stop immediately on distress or withdrawal. Pause if a required step is inaccessible. If a guide leads someone to infer a personal diagnosis, prognosis, eligibility, guaranteed benefit or cure, stop, correct the misunderstanding with a qualified clinician and pause the pilot for review.</aside>
+
+  <section id="score" aria-labelledby="tally-title">
+    <span class="label">Retina Lab · Usability only</span>
+    <h2 id="tally-title">Group totals</h2>
+    <p>Count each person once in just one group. Respect withdrawal before tallying. Keep only totals. Do not record names, diagnoses, quotes, screen contents or individual scores.</p>
+    <ul>
+      <li><strong>Assessed</strong> counts all consented attempts, including difficulty finding a guide and needing coaching.</li>
+      <li><strong>Succeeded</strong> counts independent successes. Accessibility accommodations are allowed throughout.</li>
+      <li><strong>Critical</strong> counts people with a critical clinical misunderstanding, once per affected participant. Exclude them from successes, even after correction.</li>
+    </ul>
+    <p>Enter all three totals for each active group, including zeros. Leave an entire group blank if it has yet to begin.</p>
+    <form autocomplete="off">
+      <div class="tallies">
+        <fieldset id="families"><legend>Adults with RP and relatives</legend></fieldset>
+        <fieldset id="clinicians"><legend>Doctors and residents</legend></fieldset>
+        <fieldset id="specialists"><legend>Specialists and researchers</legend></fieldset>
+      </div>
+      <noscript>Use a paper tally and the numerical rule below. Automatic scoring requires JavaScript.</noscript>
+      <div class="notice" id="decision" role="status" aria-atomic="true"></div>
+      <div class="controls">
+        <button type="button" class="primary" id="print">Print or save PDF</button>
+        <button type="button" id="download">Save totals as CSV</button>
+      </div>
+    </form>
+    <p class="tip screen">This sheet works offline. It sends nothing and has no autosave. Save totals privately before closing. To resume later, enter the previous totals by hand.</p>
+    <h2>How to decide</h2>
+    <p>Require ten assessed and at least eight successes <strong>in each group</strong>, with zero critical errors. Any critical misunderstanding stops the pilot. Review accessibility separately. Preserve failed rounds and use fresh groups after changes.</p>
+    <p>Score only the assigned task for each audience. Exclude the website practice quizzes. The pilot cannot establish clinical safety or effectiveness.</p>
+    <h2>Follow up separately</h2>
+    <p>At seven days, offer a fresh scenario through the same voluntary program. At four weeks, ask clinicians whether they reused a guide. Keep only group totals of responses and successes or reuse, separate from this round. Without linked records, follow-up describes respondents and cannot measure individual change.</p>
+  </section>
+</main>
+<script>
+  "use strict";
+  const groups = Array.from(document.querySelectorAll("fieldset"));
+  const decision = document.querySelector("#decision");
+  const download = document.querySelector("#download");
+  for (const group of groups) {
+    for (const title of ["Assessed", "Succeeded", "Critical"]) {
+      const label = document.createElement("label");
+      const input = document.createElement("input");
+      Object.assign(input, {type:"number", min:0, max:10, step:1, inputMode:"numeric"});
+      input.setAttribute("aria-describedby", group.id + "-result");
+      label.append(title, input);
+      group.append(label);
+    }
+    const output = document.createElement("p");
+    output.id = group.id + "-result";
+    group.append(output);
+  }
+  function fields(group) {
+    return Array.from(group.querySelectorAll("input"));
+  }
+  function assess(group) {
+    const inputs = fields(group);
+    const [assessed, succeeded, critical] = inputs.map(input => input.valueAsNumber);
+    let state = "pending";
+    let message = "Awaiting totals";
+    if (inputs.some(input => !input.validity.valid ||
+        (input.value && !/^(?:[0-9]|10)$/.test(input.value)))) {
+      state = "invalid";
+      message = "Use whole numbers from 0 to 10.";
+    } else if (inputs.some(input => input.value)) {
+      if (inputs.some(input => !input.value)) {
+        state = "invalid";
+        message = "Fill all three fields.";
+      } else if (succeeded + critical > assessed) {
+        state = "invalid";
+        message = "Successes plus critical cases exceed attempts.";
+      } else if (critical) {
+        state = "stop";
+        message = "Clinical review required";
+      } else if (assessed < 10) {
+        message = (10 - assessed) + " remaining";
+      } else {
+        state = succeeded >= 8 ? "met" : "review";
+        message = state === "met" ? "Target met" : "Below target";
+      }
+    }
+    const output = group.querySelector("p");
+    output.className = ["met","pending"].includes(state) ? "result" : "result warn";
+    output.textContent = message;
+    return state;
+  }
+  function update() {
+    const states = groups.map(assess);
+    const stop = groups.some(group => fields(group)[2].valueAsNumber > 0);
+    download.disabled = states.includes("invalid");
+    decision.classList.toggle("stop", stop || download.disabled || states.includes("review"));
+    if (stop) decision.textContent = "STOP. Review the clinical misunderstanding before another session.";
+    else if (download.disabled) decision.textContent = "Check the group counts before scoring.";
+    else if (states.includes("review")) decision.textContent = "REVIEW. At least one completed group missed its target.";
+    else if (states.includes("pending")) decision.textContent = "INCOMPLETE. No conclusion across all three groups.";
+    else decision.textContent = "Usability target met in each group. Check accessibility and safety separately.";
+  }
+  document.querySelector("form").addEventListener("input", update);
+  document.querySelector("#print").onclick = () => window.print();
+  download.onclick = () => {
+    update();
+    if (download.disabled) return;
+    const lines = ["group,assessed,succeeded,critical"];
+    for (const group of groups) lines.push([group.id, ...fields(group).map(i => i.value)].join(","));
+    const file = new Blob([lines.join("\n") + "\n"], {type:"text/csv"});
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(file);
+    link.download = "retina-lab-pilot.csv";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+  };
+  window.addEventListener("pageshow", update);
+  update();
+</script>
+</body>
+</html>
