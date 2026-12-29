@@ -6,6 +6,7 @@ import re
 from . import DATA, ROOT
 
 BASE = {
+    "manifests/discovery/cycle3.sha256": "996eec1226daff7de4e88d32f930d42d0fcdcab74b37d8d74726140a09d10531",
     "docs/consultation/edition-1.sha256": "1e08f0d5af72a8974f6e827c5558bd9f49dd9c8fcdbe137f00b340e354ca6a52",
     "manifests/discovery/cycle2.sha256": "6dd3a1ec6944efe04325d0efafd232b473f5d3995e8f7e253488383f88f30fa9",
     "manifests/discovery/release.sha256": "322c017ebef6b1d8480e62c55b1a6b89eed2a367b0dcac54b430405f87028a42",
@@ -168,5 +169,40 @@ def cycle_three(previous, lines):
     return previous | entries
 
 
-def updates():
+def cycle_three_edition():
     return cycle_three(edition_one(), (DATA / "cycle3.sha256").read_text().splitlines())
+
+
+C4_REPLACE = {
+    "retina_discovery/catalog.py", "retina_discovery/revision.py",
+    "retina_matrix/release.py", "tests/discovery/test_cycle3.py",
+}
+C4_AUDIT_DOCUMENTS = {"docs/discovery/cycle4/Summary-for-Daniel.pt-BR.pdf"}
+C4_ADD = C4_AUDIT_DOCUMENTS | {
+    "docs/discovery/CYCLE4_PREREG.md", "docs/discovery/VERIFY_CYCLE4.md",
+    "manifests/discovery/cycle4/g4_protocol.json", "manifests/discovery/cycle4/g6_protocol.json",
+    "manifests/discovery/cycle4/prereg_bench.json",
+    "retina_discovery/c4_common.py", "retina_discovery/c4_inputs.py",
+    "retina_discovery/c4_g4_ambient.py", "retina_discovery/c4_g6_external.py",
+    "retina_discovery/c4_prereg_bench.py",
+    "tests/cycle4/test_g4.py", "tests/cycle4/test_g6.py", "tests/cycle4/test_prereg.py",
+}
+
+
+def cycle_four(previous, lines):
+    if not C4_REPLACE.issubset(previous) or C4_ADD.intersection(previous):
+        raise ValueError("Unexpected pre-cycle four inventory")
+    entries = {}
+    for line in lines:
+        checksum, name = line.split("  ", 1)
+        if (not re.fullmatch("[0-9a-f]{64}", checksum) or name in entries
+                or name not in C4_REPLACE | C4_ADD):
+            raise ValueError(f"Invalid cycle four entry for {name}")
+        entries[name] = checksum
+    if entries.keys() != C4_REPLACE | C4_ADD:
+        raise ValueError("Incomplete cycle four receipt")
+    return previous | entries
+
+
+def updates():
+    return cycle_four(cycle_three_edition(), (DATA / "cycle4.sha256").read_text().splitlines())

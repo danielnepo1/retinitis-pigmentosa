@@ -1,0 +1,367 @@
+{
+  "CALIBRADO": 0,
+  "clinical_n": 0,
+  "generator": "PCG64",
+  "history": {
+    "class": "BLOCKED",
+    "eligible": 0,
+    "screened": 16
+  },
+  "id": "C4-F1-v1",
+  "ledger": [
+    {
+      "class": "BLOCKED",
+      "id": "G4"
+    },
+    {
+      "class": "BLOCKED",
+      "id": "G6"
+    },
+    {
+      "class": "BLOCKED",
+      "id": "D02"
+    },
+    {
+      "class": "BLOCKED",
+      "id": "Chen S02"
+    },
+    {
+      "class": "BLOCKED",
+      "id": "OCT-980"
+    },
+    {
+      "class": "REFUTED",
+      "id": "D01"
+    },
+    {
+      "class": "F2",
+      "id": "D03"
+    },
+    {
+      "class": "HYPOTHESIS",
+      "id": "C3-H01"
+    }
+  ],
+  "protocols": {
+    "g4_protocol": "2992807ed6c87a98dc0286e4b5aa83544b8a9c3ab582b46e8090aa133befeedb",
+    "g6_protocol": "da7e268102866bdba4eda8b8e628f040e3076793b33cc002b3df41c35d556c33"
+  },
+  "scenarios": [
+    {
+      "class": "F1",
+      "expected": "REFUTED_AMBIENT_ARTIFACT",
+      "gate": "G4",
+      "observed": "REFUTED_AMBIENT_ARTIFACT",
+      "primary": {
+        "1/10": {
+          "D": 0.01096165,
+          "Gnat2": -0.0013397,
+          "S": 0.0
+        },
+        "1/20": {
+          "D": 0.01096165,
+          "Gnat2": -0.0013397,
+          "S": 0.0
+        },
+        "1/50": {
+          "D": 0.01096165,
+          "Gnat2": -0.0013397,
+          "S": 0.0
+        },
+        "raw": {
+          "D": 0.26045882,
+          "Gnat2": -0.25083687,
+          "S": 0.0
+        }
+      },
+      "reason": "EXPOSURE_DEPENDENT",
+      "scenario": "rod_bleed",
+      "source": "F1 synthetic",
+      "true_adjusted_S": 0,
+      "worst": {
+        "blank_residual": 0.0,
+        "class_retention": 0.7,
+        "doublet_rate": 0.0,
+        "false_removal": 0.0,
+        "identity_error": 0.0,
+        "qc_retention": 1.0
+      }
+    },
+    {
+      "class": "F1",
+      "expected": "REFUTED_AMBIENT_ARTIFACT",
+      "gate": "G4",
+      "observed": "REFUTED_AMBIENT_ARTIFACT",
+      "primary": {
+        "1/10": {
+          "D": 0.00363354,
+          "Gnat2": -0.00477768,
+          "S": 0.0
+        },
+        "1/20": {
+          "D": 0.00363354,
+          "Gnat2": -0.00477768,
+          "S": 0.0
+        },
+        "1/50": {
+          "D": 0.00363354,
+          "Gnat2": -0.00477768,
+          "S": 0.0
+        },
+        "raw": {
+          "D": -0.32930145,
+          "Gnat2": -0.28917564,
+          "S": -0.92599942
+        }
+      },
+      "reason": "EXPOSURE_DEPENDENT",
+      "scenario": "comparator_bleed",
+      "source": "F1 synthetic",
+      "true_adjusted_S": 0,
+      "worst": {
+        "blank_residual": 0.0,
+        "class_retention": 0.7,
+        "doublet_rate": 0.0,
+        "false_removal": 0.0,
+        "identity_error": 0.0,
+        "qc_retention": 1.0
+      }
+    },
+    {
+      "class": "F1",
+      "expected": "PASS_SELECTIVE_RETAINED",
+      "gate": "G4",
+      "observed": "PASS_SELECTIVE_RETAINED",
+      "primary": {
+        "1/10": {
+          "D": 0.33588221,
+          "Gnat2": -1.05814193,
+          "S": -1.07739941
+        },
+        "1/20": {
+          "D": 0.3388877,
+          "Gnat2": -1.06826164,
+          "S": -1.08807073
+        },
+        "1/50": {
+          "D": 0.34466935,
+          "Gnat2": -1.08752352,
+          "S": -1.10829108
+        },
+        "raw": {
+          "D": 0.3290267,
+          "Gnat2": -1.03265598,
+          "S": -1.04945373
+        }
+      },
+      "reason": "STABLE_ACROSS_GRID",
+      "scenario": "selective",
+      "source": "F1 synthetic",
+      "true_adjusted_S": -1,
+      "worst": {
+        "blank_residual": 0.0,
+        "class_retention": 0.7,
+        "doublet_rate": 0.0,
+        "false_removal": 0.0,
+        "identity_error": 0.0,
+        "qc_retention": 1.0
+      }
+    },
+    {
+      "class": "F1",
+      "expected": "INDETERMINATE_NONIDENTIFIABLE",
+      "gate": "G4",
+      "observed": "INDETERMINATE_NONIDENTIFIABLE",
+      "primary": {
+        "1/10": {
+          "D": 0.39418798,
+          "Gnat2": -1.21036665,
+          "S": -1.22239242
+        },
+        "1/20": {
+          "D": 0.39418798,
+          "Gnat2": -1.21036665,
+          "S": -1.22239242
+        },
+        "1/50": {
+          "D": 0.39418798,
+          "Gnat2": -1.21036665,
+          "S": -1.22239242
+        },
+        "raw": {
+          "D": 0.52783744,
+          "Gnat2": -1.34401611,
+          "S": -1.22239242
+        }
+      },
+      "reason": "COMPOSITION_RIVAL",
+      "scenario": "composition",
+      "source": "F1 synthetic",
+      "true_adjusted_S": -1.22239242,
+      "worst": {
+        "blank_residual": 0.0,
+        "class_retention": 0.6666666666666666,
+        "doublet_rate": 0.0,
+        "false_removal": 0.0,
+        "identity_error": 0.0,
+        "qc_retention": 1.0
+      }
+    },
+    {
+      "class": "F1",
+      "expected": "BLOCKED_INPUT_INCOMPLETE",
+      "gate": "G4",
+      "observed": "BLOCKED_INPUT_INCOMPLETE",
+      "reason": "LABEL_CONFLICT",
+      "scenario": "swap",
+      "source": "F1 synthetic"
+    },
+    {
+      "class": "F1",
+      "expected": "BLOCKED_INPUT_INCOMPLETE",
+      "gate": "G4",
+      "observed": "BLOCKED_INPUT_INCOMPLETE",
+      "reason": "DOUBLET_EXCESS",
+      "scenario": "doublets",
+      "source": "F1 synthetic"
+    },
+    {
+      "class": "F1",
+      "expected": "BLOCKED_INPUT_INCOMPLETE",
+      "gate": "G4",
+      "observed": "BLOCKED_INPUT_INCOMPLETE",
+      "reason": "CIRCULAR_LABEL",
+      "scenario": "circular",
+      "source": "F1 synthetic"
+    },
+    {
+      "class": "F1",
+      "expected": "BLOCKED_INPUT_INCOMPLETE",
+      "gate": "G4",
+      "observed": "BLOCKED_INPUT_INCOMPLETE",
+      "reason": "LIBRARY_OR_PAIRING",
+      "scenario": "missing",
+      "source": "F1 synthetic"
+    },
+    {
+      "class": "F1",
+      "expected": "BLOCKED_INPUT_INCOMPLETE",
+      "gate": "G4",
+      "observed": "BLOCKED_INPUT_INCOMPLETE",
+      "reason": "CHECKSUM",
+      "scenario": "tampered",
+      "source": "F1 synthetic"
+    },
+    {
+      "class": "F1",
+      "expected": "BLOCKED_INPUT_INCOMPLETE",
+      "gate": "G4",
+      "observed": "BLOCKED_INPUT_INCOMPLETE",
+      "reason": "FEATURE_MISMATCH",
+      "scenario": "features",
+      "source": "F1 synthetic"
+    },
+    {
+      "D": 0.3196584,
+      "S": -1.0,
+      "class": "F1",
+      "composition_rival": false,
+      "expected": "REPLICATED_SELECTIVITY",
+      "gate": "G6",
+      "observed": "REPLICATED_SELECTIVITY",
+      "ordering_agrees": true,
+      "precision_passed": true,
+      "scenario": "selective",
+      "source": "F1 synthetic",
+      "true_S": -1
+    },
+    {
+      "D": 0.0,
+      "S": 0.0,
+      "class": "F1",
+      "composition_rival": false,
+      "expected": "REFUTED_MINIMUM",
+      "gate": "G6",
+      "observed": "REFUTED_MINIMUM",
+      "ordering_agrees": true,
+      "precision_passed": true,
+      "scenario": "null",
+      "source": "F1 synthetic",
+      "true_S": 0
+    },
+    {
+      "D": 0.39105416,
+      "S": -1.22239242,
+      "class": "F1",
+      "composition_rival": true,
+      "expected": "INDETERMINATE_NONIDENTIFIABLE",
+      "gate": "G6",
+      "observed": "INDETERMINATE_NONIDENTIFIABLE",
+      "ordering_agrees": true,
+      "precision_passed": true,
+      "scenario": "composition",
+      "source": "F1 synthetic",
+      "true_S": -1.22239242
+    },
+    {
+      "D": 0.1598292,
+      "S": -0.5,
+      "class": "F1",
+      "composition_rival": false,
+      "expected": "INDETERMINATE_NONIDENTIFIABLE",
+      "gate": "G6",
+      "observed": "INDETERMINATE_NONIDENTIFIABLE",
+      "ordering_agrees": true,
+      "precision_passed": false,
+      "scenario": "heterogeneous",
+      "source": "F1 synthetic",
+      "true_S": -0.5
+    },
+    {
+      "class": "F1",
+      "expected": "BLOCKED_INPUT_INCOMPLETE",
+      "gate": "G6",
+      "observed": "BLOCKED_INPUT_INCOMPLETE",
+      "reason": "UNDERPOWERED",
+      "scenario": "underpowered",
+      "source": "F1 synthetic"
+    },
+    {
+      "class": "F1",
+      "expected": "BLOCKED_INPUT_INCOMPLETE",
+      "gate": "G6",
+      "observed": "BLOCKED_INPUT_INCOMPLETE",
+      "reason": "SEX_BALANCE",
+      "scenario": "sex",
+      "source": "F1 synthetic"
+    },
+    {
+      "class": "F1",
+      "expected": "BLOCKED_INPUT_INCOMPLETE",
+      "gate": "G6",
+      "observed": "BLOCKED_INPUT_INCOMPLETE",
+      "reason": "BIAS_BOUND",
+      "scenario": "bias",
+      "source": "F1 synthetic"
+    },
+    {
+      "class": "F1",
+      "expected": "BLOCKED_INPUT_INCOMPLETE",
+      "gate": "G6",
+      "observed": "BLOCKED_INPUT_INCOMPLETE",
+      "reason": "CIRCULAR_OR_UNKNOWN_MARKER",
+      "scenario": "circular",
+      "source": "F1 synthetic"
+    },
+    {
+      "class": "F1",
+      "expected": "BLOCKED_INPUT_INCOMPLETE",
+      "gate": "G6",
+      "observed": "BLOCKED_INPUT_INCOMPLETE",
+      "reason": "CHECKSUM",
+      "scenario": "tampered",
+      "source": "F1 synthetic"
+    }
+  ],
+  "seed": 401839
+}

@@ -76,6 +76,23 @@ def dossier():
                 single_cell_sources=sources)
 
 
+def preregistration():
+    """Read only reviewed aggregates. The public panel never runs a matrix reader."""
+    from .c4_common import G4, G6, LOCKS
+    record = read("cycle4/prereg_bench")
+    states = {row["id"]: row["class"] for row in record["ledger"]}
+    check(G4["gate"] == G6["gate"] == "BLOCKED" and record["protocols"] == LOCKS
+          and record["clinical_n"] == record["CALIBRADO"] == 0
+          and record["history"] == {"class": "BLOCKED", "screened": 16, "eligible": 0}
+          and states == {"G4": "BLOCKED", "G6": "BLOCKED", "D01": "REFUTED", "D02": "BLOCKED",
+                         "Chen S02": "BLOCKED", "OCT-980": "BLOCKED", "D03": "F2", "C3-H01": "HYPOTHESIS"}
+          and len(states) == len(record["ledger"])
+          and {row["gate"] for row in record["scenarios"]} == {"G4", "G6"}
+          and all(row["class"] == "F1" and row["observed"] == row["expected"]
+                  for row in record["scenarios"]), "Cycle 4 pre-registration mismatch")
+    return record
+
+
 def panel():
     from .structure import load
     from .cycle3 import review
@@ -86,5 +103,6 @@ def panel():
                   pmids=q["pmids"])
         for key, q in registry()["questions"].items()
     }
-    return dict(**public, cycle3=review(public, questions), questions=questions, network=network.build(), structure=load(),
+    return dict(**public, cycle3=review(public, questions), cycle4=preregistration(),
+                questions=questions, network=network.build(), structure=load(),
                 design=design.analyze(), priorities=priorities.rank(), weights=priorities.WEIGHTS)

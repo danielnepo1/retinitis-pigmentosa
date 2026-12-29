@@ -61,7 +61,7 @@ class Boundaries(unittest.TestCase):
 
     def test_overlay_is_closed_and_preserves_every_prior_record(self):
         old = revision.edition_one()
-        new = revision.updates()
+        new = revision.cycle_three_edition()
         self.assertEqual(new.keys() - old.keys(), revision.C3_ADD)
         for name in old.keys() - revision.C3_REPLACE:
             self.assertEqual(old[name], new[name])

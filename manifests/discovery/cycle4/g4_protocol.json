@@ -1,0 +1,70 @@
+{
+  "id": "C4-G4-v1",
+  "base": "5463bc88d38e5bd947fa8e6dccdcd82361058c1c",
+  "gate": "BLOCKED",
+  "clinical_n": 0,
+  "scope": "Pre-aggr audit of exposed GSE183206. No independent replication. F1 fixtures use a disjoint namespace.",
+  "design": {"species": "mouse", "age": "P21", "tissue": "retina", "unit": "one animal per library"},
+  "libraries": [
+    {"library_id": "rd10_1_M", "gsm": "GSM5553304", "srx": "SRX11985218", "tag": 1, "genotype": "rd10", "sex": "M"},
+    {"library_id": "rd10_2_F", "gsm": "GSM5553305", "srx": "SRX11985219", "tag": 2, "genotype": "rd10", "sex": "F"},
+    {"library_id": "wt_3_M", "gsm": "GSM5553306", "srx": "SRX11985216", "tag": 3, "genotype": "WT", "sex": "M"},
+    {"library_id": "wt_4_F", "gsm": "GSM5553307", "srx": "SRX11985217", "tag": 4, "genotype": "WT", "sex": "F"}
+  ],
+  "input": {
+    "seal": "Independent SHA-256 of input.json, which pins every component by relative path and SHA-256",
+    "fields": ["series", "design", "libraries", "reference_sha256", "format", "files"],
+    "formats": ["h5", "mtx", "mtx.gz"],
+    "required_matrices": ["raw_feature_bc_matrix", "filtered_feature_bc_matrix"],
+    "optional_matrix": "negative_feature_bc_matrix",
+    "layout": "library_id/stem.h5 (10x v3 CSC) or library_id/stem/{matrix.mtx,features.tsv,barcodes.tsv} with optional uniform .gz",
+    "features": "Gene Expression only, ordered ID, symbol, type identical everywhere, unique IDs. Required IDs from cycle3/singlecell.json feature_ids.",
+    "aggr.csv": ["library_id", "molecule_h5"],
+    "barcodes.csv": ["library_id", "original", "combined"],
+    "labels.csv": ["combined", "identity", "clean_positive", "basis"],
+    "labels": "Optional, exhaustive if present. Independent identity rod/cone/other/doublet, clean_positive 0/1, basis orthogonal. No outcome-derived calls.",
+    "map": "All called barcodes exactly once. Same 16 DNA bases, -1 to -tag. Standardized aggr rows in tag order with library_id/molecule_info.h5."
+  },
+  "genes": {"rod": ["Gnat1", "Cnga1", "Pde6a"], "cone": ["Gnat2", "Cnga3", "Pde6c"]},
+  "markers": {
+    "primary": {"rod": [["Nrl"], ["Nr2e3"], ["Gngt1"]], "cone": [["Arr3"], ["Rxrg"], ["Opn1mw", "Opn1sw"]]},
+    "alternate": {"rod": [["Nrl"], ["Nr2e3"]], "cone": [["Gngt2"], ["Pde6h"], ["Cngb3"]]}
+  },
+  "votes": 2,
+  "rules": ["primary", "alternate", "agreement"],
+  "selection": "Exclude all six outcome rows before QC, empty selection, profile, exposure, doublet detection and classification. Remove mixed, cross-rule conflict and independent doublets.",
+  "qc": {
+    "genes_min": 200, "umi_min": 500, "mitochondrial_max": "1/10", "retention_min": "7/10",
+    "doublet_max": "1/10", "identity_error_max": "1/10", "cells_min": 20, "pool_umi_min": 10000,
+    "each_target_min": 20, "class_retention_min": "3/5"
+  },
+  "ambient": {
+    "empty_umi_range": [10, 100], "empties_min": 100, "empty_pool_min": 3000,
+    "sentinel": {"cone": "Gngt1", "rod": "Arr3"}, "sentinel_frequency_min": "1/200",
+    "estimator": "Within library pooled uncalled empty non-target frequencies. Fraction = sentinel / (non-target depth x empty frequency). No endpoint fit or subtraction.",
+    "fraction_caps": ["1/50", "1/20", "1/10"],
+    "adjustment": "Re-pool same calls after restriction at each cap, keeping raw for the paired baseline.",
+    "positive_min_per_class": 20, "false_removal_max": "1/10",
+    "blank_min": 40, "blank_umi_min": 500, "blank_residual_max": "1/20",
+    "controls": "Per library, rule, class and cap. Removed clean positives / all clean positives. Passing independent blank droplets / all blanks. Missing or failed controls preclude a verdict."
+  },
+  "contrast": "Exact Fractions within sex, equal animal weights. S = cone Gnat2 log2 shift minus mean of Cnga3 and Pde6c shifts. D = rod minus cone mean log2 fraction shifts, all-UMI denominators.",
+  "limits": {
+    "S_max": -0.5, "Gnat2_max": -0.25, "null_abs_max": 0.1, "ordering_band": 0.1,
+    "drift_max": 0.2, "dilution_min": 0.15, "exposed_difference_min": 0.15,
+    "composition_shift_min": 0.15, "mixture_fit_max": 0.1, "stratum_min": 5
+  },
+  "decision": {
+    "blocked": "BLOCKED_INPUT_INCOMPLETE",
+    "abstain": "INDETERMINATE_NONIDENTIFIABLE",
+    "pass": "PASS_SELECTIVE_RETAINED",
+    "artifact": "REFUTED_AMBIENT_ARTIFACT"
+  },
+  "precedence": [
+    "Invalid inputs, coverage, doublet or identity failures block. Inadequate adjustment retention, controls, uninformative tracer or rival fits abstain.",
+    "Rival: large cone-share shift with differential exposure or shifted Opn1mw-only share with inadequate strata or WT reweighting fitting S within tolerance.",
+    "Pass only if every raw and adjusted sex pair and rule meets both negative limits and aggregate S and D each span at most drift_max with one D ordering.",
+    "Artifact requires raw S meeting its negative limit or raw Gnat2 dilution, excess rd10 exposure and adjusted S and Gnat2 within null band in every pair and rule.",
+    "Otherwise abstain. No biological verdict or status change."
+  ]
+}

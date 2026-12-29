@@ -33,7 +33,7 @@ def file_hash(path):
 
 
 def make_index():
-    from retina_discovery.revision import C3_AUDIT_DOCUMENTS
+    from retina_discovery.revision import C3_AUDIT_DOCUMENTS, C4_AUDIT_DOCUMENTS
     from retina_lab.core.identity import environment
     import scipy
     import numpy
@@ -66,7 +66,7 @@ def make_index():
                 + list((ROOT / "manifests/discovery").rglob("*.csv"))
                 + list((ROOT / "manifests/discovery/base").glob("*.txt"))
                 + list((ROOT / "docs/discovery").rglob("*.md"))
-                + [ROOT / name for name in C3_AUDIT_DOCUMENTS]
+                + [ROOT / name for name in C3_AUDIT_DOCUMENTS | C4_AUDIT_DOCUMENTS]
                 + list((ROOT / "retina_origins").glob("*.py"))
                 + list((ROOT / "manifests/origins").glob("*.json"))
                 + list((ROOT / "manifests/origins").glob("*.csv"))
