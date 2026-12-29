@@ -6,6 +6,8 @@ Open the [homepage](http://127.0.0.1:3000/) after following the [repository setu
 
 - A visitor can open [everyday vision](http://127.0.0.1:3000/#vision), [genetics](http://127.0.0.1:3000/#genetics) or [treatment evidence](http://127.0.0.1:3000/#treatment). The drawing and street scenes are illustrations. The white ring points at a task. It does not estimate a visual field. The two microperimetry patterns are arithmetic examples.
 - A clinician can use **Present in clinic** from the homepage or **Present** on a guide. Use the arrow keys or buttons, then print a summary. Audio includes transcripts. Use **Accessibility** for contrast and larger text, and **About** to clear settings and bookmarks. Presentations, practice answers and scores never leave the browser.
+- Someone who reads large print, or listens to a relative, can use [the guides in large print](Large-print.html). Download the file and open it in a browser. It works offline, runs no scripts and prints each guide from a new page. It restates the three guides in shorter sentences. It is not part of the fixed pilot build.
+- Someone who has just been diagnosed can begin with [Start here](../start/README.md).
 - A researcher can open **Study numbers & original sources** for each trial or follow [Research](http://127.0.0.1:3000/#research) into the lab. The original [Matrix](http://127.0.0.1:3000/#anatomy), [Discovery](http://127.0.0.1:3000/#discovery), [Origins](http://127.0.0.1:3000/#origins), v1 and v2 remain available. The educational reader starts independently of their data APIs. Those tools are for research only.
 
 ### Scientific boundaries
@@ -27,7 +29,7 @@ python3 -B tests/consultation/browser.py
 python3 -B tests/matrix/browser.py
 ```
 
-Use the pinned Python environment and local Chromium with Playwright for the last two commands. Pass `--axe /path/to/axe.min.js` to the consultation browser check for automated accessibility checks. Keyboard, screen-reader and comprehension sessions with volunteers remain necessary. Automated checks can miss barriers.
+Use the pinned Python environment and local Chromium with Playwright for the last two commands. Pass `--axe /path/to/axe.min.js` to the consultation browser check for automated accessibility checks. Keyboard, screen-reader and comprehension sessions with volunteers remain necessary. Automated checks can miss barriers. [The accessibility review](ACCESSIBILITY.md) records reading length, contrast and print size, with proposed wording for the next edition.
 
 ## Implementation and release
 
