@@ -1,0 +1,9 @@
+{
+  "id": "D03-E3", "version": 1, "level": "F2", "eligible": false,
+  "exposure": "Post hoc. D03-E2 reorders the class panel shifts. Known E2 aggregate contrasts, class sizes and rule overlap. Local plan before cross-tabulation. No independent custody.",
+  "question": "Is the lost class ranking associated with including captures also called rods by the primary rule?",
+  "method": "Re-read authenticated filtered H5. Independently repeat primary, alternate and agreement class shifts, triple-marker context and selectivity using fixed E2 rules. Cross-tabulate the primary assignments of alternate cone captures by genotype. Partition extra cones into primary rod, mixed and unassigned. Test removals without relabeling.",
+  "sensitivity": "First restrict alternate cones to those not labeled primary rods. Second exclude both primary rods and primary mixed. Keep alternate rods fixed. Retain original E2 primary QC, floor 20 per animal, pooled positivity, gene definitions, equal-weight pseudobulks and denominators. Report both checks. Suppress any failed class. No pseudocounts or individual data.",
+  "prediction": "If primary-rod overlap alone is necessary for the positive alternate rod-minus-cone contrast, removing it will eliminate the positive sign. A positive sign after removal contradicts necessity in this arithmetic comparison. A sign reversal only localizes sensitivity to the selection rule. It cannot identify misclassification or cell identity.",
+  "basis": "singlecell_protocol.json, local E2 results and d03_sources.json", "seed": null
+}

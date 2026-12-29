@@ -1,0 +1,413 @@
+Retina Discovery Cycle 3 · 2026-12-28 UTC
+Local working tree only. No publication. Reference SHA baa4b3947c3aba157a94c667d43bb94c0d861bdf
+
+Patch apply --check and application on a clean archive PASS. All 55 files equal the reviewed working copies.
+Patched archive Discovery verification and 76 tests PASS.
+Primary checkout, 375 tests discovered, 369 passed, 6 external Matrix skips.
+Historical D03 and D03-E1 outputs match the pinned results byte for byte.
+E4 dual arithmetic and cmp PASS.
+
+=== baseline · selected command output ===
+baseline python3 -m retina_discovery verify
+baseline exit 0
+{
+  "D02": "BLOCKED",
+  "D03": "REPORTED",
+  "cone_checks_complete": false,
+  "conflicts": [],
+  "follow_ups": 6,
+  "history": 7,
+  "scope": "aggregate only",
+  "status": "PASS",
+  "study": "D01",
+  "topics": 40,
+  "verdict": "REFUTED"
+}
+inspection python3 -m retina_discovery inspect D03 --input ../inputs/GSE183206_aggr_filtered_counts_matrix.h5
+inspection exit 0
+l_sha256": "ff1ee5cd924ae2826559e5597dd34c4a5bbd946ceba0d6eced34317fe6bd5064",
+    "question_sha256": "370733b714dc76cdaf775bd965fd6c3702d4ca160afd9c72d00840532403bcae",
+    "scope": "exploratory",
+    "series": "GSE183206",
+    "study": "D03"
+  }
+}
+D03 python3 -m retina_discovery analyze D03 --input ../inputs/GSE183206_aggr_filtered_counts_matrix.h5
+D03 exit 0
+{
+          "Cnga1": -1.0239590137295629,
+          "Gnat1": -0.6802759765486428,
+          "Pde6a": -0.3163755771085839
+        },
+        "sex_check": "both negative",
+        "status": "available"
+      },
+      "rod_minus_cone": null
+    }
+  }
+}
+checkD03 cmp ../logs/D03.out manifests/discovery/d03_result.json
+checkD03 exit 0
+D03-E1 python3 -m retina_discovery analyze D03-E1 --input ../inputs/GSE183206_aggr_filtered_counts_matrix.h5
+D03-E1 exit 0
+"Arr3": 728,
+          "Opn1mw": 562,
+          "Opn1sw": 926,
+          "Rxrg": 24
+        }
+      },
+      "retained": {
+        "WT": 13889,
+        "rd10": 8834
+      },
+      "sex_check": "both negative",
+      "status": "available"
+    }
+  }
+}
+checkD03-E1 cmp ../logs/D03-E1.out manifests/discovery/selectivity.json
+checkD03-E1 exit 0
+review python3 scripts/d03_review.py --input ../inputs/GSE183206_aggr_filtered_counts_matrix.h5 --metadata ../inputs/GSE183206_series_matrix.txt.gz
+review exit 0
+PASS · D03 F2. Two input hashes, four aggregate flows, RNA contrasts and sensitivity checks.
+PASS · D03-E1 post hoc F2. Opposing markers, veto counts, gene shifts and selectivity.
+
+=== raw · selected command output ===
+python3 -m retina_discovery.c3_regional ../inputs | cmp - manifests/discovery/cycle3/regional.json
+regional exit 0
+
+python3 -m retina_discovery.c3_singlecell ../inputs | cmp - manifests/discovery/cycle3/singlecell.json
+singlecell exit 0
+
+python3 -m retina_discovery.c3_discordance ../inputs | cmp - manifests/discovery/cycle3/discordance.json
+discordance exit 0
+
+python3 -m retina_discovery.c3_bench  | cmp - manifests/discovery/cycle3/bench.json
+bench exit 0
+
+python3 -m retina_discovery.c3_scout --inputs ../inputs/scout
+scout exit 0
+{"runs": 693, "biosamples": 555, "rpe_labels": 9, "spatial_names_matched": 69, "raw_processed_list_sizes": [[18005, 11406], [22452, 13928]]}
+
+python3 scripts/c3_sources.py ../inputs
+sources exit 0
+{
+  "check": "PASS",
+  "study": "C3-A2",
+  "files_checked": 9,
+  "correction": "BLOCKED",
+  "sample_count": 4,
+  "run_count": 8,
+  "runs_per_sample": 2,
+  "archive_size_MB": 40035,
+  "fastq_bytes": 48704444185,
+  "s3_header": "cluster and gene",
+  "s11_rows": 401,
+  "Gnat2_author_avg_logFC": -0.6686912739761257,
+  "absent_from_s11": [
+    "Cnga3",
+    "Pde6c"
+  ]
+}
+
+python3 scripts/c3_bench_review.py
+benchreview exit 0
+PASS · five designs, exact ranks and collisions, 25 grids, nine precision rows, two blocked envelopes
+
+python3 scripts/c3_regional_review.py --input-dir ../inputs
+regreview exit 0
+{
+  "check": "PASS",
+  "max_absolute_difference": {
+    "CPM": 9.094947017729282e-13,
+    "other": 2.762113454624071e-15
+  },
+  "regional_span": 0.09886306647114321,
+  "four_group_span": 0.2701348713910337,
+  "omit_cell_range": [
+    0.0029762685900315143,
+    0.19574149131832524
+  ]
+}
+
+python3 scripts/c3_discordance_review.py ../inputs
+discreview exit 0
+without_primary_rods max discrepancy 2.3314683517128287e-15
+without_primary_rods_or_mixed max discrepancy 1.1102230246251565e-15
+
+
+=== final-run · selected command output ===
+python3 -m retina_english verify
+verifyenglish exit 0
+{"status": "PASS", "tables": 235, "rows": 164533}
+
+python3 -m retina_lab verify
+verifylab exit 0
+Historical Lab · PASS · A/B/C · equivalent summaries (atol 1e-10)
+Current Lab · PASS · identical trajectories and reanalyses · distinct code IDs
+
+python3 -m retina_matrix verify
+verifymatrix exit 0
+66d3d870a3f733b3f6ea5affeb26f0cc22297129b08049ff5cb2c8a"
+    },
+    {
+      "key": "tissue",
+      "status": "PASS",
+      "sha256": "b1c9fcefa40994e63c7548a9017eb1ffa1d489f02ee50e70af0b59a1178d795f"
+    },
+    {
+      "key": "progression",
+      "status": "PASS",
+      "sha256": "0b0cf6a4f251bb8b7327db2fd8111d0296b31ba23e275d9010c721a2b3cf2a05"
+    }
+  ]
+}
+
+python3 -m retina_origins verify
+verifyorigins exit 0
+{
+  "campaigns": 5,
+  "edges": 16,
+  "questions": 16,
+  "replay": "PASS",
+  "status": "PASS"
+}
+
+python3 -m retina_discovery verify
+verifydiscovery exit 0
+{
+  "D02": "BLOCKED",
+  "D03": "REPORTED",
+  "cone_checks_complete": false,
+  "conflicts": [],
+  "follow_ups": 6,
+  "history": 10,
+  "scope": "aggregate only",
+  "status": "PASS",
+  "study": "D01",
+  "topics": 40,
+  "verdict": "REFUTED"
+}
+
+python3 -m retina_discovery screen D02
+screen exit 0
+": [
+        -0.625,
+        -0.375
+      ],
+      "state": "BLOCKED"
+    },
+    "unit": "log2 contrast"
+  },
+  "retrieved_utc": "2026-12-26",
+  "sample_size_rule": null,
+  "scope": "Targeted metadata and methods review. Unverified prerequisites remain open. No outcome screening, exhaustive search or reservation.",
+  "status": "PROPOSED",
+  "study": "D02"
+}
+
+python3 -m retina_discovery sensitivity D03
+sensitivity exit 0
+0": {
+            "Arr3": 728,
+            "Opn1mw": 562,
+            "Opn1sw": 926,
+            "Rxrg": 24
+          }
+        },
+        "retained": {
+          "WT": 13889,
+          "rd10": 8834
+        },
+        "sex_check": "both negative",
+        "status": "available"
+      }
+    }
+  },
+  "scope": "stored exploratory aggregates",
+  "study": "D03"
+}
+
+python3 -m unittest discover -s tests/phase4 -v
+phase4 exit 0
+.test_reliability_and_repeat_requirements) ... ok
+test_ties_preserved (test_rush_contract.RushContract.test_ties_preserved) ... ok
+test_units_missing_quality_duplicates_window (test_rush_visits.VisitContract.test_units_missing_quality_duplicates_window) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.492s
+
+OK
+
+python3 -m unittest discover -s tests/phase5 -v
+phase5 exit 0
+k
+test_nulo_e_ausencia (test_transfer.Transferencia.test_nulo_e_ausencia) ... ok
+test_rotulo_externo_inacessivel (test_transfer.Transferencia.test_rotulo_externo_inacessivel) ... ok
+test_teste_publicado (test_transfer.Transferencia.test_teste_publicado) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.344s
+
+OK
+
+python3 -m unittest discover -s tests/phase5_ext -v
+phase5_ext exit 0
+a_ext.RNA.test_hto) ... ok
+test_piso (test_rna_ext.RNA.test_piso) ... ok
+test_quality (test_rna_ext.RNA.test_quality) ... ok
+test_reconstrucao_clrn1 (test_rna_ext.RNA.test_reconstrucao_clrn1) ... ok
+test_umi_and_mito (test_rna_ext.RNA.test_umi_and_mito) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.217s
+
+OK
+
+python3 -m unittest discover -s tests/lab -v
+lab exit 0
+est_position_weights_and_held_out (test_rho_lab.RhoTest.test_position_weights_and_held_out) ... ok
+test_reference_and_collapse (test_rho_lab.RhoTest.test_reference_and_collapse) ... ok
+test_scott_is_not_chen (test_rho_lab.RhoTest.test_scott_is_not_chen) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 1.282s
+
+OK
+
+python3 -m unittest discover -s tests/campaigns -v
+campaigns exit 0
+k
+test_abort_and_interrupt (test_series.SeriesTest.test_abort_and_interrupt) ... ok
+test_boundaries_and_atomicity (test_series.SeriesTest.test_boundaries_and_atomicity) ... ok
+test_cadence_and_recovery (test_series.SeriesTest.test_cadence_and_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 15.369s
+
+OK
+
+python3 -m unittest discover -s tests/matrix -v
+matrix exit 0
+st.test_missing_consensus_and_signed_error) ... ok
+test_partition_integrity (test_volumes.VolumesTest.test_partition_integrity) ... ok
+test_with_originals (test_volumes.VolumesTest.test_with_originals) ... skipped 'Defina OCT5K_ZIP e RASTI_ROOT.'
+
+----------------------------------------------------------------------
+Ran 102 tests in 18.948s
+
+OK (skipped=6)
+
+python3 -m unittest discover -s tests/origins -v
+origins exit 0
+est_derivatives_and_domain) ... ok
+test_equivalent_architectures_and_selective_input (test_origins.Synthetic.test_equivalent_architectures_and_selective_input) ... ok
+test_separate_states_and_clock (test_origins.Synthetic.test_separate_states_and_clock) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.905s
+
+OK
+
+python3 -m unittest discover -s tests/english -v
+english exit 0
+esult) ... ok
+test_table_losses_are_detected (test_edition.Edition.test_table_losses_are_detected) ... ok
+test_unambiguous_decisions_and_fields (test_edition.Edition.test_unambiguous_decisions_and_fields) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.847s
+
+OK
+{"status": "PASS", "tables": 235, "rows": 164533}
+
+python3 -m unittest discover -s tests/discovery -v
+discovery exit 0
+est_transfer.Transfer.test_replay_and_known_negative) ... ok
+test_scale_and_controls (test_transfer.Transfer.test_scale_and_controls) ... ok
+test_toy_training_rejected_by_real_forecast (test_transfer.Transfer.test_toy_training_rejected_by_real_forecast) ... ok
+
+----------------------------------------------------------------------
+Ran 76 tests in 1.804s
+
+OK
+
+python3 -m unittest discover -s tests/consultation -v
+consultation exit 0
+_counts_without_echoing_fields (test_pilot.PilotChecker.test_reject_invalid_rows_and_counts_without_echoing_fields) ... ok
+test_worksheet_matches_the_three_prompts_and_rubrics (test_pilot.PilotChecker.test_worksheet_matches_the_three_prompts_and_rubrics) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.612s
+
+OK
+
+python3 -m retina_matrix scientist audit energia-pulso --published
+energia-pulso exit 0
+ and instruments. No biological calibration.",
+  "evaluation_sha256": "39fd1a3040d63bdb91db86aee36b7f01a840d52c16be7212387a0a8c1ace7ec1",
+  "evidence": "F1",
+  "files": 5,
+  "id": "energia-pulso",
+  "notice": "Computational research · Not for clinical use",
+  "sha256": "336da432b8f0deab37d7abcf95bd3e023d8d842773e6fb395f947c8cad23cae9",
+  "status": "PASS"
+}
+
+python3 -m retina_matrix scientist audit estrutura-deriva --published
+estrutura-deriva exit 0
+d instruments. No biological calibration.",
+  "evaluation_sha256": "3b829e8e8ca611c423e50b4d76757151e58d626a80df11f427e96dafbbe750da",
+  "evidence": "F1",
+  "files": 5,
+  "id": "estrutura-deriva",
+  "notice": "Computational research · Not for clinical use",
+  "sha256": "7d567ac86f2d65439b2f3ebfda71aa115b0e94d3f64b16e1364a53f20fde4d20",
+  "status": "PASS"
+}
+
+python3 -m retina_matrix scientist audit glia-cruzada --published
+glia-cruzada exit 0
+w and instruments. No biological calibration.",
+  "evaluation_sha256": "f8b03f1e434bc60c84a046c06900e97667839fa4d1ed88c92bd740886131bc32",
+  "evidence": "F1",
+  "files": 5,
+  "id": "glia-cruzada",
+  "notice": "Computational research · Not for clinical use",
+  "sha256": "6f659c0d31401732c83c015371960d21a961e739a4042c82b8623fe7e596442e",
+  "status": "PASS"
+}
+
+python3 -m retina_matrix scientist audit rho-janela --published
+rho-janela exit 0
+dow and instruments. No biological calibration.",
+  "evaluation_sha256": "8272ab141ad4240f5031b793396b3fd5171c0ea087e89940371567dae815a9ad",
+  "evidence": "F1",
+  "files": 5,
+  "id": "rho-janela",
+  "notice": "Computational research · Not for clinical use",
+  "sha256": "b078f7a6b89d338c14000f966810ab2db6f455d0602e1d6069216daac739f6e5",
+  "status": "PASS"
+}
+
+python3 .claude/tools/retina_claims.py
+claims exit 0
+-study-analysis/counts.json
+MATCH      counts_base_publications     stated=18829 recomputed=18829  data/counts.json
+MATCH      counts_base_retractions      stated=9 recomputed=9  data/counts.json
+MATCH      counts_recruiting            stated=56 recomputed=56  data/counts.json
+MATCH      counts_with_results          stated=41 recomputed=41  data/counts.json
+
+sha256sum --quiet -c manifests/discovery/cycle3.sha256
+checksum exit 0
+
+
+=== ui-confirm · selected command output ===
+matrix browser exit 0
+OK mobile Canvas aggregates
+OK desktop WebGL aggregates
+consultation browser exit 0
+PASS hosted 320 px
+PASS hosted 1280 px
+PASS portable 320 px
+PASS portable 1280 px

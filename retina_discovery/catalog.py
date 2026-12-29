@@ -11,7 +11,10 @@ from . import composition, design, heterogeneity, network, priorities, selectivi
 from .history import read_history
 from .extract import extract
 
-HISTORY_HEAD = "11469fd144fa611c338b111b18c6d4d2cdfac93902d56be0b19f6318bd0580ef"
+CYCLE2_HEAD = "11469fd144fa611c338b111b18c6d4d2cdfac93902d56be0b19f6318bd0580ef"
+
+
+HISTORY_HEAD = "4f906588a0036d7592f9b51b1fbad636ade972517ca3608101b435276e3f3d69"
 
 
 def replay(rd10, p23h):
@@ -41,12 +44,16 @@ def verify_summary(prediction, result):
 def dossier():
     prediction, result = read("prediction"), read("result")
     verify_summary(prediction, result)
-    questions = read("questions") | {"D03": read("d03_question")}
+    questions = read("questions") | {"D03": read("d03_question"), "D04": read("cycle3/d04_question")}
     cells = read("d03_result")
     single_cell.verify(cells)
     sources = single_cell.sources()
     history = read_history(DATA / "history", expected_head=HISTORY_HEAD)
-    artifacts = {("D01", "FROZEN"): prediction, ("D01", result["verdict"]): result,
+    check(digest(history[6]) == CYCLE2_HEAD, "Historical decision chain mismatch")
+    regional = read("cycle3/regional")
+    source = {k: regional[k] for k in ("protocol_sha256", "inputs")}
+    artifacts = {("D04", "EXPLORATORY"): source, ("D04", "REPORTED"): regional,
+                 ("D01", "FROZEN"): prediction, ("D01", result["verdict"]): result,
                  ("D03", "EXPLORATORY"): sources, ("D03", "REPORTED"): cells}
     artifacts.update({(key, "PROPOSED"): q for key, q in questions.items()})
     check(len(history) == len(artifacts), "Incomplete decision history")
@@ -55,7 +62,7 @@ def dossier():
         check(event["question"] == questions[key]["qid"] and
               event["artifact"] == digest(artifacts[(key, status)]), "Unlinked decision")
         if status == "EXPLORATORY":
-            check(event["inputs"] == [sources["series"]], "Exploratory partition mismatch")
+            check(event["inputs"] == [sources["series"] if key == "D03" else "GSE203481"], "Exploratory partition mismatch")
         if status == "FROZEN":
             check(event["inputs"] == [prediction["train"]] and
                   event["targets"] == [prediction["test"]], "Partition mismatch")
@@ -71,6 +78,7 @@ def dossier():
 
 def panel():
     from .structure import load
+    from .cycle3 import review
     public = dossier()
     questions = {
         key: dict(title=q["pergunta"], rationale=q["motivo"], evidence=q["evidencia"],
@@ -78,5 +86,5 @@ def panel():
                   pmids=q["pmids"])
         for key, q in registry()["questions"].items()
     }
-    return dict(**public, questions=questions, network=network.build(), structure=load(),
+    return dict(**public, cycle3=review(public, questions), questions=questions, network=network.build(), structure=load(),
                 design=design.analyze(), priorities=priorities.rank(), weights=priorities.WEIGHTS)

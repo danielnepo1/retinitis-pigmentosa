@@ -1,0 +1,113 @@
+{
+  "id": "C3-SOURCES",
+  "version": 1,
+  "retrieved_utc": "2026-12-28",
+  "source": "PubMed get_articles, 15 PMIDs, max_nested_results 3. Abstracts checked for scope. Abstract text and article rights remain with the sources.",
+  "records": [
+    {
+      "pmid": "36454759",
+      "title": "Transcriptional control of cone photoreceptor diversity by a thyroid hormone receptor.",
+      "doi": "10.1073/pnas.2209884119",
+      "abstract_utf8_sha256": "03b2b5cd9490315e547d0017aea4d9bdb1f5bd12e3ee6d7eee6d480e7d45016a",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36454759/"
+    },
+    {
+      "pmid": "35413909",
+      "title": "Single-cell RNA sequencing of the retina in a model of retinitis pigmentosa reveals early responses to degeneration in rods and cones.",
+      "doi": "10.1186/s12915-022-01280-9",
+      "abstract_utf8_sha256": "a2437320d9539e9f04039a665c62fc21a034a7dcc534cba92b5853d26a1c2bb1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35413909/"
+    },
+    {
+      "pmid": "25957687",
+      "title": "Rod-derived cone viability factor promotes cone survival by stimulating aerobic glycolysis.",
+      "doi": "10.1016/j.cell.2015.03.023",
+      "abstract_utf8_sha256": "9cc378a26b6122b5110cf918a8d1f2fa1a32973eb75c64dcd731fab1a50dd705",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25957687/"
+    },
+    {
+      "pmid": "36736930",
+      "title": "Reduced inspired oxygen decreases retinal superoxide radicals and promotes cone function and survival in a model of retinitis pigmentosa.",
+      "doi": "10.1016/j.freeradbiomed.2023.01.021",
+      "abstract_utf8_sha256": "145f265841f5aed28c85b5590d34d3f1bd30d37673355475b2e8b303a842d6b0",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36736930/"
+    },
+    {
+      "pmid": "27050517",
+      "title": "Two-Step Reactivation of Dormant Cones in Retinitis Pigmentosa.",
+      "doi": "10.1016/j.celrep.2016.03.022",
+      "abstract_utf8_sha256": "554e1d1401f03266fa97f085315aa9180f880b62e73210aa0c6f2eabfc3c3e43",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27050517/"
+    },
+    {
+      "pmid": "20576849",
+      "title": "Genetic reactivation of cone photoreceptors restores visual responses in retinitis pigmentosa.",
+      "doi": "10.1126/science.1190897",
+      "abstract_utf8_sha256": "c48823864a6babf3cdf25a71a75c253f0d3e9dfe4f117927ba9cb61f4475ad1f",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20576849/"
+    },
+    {
+      "pmid": "26139610",
+      "title": "Microglial phagocytosis of living photoreceptors contributes to inherited retinal degeneration.",
+      "doi": "10.15252/emmm.201505298",
+      "abstract_utf8_sha256": "b1c1fec6d4823c557b247d53dad5246c3907a2b94a75a514b559ce6150178c19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26139610/"
+    },
+    {
+      "pmid": "31209071",
+      "title": "C3- and CR3-dependent microglial clearance protects photoreceptors in retinitis pigmentosa.",
+      "doi": "10.1084/jem.20190009",
+      "abstract_utf8_sha256": "6b11108c04aaed8304c58e89a470b09e2c41ffc8d5c9b075f3db88b390bd341f",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31209071/"
+    },
+    {
+      "pmid": "40133314",
+      "title": "Restoration of retinal regenerative potential of Müller glia by disrupting intercellular Prox1 transfer.",
+      "doi": "10.1038/s41467-025-58290-8",
+      "abstract_utf8_sha256": "72196d1590d7db06f4b93f4dd6a7540a30963c6614fb60838006b7b60a629bfc",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40133314/"
+    },
+    {
+      "pmid": "37991486",
+      "title": "ROM1 is redundant to PRPH2 as a molecular building block of photoreceptor disc rims.",
+      "doi": "10.7554/eLife.89444",
+      "abstract_utf8_sha256": "2d87c6fb15080da329a09a8c522697b09a82d506054ef620deb3faaa52bf8d22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37991486/"
+    },
+    {
+      "pmid": "38773095",
+      "title": "Ciliary tip actin dynamics regulate photoreceptor outer segment integrity.",
+      "doi": "10.1038/s41467-024-48639-w",
+      "abstract_utf8_sha256": "7ae6059eb419a7f7c61608d1f69cf167f7302b1814da9b99c53e993b16ebe064",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38773095/"
+    },
+    {
+      "pmid": "30514708",
+      "title": "Coupling of Human Rhodopsin to a Yeast Signaling Pathway Enables Characterization of Mutations Associated with Retinal Disease.",
+      "doi": "10.1534/genetics.118.301733",
+      "abstract_utf8_sha256": "a0ce46960353bdd9ee10d4431e2a08612d404ec886d5ae838d1fa7be6766bece",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30514708/"
+    },
+    {
+      "pmid": "42525778",
+      "title": "A comprehensive map of missense trafficking variants in rhodopsin and their response to pharmacologic correction.",
+      "doi": "10.1126/sciadv.aef3518",
+      "abstract_utf8_sha256": "76ddb2badf4b0b67cb90551cdad7a6dc3dde2f8a18c20de0ad9469d3c4be24b9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42525778/"
+    },
+    {
+      "pmid": "39207297",
+      "title": "Multimodal High-Resolution Imaging in Retinitis Pigmentosa: A Comparison Between Optoretinography, Cone Density, and Visual Sensitivity.",
+      "doi": "10.1167/iovs.65.10.45",
+      "abstract_utf8_sha256": "7599ae6210ee47157ef5740acb79f28b1ffb3b55b6faa1d5b162f7606e7c468e",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39207297/"
+    },
+    {
+      "pmid": "39060177",
+      "title": "Retinoic Acid-Dependent Loss of Synaptic Output from Bipolar Cells Impairs Visual Information Processing in Inherited Retinal Degeneration.",
+      "doi": "10.1523/JNEUROSCI.0129-24.2024",
+      "abstract_utf8_sha256": "13c80932b318b5c4ccd89bcbbd0e4a162f05ac1ac413ba50df261c1c8eff33af",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39060177/"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "D03-E2",
+  "version": 1,
+  "locked_utc": "2026-12-28T05:58:13Z",
+  "base": "baa4b3947c3aba157a94c667d43bb94c0d861bdf",
+  "level": "F2",
+  "scope": "post hoc, uncorrected, no reserve, clinical_n = 0",
+  "exposure": "D03 and E1 results, papers, H5 layout, gene names and IDs known. Rules set locally before opening alternate labels, overlaps, context or their estimates. No independent timestamp.",
+  "input": "manifests/discovery/d03_sources.json",
+  "input_sha256": "69560564ec5df9eba484ac518d91f6d4512f8ed8e6251744a359d7fc7a0b7ed9",
+  "rights": "Public GEO access under NCBI policies https://www.ncbi.nlm.nih.gov/home/about/policies/ . No separate dataset license inferred. No input redistribution.",
+  "replay": "Replicate D03 and D03-E1 using historical protocols. Require exact discrete and null agreement, absolute error <= 1e-12 for log2 estimates.",
+  "estimand": "As in D03 primary and D03-E1. Equal weight per animal, rd10 minus WT, P21, sex order M F in each arm. Two retinas pooled per animal, one library. Four libraries required. No imputation, pseudocount, cell-level interval, significance test or tuning.",
+  "genes": {
+    "rod": ["Gnat1", "Cnga1", "Pde6a"],
+    "cone": ["Gnat2", "Cnga3", "Pde6c"]
+  },
+  "qc": "D03 primary. Exclude six outcomes from QC, >=200 other detected genes, <=10% mitochondrial. Each class requires >=20 captures in each library and positive counts for each pooled class outcome in each. Scale by total UMIs. Failure suppresses that class and difference.",
+  "alternate": {
+    "rod": ["Nrl", "Nr2e3"],
+    "cone": ["Gngt2", "Pde6h", "Cngb3"],
+    "votes_required": 2,
+    "rule": "Each detected marker votes once. Mixed if both criteria, abstain on mixed or neither. No retraining. Record class retention, QC failures, coverage, overlap with primary and estimates. These RNA proxies may shift with the outcome."
+  },
+  "agreement": "Also score the same-class intersection of primary and alternate assignments with identical QC and floors. Keep any mixed assignment mixed and unassign other disagreement.",
+  "context": {
+    "markers": ["Glul", "Rlbp1", "Slc1a3"],
+    "rule": "Primary QC, all three markers detected, no photoreceptor exclusions. Tabulate total, intersection with primary labels and number detecting each target, Gngt1 and Nrl by group, plus number of libraries meeting the 20-capture floor. Descriptive only. This possible off-class context cannot estimate background or validate purity."
+  },
+  "discriminator": "Loss or reversal of the negative cone S in covered alternative labels would challenge portability of that sign across definitions here. Reduced coverage leaves it undetermined. Persistence cannot establish specificity. No change to D03 robustness labels.",
+  "correction": "BLOCKED. No empty droplets or orthogonal labels in these inputs. No adjusted estimates or doublet calls.",
+  "seed": null
+}

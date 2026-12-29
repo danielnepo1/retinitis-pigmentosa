@@ -1,0 +1,137 @@
+{
+  "study": "C3-R1",
+  "version": 1,
+  "level": "F2",
+  "clinical_n": 0,
+  "eligible": false,
+  "protocol_sha256": "170831f8881fa42ff63b372593375637e58cacf78d80b283986b1306b1d02b33",
+  "inputs": [
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE203nnn/GSE203481/soft/GSE203481_family.soft.gz",
+      "bytes": 22440,
+      "sha256": "f98d47097d3552c62e5e2eb3f16c62fcea97fb5cfcfd94dd022ee1cde0d381d5"
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE203nnn/GSE203481/suppl/GSE203481_sc_Cone_RNAseq_CPM_for_GEO.csv.gz",
+      "bytes": 12541444,
+      "sha256": "ba0dc8c3f9c6fe1719cf18d0a0da8fc14a3810bc810ca61090ec2279c3ced07d"
+    }
+  ],
+  "unit": "P21 control cone, SMART-Seq v4 CPM",
+  "animal_n": null,
+  "SOFT_samples": 438,
+  "CPM_columns": 430,
+  "genes": [
+    "Gnat2",
+    "Cnga3",
+    "Pde6c"
+  ],
+  "gene_ids": {
+    "Gnat2": "14686",
+    "Cnga3": "12790",
+    "Pde6c": "110855",
+    "Opn1mw": "14539",
+    "Opn1sw": "12057"
+  },
+  "regions": {
+    "inferior": {
+      "cells": 24,
+      "means": [
+        7628.060004374999,
+        287.50094299020833,
+        1887.3369231333334
+      ],
+      "zeros": {
+        "Gnat2": 0,
+        "Cnga3": 5,
+        "Pde6c": 0,
+        "Opn1mw": 0,
+        "Opn1sw": 0
+      },
+      "missing": 0
+    },
+    "superior": {
+      "cells": 24,
+      "means": [
+        7294.786198708333,
+        256.8519889635833,
+        1684.5395583166667
+      ],
+      "zeros": {
+        "Gnat2": 0,
+        "Cnga3": 5,
+        "Pde6c": 0,
+        "Opn1mw": 0,
+        "Opn1sw": 0
+      },
+      "missing": 0
+    }
+  },
+  "extrema": {
+    "min": 3.3723208994488214,
+    "max": 3.471183965919966,
+    "w_min": 0.0,
+    "w_max": 1.0,
+    "span": 0.09886306647114473,
+    "interior": []
+  },
+  "grid": {
+    "points": 100001,
+    "min": 3.3723208994488214,
+    "max": 3.471183965919965,
+    "span": 0.0988630664711434
+  },
+  "omit_cell_range": [
+    0.002976268590028752,
+    0.1957414913183264
+  ],
+  "opsin_strata": {
+    "status": "available",
+    "groups": {
+      "inferior_low": {
+        "cells": 12,
+        "means": [
+          7230.17749025,
+          226.39450924458333,
+          1908.1595905000001
+        ],
+        "L": 3.459484707986597
+      },
+      "inferior_high": {
+        "cells": 12,
+        "means": [
+          8025.9425185,
+          348.6073767358334,
+          1866.5142557666668
+        ],
+        "L": 3.314660058307009
+      },
+      "superior_low": {
+        "cells": 12,
+        "means": [
+          7198.299057833334,
+          237.84276792,
+          1513.2414082583334
+        ],
+        "L": 3.5847949296980435
+      },
+      "superior_high": {
+        "cells": 12,
+        "means": [
+          7391.273339583334,
+          275.8612100071667,
+          1855.8377083750001
+        ],
+        "L": 3.368780394583231
+      }
+    },
+    "min": 3.314660058307009,
+    "max": 3.5847949296980435,
+    "span": 0.27013487139103454
+  },
+  "scale_only": {
+    "reference_sha256": "33e7fe4f3b334486301d1a22703204278975b1cf3a275fc1acfecc7c59e34a79",
+    "cone_S": -0.9618190550574819,
+    "fraction": 0.10278759393598863
+  }
+}

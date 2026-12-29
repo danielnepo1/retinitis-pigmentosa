@@ -6,6 +6,7 @@ import re
 from . import DATA, ROOT
 
 BASE = {
+    "docs/consultation/edition-1.sha256": "1e08f0d5af72a8974f6e827c5558bd9f49dd9c8fcdbe137f00b340e354ca6a52",
     "manifests/discovery/cycle2.sha256": "6dd3a1ec6944efe04325d0efafd232b473f5d3995e8f7e253488383f88f30fa9",
     "manifests/discovery/release.sha256": "322c017ebef6b1d8480e62c55b1a6b89eed2a367b0dcac54b430405f87028a42",
     "manifests/lab/release.json": "a80c965f28ce941055387e2c2d5c6357dfe935890c4a3bbeea50831b14f9f0c2",
@@ -115,7 +116,57 @@ def consultation(lines):
     return inventory
 
 
-def updates():
+def edition_one():
     baseline = cycle_two()
     receipt = ROOT / "docs/consultation/edition-1.sha256"
     return baseline | consultation(receipt.read_text().splitlines())
+
+
+# Closed overlay. No existing research record, report hash or protocol is replaceable.
+C3_REPLACE = {
+    "retina_discovery/catalog.py", "retina_discovery/revision.py", "retina_matrix/release.py",
+    "retina_matrix/web/discovery.js", "retina_matrix/web/style.css",
+    "tests/discovery/test_revision.py", "tests/matrix/browser.py",
+}
+C3_AUDIT_DOCUMENTS = {
+    "docs/discovery/cycle3/audit/RUNS.txt",
+    "docs/discovery/cycle3/audit/Summary-for-Daniel.pt-BR.pdf",
+}
+C3_ADD = C3_AUDIT_DOCUMENTS | {
+    # The existing exporter joins the inventory for the first time.
+    "scripts/consultation_export.py", "scripts/c3_subsets.py",
+    "manifests/discovery/cycle3/subsets_protocol.json", "manifests/discovery/cycle3/subsets.json",
+    "docs/discovery/CYCLE3.md", "docs/discovery/VERIFY.md",
+    "manifests/discovery/cycle3/cohort_sources.csv", "retina_discovery/cycle3.py",
+    "tests/discovery/test_cycle3.py",
+    *(f"manifests/discovery/history/{i:06d}.json" for i in (8, 9, 10)),
+    *(f"docs/discovery/cycle3/{key}.md" for key in (
+        "AMBIENT", "COHORTS", "D02", "D02_PROTOCOL", "DISCORDANCE", "REGIONAL",
+        "REGIONAL_PROTOCOL", "SINGLECELL", "HYPOTHESES", "HANDOFF")),
+    *(f"manifests/discovery/cycle3/{key}.json" for key in (
+        "ambient", "bench", "cohorts", "d04_question", "discordance", "discordance_protocol",
+        "hypotheses", "papers", "regional", "singlecell", "singlecell_protocol", "provenance")),
+    *(f"retina_discovery/c3_{key}.py" for key in (
+        "bench", "discordance", "regional", "scout", "singlecell")),
+    *(f"scripts/c3_{key}.py" for key in ("sources", "regional_review", "bench_review", "discordance_review")),
+    *(f"tests/discovery/test_c3_{key}.py" for key in ("bench", "discordance", "scout", "singlecell")),
+}
+
+
+def cycle_three(previous, lines):
+    if not C3_REPLACE.issubset(previous) or C3_ADD.intersection(previous):
+        raise ValueError("Unexpected pre-cycle three inventory")
+    entries = {}
+    for line in lines:
+        checksum, name = line.split("  ", 1)
+        if (not re.fullmatch("[0-9a-f]{64}", checksum) or name in entries
+                or name not in C3_REPLACE | C3_ADD):
+            raise ValueError(f"Invalid cycle three entry for {name}")
+        entries[name] = checksum
+    if entries.keys() != C3_REPLACE | C3_ADD:
+        raise ValueError("Incomplete cycle three receipt")
+    return previous | entries
+
+
+def updates():
+    return cycle_three(edition_one(), (DATA / "cycle3.sha256").read_text().splitlines())

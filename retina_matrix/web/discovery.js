@@ -691,6 +691,209 @@ function nextStudies(data, show) {
   return grid;
 }
 
+// Cycle 3 uses only the verified dossier. No per-mouse traces or external requests.
+function captureStudy({ singlecell, discordance, subsets }) {
+  const card = section("Which class shifts more?", "D03 · F2 · P21 rd10 minus WT");
+  const extra = {
+    alternate: "E2 · Both Nrl and Nr2e3 for rods, at least two of Gngt2, Pde6h and Cngb3 for cones.",
+    agreement: "E2 · Keep only same-class calls shared by primary and alternate.",
+    without_primary_rods: "E3 · Remove primary rod calls from alternate cones. Keep alternate rods.",
+    without_primary_rods_or_mixed: "E3 · Also remove primary mixed calls from alternate cones.",
+  };
+  const titles = {
+    alternate: "E2 · Alternate markers",
+    agreement: "E2 · Shared calls",
+    without_primary_rods: "E3 · Exclude primary rod calls",
+    without_primary_rods_or_mixed: "E3 · Exclude rod and mixed calls",
+  };
+  const rules = [...scenarios, ...Object.entries(extra).map(([k, note]) => [k, titles[k], note])];
+  const body = el("div", "", "c3-capture");
+  body.setAttribute("aria-live", "polite");
+  function draw(key) {
+    const row = singlecell.variants[key] || discordance.variants[key];
+    const chart = el("figure", "", "ds-effect");
+    chart.append(el("figcaption", "Relative panel shift and Gnat selectivity S · log₂"));
+    for (const [label, x, cls] of [
+      ["Rods", row.rod.delta, ""], ["Cones", row.cone.delta, "cone"],
+      ["Rod S", row.rod.S, ""], ["Cone S", row.cone.S, "cone"],
+      ["R − C", row.rod_minus_cone, "ds-total"],
+    ]) {
+      chart.append(x == null ? el("span", label + " unavailable", "ds-missing") :
+        chartRow(label, x, 1.5, cls));
+    }
+    chart.append(el("small", "−1.5 to +1.5 · center line at zero · R − C compares panels"));
+    const flow = el("div", "", "c3-flow");
+    for (const group of ["WT", "rd10"]) {
+      const f = (row.flow || singlecell.variants.alternate.flow)[group];
+      const entry = el("div");
+      entry.append(el("strong", group + " · " + singlecell.n_per_group + " mice"),
+        el("p", "Both retinas per mouse → one library per mouse"),
+        el("p", f.total.toLocaleString("en-US") + " barcodes → " + f.qc.toLocaleString("en-US") + " pass QC"));
+      for (const kind of ["rod", "cone"]) {
+        const n = row.flow ? f[kind] : row[kind].retained[group];
+        entry.append(el("p", n.toLocaleString("en-US") + " " + kind + " calls · " + row[kind].covered[group] +
+          "/" + singlecell.n_per_group + " mice covered"));
+      }
+      flow.append(entry);
+    }
+    body.replaceChildren(el("p", rules.find(x => x[0] === key)[2]), chart, flow);
+    if (row.cone.status !== "available") body.append(el("p", "Cones · " + row.cone.status, "ds-caution"));
+  }
+  card.append(el("p", "The panel order reverses under alternate labels. Cone S stays negative where measurable."),
+    choose("Capture rule", rules, "alternate", draw), body,
+    el("small", "Marker-defined captures only. Empty droplets and independent labels missing. Ambient correction BLOCKED."),
+    fold("E4 · Add categories to the shared cone set",
+      el("p", "Alternate rods stay fixed. Each row adds the listed primary calls among alternate cones. Rows share animals."),
+      fields(subsets.rows.map(r => [r.added.join(" + ") || "Shared cones only",
+        "R − C " + number(r.rod_minus_cone) + " · cone S " + number(r.cone.S)])),
+      el("p", "All additions reverse the sign here. Small differences near zero have no population precision estimate.")),
+    sources(["35413909"]));
+  draw("alternate");
+  return card;
+}
+
+function regionalReference(r) {
+  const card = section("How far can region move the ratio?", "D04 · F2 · P21 reporter controls");
+  const a = r.regions.inferior.means, b = r.regions.superior.means;
+  const L = w => {
+    const [g, c, p] = a.map((x, i) => (1-w)*x + w*b[i]);
+    return Math.log2(g / Math.sqrt(c*p));
+  };
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  const shape = (tag, attrs, value = "") => {
+    const node = document.createElementNS(svg.namespaceURI, tag);
+    Object.entries(attrs).forEach(([k, v]) => node.setAttribute(k, v));
+    node.textContent = value;
+    svg.append(node);
+    return node;
+  };
+  svg.setAttribute("viewBox", "0 0 344 194");
+  svg.setAttribute("role", "img");
+  svg.setAttribute("aria-label", "Log ratio increases from " + number(L(0)) + " to " + number(L(1)));
+  const x = w => 50 + 275*w, y = v => 157 - 129*(v-r.extrema.min)/r.extrema.span;
+  for (const weight of [0, 0.5, 1]) {
+    const level = r.extrema.min + weight*r.extrema.span;
+    shape("line", {x1: x(0), x2: x(1), y1: y(level), y2: y(level), stroke: "#cedee2"});
+    shape("text", {x: 3, y: y(level)+4}, number(level));
+    shape("text", {x: x(weight), y: 181, "text-anchor": "middle"}, weight*100 + "%");
+  }
+  const coords = Array.from({length: 101}, (_, i) => [x(i/100), y(L(i/100))].join(","));
+  shape("polyline", {fill: "none", stroke: "var(--teal)", "stroke-width": 3, points: coords.join(" ")});
+  const dot = shape("circle", {r: 6, fill: "var(--ink)", stroke: "white", "stroke-width": 2});
+  const label = el("label", "Superior contribution to mean CPM"), slider = el("input");
+  slider.type = "range";
+  slider.min = 0;
+  slider.max = 100;
+  slider.value = 50;
+  label.append(slider);
+  const result = el("output");
+  slider.oninput = () => {
+    const w = Number(slider.value)/100;
+    dot.setAttribute("cx", x(w));
+    dot.setAttribute("cy", y(L(w)));
+    result.textContent = slider.value + "% superior · L(w) = " + L(w).toFixed(6) + " log₂";
+  };
+  slider.oninput();
+  card.append(el("p", "Gnat2 relative to the geometric mean of Cnga3 and Pde6c. " +
+    r.regions.inferior.cells + " inferior and " + r.regions.superior.cells + " superior cones. Animal key missing."),
+    svg, label, result, fields([
+      ["Two fixed profiles", r.extrema.span.toFixed(6) + " log₂ across all mixtures"],
+      ["Omit one capture", interval(r.omit_cell_range) + " log₂ · influence only"],
+      ["Four opsin strata", number(r.opsin_strata.span) + " log₂ · proxy groups"],
+    ]), el("p", "No diseased cones in this calculation. It cannot estimate a fraction of disease explained.", "ds-caution"),
+    sources(["36454759"]));
+  return card;
+}
+
+function syntheticDesign(b) {
+  const card = section("What can the measurements identify?", "D02 · F1 scenarios · clinical n = 0");
+  const output = el("div"), list = el("div", "", "c3-design");
+  output.setAttribute("aria-live", "polite");
+  const components = {C: "cell counts", B: "bias", U: "within-stratum shift", M: "mixture", R: "combined RNA shift"};
+  const cases = {A: "loss", B: "regulation", C: "capture", D: "mixture", E: "combination"};
+  function draw(d) {
+    [...list.children].forEach(t => t.setAttribute("aria-pressed", t.value === d.id));
+    const collisions = d.collisions.map(group => group.map(k => cases[k]).join(" / "));
+    output.replaceChildren(fields([
+      ["Identifiable in this model", d.identified.map(k => components[k]).join(", ") || "No separate component"],
+      ["Identical readings without noise", collisions.join(" · ") || "All five example patterns separate"],
+    ]));
+  }
+  for (const d of b.designs) {
+    const button = action(d.title, () => draw(d), "");
+    button.append(el("strong", "Rank " + d.rank + "/4"));
+    button.value = d.id;
+    list.append(button);
+  }
+  draw(b.designs[2]);
+  const band = el("div", "", "c3-bands");
+  for (const [text, bounds] of [["Paired Y − C", b.envelope.paired_interval],
+    ...[b.envelope, b.wider_envelope].map(e => ["Bias ±" + e.bias[1], e.bounds])]) {
+    const row = el("div"), line = el("i");
+    line.style.left = (bounds[0]+1.25)/1.5*100 + "%";
+    line.style.width = (bounds[1]-bounds[0])/1.5*100 + "%";
+    row.append(line);
+    band.append(el("small", text + " · " + interval(bounds)), row);
+  }
+  card.append(el("p", "Select a cumulative measurement set. Class RNA can share the same bias as bulk."), list, output,
+    el("h3", "Synthetic residual envelope · log₂"), band,
+    el("p", "Vertical line marks zero. The paired interval expands with bias uncertainty. No calibrated margin. D02 remains " + b.envelope.state + "."));
+  return card;
+}
+
+function causalMap({ cycle3, questions }) {
+  const card = section("Which observation would change the conclusion?", "Origins · hypothetical paths");
+  const rows = cycle3.hypotheses.rows;
+  const body = el("div");
+  function draw(id) {
+    const h = rows.find(x => x.id === id), graph = el("div", "", "c3-path"), evidence = el("div");
+    evidence.setAttribute("aria-live", "polite");
+    const views = [
+      ["Evidence", [["Observation", h.observed], ["Evidence boundary", h.grade]]],
+      ["Challenge", [["Competing explanation", h.rival], ["What remains unknown", h.unknown]]],
+      ["Test", [["Directional prediction", h.prediction], ["Would challenge it", h.refute],
+        ["Required measurement", h.assay], ["Unit and confounders", h.unit], ["Next step", h.next]]],
+    ];
+    function inspect(i) {
+      [...graph.children].forEach((b, j) => b.setAttribute("aria-pressed", i === j));
+      evidence.replaceChildren(fields(views[i][1]));
+    }
+    h.path.forEach((node, i) => {
+      const b = action(node, () => inspect(i), "");
+      b.prepend(el("small", views[i][0]));
+      graph.append(b);
+    });
+    inspect(0);
+    body.replaceChildren(el("h3", h.qid + " · " + questions[h.qid].title),
+      el("p", "Choose a node to examine the evidence, rival or missing test. Arrows are hypotheses."),
+      graph, evidence, sources(h.pmids), link("Open Retina Origins →", "#origins"));
+  }
+  card.append(choose("Hypothesis", rows.map(h => [h.id, h.title]), rows[0].id, draw), body);
+  draw(rows[0].id);
+  return card;
+}
+
+function cycleThree(data) {
+  const c = data.cycle3, grid = el("div", "", "ds-grid c3");
+  const screen = section("Independent replication", "Cohort screen · metadata only");
+  screen.classList.add("c3-wide");
+  const rows = c.cohorts.candidates;
+  screen.append(el("p", rows.length + " candidates. " + c.cohorts.blocked));
+  for (const r of rows) {
+    const detail = fold(r.id + " · " + r.genotype + " · " + r.decision.replaceAll("_", " "),
+      el("p", r.reason), fields([
+        ["Design", [r.age, r.region, r.modality].join(" · ")],
+        ["Unit and grouping", [r.unit, r.n_confirmed, r.pools].join(" · ")],
+        ["Linkage and controls", r.animal_region + " · " + r.controls],
+        ["Exposure and overlap", r.exposure + " · " + r.overlap],
+        ["Access", [r.files, r.cost, r.license].join(" · ")],
+      ]), link("Source record →", r.url), sources(r.pmids));
+    screen.append(detail);
+  }
+  grid.append(captureStudy(c), regionalReference(c.regional), syntheticDesign(c.bench), causalMap(data), screen);
+  return grid;
+}
+
 export function renderDiscovery(main, data) {
   const root = el("div", "", "discovery");
   const head = el("div", "", "top"),
@@ -713,13 +916,14 @@ export function renderDiscovery(main, data) {
     for (const b of tabs.children)
       b.setAttribute("aria-pressed", b.value === key);
     content.replaceChildren(
-      { study: experiment, cells: cellRNA, composition: readiness, atlas, priorities: nextStudies }[key](data, show),
+      { study: experiment, cycle3: cycleThree, cells: cellRNA, composition: readiness, atlas, priorities: nextStudies }[key](data, show),
     );
     if (tabs.getBoundingClientRect().top < 0)
       tabs.scrollIntoView({ block: "start" });
   }
   for (const [key, title] of [
     ["study", "Experiment"],
+    ["cycle3", "Cycle 3"],
     ["cells", "Cell RNA"],
     ["composition", "Composition"],
     ["atlas", "Atlas & evidence"],

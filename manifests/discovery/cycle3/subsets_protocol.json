@@ -1,0 +1,9 @@
+{
+  "id": "D03-E4", "version": 1, "level": "F2",
+  "question": "Which primary categories need to enter the E2 alternate cone pool for its positive rod-minus-cone difference in these captures?",
+  "exposure": "After E2 and E3. Alternate rods with agreement cones imply a negative difference by subtraction. Adding previously unassigned captures alone implies a positive difference from E3. No new prediction for those corners. Local plan before opening remaining subsets. No independent registration.",
+  "rule": "Keep E2 alternate rods fixed. Start with the intersection of primary and alternate cone calls. Enumerate all 8 subsets of alternate cones classified as unassigned, mixed or rod under the primary rule, retaining every capture of each included category. Do not change the QC, per-mouse coverage, total UMI normalization, panels, S or grouping in singlecell_protocol.json.",
+  "discriminator": "If inclusion of primary unassigned captures is necessary and sufficient among these subsets, every difference with that category is positive and every difference without it is nonpositive. Any exception contradicts this statement. Any coverage failure leaves the all-subsets check unavailable. No tuning.",
+  "limits": "Class assignment sensitivity only. These 8 overlapping sets are neither independent experiments nor a mechanism of disease. No new stability flag. No correction.",
+  "seed": null
+}

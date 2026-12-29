@@ -52,7 +52,7 @@ class Revision(unittest.TestCase):
                 lab_release.verify()
 
     def test_guides_cannot_change_research_records(self):
-        current = revision.updates()
+        current = revision.edition_one()
         lines = [current[path] + "  " + path for path in sorted(revision.CONSULTATION)]
         with self.assertRaisesRegex(ValueError, "Incomplete"):
             revision.consultation(lines[1:])

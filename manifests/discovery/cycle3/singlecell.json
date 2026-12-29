@@ -1,0 +1,477 @@
+{
+  "analysis_utc": "2026-12-28",
+  "base": "baa4b3947c3aba157a94c667d43bb94c0d861bdf",
+  "clinical_n": 0,
+  "context": {
+    "WT": {
+      "detected": {
+        "Cnga1": 40,
+        "Cnga3": 2,
+        "Gnat1": 47,
+        "Gnat2": 6,
+        "Gngt1": 86,
+        "Nrl": 43,
+        "Pde6a": 35,
+        "Pde6c": 2
+      },
+      "libraries_at_floor": 2,
+      "primary_overlap": {
+        "cone": 0,
+        "rod": 43
+      },
+      "total": 98
+    },
+    "rd10": {
+      "detected": {
+        "Cnga1": 188,
+        "Cnga3": 26,
+        "Gnat1": 235,
+        "Gnat2": 79,
+        "Gngt1": 273,
+        "Nrl": 191,
+        "Pde6a": 172,
+        "Pde6c": 52
+      },
+      "libraries_at_floor": 2,
+      "primary_overlap": {
+        "cone": 5,
+        "rod": 140
+      },
+      "total": 297
+    }
+  },
+  "correction": "BLOCKED",
+  "eligible": false,
+  "feature_ids": {
+    "Arr3": "ENSMUSG00000060890",
+    "Cnga1": "ENSMUSG00000067220",
+    "Cnga3": "ENSMUSG00000026114",
+    "Cngb3": "ENSMUSG00000056494",
+    "Glul": "ENSMUSG00000026473",
+    "Gnat1": "ENSMUSG00000034837",
+    "Gnat2": "ENSMUSG00000009108",
+    "Gngt1": "ENSMUSG00000029663",
+    "Gngt2": "ENSMUSG00000038811",
+    "Nr2e3": "ENSMUSG00000032292",
+    "Nrl": "ENSMUSG00000040632",
+    "Opn1mw": "ENSMUSG00000031394",
+    "Opn1sw": "ENSMUSG00000058831",
+    "Pde6a": "ENSMUSG00000024575",
+    "Pde6c": "ENSMUSG00000024992",
+    "Pde6h": "ENSMUSG00000064330",
+    "Rlbp1": "ENSMUSG00000039194",
+    "Rxrg": "ENSMUSG00000015843",
+    "Slc1a3": "ENSMUSG00000005360"
+  },
+  "id": "D03-E2",
+  "input_sha256": {
+    "matrix": "daa8700921db912300a378596ad7e452913243ea55e62c693debdeae3d927e51",
+    "metadata": "7f3b150b9bf90a0dd3c9967b688588050abfc7e43dd0f5117c7c8644a0dd206b"
+  },
+  "level": "F2",
+  "n_per_group": 2,
+  "opposing": {
+    "cone": {
+      "WT": {
+        "Gngt1": 167,
+        "Nr2e3": 0,
+        "Nrl": 0
+      },
+      "rd10": {
+        "Gngt1": 561,
+        "Nr2e3": 1,
+        "Nrl": 1
+      }
+    },
+    "rod": {
+      "WT": {
+        "Arr3": 349,
+        "Opn1mw": 438,
+        "Opn1sw": 691,
+        "Rxrg": 5
+      },
+      "rd10": {
+        "Arr3": 728,
+        "Opn1mw": 562,
+        "Opn1sw": 926,
+        "Rxrg": 24
+      }
+    }
+  },
+  "protocol_sha256": "a46cf822d5e2663dbf33ef1dbff3753d80459901bf23be9e870c2815212f9245",
+  "replay_max_error": 2.220446049250313e-15,
+  "scope": "post_hoc",
+  "sensitivity": {
+    "cone": {
+      "complete": false,
+      "omit": {
+        "Cnga3": -0.7205656461932389,
+        "Gnat2": -0.20336769612698424,
+        "Pde6c": -0.6479888011182127
+      },
+      "stable": false
+    },
+    "rod": {
+      "complete": true,
+      "omit": {
+        "Cnga1": -0.7033214603279593,
+        "Gnat1": -0.8558825242637713,
+        "Pde6a": -1.0515502224284172
+      },
+      "stable": true
+    }
+  },
+  "unit": "log2 relative RNA, rd10 minus WT",
+  "variants": {
+    "agreement": {
+      "cone": {
+        "S": -0.9663078023047765,
+        "covered": {
+          "WT": 2,
+          "rd10": 2
+        },
+        "delta": -0.4745641848253077,
+        "genes": {
+          "Cnga3": -0.07928644120553054,
+          "Gnat2": -1.1187693863618253,
+          "Pde6c": -0.22563672690856715
+        },
+        "sex_check": "both negative",
+        "status": "available"
+      },
+      "flow": {
+        "WT": {
+          "cone": 163,
+          "mixed": 265,
+          "qc": 16613,
+          "rod": 13034,
+          "total": 17473,
+          "unassigned": 3151
+        },
+        "rd10": {
+          "cone": 533,
+          "mixed": 1072,
+          "qc": 16631,
+          "rod": 5851,
+          "total": 17791,
+          "unassigned": 9175
+        }
+      },
+      "rod": {
+        "S": -0.02483433181356268,
+        "covered": {
+          "WT": 2,
+          "rd10": 2
+        },
+        "delta": -0.6172989582131164,
+        "genes": {
+          "Cnga1": -0.9364363351903312,
+          "Gnat1": -0.6338551794221582,
+          "Pde6a": -0.28160536002685976
+        },
+        "sex_check": "both negative",
+        "status": "available"
+      },
+      "rod_minus_cone": -0.1427347733878087
+    },
+    "alternate": {
+      "cone": {
+        "S": -0.8290771030222857,
+        "covered": {
+          "WT": 2,
+          "rd10": 2
+        },
+        "delta": -0.9253260725529312,
+        "genes": {
+          "Cnga3": -0.7073566049963858,
+          "Gnat2": -1.478044141234455,
+          "Pde6c": -0.590577471427953
+        },
+        "sex_check": "both negative",
+        "status": "available"
+      },
+      "flow": {
+        "WT": {
+          "cone": 367,
+          "mixed": 158,
+          "qc": 16613,
+          "rod": 13072,
+          "total": 17473,
+          "unassigned": 3016
+        },
+        "rd10": {
+          "cone": 1514,
+          "mixed": 697,
+          "qc": 16631,
+          "rod": 5954,
+          "total": 17791,
+          "unassigned": 8466
+        }
+      },
+      "rod": {
+        "S": -0.025306997124497046,
+        "covered": {
+          "WT": 2,
+          "rd10": 2
+        },
+        "delta": -0.6321673193987096,
+        "genes": {
+          "Cnga1": -0.9511129352718725,
+          "Gnat1": -0.649038650815041,
+          "Pde6a": -0.2963503721092154
+        },
+        "sex_check": "both negative",
+        "status": "available"
+      },
+      "rod_minus_cone": 0.2931587531542216
+    },
+    "assignment": {
+      "cone": {
+        "S": -0.9609208028840203,
+        "covered": {
+          "WT": 2,
+          "rd10": 2
+        },
+        "delta": -0.5032390722767747,
+        "genes": {
+          "Cnga3": -0.11724719981980435,
+          "Gnat2": -1.1438529408661215,
+          "Pde6c": -0.2486170761443981
+        },
+        "sex_check": "both negative",
+        "status": "available"
+      },
+      "flow": {
+        "WT": {
+          "cone": 166,
+          "mixed": 179,
+          "qc": 16613,
+          "rod": 15340,
+          "total": 17473,
+          "unassigned": 928
+        },
+        "rd10": {
+          "cone": 558,
+          "mixed": 666,
+          "qc": 16631,
+          "rod": 10958,
+          "total": 17791,
+          "unassigned": 4449
+        }
+      },
+      "rod": {
+        "S": -0.042976088178065336,
+        "covered": {
+          "WT": 2,
+          "rd10": 2
+        },
+        "delta": -0.8675280935639741,
+        "genes": {
+          "Cnga1": -1.2014737919137524,
+          "Gnat1": -0.8961788190160177,
+          "Pde6a": -0.5049316697621523
+        },
+        "sex_check": "both negative",
+        "status": "available"
+      },
+      "rod_minus_cone": -0.3642890212871994
+    },
+    "primary": {
+      "cone": {
+        "S": -0.961819055057483,
+        "covered": {
+          "WT": 2,
+          "rd10": 2
+        },
+        "delta": -0.523974047812812,
+        "genes": {
+          "Cnga3": -0.130790851051958,
+          "Gnat2": -1.1651867511844674,
+          "Pde6c": -0.2759445412020105
+        },
+        "sex_check": "both negative",
+        "status": "available"
+      },
+      "flow": {
+        "WT": {
+          "cone": 167,
+          "mixed": 179,
+          "qc": 16613,
+          "rod": 15344,
+          "total": 17473,
+          "unassigned": 923
+        },
+        "rd10": {
+          "cone": 570,
+          "mixed": 666,
+          "qc": 16631,
+          "rod": 10974,
+          "total": 17791,
+          "unassigned": 4421
+        }
+      },
+      "rod": {
+        "S": -0.04310663422883374,
+        "covered": {
+          "WT": 2,
+          "rd10": 2
+        },
+        "delta": -0.8702514023400493,
+        "genes": {
+          "Cnga1": -1.2041112863642291,
+          "Gnat1": -0.8989891584926051,
+          "Pde6a": -0.5076537621633135
+        },
+        "sex_check": "both negative",
+        "status": "available"
+      },
+      "rod_minus_cone": -0.3462773545272373
+    },
+    "scaling": {
+      "cone": {
+        "S": -0.961819055057483,
+        "covered": {
+          "WT": 2,
+          "rd10": 2
+        },
+        "delta": -0.5282280275287251,
+        "genes": {
+          "Cnga3": -0.1350448307678712,
+          "Gnat2": -1.1694407309003805,
+          "Pde6c": -0.28019852091792363
+        },
+        "sex_check": "both negative",
+        "status": "available"
+      },
+      "flow": {
+        "WT": {
+          "cone": 167,
+          "mixed": 179,
+          "qc": 16613,
+          "rod": 15344,
+          "total": 17473,
+          "unassigned": 923
+        },
+        "rd10": {
+          "cone": 570,
+          "mixed": 666,
+          "qc": 16631,
+          "rod": 10974,
+          "total": 17791,
+          "unassigned": 4421
+        }
+      },
+      "rod": {
+        "S": -0.04310663422883374,
+        "covered": {
+          "WT": 2,
+          "rd10": 2
+        },
+        "delta": -0.8770756801395022,
+        "genes": {
+          "Cnga1": -1.2109355641636823,
+          "Gnat1": -0.905813436292058,
+          "Pde6a": -0.5144780399627664
+        },
+        "sex_check": "both negative",
+        "status": "available"
+      },
+      "rod_minus_cone": -0.3488476526107771
+    },
+    "strict": {
+      "cone": {
+        "S": null,
+        "covered": {
+          "WT": 0,
+          "rd10": 2
+        },
+        "delta": null,
+        "genes": null,
+        "sex_check": null,
+        "status": "below cell floor"
+      },
+      "flow": {
+        "WT": {
+          "cone": 19,
+          "mixed": 46,
+          "qc": 8942,
+          "rod": 8570,
+          "total": 17473,
+          "unassigned": 307
+        },
+        "rd10": {
+          "cone": 133,
+          "mixed": 192,
+          "qc": 9286,
+          "rod": 7138,
+          "total": 17791,
+          "unassigned": 1823
+        }
+      },
+      "rod": {
+        "S": -0.010108681129568246,
+        "covered": {
+          "WT": 2,
+          "rd10": 2
+        },
+        "delta": -0.6735368557955955,
+        "genes": {
+          "Cnga1": -1.023959013729562,
+          "Gnat1": -0.680275976548641,
+          "Pde6a": -0.31637557710858344
+        },
+        "sex_check": "both negative",
+        "status": "available"
+      },
+      "rod_minus_cone": null
+    },
+    "veto": {
+      "cone": {
+        "S": null,
+        "covered": {
+          "WT": 0,
+          "rd10": 0
+        },
+        "delta": null,
+        "genes": null,
+        "sex_check": null,
+        "status": "below cell floor"
+      },
+      "flow": {
+        "WT": {
+          "cone": 0,
+          "mixed": 179,
+          "qc": 16613,
+          "rod": 13889,
+          "total": 17473,
+          "unassigned": 2545
+        },
+        "rd10": {
+          "cone": 7,
+          "mixed": 666,
+          "qc": 16631,
+          "rod": 8834,
+          "total": 17791,
+          "unassigned": 7124
+        }
+      },
+      "rod": {
+        "S": -0.04943877182139258,
+        "covered": {
+          "WT": 2,
+          "rd10": 2
+        },
+        "delta": -0.7895967707468552,
+        "genes": {
+          "Cnga1": -1.1234860600371035,
+          "Gnat1": -0.822555951961117,
+          "Pde6a": -0.4227483002423454
+        },
+        "sex_check": "both negative",
+        "status": "available"
+      },
+      "rod_minus_cone": null
+    }
+  },
+  "version": 1
+}
