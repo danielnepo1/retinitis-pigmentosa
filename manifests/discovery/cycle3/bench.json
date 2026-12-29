@@ -1,0 +1,700 @@
+{
+  "base_sha": "baa4b3947c3aba157a94c667d43bb94c0d861bdf",
+  "channels": {
+    "K": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "W": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "X": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "Y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "Z": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "clinical_n": 0,
+  "columns": [
+    "C",
+    "U",
+    "M",
+    "B"
+  ],
+  "command": "python3 -m retina_discovery.c3_bench",
+  "date_utc": "2026-12-28",
+  "designs": [
+    {
+      "channels": [
+        "Y"
+      ],
+      "collisions": [
+        [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ]
+      ],
+      "expected": {
+        "A": [
+          -1
+        ],
+        "B": [
+          -1
+        ],
+        "C": [
+          -1
+        ],
+        "D": [
+          -1
+        ],
+        "E": [
+          -1.0
+        ]
+      },
+      "id": "bulk",
+      "identified": [],
+      "rank": 1,
+      "stress": [
+        {
+          "ambiguous": 5,
+          "assumed_radius": 0,
+          "correct": 0,
+          "covered": 5,
+          "empty": 0,
+          "error_radius": 0,
+          "residual_covered": null,
+          "total": 5,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 15,
+          "assumed_radius": 0.125,
+          "correct": 0,
+          "covered": 15,
+          "empty": 0,
+          "error_radius": 0.125,
+          "residual_covered": null,
+          "total": 15,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 15,
+          "assumed_radius": 0.25,
+          "correct": 0,
+          "covered": 15,
+          "empty": 0,
+          "error_radius": 0.25,
+          "residual_covered": null,
+          "total": 15,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 15,
+          "assumed_radius": 0.5,
+          "correct": 0,
+          "covered": 15,
+          "empty": 0,
+          "error_radius": 0.5,
+          "residual_covered": null,
+          "total": 15,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 5,
+          "assumed_radius": 0.25,
+          "correct": 0,
+          "covered": 5,
+          "empty": 10,
+          "error_radius": 0.5,
+          "residual_covered": null,
+          "total": 15,
+          "wrong": 0
+        }
+      ],
+      "title": "Bulk only"
+    },
+    {
+      "channels": [
+        "Y",
+        "K"
+      ],
+      "collisions": [
+        [
+          "B",
+          "C",
+          "D"
+        ]
+      ],
+      "expected": {
+        "A": [
+          -1,
+          -1
+        ],
+        "B": [
+          -1,
+          0
+        ],
+        "C": [
+          -1,
+          0
+        ],
+        "D": [
+          -1,
+          0
+        ],
+        "E": [
+          -1.0,
+          -0.5
+        ]
+      },
+      "id": "counts",
+      "identified": [
+        "C"
+      ],
+      "rank": 2,
+      "stress": [
+        {
+          "ambiguous": 3,
+          "assumed_radius": 0,
+          "correct": 2,
+          "covered": 5,
+          "empty": 0,
+          "error_radius": 0,
+          "residual_covered": null,
+          "total": 5,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 27,
+          "assumed_radius": 0.125,
+          "correct": 18,
+          "covered": 45,
+          "empty": 0,
+          "error_radius": 0.125,
+          "residual_covered": null,
+          "total": 45,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 36,
+          "assumed_radius": 0.25,
+          "correct": 9,
+          "covered": 45,
+          "empty": 0,
+          "error_radius": 0.25,
+          "residual_covered": null,
+          "total": 45,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 42,
+          "assumed_radius": 0.5,
+          "correct": 3,
+          "covered": 45,
+          "empty": 0,
+          "error_radius": 0.5,
+          "residual_covered": null,
+          "total": 45,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 4,
+          "assumed_radius": 0.25,
+          "correct": 2,
+          "covered": 5,
+          "empty": 34,
+          "error_radius": 0.5,
+          "residual_covered": null,
+          "total": 45,
+          "wrong": 5
+        }
+      ],
+      "title": "+ Independent counts"
+    },
+    {
+      "channels": [
+        "Y",
+        "K",
+        "X"
+      ],
+      "collisions": [
+        [
+          "B",
+          "C",
+          "D"
+        ]
+      ],
+      "expected": {
+        "A": [
+          -1,
+          -1,
+          0
+        ],
+        "B": [
+          -1,
+          0,
+          -1
+        ],
+        "C": [
+          -1,
+          0,
+          -1
+        ],
+        "D": [
+          -1,
+          0,
+          -1
+        ],
+        "E": [
+          -1.0,
+          -0.5,
+          -0.5
+        ]
+      },
+      "id": "class",
+      "identified": [
+        "C"
+      ],
+      "rank": 2,
+      "stress": [
+        {
+          "ambiguous": 3,
+          "assumed_radius": 0,
+          "correct": 2,
+          "covered": 5,
+          "empty": 0,
+          "error_radius": 0,
+          "residual_covered": null,
+          "total": 5,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 81,
+          "assumed_radius": 0.125,
+          "correct": 54,
+          "covered": 135,
+          "empty": 0,
+          "error_radius": 0.125,
+          "residual_covered": null,
+          "total": 135,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 90,
+          "assumed_radius": 0.25,
+          "correct": 45,
+          "covered": 135,
+          "empty": 0,
+          "error_radius": 0.25,
+          "residual_covered": null,
+          "total": 135,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 114,
+          "assumed_radius": 0.5,
+          "correct": 21,
+          "covered": 135,
+          "empty": 0,
+          "error_radius": 0.5,
+          "residual_covered": null,
+          "total": 135,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 4,
+          "assumed_radius": 0.25,
+          "correct": 2,
+          "covered": 5,
+          "empty": 124,
+          "error_radius": 0.5,
+          "residual_covered": null,
+          "total": 135,
+          "wrong": 5
+        }
+      ],
+      "title": "+ Class RNA with shared bias"
+    },
+    {
+      "channels": [
+        "Y",
+        "K",
+        "X",
+        "Z"
+      ],
+      "collisions": [
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "expected": {
+        "A": [
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "B": [
+          -1,
+          0,
+          -1,
+          0
+        ],
+        "C": [
+          -1,
+          0,
+          -1,
+          -1
+        ],
+        "D": [
+          -1,
+          0,
+          -1,
+          0
+        ],
+        "E": [
+          -1.0,
+          -0.5,
+          -0.5,
+          -0.125
+        ]
+      },
+      "id": "calibrated",
+      "identified": [
+        "C",
+        "B",
+        "R"
+      ],
+      "rank": 3,
+      "stress": [
+        {
+          "ambiguous": 2,
+          "assumed_radius": 0,
+          "correct": 3,
+          "covered": 5,
+          "empty": 0,
+          "error_radius": 0,
+          "residual_covered": 5,
+          "total": 5,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 162,
+          "assumed_radius": 0.125,
+          "correct": 243,
+          "covered": 405,
+          "empty": 0,
+          "error_radius": 0.125,
+          "residual_covered": 405,
+          "total": 405,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 180,
+          "assumed_radius": 0.25,
+          "correct": 225,
+          "covered": 405,
+          "empty": 0,
+          "error_radius": 0.25,
+          "residual_covered": 405,
+          "total": 405,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 270,
+          "assumed_radius": 0.5,
+          "correct": 135,
+          "covered": 405,
+          "empty": 0,
+          "error_radius": 0.5,
+          "residual_covered": 405,
+          "total": 405,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 3,
+          "assumed_radius": 0.25,
+          "correct": 3,
+          "covered": 5,
+          "empty": 395,
+          "error_radius": 0.5,
+          "residual_covered": 285,
+          "total": 405,
+          "wrong": 4
+        }
+      ],
+      "title": "+ Independent bias calibration"
+    },
+    {
+      "channels": [
+        "Y",
+        "K",
+        "X",
+        "Z",
+        "W"
+      ],
+      "collisions": [],
+      "expected": {
+        "A": [
+          -1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "B": [
+          -1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "C": [
+          -1,
+          0,
+          -1,
+          -1,
+          0
+        ],
+        "D": [
+          -1,
+          0,
+          -1,
+          0,
+          -1
+        ],
+        "E": [
+          -1.0,
+          -0.5,
+          -0.5,
+          -0.125,
+          -0.125
+        ]
+      },
+      "id": "stratified",
+      "identified": [
+        "C",
+        "U",
+        "M",
+        "B",
+        "R"
+      ],
+      "rank": 4,
+      "stress": [
+        {
+          "ambiguous": 0,
+          "assumed_radius": 0,
+          "correct": 5,
+          "covered": 5,
+          "empty": 0,
+          "error_radius": 0,
+          "residual_covered": 5,
+          "total": 5,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 0,
+          "assumed_radius": 0.125,
+          "correct": 1215,
+          "covered": 1215,
+          "empty": 0,
+          "error_radius": 0.125,
+          "residual_covered": 1215,
+          "total": 1215,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 48,
+          "assumed_radius": 0.25,
+          "correct": 1167,
+          "covered": 1215,
+          "empty": 0,
+          "error_radius": 0.25,
+          "residual_covered": 1215,
+          "total": 1215,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 513,
+          "assumed_radius": 0.5,
+          "correct": 702,
+          "covered": 1215,
+          "empty": 0,
+          "error_radius": 0.5,
+          "residual_covered": 1215,
+          "total": 1215,
+          "wrong": 0
+        },
+        {
+          "ambiguous": 0,
+          "assumed_radius": 0.25,
+          "correct": 5,
+          "covered": 5,
+          "empty": 1206,
+          "error_radius": 0.5,
+          "residual_covered": 855,
+          "total": 1215,
+          "wrong": 4
+        }
+      ],
+      "title": "+ Independent mixture estimate"
+    }
+  ],
+  "eligible": false,
+  "envelope": {
+    "bias": [
+      -0.125,
+      0.125
+    ],
+    "bounds": [
+      -0.75,
+      -0.25
+    ],
+    "clinical_n": 0,
+    "controls_passed": false,
+    "eligible": false,
+    "level": "F1",
+    "margin": null,
+    "paired_interval": [
+      -0.625,
+      -0.375
+    ],
+    "state": "BLOCKED"
+  },
+  "inputs_sha256": {
+    "docs/discovery/COMPOSITION.md": "b0900a1108d15ebf6a8e6cd9de625899e42a773b30cad87f6472b42eff909ccb",
+    "docs/discovery/PROTOCOL.md": "551006b4e1eb5883a1738c5c597c19da57af59b04bee76465651aa1079ad0d9e",
+    "docs/discovery/cycle3/D02_PROTOCOL.md": "06cfdc752ea3bb88c40cb8139af87c879fca29c3434ccbf2a3b094ff16520eae",
+    "retina_discovery/c3_bench.py": "4ec2ccc2e1aac32e9406b6e6870631e8dc02ece6f2020855d60cd936c220a121",
+    "retina_discovery/composition.py": "8a1aaca9678415bc83b4e46de504fb07173f8b61dcfab2535413037f2b028af8"
+  },
+  "level": "F1",
+  "license": "Local inputs only. See LICENSE, LICENSE-DOCS and NOTICE.",
+  "precision": [
+    {
+      "bias_fraction": 0,
+      "half_width_sd": 1,
+      "per_arm": 8
+    },
+    {
+      "bias_fraction": 0.5,
+      "half_width_sd": 1,
+      "per_arm": 31
+    },
+    {
+      "bias_fraction": 1,
+      "half_width_sd": 1,
+      "per_arm": null
+    },
+    {
+      "bias_fraction": 0,
+      "half_width_sd": 0.5,
+      "per_arm": 31
+    },
+    {
+      "bias_fraction": 0.5,
+      "half_width_sd": 0.5,
+      "per_arm": 123
+    },
+    {
+      "bias_fraction": 1,
+      "half_width_sd": 0.5,
+      "per_arm": null
+    },
+    {
+      "bias_fraction": 0,
+      "half_width_sd": 0.25,
+      "per_arm": 123
+    },
+    {
+      "bias_fraction": 0.5,
+      "half_width_sd": 0.25,
+      "per_arm": 492
+    },
+    {
+      "bias_fraction": 1,
+      "half_width_sd": 0.25,
+      "per_arm": null
+    }
+  ],
+  "reference_environment": "CPython 3.12.14, Linux x86-64 glibc 2.41, NumPy 2.3.5",
+  "seed": null,
+  "source": "https://github.com/danielnepo1/retinitis-pigmentosa/tree/baa4b3947c3aba157a94c667d43bb94c0d861bdf",
+  "study": "D02-F1-C3",
+  "templates": {
+    "A": [
+      -1,
+      0,
+      0,
+      0
+    ],
+    "B": [
+      0,
+      -1,
+      0,
+      0
+    ],
+    "C": [
+      0,
+      0,
+      0,
+      -1
+    ],
+    "D": [
+      0,
+      0,
+      -1,
+      0
+    ],
+    "E": [
+      -0.5,
+      -0.25,
+      -0.125,
+      -0.125
+    ]
+  },
+  "unit": "synthetic log2 contrast",
+  "version": 1,
+  "wider_envelope": {
+    "bias": [
+      -0.5,
+      0.5
+    ],
+    "bounds": [
+      -1.125,
+      0.125
+    ],
+    "clinical_n": 0,
+    "controls_passed": false,
+    "eligible": false,
+    "level": "F1",
+    "margin": null,
+    "paired_interval": [
+      -0.625,
+      -0.375
+    ],
+    "state": "BLOCKED"
+  }
+}

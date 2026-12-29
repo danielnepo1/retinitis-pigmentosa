@@ -1,0 +1,47 @@
+{
+  "id": "C3-A2",
+  "version": 1,
+  "correction": "BLOCKED",
+  "archive_size_MB": 40035,
+  "fastq_bytes": 48704444185,
+  "Gnat2_author_avg_logFC": -0.6686912739761257,
+  "files": {
+    "ena.tsv": {
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA759613&result=read_run&fields=study_accession,sample_accession,experiment_accession,run_accession,library_name,sample_alias,sample_title,fastq_bytes,sra_bytes&format=tsv",
+      "status": "200",
+      "sha256": "3f3137ad512f5701374555f0fad4a8525ca185e4bda99ed59d1b0858143d9f8e"
+    },
+    "geo.txt": {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183206&targ=self&form=text&view=full",
+      "status": "200",
+      "sha256": "27c7d38fbacf43b849d97745795610775f348675b81cc24d8212d11a8c793beb"
+    },
+    "directory.html": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183206/suppl/",
+      "status": "200",
+      "sha256": "bf5363ca7c4fe067197493bf3957ae9e0c487f14d8e1262ecf009dac2a3f8996"
+    },
+    "rd10.xml": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9006580/fullTextXML",
+      "status": "200",
+      "sha256": "662d2034f2a02c382c6eac1ed6a8fe9f4718fcd32db975f3f01158274a2f7993"
+    },
+    "ncbi.csv": {
+      "url": "https://trace.ncbi.nlm.nih.gov/Traces/sra-db-be/runinfo?acc=PRJNA759613",
+      "status": "200",
+      "sha256": "895df76d948c1ad87130c8cbf03e7ba9744a733c32de8587dc550824a628c39d"
+    },
+    "s3.xlsx": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9006580.1/12915_2022_1280_MOESM3_ESM.xlsx",
+      "sha256": "272df7adc59db53a43999fe42ee395c97c99c3f9b0f1d9a01151ff16fbf9796e"
+    },
+    "s11.xlsx": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9006580.1/12915_2022_1280_MOESM11_ESM.xlsx",
+      "sha256": "1032ef45b668912fd452136435960c36c13b2452655e6b51760fa0095879bcea"
+    },
+    "reference.html": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9894165/",
+      "sha256": "a777a7fa0ceeac64622528f6ce93bc73011cfefa0a54f442c0820139ef12d375"
+    }
+  }
+}

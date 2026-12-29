@@ -1237,3 +1237,33 @@ details {
 .ds-design output { display: block; margin: 16px 0 0; font-weight: 700; }
 .ds-design label:first-child { margin-top: 0; }
 .ds-grid .ds-design input[type="range"] { display: block; padding: 0; }
+
+/* Cycle 3. Selection, reference geometry and synthetic limits stay separate. */
+.c3 { overflow-wrap: anywhere; }
+.c3-wide { grid-column: 1 / -1; }
+.c3 svg { width: 100%; font: 11px system-ui; fill: var(--ink); margin-top: 15px; }
+.c3 output { display: block; font-weight: 650; font-variant-numeric: tabular-nums; }
+.c3-flow, .c3-path { display: grid; gap: 18px; margin: 15px 0; }
+.c3-flow { grid-template-columns: repeat(2, minmax(0, 1fr)); font-size: 13px; }
+.c3-flow p { margin: 6px 0; }
+.c3-flow strong { color: var(--teal); }
+.c3-design { display: grid; gap: 5px; margin: 14px 0; }
+.c3-design button, .c3-path button {
+  font: inherit; cursor: pointer; border-radius: 7px; color: var(--ink);
+  padding: 11px; background: #eff5f6; text-align: left;
+}
+.c3-design button { display: flex; justify-content: space-between; gap: 10px; }
+.c3-design strong { white-space: nowrap; font-size: 13px; }
+.c3 [aria-pressed=true] { color: white; background: #115959; }
+.c3-path { grid-template-columns: repeat(3, minmax(0, 1fr)); font-size: 13px; }
+.c3-path button { position: relative; }
+.c3-path small { display: block; font-weight: 700; text-transform: uppercase; margin-bottom: 5px; color: inherit; }
+.c3-path button + button:before { position: absolute; left: -16px; top: 40%; content: "→"; color: var(--ink); }
+.c3-bands div { margin: 6px 0 12px; height: 10px; background: #eff5f6; position: relative; }
+.c3-bands i { position: absolute; height: 100%; border-radius: 3px; background: var(--blue); }
+.c3-bands div:first-of-type i { background: var(--teal); }
+.c3-bands div:after { content: ""; position: absolute; left: 83.3333%; height: 18px; top: -4px; border-left: 2px solid var(--ink); }
+@media (max-width: 530px) {
+  .c3-flow, .c3-path { grid-template-columns: 1fr; }
+  .c3-path button + button:before { top: -17px; left: 50%; content: "↓"; }
+}

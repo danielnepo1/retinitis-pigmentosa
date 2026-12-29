@@ -1,0 +1,210 @@
+{
+  "id": "D03-E4",
+  "version": 1,
+  "level": "F2",
+  "eligible": false,
+  "clinical_n": 0,
+  "protocol_sha256": "e52b9824a2d8e7828e99d2eba945768e6bd9b73bfcaa143d299812dcac1a100f",
+  "parent_sha256": "499f29e4299025e4c3ffb4804a80b80486a78a6c9e502a8c77eeb7eac6a911d2",
+  "fixed_rod_delta": -0.6321673193987096,
+  "unit": "log2 relative RNA, rd10 minus WT",
+  "rows": [
+    {
+      "added": [],
+      "cone": {
+        "retained": {
+          "rd10": 533,
+          "WT": 163
+        },
+        "covered": {
+          "rd10": 2,
+          "WT": 2
+        },
+        "status": "available",
+        "delta": -0.47456418482530704,
+        "S": -0.9663078023047764,
+        "genes": {
+          "Gnat2": -1.1187693863618247,
+          "Cnga3": -0.07928644120552963,
+          "Pde6c": -0.22563672690856684
+        }
+      },
+      "rod_minus_cone": -0.15760313457340258
+    },
+    {
+      "added": [
+        "unassigned"
+      ],
+      "cone": {
+        "retained": {
+          "rd10": 1023,
+          "WT": 259
+        },
+        "covered": {
+          "rd10": 2,
+          "WT": 2
+        },
+        "status": "available",
+        "delta": -0.8475005907661446,
+        "S": -0.9308622732359599,
+        "genes": {
+          "Gnat2": -1.4680754395901179,
+          "Cnga3": -0.4713873372228745,
+          "Pde6c": -0.6030389954854414
+        }
+      },
+      "rod_minus_cone": 0.21533327136743496
+    },
+    {
+      "added": [
+        "mixed"
+      ],
+      "cone": {
+        "retained": {
+          "rd10": 758,
+          "WT": 222
+        },
+        "covered": {
+          "rd10": 2,
+          "WT": 2
+        },
+        "status": "available",
+        "delta": -0.6640691978086029,
+        "S": -0.8528428222271289,
+        "genes": {
+          "Gnat2": -1.2326310792933555,
+          "Cnga3": -0.43440705913850763,
+          "Pde6c": -0.32516945499394545
+        }
+      },
+      "rod_minus_cone": 0.031901878409893225
+    },
+    {
+      "added": [
+        "rod"
+      ],
+      "cone": {
+        "retained": {
+          "rd10": 799,
+          "WT": 212
+        },
+        "covered": {
+          "rd10": 2,
+          "WT": 2
+        },
+        "status": "available",
+        "delta": -0.6463842344211909,
+        "S": -0.9637002932038761,
+        "genes": {
+          "Gnat2": -1.2888510965571083,
+          "Cnga3": -0.2509332923444676,
+          "Pde6c": -0.3993683143619968
+        }
+      },
+      "rod_minus_cone": 0.014216915022481236
+    },
+    {
+      "added": [
+        "unassigned",
+        "mixed"
+      ],
+      "cone": {
+        "retained": {
+          "rd10": 1248,
+          "WT": 318
+        },
+        "covered": {
+          "rd10": 2,
+          "WT": 2
+        },
+        "status": "available",
+        "delta": -0.9126496266498988,
+        "S": -0.8277442894866001,
+        "genes": {
+          "Gnat2": -1.4644791529742989,
+          "Cnga3": -0.6962236197240355,
+          "Pde6c": -0.5772461072513622
+        }
+      },
+      "rod_minus_cone": 0.28048230725118917
+    },
+    {
+      "added": [
+        "unassigned",
+        "rod"
+      ],
+      "cone": {
+        "retained": {
+          "rd10": 1289,
+          "WT": 308
+        },
+        "covered": {
+          "rd10": 2,
+          "WT": 2
+        },
+        "status": "available",
+        "delta": -0.8575730481827252,
+        "S": -0.9324558308834812,
+        "genes": {
+          "Gnat2": -1.4792102687717126,
+          "Cnga3": -0.47965756532815895,
+          "Pde6c": -0.6138513104483039
+        }
+      },
+      "rod_minus_cone": 0.22540572878401555
+    },
+    {
+      "added": [
+        "mixed",
+        "rod"
+      ],
+      "cone": {
+        "retained": {
+          "rd10": 1024,
+          "WT": 271
+        },
+        "covered": {
+          "rd10": 2,
+          "WT": 2
+        },
+        "status": "available",
+        "delta": -0.7632116847095786,
+        "S": -0.8519240484476605,
+        "genes": {
+          "Gnat2": -1.3311610503413522,
+          "Cnga3": -0.5328756258531477,
+          "Pde6c": -0.4255983779342358
+        }
+      },
+      "rod_minus_cone": 0.13104436531086894
+    },
+    {
+      "added": [
+        "unassigned",
+        "mixed",
+        "rod"
+      ],
+      "cone": {
+        "retained": {
+          "rd10": 1514,
+          "WT": 367
+        },
+        "covered": {
+          "rd10": 2,
+          "WT": 2
+        },
+        "status": "available",
+        "delta": -0.9253260725529303,
+        "S": -0.8290771030222857,
+        "genes": {
+          "Gnat2": -1.478044141234454,
+          "Cnga3": -0.7073566049963844,
+          "Pde6c": -0.5905774714279524
+        }
+      },
+      "rod_minus_cone": 0.2931587531542207
+    }
+  ],
+  "positive_iff_unassigned": false,
+  "max_arithmetic_difference": 2.3314683517128287e-15
+}

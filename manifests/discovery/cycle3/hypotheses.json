@@ -1,0 +1,217 @@
+{
+  "id": "C3-H",
+  "version": 1,
+  "scope": "Hypothetical causal paths, no registered predictions or evidence promotion",
+  "clinical_n": 0,
+  "eligible": false,
+  "rows": [
+    {
+      "id": "C3-H01",
+      "qid": "Q08",
+      "title": "Selective cone RNA",
+      "path": [
+        "Rod stress",
+        "cone state",
+        "lower Gnat2 ratio"
+      ],
+      "pmids": [
+        "35413909",
+        "36454759"
+      ],
+      "observed": "D03-E1 cone S is −0.962. E2 alternate calls give −0.829. Gnat2 also falls in the authors’ analysis.",
+      "rival": "Genotype changes capture and labels. Strict and opposing-marker checks lose coverage.",
+      "prediction": "Within independently identified P21 cones, spatial S remains negative after regional standardization.",
+      "refute": "A precise replicated nonnegative shift within comparable strata challenges this direction. Wide bounds leave it open.",
+      "assay": "Spatial counts for all three genes, independent lineage labels and background controls in new rd10 and WT retinas.",
+      "unit": "Animal, regions nested. Litter, sex, dissociation, detection and survivor selection.",
+      "unknown": "Which component changes absolutely and whether that changes phototransduction.",
+      "next": "Recover per-library calls and negative controls before interpreting the cone contrast.",
+      "grade": "F2 · exposed P21 RNA, no external test"
+    },
+    {
+      "id": "C3-H02",
+      "qid": "Q14",
+      "title": "Regional selection",
+      "path": [
+        "Retinal zone",
+        "subtype mixture",
+        "apparent cone S"
+      ],
+      "pmids": [
+        "36454759",
+        "35413909"
+      ],
+      "observed": "Control profiles differ by zone. D04 spans 0.099, or 0.270 across four opsin strata.",
+      "rival": "The two-profile span is small and unstable under deletion. Disease may move the profiles themselves.",
+      "prediction": "If only weights change, WT profiles with measured rd10 weights reconstruct the aggregate in the same assay.",
+      "refute": "A calibrated residual outside the prediction envelope or a reproducible within-stratum shift contradicts fixed profiles.",
+      "assay": "Coordinate-resolved P21 series with subtype identities independent of the panel and shared standards.",
+      "unit": "Animal. Zone, depth, age, orientation, changing opsins and calibration.",
+      "unknown": "Diseased subtype profiles and actual capture weights.",
+      "next": "Secure an animal–region key before deconvolution.",
+      "grade": "F2 · healthy reporter reference only"
+    },
+    {
+      "id": "C3-H03",
+      "qid": "Q01",
+      "title": "Counts versus molecular state",
+      "path": [
+        "Rod loss",
+        "altered number ratio",
+        "bulk RNA imbalance"
+      ],
+      "pmids": [
+        "35413909"
+      ],
+      "observed": "Bulk transfer failed in D01. D03 shows class-conditional RNA shifts without independent counts.",
+      "rival": "Expression, marker specificity or genotype-dependent recovery can mimic cell loss.",
+      "prediction": "Under pure composition with calibrated measurement the paired Y−C−B residual approaches zero.",
+      "refute": "Replicated OUTSIDE_MARGIN with passing controls challenges composition alone. No present margin exists.",
+      "assay": "New same-region counts, bulk, calibrated class RNA and specificity controls. See D02.",
+      "unit": "Animal. Regional alignment, litter, stage, handling, purity and pooling.",
+      "unknown": "Contributions of counts, survivor mixture and bias.",
+      "next": "Pilot paired measurement error and specificity separately.",
+      "grade": "F1 design with F2 motivation · D02 BLOCKED"
+    },
+    {
+      "id": "C3-H04",
+      "qid": "Q02",
+      "title": "Rhodopsin quantity",
+      "path": [
+        "Folding defect",
+        "reduced active pigment",
+        "weaker light response"
+      ],
+      "pmids": [
+        "30514708",
+        "42525778"
+      ],
+      "observed": "Earlier P1 found high trafficking with discordant signaling in 9 of 23 targeted substitutions.",
+      "rival": "Basal activity, coupling or recovery differs even at equal active pigment.",
+      "prediction": "With quantity alone, matching active pigment removes variant differences in evoked response per molecule.",
+      "refute": "Reproducibly different response per active molecule or recovery with matched baseline and pigment.",
+      "assay": "Same-preparation folding, surface protein, bound pigment, dark activity, transducin, flash response and recovery.",
+      "unit": "Variant with independent preparation blocks. Host, expression, substitutions at shared positions.",
+      "unknown": "Photoreceptor relevance of a heterologous signal. OCT-980 quantitative access remains unresolved.",
+      "next": "Seek aligned assay metadata before another trafficking transfer.",
+      "grade": "F2 · prior targeted assay reanalysis, no new variant test"
+    },
+    {
+      "id": "C3-H05",
+      "qid": "Q05",
+      "title": "Disc renewal",
+      "path": [
+        "Rim assembly defect",
+        "delayed enclosure",
+        "short outer segment"
+      ],
+      "pmids": [
+        "37991486",
+        "38773095"
+      ],
+      "observed": "PRPH2 and ROM1 studies link disc rim proteins to enclosure. Earlier P2 found abnormal basal discs in a different model.",
+      "rival": "Loss at the distal tip or altered RPE clearance can also shorten segments.",
+      "prediction": "Delayed closure predicts more open basal discs at matched input before any increase in distal loss.",
+      "refute": "Normal formation and enclosure followed by faster distal loss with increased RPE uptake.",
+      "assay": "Longitudinal segment imaging with timed basal disc, ciliary cargo and RPE phagosome measurements.",
+      "unit": "Animal within one model. Zeitgeber time, age, section angle and clearance delay.",
+      "unknown": "Production and removal rates cannot be recovered from one length.",
+      "next": "Check time-of-day and turnover metadata in one genotype first.",
+      "grade": "F2 context · prior P2 measurements plus separate published models"
+    },
+    {
+      "id": "C3-H06",
+      "qid": "Q08",
+      "title": "Cone fuel limitation",
+      "path": [
+        "Rod loss",
+        "reduced RdCVF support",
+        "lower cone glucose uptake"
+      ],
+      "pmids": [
+        "25957687",
+        "27050517",
+        "36736930"
+      ],
+      "observed": "RdCVF binding to BSG1 with GLUT1 is associated with uptake and survival in experimental models.",
+      "rival": "Oxidative damage or increased RPE consumption could precede loss of uptake. Oxygen changes function in later rd10.",
+      "prediction": "At matched local oxygen and supply, uptake and labeled carbon incorporation drop before cone current or density.",
+      "refute": "Preserved calibrated uptake and utilization through current loss with deficits tracking oxidative burden alone.",
+      "assay": "Paired cone-resolved tracer uptake, lipid incorporation, local oxygen, oxidative damage and photopic current.",
+      "unit": "Animal. Region, genotype, feeding state, RPE transport and rod density.",
+      "unknown": "RNA gives no flux. A later oxygen result cannot mediate an earlier P21 observation by itself.",
+      "next": "Locate matched carbon and function measurements before any pathway attribution.",
+      "grade": "F2 context · prior P3/P4 reanalyses, mediation untested"
+    },
+    {
+      "id": "C3-H07",
+      "qid": "Q12",
+      "title": "Microglial clearance",
+      "path": [
+        "Inflammation",
+        "viable rod engulfment",
+        "early rod loss"
+      ],
+      "pmids": [
+        "26139610",
+        "31209071"
+      ],
+      "observed": "Living rod engulfment was observed in rd10. Impaired clearance of apoptotic debris also worsened loss.",
+      "rival": "Most targets could be irreversibly injured and clearance protective.",
+      "prediction": "At equal debris burden, fewer viable targets engulfed predicts higher subsequent counts and function.",
+      "refute": "No preservation of functional cells after verified reduction of viable uptake with clearance matched.",
+      "assay": "Longitudinal viability, engulfment, debris, counts and electrical responses at the early rod stage.",
+      "unit": "Animal. Injury before imaging, debris load, litter, stage and field selection.",
+      "unknown": "Engulfment of early rods cannot explain later cone loss without another link.",
+      "next": "Check pre-engulfment viability and time alignment in existing recordings.",
+      "grade": "Literature only · no project F1–F4 test of this pathway"
+    },
+    {
+      "id": "C3-H08",
+      "qid": "Q06",
+      "title": "Reversible dysfunction",
+      "path": [
+        "Segment loss",
+        "silent viable cone",
+        "recoverable native current"
+      ],
+      "pmids": [
+        "27050517",
+        "20576849",
+        "39207297"
+      ],
+      "observed": "P23H pig studies report local return of segments and responses. In humans, optical response and cone density can disagree.",
+      "rival": "Different surviving cells or downstream compensation could supply a returning field signal.",
+      "prediction": "The same tracked viable cone regains an outer segment and native stimulus-locked photocurrent before any increase in cell number.",
+      "refute": "Returning responses map exclusively to other lineages or bypass channels despite adequate tracking and sensitivity.",
+      "assay": "Repeated cell registration with viability, segments, native current and downstream output, stages analyzed separately.",
+      "unit": "Animal. Motion, tracking dropout, adaptation, disease stage and circuit remodeling.",
+      "unknown": "Last recoverable stage, duration and perceptual relevance. Optogenetic bypass does not demonstrate native recovery.",
+      "next": "Look for repeated co-registered structure and current in one model.",
+      "grade": "F2 context · prior P5 and separate published observations, no same-cell test"
+    },
+    {
+      "id": "C3-H09",
+      "qid": "Q13",
+      "title": "Regeneration or preservation",
+      "path": [
+        "Altered PROX1 transfer",
+        "new Müller-derived neurons",
+        "circuit output"
+      ],
+      "pmids": [
+        "40133314",
+        "39060177"
+      ],
+      "observed": "A mouse study reports regeneration and delayed loss. Other models show impaired bipolar output.",
+      "rival": "Protection of pre-existing cells could preserve responses without functional integration.",
+      "prediction": "New lineage-confirmed neurons with mature synapses contribute stimulus-timed output beyond the trajectory of surviving cells.",
+      "refute": "Early neuronal markers persist without synaptic transmission while old cells account for measured output.",
+      "assay": "Longitudinal lineage, synapse and circuit records, including glial support and pre-existing cell counts.",
+      "unit": "Animal. Label leakage, baseline reserve, stage, follow-up and integration time.",
+      "unknown": "Durability and function in humans. A transient gain cannot establish a slower decline.",
+      "next": "Audit lineage specificity and slope data before interpreting marker counts.",
+      "grade": "Literature only · no project F1–F4 test of regeneration"
+    }
+  ]
+}

@@ -14,7 +14,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 if __name__ == "__main__":
     sys.path.insert(0, str(ROOT))
-from retina_discovery.revision import consultation
+from retina_discovery.revision import CONSULTATION, updates
 
 WEB = ROOT / "retina_matrix/web"
 LAB = ROOT / "retina_lab/dashboard"
@@ -27,8 +27,11 @@ def embedded(path, mime):
 
 def build():
     # Refuse drift before packaging. The separate verifier also checks the inventory.
-    inventory = ROOT / "docs/consultation/edition-1.sha256"
-    for name, digest in consultation(inventory.read_text().splitlines()).items():
+    # Keep the guide allowlist. Validate the pinned historical editions and only
+    # accept explicit replacements of shared integration code in later receipts.
+    inventory = updates()
+    for name in sorted(CONSULTATION):
+        digest = inventory[name]
         source = ROOT / name
         if (not source.resolve().is_relative_to(ROOT)
                 or sha256(source.read_bytes()).hexdigest() != digest):

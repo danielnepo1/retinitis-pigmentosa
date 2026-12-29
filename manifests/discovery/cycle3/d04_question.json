@@ -1,0 +1,13 @@
+{
+  "qid": "Q14",
+  "title": "Can changing weights of two fixed P21 reporter cone profiles span the magnitude of D03-E1?",
+  "rationale": "GSE203481 provides superior and inferior control RNA. Both the expected answer and D03-E1 were disclosed.",
+  "mechanism": "Region-dependent expression and capture can change a pooled ratio.",
+  "rival": "Within-region subtype, cell state or technical factors can change the profiles themselves.",
+  "observable": "Range of log2 Gnat2 relative to the geometric mean of Cnga3 and Pde6c across convex mixtures of mean CPM.",
+  "prediction": "Reproduce the supplied reference calculation under fixed profiles. No independent prediction.",
+  "falsifier": "A span reaching the absolute D03-E1 cone S would contradict numerical insufficiency under this model.",
+  "limitations": "Exposed controls only. Animal linkage and cross-platform calibration are absent.",
+  "next": "Match stage, region and independent cone identity in new animals.",
+  "pmids": ["36454759","35413909"]
+}
