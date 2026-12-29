@@ -1,0 +1,44 @@
+{
+  "id": "C4-G6-v1",
+  "gate": "BLOCKED",
+  "clinical_n": 0,
+  "base": "5463bc88d38e5bd947fa8e6dccdcd82361058c1c",
+  "cycle3_sha256": "141aa0b4918f879093cc07959a78a1adb6d39d5eec5c18c163790a6f0069e083",
+  "excluded": "All candidate IDs and projects plus excluded_history in cycle3/cohorts.json, including matches in aliases.",
+  "additional_exclusions": ["GSE238218", "GSE132229"],
+  "shared": "C4-G4-v1 genes, markers, rules, votes, qc, limits.S_max, limits.Gnat2_max, limits.ordering_band and ambient control ceilings",
+  "selection": "Externally sealed ordered JSON array. Screen metadata only. Open only the first eligible counts digest. No replacement on failure or after exposure.",
+  "metadata_fields": ["id", "project", "aliases", "design", "attestations", "animals", "counts_sha256", "resolution"],
+  "sources": "Canonical GSE or PRJNA IDs, PRJNA project and all aliases. F1-numeric IDs only within a separate synthetic register.",
+  "design": {
+    "species": "mouse", "tissue": "whole_retina", "age": "P21", "stage": "degeneration",
+    "assay": "scRNA", "genotypes": ["rd10", "WT"], "intervention": "none"
+  },
+  "attestations": [
+    "independent_custody", "outcomes_unseen", "reuse_permitted", "no_animal_or_litter_overlap",
+    "aliases_complete", "no_interanimal_pools", "native_endpoints", "matched_background_and_handling",
+    "orthogonal_identity", "target_blind_qc_and_labels", "validated_background_and_selection",
+    "all_calls_accounted", "bias_bounds_validated"
+  ],
+  "animal_fields": ["animal", "litter", "genotype", "sex", "batch", "pair", "called", "qc", "false_removal_ppm", "blank_residual_ppm", "bias_millilog2"],
+  "keys": {"animal": "A[0-9]{4}", "litter": "L[0-9]{4}", "batch": "B[0-9]{4}", "pair": "P[0-9]{4}"},
+  "pairing": "One mouse per unique litter. One same-sex and same-batch rd10/WT pair per pair key. Equal M and F pairs. Independent pairs only.",
+  "minimum_per_group": 6,
+  "resolutions": ["cell", "stratum"],
+  "count_fields": ["animal", "cells", "identity", "detected", "other_umi", "outcomes"],
+  "counts": "Sealed JSON array, all QC survivors. Cell rows have cells=1. Animal strata group identical detected marker sets and independent identity (rod/cone/other/doublet). Sum non-target UMIs and all six named counts. Same votes and exclusions as G4. No free text.",
+  "primary": "Equal animal cone S across all rules, Gnat2 guard. Require both mean and upper bias-expanded median limit <= respective maxima. Refute minimum only if mean and lower S limit exceed S_max on every rule.",
+  "composition": "Apply the C4-G4-v1 Opn1mw-only mixture rival and its three limits to every pair and rule. Any compatible rival or inadequate shifted strata force abstention.",
+  "secondary": "Report D and its ordering by rule plus agreement of orderings. No rescue or veto of primary by D.",
+  "precision": "Two-sided distribution-free paired median interval by binomial inversion plus fixed worst-case contrast bias on both sides. Ambiguity or excess width forces abstention.",
+  "alpha": "1/20",
+  "bias_millilog2_max": 100,
+  "width_max": 0.75,
+  "decision": {
+    "blocked": "BLOCKED_INPUT_INCOMPLETE",
+    "abstain": "INDETERMINATE_NONIDENTIFIABLE",
+    "pass": "REPLICATED_SELECTIVITY",
+    "refute": "REFUTED_MINIMUM"
+  },
+  "status": "No reserved cohort. No activation, grade promotion, D02 claim or clinical inference."
+}
