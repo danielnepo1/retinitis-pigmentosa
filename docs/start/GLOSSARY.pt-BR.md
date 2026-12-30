@@ -284,7 +284,7 @@ Fonte: [guia de linguagem simples](../../.claude/agents/plain-language-guide.md)
 
 **Imagine.** A pergunta única escrita no alto da prova antes de ela começar.
 
-**Até onde a imagem vale.** Um estudo não é aprovado ou reprovado como um aluno. Outros resultados ainda podem ensinar algo, mas não substituem o principal. Um resultado negativo no desfecho principal não prova que não existe efeito (conhecimento geral).
+**Até onde a imagem vale.** Um estudo não é aprovado ou reprovado como um aluno. Outros resultados ainda podem ensinar algo, mas não substituem o principal. Não atingir o desfecho principal não prova que não existe efeito (conhecimento geral).
 
 Fonte: [learn-content.js](../../retina_matrix/web/learn-content.js), linha 98: "A primary outcome is the main question set in advance."
 
