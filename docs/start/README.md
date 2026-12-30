@@ -30,7 +30,11 @@ This is a public research library about RP. It gathers published studies, looks 
 
 There is no proven cure for all forms of RP.[^cure]
 
-One gene therapy was tested in one specific group. It is called voretigene neparvovec (Luxturna). These people had confirmed changes in both copies of a gene called RPE65, and enough living cells in the retina.[^luxturna] After one year, the treated group had improved more than the control group on an obstacle course at different light levels. Eye-related side effects occurred.[^course] The study does not show a cure. It does not show that the disease stopped.[^notstopped]
+One gene therapy was tested in one specific group. It is called voretigene neparvovec (Luxturna).
+
+**Among people with RP, it is only for those whose disease comes from changes in both copies of a gene called RPE65 (biallelic changes). It does not apply to most people with RP. Even with those changes, a person also needs enough living cells in the retina.**[^onlyrpe65] Seeing RPE65 in a report is not enough to know if it applies.[^notenough]
+
+The people in the study had these confirmed changes, and enough living cells in the retina.[^luxturna] After one year, the treated group had improved more than the control group on an obstacle course at different light levels. Eye-related side effects occurred.[^course] The study does not show a cure. It does not show that the disease stopped.[^notstopped]
 
 Your eye doctor and your genetics team can tell you whether any treatment or study has something to do with your case. This page cannot.
 
@@ -72,12 +76,13 @@ News like this takes time to settle. Tell someone you trust how you are. If you 
 - Read what failed: [Phase 4](../phase4/NEGATIVE_RESULTS.md), [Phase 5](../phase5/NEGATIVE_RESULTS.md) and its [continuation](../phase5/continuation/NEGATIVE_RESULTS.md).
 - [Retina Discovery](../discovery/README.md) and [Retina Origins](../origins/SCIENTIFIC_REPORT.md) list the next measurements needed.
 - Most of the English text is a machine translation with partial review.[^translation] Check the source before you quote it.
+- To cite the library, use the DOI [10.5281/zenodo.25637325](https://doi.org/10.5281/zenodo.25637325). It covers every version.[^doi]
+
+In the sources below, "Ground rules" is the rule book that the project follows in its own work.
 
 ---
 
 **Decisions about your eyes, your tests and any treatment belong with you, your ophthalmologist (eye doctor) and your geneticist.**
-
-"Ground rules" is the rule book that the project follows in its own work.
 
 [^rp]: [learn-content.js](../../retina_matrix/web/learn-content.js), line 228: "a group of inherited conditions that affect the light-sensitive tissue at the back of the eye"
 [^night]: [learn-content.js](../../retina_matrix/web/learn-content.js), line 23: "night and side vision change while central detail is still sharp"
@@ -90,6 +95,8 @@ News like this takes time to settle. Tell someone you trust how you are. If you 
 [^privacy]: [Main page](../../README.md), line 130: "The project contains no individual patient data, prescriptions, personal prognoses or clinical validation of the hypothesis."
 [^complete]: [Main page](../../README.md), line 130: "It does not cover every study or include every full text."
 [^cure]: [Main page](../../README.md), line 87: "There is no proven cure for all forms of retinitis pigmentosa (RP)."
+[^onlyrpe65]: [Main page](../../README.md), line 87: "confirmed mutations in both copies of **RPE65** and enough viable retinal cells" and "The indication applies to this specific dystrophy." That most people with RP have a different cause is general knowledge.
+[^notenough]: [learn-content.js](../../retina_matrix/web/learn-content.js), line 182: "Finding the gene name alone cannot establish treatment eligibility."
 [^luxturna]: [Main page](../../README.md), line 87: "The evidence does not establish that degeneration has stopped permanently." The same line names the gene, the group of people and the original sources.
 [^course]: [learn-content.js](../../retina_matrix/web/learn-content.js), line 194: "the treated group improved more on a mobility course under different lighting levels than controls after one year. Eye-related side effects occurred."
 [^notstopped]: [learn-content.js](../../retina_matrix/web/learn-content.js), line 204: "This task does not establish that degeneration stopped or that other genetic forms would benefit." On cure, line 85: "without showing a cure"
@@ -100,4 +107,5 @@ News like this takes time to settle. Tell someone you trust how you are. If you 
 [^ask1]: [learn-content.js](../../retina_matrix/web/learn-content.js), line 27: "Which test measures the difficulty I notice in dim light?"
 [^ask2]: [learn-content.js](../../retina_matrix/web/learn-content.js), line 54: "How certain is this result, and does it fit the pattern of inheritance in my family?"
 [^ask3]: [learn-content.js](../../retina_matrix/web/learn-content.js), line 86: "Who was studied, and does the main outcome measure something that matters in everyday life?"
+[^doi]: [Citation file](../../CITATION.cff), lines 15 and 16: "Concept DOI (all versions)"
 [^translation]: [English edition notes](../../ENGLISH_EDITION.md), line 3: "A complete, independent scientific language review is still pending."

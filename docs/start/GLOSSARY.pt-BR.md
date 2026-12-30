@@ -98,7 +98,7 @@ Fonte: [learn-content.js](../../retina_matrix/web/learn-content.js), linha 50: "
 
 **Imagine.** Uma palavra trocada na receita. Pouca gente preparou essa versão, e ainda não se sabe ao certo o que ela muda.
 
-**Até onde a imagem vale.** Isso não dá para testar em casa. Quem acompanha a evidência é a equipe de genética.
+**Até onde a imagem vale.** Isso não dá para testar em casa. Pergunte à sua equipe de genética se a classificação mudou.
 
 Fonte: [learn-content.js](../../retina_matrix/web/learn-content.js), linha 137: "There is too little evidence to tell if this difference causes disease. It may be reclassified as evidence changes."
 
@@ -232,7 +232,7 @@ Fonte: [regras do projeto](../../.claude/skills/retina-ground-rules/SKILL.md), l
 
 **Significado.** O palpite mais simples: os dois grupos comparados vão dar o mesmo resultado. Os relatórios chamam de "referência zero" (*zero reference*). Ele não diz nada sobre mudança ao longo do tempo, nem sobre a visão de alguém. Uma previsão útil precisa acertar mais do que ele.
 
-**Imagine.** Apostar que duas sacolas pesam o mesmo antes de levantar as duas.
+**Imagine.** Chutar que duas sacolas pesam o mesmo antes de levantar as duas.
 
 **Até onde a imagem vale.** Quando uma previsão perde para esse palpite, isso não prova que as sacolas pesam o mesmo. Só mostra que a previsão ficou mais longe do que foi medido.
 
@@ -284,7 +284,7 @@ Fonte: [guia de linguagem simples](../../.claude/agents/plain-language-guide.md)
 
 **Imagine.** A pergunta única escrita no alto da prova antes de ela começar.
 
-**Até onde a imagem vale.** Um estudo não é aprovado ou reprovado como um aluno. Outros resultados ainda podem ensinar algo, mas não substituem o principal. Não atingir o desfecho principal não prova que não existe efeito.
+**Até onde a imagem vale.** Um estudo não é aprovado ou reprovado como um aluno. Outros resultados ainda podem ensinar algo, mas não substituem o principal. Um resultado negativo no desfecho principal não prova que não existe efeito (conhecimento geral).
 
 Fonte: [learn-content.js](../../retina_matrix/web/learn-content.js), linha 98: "A primary outcome is the main question set in advance."
 
@@ -309,6 +309,8 @@ Fonte: [regras do projeto](../../.claude/skills/retina-ground-rules/SKILL.md), l
 Inclua uma palavra quando alguém perguntar por ela. Todo item precisa de quatro partes: o significado, a imagem, até onde a imagem vale, e uma fonte com arquivo e linha. Se a biblioteca não tiver fonte, escreva "conhecimento geral". Nunca acrescente de memória um número, um estudo ou um tratamento. Atualize a [versão em inglês](GLOSSARY.md) na mesma mudança.
 
 </details>
+
+Para citar a biblioteca, use o DOI [10.5281/zenodo.25637325](https://doi.org/10.5281/zenodo.25637325). Ele abrange todas as versões.
 
 ---
 

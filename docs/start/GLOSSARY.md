@@ -96,7 +96,7 @@ Source: [learn-content.js](../../retina_matrix/web/learn-content.js), line 50: "
 
 **Picture it.** A changed word in the recipe. Too few people have cooked it to be sure what it does.
 
-**Where the picture stops.** You cannot test it at home. A genetics team follows the evidence.
+**Where the picture stops.** You cannot test it at home. Ask your genetics team whether the label has changed.
 
 Source: [learn-content.js](../../retina_matrix/web/learn-content.js), line 137: "There is too little evidence to tell if this difference causes disease. It may be reclassified as evidence changes."
 
@@ -282,7 +282,7 @@ Source: [plain-language guide](../../.claude/agents/plain-language-guide.md), li
 
 **Picture it.** The one question written at the top of an exam before it begins.
 
-**Where the picture stops.** A study does not pass or fail like a student. Other results can still teach us something, but they do not replace the main one. Missing the main outcome does not prove that there is no effect.
+**Where the picture stops.** A study does not pass or fail like a student. Other results can still teach us something, but they do not replace the main one. Missing the main outcome does not prove that there is no effect (general knowledge).
 
 Source: [learn-content.js](../../retina_matrix/web/learn-content.js), line 98: "A primary outcome is the main question set in advance."
 
@@ -307,6 +307,8 @@ Source: [ground rules](../../.claude/skills/retina-ground-rules/SKILL.md), lines
 Add a word when a reader asks about it. Every entry needs four parts: a meaning, a picture, the place where the picture stops, and a source with file and line. If the library has no source, write "general knowledge". Never add a number, a study or a treatment from memory. Update the [Portuguese version](GLOSSARY.pt-BR.md) in the same change.
 
 </details>
+
+To cite the library, use the DOI [10.5281/zenodo.25637325](https://doi.org/10.5281/zenodo.25637325). It covers every version.
 
 ---
 

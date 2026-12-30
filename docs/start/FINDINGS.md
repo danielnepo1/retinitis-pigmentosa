@@ -50,7 +50,7 @@ This part asks five questions about how damage happens in the retina.[^questions
 - Do the light-catching ends of rods and cones fail to form, or break down later?
 - What speeds up the later loss of cones?
 - When does the support layer behind the retina compete with the retina for fuel?
-- Is there one shared step that cannot be reversed? The data do not say.
+- Is there one shared step that cannot be reversed?
 
 It mostly looks again at data that other teams published.[^f2] All five questions ended as [indeterminate](GLOSSARY.md#indeterminate).[^five] That word means the data could not settle the question. In some, the data did argue against a simple rule, but no full answer took its place. Three examples show how that happens.
 
@@ -99,6 +99,10 @@ The project has found no cure and has not shown that any treatment works.[^nocur
 ## Sources
 
 The project's own results in these stories are grade F2: a new look at data collected by others.[^grade] The rest are findings quoted from published studies. None is clinical evidence from this project.
+
+To cite the library, use the DOI [10.5281/zenodo.25637325](https://doi.org/10.5281/zenodo.25637325). It covers every version.
+
+**Decisions about your eyes, your tests and any treatment belong with you, your ophthalmologist (eye doctor) and your geneticist.**
 
 [^nopatients]: [Main page](../../README.md), line 130: "The project contains no individual patient data, prescriptions, personal prognoses or clinical validation of the hypothesis."
 [^verdict]: [Discovery record](../../manifests/discovery/result.json), line 69: `"verdict": "REFUTED"`

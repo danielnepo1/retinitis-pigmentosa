@@ -32,7 +32,11 @@ Os números pequenos levam às fontes, no fim da página.
 
 Não existe cura comprovada para todas as formas de RP.[^cure]
 
-Uma terapia gênica foi testada em um grupo específico. Ela se chama voretigeno neparvoveque (Luxturna). Essas pessoas tinham alterações confirmadas nas duas cópias de um gene chamado RPE65 e células vivas suficientes na retina.[^luxturna] Depois de um ano, o grupo tratado tinha melhorado mais do que o grupo de controle em um percurso com obstáculos, em diferentes níveis de luz. Houve efeitos adversos nos olhos.[^course] O estudo não mostra uma cura. Também não mostra que a doença parou.[^notstopped]
+Uma terapia gênica foi testada em um grupo específico. Ela se chama voretigeno neparvoveque (Luxturna).
+
+**Entre as pessoas com RP, ela é indicada só para quem tem a doença por alterações nas duas cópias de um gene chamado RPE65 (mutação bialélica). Não serve para a maioria dos casos de RP. Mesmo com essas alterações, também é preciso ter células vivas suficientes na retina.**[^onlyrpe65] Ver o nome RPE65 em um laudo não basta para saber se ela se aplica.[^notenough]
+
+As pessoas do estudo tinham essas alterações confirmadas e células vivas suficientes na retina.[^luxturna] Depois de um ano, o grupo tratado tinha melhorado mais do que o grupo de controle em um percurso com obstáculos, em diferentes níveis de luz. Houve efeitos adversos nos olhos.[^course] O estudo não mostra uma cura. Também não mostra que a doença parou.[^notstopped]
 
 Seu oftalmologista e sua equipe de genética podem dizer se algum tratamento ou estudo tem relação com o seu caso. Esta página não pode.
 
@@ -74,12 +78,13 @@ Uma notícia assim leva tempo para assentar. Conte a alguém de confiança como 
 - Leia o que falhou (em inglês): [Fase 4](../phase4/NEGATIVE_RESULTS.md), [Fase 5](../phase5/NEGATIVE_RESULTS.md) e a [continuação da Fase 5](../phase5/continuation/NEGATIVE_RESULTS.md).
 - [Retina Discovery](../discovery/README.md) e [Retina Origins](../origins/SCIENTIFIC_REPORT.md) listam as próximas medidas necessárias.
 - A maior parte do texto em inglês é tradução automática com revisão parcial.[^translation] Confira a fonte antes de citar.
+- Para citar a biblioteca, use o DOI [10.5281/zenodo.25637325](https://doi.org/10.5281/zenodo.25637325). Ele abrange todas as versões.[^doi]
+
+Nas fontes abaixo, as frases entre aspas ficam no idioma original. "Regras do projeto" é o conjunto de regras que o projeto segue no próprio trabalho.
 
 ---
 
 **As decisões sobre os seus olhos, os seus exames e qualquer tratamento são suas, junto com o seu oftalmologista e o seu geneticista.**
-
-As frases entre aspas nas fontes abaixo ficam no idioma original. "Regras do projeto" é o conjunto de regras que o projeto segue no próprio trabalho.
 
 [^rp]: [learn-content.js](../../retina_matrix/web/learn-content.js), linha 228: "a group of inherited conditions that affect the light-sensitive tissue at the back of the eye"
 [^night]: [learn-content.js](../../retina_matrix/web/learn-content.js), linha 23: "night and side vision change while central detail is still sharp"
@@ -92,6 +97,8 @@ As frases entre aspas nas fontes abaixo ficam no idioma original. "Regras do pro
 [^privacy]: [Página principal](../../README.md), linha 130: "The project contains no individual patient data, prescriptions, personal prognoses or clinical validation of the hypothesis."
 [^complete]: [Página principal](../../README.md), linha 130: "It does not cover every study or include every full text."
 [^cure]: [Página principal](../../README.md), linha 87: "There is no proven cure for all forms of retinitis pigmentosa (RP)."
+[^onlyrpe65]: [Página principal](../../README.md), linha 87: "confirmed mutations in both copies of **RPE65** and enough viable retinal cells" e "The indication applies to this specific dystrophy." Que a maioria das pessoas com RP tem outra causa é conhecimento geral.
+[^notenough]: [learn-content.js](../../retina_matrix/web/learn-content.js), linha 182: "Finding the gene name alone cannot establish treatment eligibility."
 [^luxturna]: [Página principal](../../README.md), linha 87: "The evidence does not establish that degeneration has stopped permanently." A mesma linha indica o gene, o grupo de pessoas e as fontes originais.
 [^course]: [learn-content.js](../../retina_matrix/web/learn-content.js), linha 194: "the treated group improved more on a mobility course under different lighting levels than controls after one year. Eye-related side effects occurred."
 [^notstopped]: [learn-content.js](../../retina_matrix/web/learn-content.js), linha 204: "This task does not establish that degeneration stopped or that other genetic forms would benefit." Sobre cura, linha 85: "without showing a cure"
@@ -102,4 +109,5 @@ As frases entre aspas nas fontes abaixo ficam no idioma original. "Regras do pro
 [^ask1]: [learn-content.js](../../retina_matrix/web/learn-content.js), linha 27: "Which test measures the difficulty I notice in dim light?"
 [^ask2]: [learn-content.js](../../retina_matrix/web/learn-content.js), linha 54: "How certain is this result, and does it fit the pattern of inheritance in my family?"
 [^ask3]: [learn-content.js](../../retina_matrix/web/learn-content.js), linha 86: "Who was studied, and does the main outcome measure something that matters in everyday life?"
+[^doi]: [Arquivo de citação](../../CITATION.cff), linhas 15 e 16: "Concept DOI (all versions)"
 [^translation]: [Notas da edição em inglês](../../ENGLISH_EDITION.md), linha 3: "A complete, independent scientific language review is still pending."

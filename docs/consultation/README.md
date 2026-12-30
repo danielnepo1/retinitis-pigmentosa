@@ -29,7 +29,7 @@ python3 -B tests/consultation/browser.py
 python3 -B tests/matrix/browser.py
 ```
 
-Use the pinned Python environment and local Chromium with Playwright for the last two commands. Pass `--axe /path/to/axe.min.js` to the consultation browser check for automated accessibility checks. Keyboard, screen-reader and comprehension sessions with volunteers remain necessary. Automated checks can miss barriers. [The accessibility review](ACCESSIBILITY.md) records reading length, contrast and print size, with proposed wording for the next edition.
+Use the pinned Python environment and local Chromium with Playwright for the last two commands. Pass `--axe /path/to/axe.min.js` to the consultation browser check for automated accessibility checks. Keyboard, screen-reader and comprehension sessions with volunteers remain necessary. Automated checks can miss barriers. [The accessibility review](ACCESSIBILITY.md) records reading length, contrast and print size.
 
 ## Implementation and release
 
