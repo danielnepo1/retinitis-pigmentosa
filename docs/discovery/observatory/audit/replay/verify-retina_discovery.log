@@ -1,0 +1,13 @@
+{
+  "D02": "BLOCKED",
+  "D03": "REPORTED",
+  "cone_checks_complete": false,
+  "conflicts": [],
+  "follow_ups": 6,
+  "history": 10,
+  "scope": "aggregate only",
+  "status": "PASS",
+  "study": "D01",
+  "topics": 40,
+  "verdict": "REFUTED"
+}

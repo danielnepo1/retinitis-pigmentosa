@@ -1,0 +1,14 @@
+test_print_and_audio_have_offline_sources (test_guides.Education.test_print_and_audio_have_offline_sources) ... ok
+test_treatment_examples_trace_to_distinct_trial_records (test_guides.Education.test_treatment_examples_trace_to_distinct_trial_records) ... ok
+test_assets_are_authenticated_and_match_the_edition (test_guides.GuideServer.test_assets_are_authenticated_and_match_the_edition) ... ok
+test_guide_path_is_an_exact_allowlist (test_guides.GuideServer.test_guide_path_is_an_exact_allowlist) ... ok
+test_blank_and_partial_groups_cannot_pass (test_pilot.PilotChecker.test_blank_and_partial_groups_cannot_pass) ... ok
+test_no_pooling_across_groups (test_pilot.PilotChecker.test_no_pooling_across_groups) ... ok
+test_one_critical_error_stops_even_with_high_or_incomplete_totals (test_pilot.PilotChecker.test_one_critical_error_stops_even_with_high_or_incomplete_totals) ... ok
+test_reject_invalid_rows_and_counts_without_echoing_fields (test_pilot.PilotChecker.test_reject_invalid_rows_and_counts_without_echoing_fields) ... ok
+test_worksheet_matches_the_three_prompts_and_rubrics (test_pilot.PilotChecker.test_worksheet_matches_the_three_prompts_and_rubrics) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.568s
+
+OK

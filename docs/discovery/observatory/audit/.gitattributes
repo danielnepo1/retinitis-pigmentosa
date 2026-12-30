@@ -1,0 +1,4 @@
+# Keep checksummed audit artifacts byte-identical on every platform.
+* -text
+*.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.patch -whitespace

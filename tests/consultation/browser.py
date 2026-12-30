@@ -58,6 +58,8 @@ def guides(page, portable):
     expect(find("h1")).to_contain_text("night")
     tests = (("vision", "task", 3), ("genetics", "result", 4), ("treatment", "trial", 2))
     for guide, kind, count in tests:
+        # The fragment changes before its hashchange handler updates both headings.
+        expect(find(f'[data-kind="{kind}"][data-choice="0"]')).to_be_visible()
         expect(find("main h1")).to_have_text(find("#print h2").text_content())
         expect(find(".case-evidence a").first).to_have_attribute("target", "_blank")
         read_aloud(page)

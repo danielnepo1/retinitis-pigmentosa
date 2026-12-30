@@ -1,0 +1,98 @@
+{
+  "id": "OBS-SHARE-1",
+  "base": "5182aff38d3d1c1f57e6bda351d10bae39f06864",
+  "retrieved_utc": "2026-12-30",
+  "url": "https://chatgpt.com/share/6b3344bf-ccb0-83b2-aba0-f09e3f84d4b5?ogimg=cif1",
+  "canonical": "https://chatgpt.com/share/6b3344bf-ccb0-83b2-aba0-f09e3f84d4b5",
+  "title": "Encontrar papers sobre retinose pigmentar",
+  "status": "Complete visible public share",
+  "method": "HTTP 200 preview only. Chromium rendered the canonical public URL after hydration. Three stable readings of main, one request and its answer through the eligibility caveat. No account history, hidden messages or private uploads.",
+  "digest_rule": "SHA-256 of UTF-8 main.innerText from @Life Sciences through the displayed disclaimer, whitespace split and joined with one ASCII space. A change in UI or language may change this digest.",
+  "normalized_chars": 6005,
+  "sha256": "d75fe79c527e19b843daa386cfcab2596e0c14e6212011f6f3f07b571f3a15a5",
+  "linked_pmids": [
+    "41578023",
+    "35413909",
+    "25957687",
+    "42288845",
+    "36293024",
+    "42842903",
+    "38871269",
+    "31805012",
+    "41282901",
+    "28712537",
+    "38812536",
+    "32946783",
+    "31436334",
+    "40251274",
+    "26139610",
+    "36977418",
+    "40570846",
+    "38276069"
+  ],
+  "sections": [
+    {
+      "section": "Priority",
+      "start": 1,
+      "end": 5
+    },
+    {
+      "section": "Interventions",
+      "start": 6,
+      "end": 10
+    },
+    {
+      "section": "Atlases",
+      "start": 11,
+      "end": 14
+    },
+    {
+      "section": "Mechanisms and review",
+      "start": 15,
+      "end": 18
+    }
+  ],
+  "resources": [
+    "https://pubmed.ncbi.nlm.nih.gov/?term=retinitis+pigmentosa",
+    "https://www.ncbi.nlm.nih.gov/gds/?term=retinitis+pigmentosa",
+    "https://cellxgene.cziscience.com/",
+    "https://singlecell.broadinstitute.org/",
+    "https://clinicaltrials.gov/search?cond=Retinitis+Pigmentosa"
+  ],
+  "leads": [
+    [
+      "NXNL1 / RdCVF",
+      "Cone survival"
+    ],
+    [
+      "BSG1 / SLC2A1",
+      "Glucose transport"
+    ],
+    [
+      "TREM2",
+      "Myeloid regulation"
+    ],
+    [
+      "EGR1 / CEBPD",
+      "Early response"
+    ],
+    [
+      "CASP1 / GSDMD",
+      "Inflammasome and pyroptotic signaling"
+    ],
+    [
+      "MAPK",
+      "Signaling"
+    ],
+    [
+      "NRF2",
+      "Antioxidant response"
+    ],
+    [
+      "mTOR",
+      "Metabolic homeostasis"
+    ]
+  ],
+  "proposal": "Compare human reference atlases to rd1 and rd10 by gene, pathway, cell class and stage. Start with HRCA, RdCVF and TREM2. Verify D02/D03 eligibility independently. This is a targeted selection. The share supplied no new count matrix or prespecified test.",
+  "scope": "OCT-980, PROX1 and IDUA were separate user priorities, absent from this share. No explicit contradictory estimate or detailed experimental protocol in the share. Test designs and contradictions in this edition are subsequent work."
+}

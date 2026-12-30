@@ -7,6 +7,7 @@ const main = $("main"),
   tabs = {
     anatomy: "Anatomy",
     discovery: "Discovery",
+    observatory: "Observatory",
     rho: "RHO",
     energy: "Energy",
     function: "Retinal Function",
@@ -750,7 +751,7 @@ async function navigate() {
     location.replace("/v2" + location.hash);
     return;
   }
-  const version = ["scientist", "origins", "discovery"].includes(name) ? "4.0" : "3.0";
+  const version = ["scientist", "origins", "discovery", "observatory"].includes(name) ? "4.0" : "3.0";
   $(".lab b").textContent = version;
   $(".edition").textContent = "Retina Lab · Matrix " + version;
   document.title = `Matrix ${version} · Retina Lab`;
@@ -766,6 +767,17 @@ async function navigate() {
   main.innerHTML = '<div class="waiting">Checking release data…</div>';
   window.scrollTo(0, 0);
   try {
+    if (name === "observatory") {
+      const [{ renderObservatory }, data] = await Promise.all([
+        import("./observatory.js"),
+        api("observatory", false, 4),
+      ]);
+      if (ticket === seq) {
+        document.title = "Retina Observatory · Matrix";
+        dispose = renderObservatory(main, data);
+      }
+      return;
+    }
     if (name === "discovery") {
       const report = await api("discovery", false, 4);
       if (ticket === seq) renderDiscovery(main, report);

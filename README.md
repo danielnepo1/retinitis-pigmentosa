@@ -24,6 +24,14 @@ Do not combine `scripts/requirements.txt` (`h5py==3.16.0`) with `scripts/phase5/
 
 Open the [Retina Lab homepage](http://127.0.0.1:3000/) or jump directly to [Matrix](http://127.0.0.1:3000/#anatomy). For historical commands and exact reproduction of archived results, run `python3 -m retina_english restore ../original` from the repository root and follow the original instructions in the restored directory.
 
+## Retina Observatory · Evidence atlas
+
+[Open the atlas in Matrix](http://127.0.0.1:3000/#observatory) · [Research report](docs/discovery/observatory/README.md) · [Five causal hypotheses](docs/discovery/observatory/CAUSAL.md) · [Independent review](docs/discovery/observatory/REVIEW.md) · [Handoff and verification](docs/discovery/observatory/HANDOFF.md)
+
+Select **GNAT2** and open **Virtual lab** to change comparator weights. The Gnat2 shift was lower than either comparator across the same overlapping mouse selections. Adding mixed calls reversed the ordering of the comparators themselves. [Explore the arithmetic and what could overturn it](docs/discovery/observatory/ANALYSIS.md). D02 and the Cycle 4 biological tests remain blocked. No clinical inference.
+
+Run `python -m retina_discovery.observatory` for the offline inventory check and `python scripts/observatory_export.py ../Observatory.html` for a standalone copy. Keep the research server private.
+
 ## English consultation guides · pilot edition
 
 Start with [everyday vision](http://127.0.0.1:3000/#vision), [genetic testing](http://127.0.0.1:3000/#genetics) or [treatment evidence](http://127.0.0.1:3000/#treatment). Use **Present** for a short discussion and **Print handout** for a take-home summary. Audio is local, with English transcripts. Guide links carry no patient data. A private preview requires the owner's account.

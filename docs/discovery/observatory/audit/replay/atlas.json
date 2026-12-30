@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "clinical_n": 0,
+  "papers": 38,
+  "findings": 40,
+  "hypotheses": 5,
+  "sha256": "c5f7afcdc1efa792753b1f5d0875c80fd7ef15e4bcd1d5121856b66f30330a9b",
+  "ledger": {
+    "G4": "BLOCKED",
+    "G6": "BLOCKED",
+    "D02": "BLOCKED",
+    "Chen S02": "BLOCKED",
+    "OCT-980": "BLOCKED",
+    "D01": "REFUTED",
+    "D03": "F2",
+    "C3-H01": "HYPOTHESIS"
+  }
+}

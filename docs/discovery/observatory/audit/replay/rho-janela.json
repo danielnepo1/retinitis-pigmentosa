@@ -1,0 +1,11 @@
+{
+  "clinical_n": 0,
+  "domain": "Synthetic F1 · Limited to the registered scenario, time window and instruments. No biological calibration.",
+  "evaluation_sha256": "8272ab141ad4240f5031b793396b3fd5171c0ea087e89940371567dae815a9ad",
+  "evidence": "F1",
+  "files": 5,
+  "id": "rho-janela",
+  "notice": "Computational research · Not for clinical use",
+  "sha256": "b078f7a6b89d338c14000f966810ab2db6f455d0602e1d6069216daac739f6e5",
+  "status": "PASS"
+}

@@ -87,6 +87,8 @@ class Handler(Campaigns):
                 "/matrix/volume.js",
                 "/matrix/scientist.js",
                 "/matrix/discovery.js",
+                "/matrix/observatory.js",
+                "/matrix/observatory.css",
                 "/matrix/style.css",
             ):
                 return self.send(
@@ -107,6 +109,11 @@ class Handler(Campaigns):
                         "local": list_studies(self.server.store.path / "scientist"),
                     }
                 )
+            if route == "/v4/observatory":
+                from retina_discovery.observatory import atlas
+
+                # Already English. Never translate publication titles or identifiers.
+                return self.send(atlas(), "application/json; charset=utf-8")
             if route == "/v4/discovery":
                 from retina_discovery.catalog import panel
 

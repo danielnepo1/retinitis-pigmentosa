@@ -1,0 +1,85 @@
+test_independent_scaled_grid (test_c3_bench.IdentifiabilityBench.test_independent_scaled_grid) ... ok
+test_precision_floor_and_minimum_integers (test_c3_bench.IdentifiabilityBench.test_precision_floor_and_minimum_integers) ... ok
+test_rank_and_nonidentifiability_witnesses (test_c3_bench.IdentifiabilityBench.test_rank_and_nonidentifiability_witnesses) ... ok
+test_replay_never_promotes_or_sets_margin (test_c3_bench.IdentifiabilityBench.test_replay_never_promotes_or_sets_margin) ... ok
+test_coverage_uses_each_animal (test_c3_discordance.Discordance.test_coverage_uses_each_animal) ... ok
+test_record_and_cross_tabulation (test_c3_discordance.Discordance.test_record_and_cross_tabulation) ... ok
+test_removals_cannot_add_calls (test_c3_discordance.Discordance.test_removals_cannot_add_calls) ... ok
+test_wrong_digest_blocks (test_c3_discordance.Discordance.test_wrong_digest_blocks) ... ok
+test_fail_closed (test_c3_scout.CohortReview.test_fail_closed) ... ok
+test_technical_records_are_not_animals (test_c3_scout.CohortReview.test_technical_records_are_not_animals) ... ok
+test_null_or_status_discrepancy_fails (test_c3_singlecell.IndependentReplay.test_null_or_status_discrepancy_fails) ... ok
+test_qc_vote_union_and_mixed_exclusions (test_c3_singlecell.IndependentReplay.test_qc_vote_union_and_mixed_exclusions) ... ok
+test_receipt_and_coverage (test_c3_singlecell.IndependentReplay.test_receipt_and_coverage) ... ok
+test_weighting_zero_floor_and_denominator (test_c3_singlecell.IndependentReplay.test_weighting_zero_floor_and_denominator) ... ok
+test_bias_envelope_and_closed_boundary (test_composition.Measurement.test_bias_envelope_and_closed_boundary) ... ok
+test_missing_inputs_block_and_rule_cannot_change_after_scoring (test_composition.Measurement.test_missing_inputs_block_and_rule_cannot_change_after_scoring) ... ok
+test_rank_with_shared_and_independent_channels (test_composition.Measurement.test_rank_with_shared_and_independent_channels) ... ok
+test_reject_malformed_controls_bounds_and_contrasts (test_composition.Measurement.test_reject_malformed_controls_bounds_and_contrasts) ... ok
+test_same_bulk_different_explanations (test_composition.Measurement.test_same_bulk_different_explanations) ... ok
+test_widening_bias_prevents_overconfident_decision (test_composition.Measurement.test_widening_bias_prevents_overconfident_decision) ... ok
+test_no_access_to_outcomes_or_automatic_release (test_composition.Metadata.test_no_access_to_outcomes_or_automatic_release) ... ok
+test_reject_promotions_unexpected_fields_and_repeated_sources (test_composition.Metadata.test_reject_promotions_unexpected_fields_and_repeated_sources) ... ok
+test_exporter_refuses_changed_shared_code_or_teaching_asset (test_cycle3.Boundaries.test_exporter_refuses_changed_shared_code_or_teaching_asset) ... ok
+test_full_grid_and_missingness (test_cycle3.Boundaries.test_full_grid_and_missingness) ... ok
+test_no_new_target_from_regional_cohort (test_cycle3.Boundaries.test_no_new_target_from_regional_cohort) ... ok
+test_overlay_is_closed_and_preserves_every_prior_record (test_cycle3.Boundaries.test_overlay_is_closed_and_preserves_every_prior_record) ... ok
+test_reject_filled_or_reclassified_failures (test_cycle3.Boundaries.test_reject_filled_or_reclassified_failures) ... ok
+test_reported_subset_rows_and_aggregate_references (test_cycle3.Boundaries.test_reported_subset_rows_and_aggregate_references) ... ok
+test_interior_minimum_and_flat_ratio (test_cycle3.Regional.test_interior_minimum_and_flat_ratio) ... ok
+test_reference_cannot_gain_animal_key_or_change_scale (test_cycle3.Regional.test_reference_cannot_gain_animal_key_or_change_scale) ... ok
+test_selection_by_key_and_duplicate_feature (test_cycle3.Regional.test_selection_by_key_and_duplicate_feature) ... ok
+test_unavailable_is_not_zero (test_cycle3.Regional.test_unavailable_is_not_zero) ... ok
+test_indistinguishable_bulk_and_null (test_design.Design.test_indistinguishable_bulk_and_null) ... ok
+test_near_duplicate_amplifies_error (test_design.Design.test_near_duplicate_amplifies_error) ... ok
+test_rank_and_recovery_per_age (test_design.Design.test_rank_and_recovery_per_age) ... ok
+test_aggregate_consistency_and_scope (test_heterogeneity.Heterogeneity.test_aggregate_consistency_and_scope) ... ok
+test_known_age_difference_and_suffix_only_pattern (test_heterogeneity.Heterogeneity.test_known_age_difference_and_suffix_only_pattern) ... ok
+test_paired_common_shifts_cancel_in_every_draw (test_heterogeneity.Heterogeneity.test_paired_common_shifts_cancel_in_every_draw) ... ok
+test_reject_inconsistent_summaries (test_heterogeneity.Heterogeneity.test_reject_inconsistent_summaries) ... ok
+test_reject_wrong_archive_or_extracted_panel (test_heterogeneity.Heterogeneity.test_reject_wrong_archive_or_extracted_panel) ... ok
+test_concurrent_studies_cannot_train_on_open_targets (test_history.Notebook.test_concurrent_studies_cannot_train_on_open_targets) ... ok
+test_no_promoting_exploration_or_reusing_sealed_data (test_history.Notebook.test_no_promoting_exploration_or_reusing_sealed_data) ... ok
+test_pinned_head_detects_changed_or_removed_last_event (test_history.Notebook.test_pinned_head_detects_changed_or_removed_last_event) ... ok
+test_recorded_result_and_revision (test_history.Notebook.test_recorded_result_and_revision) ... ok
+test_series_ids_are_canonical_in_both_partitions (test_history.Notebook.test_series_ids_are_canonical_in_both_partitions) ... ok
+test_tampering_and_missing_events (test_history.Notebook.test_tampering_and_missing_events) ... ok
+test_broken_links_and_missing_counterevidence (test_network.Network.test_broken_links_and_missing_counterevidence) ... ok
+test_no_claim_upgrade_or_sign_without_order (test_network.Network.test_no_claim_upgrade_or_sign_without_order) ... ok
+test_opposite_signs_require_matching_process_context_and_endpoints (test_network.Network.test_opposite_signs_require_matching_process_context_and_endpoints) ... ok
+test_preserve_sources_and_evidence (test_network.Network.test_preserve_sources_and_evidence) ... ok
+test_search_from_each_scale (test_network.Network.test_search_from_each_scale) ... ok
+test_zero_delay_cycles_and_delayed_feedback (test_network.Network.test_zero_delay_cycles_and_delayed_feedback) ... ok
+test_verified_public_response (test_panel.Panel.test_verified_public_response) ... 127.0.0.1 - - [30/Dec/2026 06:03:57] "GET /v4/discovery HTTP/1.1" 401 -
+127.0.0.1 - - [30/Dec/2026 06:03:57] "POST /v4/discovery HTTP/1.1" 405 -
+127.0.0.1 - - [30/Dec/2026 06:03:57] "GET /v4/discovery HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 06:03:57] "GET /v4/discovery HTTP/1.1" 400 -
+ok
+test_drafts_keep_their_counterevidence_and_context (test_priorities.Priorities.test_drafts_keep_their_counterevidence_and_context) ... ok
+test_ordinal_scores_and_blockers (test_priorities.Priorities.test_ordinal_scores_and_blockers) ... ok
+test_active_trajectory_drift_fails_even_when_history_passes (test_revision.Revision.test_active_trajectory_drift_fails_even_when_history_passes) ... ok
+test_cycle_two_cannot_override_a_frozen_artifact (test_revision.Revision.test_cycle_two_cannot_override_a_frozen_artifact) ... ok
+test_guides_cannot_change_research_records (test_revision.Revision.test_guides_cannot_change_research_records) ... ok
+test_historical_verifier_tampering_fails_before_execution (test_revision.Revision.test_historical_verifier_tampering_fails_before_execution) ... ok
+test_protected_files_cannot_be_replaced (test_revision.Revision.test_protected_files_cannot_be_replaced) ... ok
+test_aggregates_and_indeterminate_sensitivity (test_single_cell.Cells.test_aggregates_and_indeterminate_sensitivity) ... ok
+test_direction_can_fail_on_sex_or_omission (test_single_cell.Cells.test_direction_can_fail_on_sex_or_omission) ... ok
+test_mouse_weight_zero_handling_and_floor (test_single_cell.Cells.test_mouse_weight_zero_handling_and_floor) ... ok
+test_no_implicit_remapping_or_unverified_input (test_single_cell.Cells.test_no_implicit_remapping_or_unverified_input) ... ok
+test_opsins_count_once_and_mixed_stay_out (test_single_cell.Cells.test_opsins_count_once_and_mixed_stay_out) ... ok
+test_outcomes_cannot_vote_or_change_qc (test_single_cell.Cells.test_outcomes_cannot_vote_or_change_qc) ... ok
+test_post_hoc_common_offset_cancels_and_missing_is_not_zero (test_single_cell.Cells.test_post_hoc_common_offset_cancels_and_missing_is_not_zero) ... ok
+test_identity_and_gaps (test_structure.Structure.test_identity_and_gaps) ... ok
+test_phase_three_contacts_and_phase_four_degrees (test_structure.Structure.test_phase_three_contacts_and_phase_four_degrees) ... ok
+test_reject_drift_in_either_file (test_structure.Structure.test_reject_drift_in_either_file) ... ok
+test_prediction_before_targets (test_transfer.Transfer.test_prediction_before_targets) ... ok
+test_reject_data_loss_and_changes (test_transfer.Transfer.test_reject_data_loss_and_changes) ... ok
+test_reject_unknown_release (test_transfer.Transfer.test_reject_unknown_release) ... ok
+test_replay_and_known_negative (test_transfer.Transfer.test_replay_and_known_negative) ... ok
+test_scale_and_controls (test_transfer.Transfer.test_scale_and_controls) ... ok
+test_toy_training_rejected_by_real_forecast (test_transfer.Transfer.test_toy_training_rejected_by_real_forecast) ... ok
+
+----------------------------------------------------------------------
+Ran 76 tests in 1.404s
+
+OK

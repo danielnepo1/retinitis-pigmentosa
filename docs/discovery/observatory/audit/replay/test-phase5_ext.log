@@ -1,0 +1,38 @@
+test_blind_to_test_atp (test_energy.TestEnergy.test_blind_to_test_atp) ... ok
+test_decision_boundary_and_scale (test_energy.TestEnergy.test_decision_boundary_and_scale) ... ok
+test_four_conditions_exclude_shared_control (test_energy.TestEnergy.test_four_conditions_exclude_shared_control) ... ok
+test_match_by_key_preserve_stages (test_energy.TestEnergy.test_match_by_key_preserve_stages) ... ok
+test_missing_cache_offline_and_changed_hash (test_energy.TestEnergy.test_missing_cache_offline_and_changed_hash) ... ok
+test_no_imputation_or_pseudoreplication (test_energy.TestEnergy.test_no_imputation_or_pseudoreplication) ... ok
+test_reuse_animal_in_all_analytes (test_energy.TestEnergy.test_reuse_animal_in_all_analytes) ... ok
+test_unit_perturbation_and_state (test_energy.TestEnergy.test_unit_perturbation_and_state) ... ok
+test_hash_incorreto_interrompe_antes_da_leitura (test_lysosome_rpe.TestContraste.test_hash_incorreto_interrompe_antes_da_leitura) ... ok
+test_regra_regional_exige_direcao_e_magnitude_nas_sensibilidades (test_lysosome_rpe.TestContraste.test_regra_regional_exige_direcao_e_magnitude_nas_sensibilidades) ... ok
+test_regras_falham_quando_deteccao_ou_pares_faltam (test_lysosome_rpe.TestContraste.test_regras_falham_quando_deteccao_ou_pares_faltam) ... ok
+test_usa_pares_e_sinal_sem_fundir_bibliotecas (test_lysosome_rpe.TestContraste.test_usa_pares_e_sinal_sem_fundir_bibliotecas) ... ok
+test_biblioteca_exclui_metadados_e_inclui_genes_fora_painel (test_lysosome_rpe.TestMatriz.test_biblioteca_exclui_metadados_e_inclui_genes_fora_painel) ... ok
+test_reject_duplicate_nucleus (test_lysosome_rpe.TestMatriz.test_reject_duplicate_nucleus) ... ok
+test_reject_fractional_or_negative_counts (test_lysosome_rpe.TestMatriz.test_reject_fractional_or_negative_counts) ... ok
+test_rejeita_regiao_divergente (test_lysosome_rpe.TestMatriz.test_rejeita_regiao_divergente) ... ok
+test_bounds (test_rho_clinical.FunctionalTests.test_bounds) ... ok
+test_conflicting_duplicate (test_rho_clinical.FunctionalTests.test_conflicting_duplicate) ... ok
+test_crosstab (test_rho_clinical.FunctionalTests.test_crosstab) ... ok
+test_missing (test_rho_clinical.FunctionalTests.test_missing) ... ok
+test_position_holdout (test_rho_clinical.FunctionalTests.test_position_holdout) ... ok
+test_transfer (test_rho_clinical.FunctionalTests.test_transfer) ... ok
+test_vector_and_collapse (test_rho_clinical.FunctionalTests.test_vector_and_collapse) ... ok
+test_wt (test_rho_clinical.FunctionalTests.test_wt) ... ok
+test_bulk (test_rna_ext.RNA.test_bulk) ... ok
+test_conservacao (test_rna_ext.RNA.test_conservacao) ... ok
+test_estados (test_rna_ext.RNA.test_estados) ... ok
+test_hipergeometrica (test_rna_ext.RNA.test_hipergeometrica) ... ok
+test_hto (test_rna_ext.RNA.test_hto) ... ok
+test_piso (test_rna_ext.RNA.test_piso) ... ok
+test_quality (test_rna_ext.RNA.test_quality) ... ok
+test_reconstrucao_clrn1 (test_rna_ext.RNA.test_reconstrucao_clrn1) ... ok
+test_umi_and_mito (test_rna_ext.RNA.test_umi_and_mito) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.209s
+
+OK

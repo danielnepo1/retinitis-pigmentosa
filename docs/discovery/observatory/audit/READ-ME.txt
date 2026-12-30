@@ -1,0 +1,64 @@
+RETINA OBSERVATORY  /  RESEARCH EDITION  /  30 DECEMBER 2026
+
+Open Research-brief.pdf first. Open Retina-Observatory.html in an ordinary
+JavaScript-enabled browser for the interactive view without a server.
+Go to Virtual lab > Same RNA, different causes for the F1 counterexample.
+External citations require internet access. This is research, with no
+individual recommendations, clinical validation or new participants.
+
+Study materials
+  Evidence.csv           40 source-linked findings with references and limits
+  Papers.csv             38 distinct papers, including 18 from the public share
+  Hypotheses.csv         5 proposed graphs with alternative paths and tests
+  project/docs/discovery/observatory/
+    README.md            science summary and dependence across publications
+    ANALYSIS.md          definitions, sensitivity bounds and limits
+    CAUSAL.md            five testable proposals and falsifiers
+    REVIEW.md            independent computational review
+    HANDOFF.md           environment, commands, gates, failures and next steps
+  project/manifests/discovery/observatory/
+    import.json          public conversation receipt and extraction scope
+    sources.json         publications, trial record, access and provenance
+    evidence.json        canonical evidence records indexed by reference
+    hypotheses.json      canonical proposal and directed edge data
+  replay/                deterministic outputs, regression logs and checks
+
+The three CSV tables are reading copies. Preserve the JSON sources to retain
+types, UTF-8 symbols and structured arrays. A vertical bar separates items in
+flat lists. Some leading formula characters are quoted for spreadsheet safety.
+The F1 teaching example is separate in replay/design.json and has no biological
+source or experimental animal. No article body, protected observation or
+raw sequencing file is included. See project/NOTICE and project/LICENSE*.
+
+Local integration
+The working project already contains the changes. This package is a change
+set, not a complete copy of Git history. To reconstruct separately on a clean
+checkout of danielnepo1/retinitis-pigmentosa at
+5182aff38d3d1c1f57e6bda351d10bae39f06864,
+use the included Retina-Observatory.patch from the checkout root.
+
+  git apply --check /path/to/Retina-Observatory.patch
+  git apply /path/to/Retina-Observatory.patch
+  sha256sum -c manifests/discovery/observatory.sha256
+
+The project/ folder contains the changed files plus license and project
+notices for inspection. Full cross-links in the technical reports resolve
+in the integrated checkout. Follow HANDOFF.md for the pinned environment.
+The patch was checked both ways and applied to a clean git archive of the
+base. The 27 current checksums and all 27 Observatory tests passed there.
+The inventory, numerical report, F1 example, independent review and HTML
+matched the working tree byte for byte.
+
+On the integrated working tree, 422 tests passed and 6 were skipped for
+missing original OCT or ERG assets. All 59 claims matched. The separate
+browser suites passed, including the disconnected HTML. In this Cloud
+environment, direct file URL navigation was disabled. The browser read the
+export in memory. All 33 genes, all structure and layer menus, all 40 record
+dialogs and the JSON download were checked. The live HTTP response matched
+the local packet. The authenticated owner page and physical Safari devices
+were not tested.
+
+Patch SHA-256
+129ebde2526a70530edf1b9fbf8a1cd55d759e84b3590fa65793f96982a584a3
+Overlay SHA-256
+07ae71f92d953de7c7260c2fab09edde949185a72a33e6778d5f198a7e628939
