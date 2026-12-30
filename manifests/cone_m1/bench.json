@@ -1,0 +1,1689 @@
+{
+ "acceptance": {
+  "H2_pass": "PASS",
+  "H2_refuted": "PASS",
+  "H3_pass": "PASS",
+  "S_error": "PASS",
+  "complete": "PASS",
+  "count_bias": "PASS",
+  "false_cones": "PASS",
+  "less_count_bias_than_legacy": "PASS",
+  "mixed_doublets": "PASS",
+  "no_false_pass": "PASS",
+  "recall": "PASS"
+ },
+ "clinical_n": 0,
+ "entropy": 582917,
+ "evidence": "F1",
+ "protocol": "CONE-M1/1",
+ "scenarios": {
+  "acute": {
+   "H1": {
+    "PASS": 10
+   },
+   "H2": {
+    "PASS": 10
+   },
+   "H3": {
+    "INDETERMINATE": 1,
+    "PASS": 9
+   },
+   "agreement": {
+    "RP": 0.9901,
+    "WT": 0.9938
+   },
+   "doublet_leak": 0.101,
+   "estimated_doublets": {
+    "RP": 0.0812,
+    "WT": 0.0407
+   },
+   "load_over_truth": {
+    "RP": 0.982,
+    "WT": 1.0177
+   },
+   "methods": {
+    "M1": {
+     "G_error": -0.0318,
+     "S_error": 0.0295,
+     "cones": {
+      "RP": 162.64,
+      "WT": 76.38
+     },
+     "count_bias": -0.0058,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.0058,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0696,
+      "WT": 0.0377
+     },
+     "false": {
+      "RP": 0.0,
+      "WT": 0.0
+     },
+     "recall": {
+      "RP": 0.996,
+      "WT": 1.0
+     },
+     "verdict": {
+      "INDETERMINATE": 1,
+      "PASS": 9
+     }
+    },
+    "veto": {
+     "G_error": null,
+     "S_error": null,
+     "cones": {
+      "RP": 12.28,
+      "WT": 23.08
+     },
+     "count_bias": -2.2366,
+     "count_bias_defined": 10,
+     "count_bias_size": 2.2366,
+     "covered": 0,
+     "doublet": {
+      "RP": 0.0545,
+      "WT": 0.0293
+     },
+     "false": {
+      "RP": 0.1505,
+      "WT": 0.015
+     },
+     "recall": {
+      "RP": 0.0652,
+      "WT": 0.2967
+     },
+     "verdict": {}
+    },
+    "votes": {
+     "G_error": -0.3264,
+     "S_error": 0.0125,
+     "cones": {
+      "RP": 152.86,
+      "WT": 72.24
+     },
+     "count_bias": -0.3091,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.3091,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0611,
+      "WT": 0.0505
+     },
+     "false": {
+      "RP": 0.2054,
+      "WT": 0.0203
+     },
+     "recall": {
+      "RP": 0.7375,
+      "WT": 0.9121
+     },
+     "verdict": {
+      "INDETERMINATE": 1,
+      "PASS": 9
+     }
+    }
+   },
+   "predicted_veto_survival": {
+    "RP": 0.0529,
+    "WT": 0.2988
+   },
+   "reasons": {},
+   "replicates": 10,
+   "seed_retention": 0.9897,
+   "status": {
+    "INDETERMINATE": 1,
+    "PASS": 9
+   }
+  },
+  "base": {
+   "H1": {
+    "PASS": 10
+   },
+   "H2": {
+    "PASS": 10
+   },
+   "H3": {
+    "INDETERMINATE": 2,
+    "PASS": 8
+   },
+   "agreement": {
+    "RP": 0.9961,
+    "WT": 0.9933
+   },
+   "doublet_leak": 0.1034,
+   "estimated_doublets": {
+    "RP": 0.0739,
+    "WT": 0.0413
+   },
+   "load_over_truth": {
+    "RP": 0.9756,
+    "WT": 1.0276
+   },
+   "methods": {
+    "M1": {
+     "G_error": -0.0223,
+     "S_error": 0.0164,
+     "cones": {
+      "RP": 159.76,
+      "WT": 79.44
+     },
+     "count_bias": 0.0017,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.0021,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.072,
+      "WT": 0.0408
+     },
+     "false": {
+      "RP": 0.0,
+      "WT": 0.0
+     },
+     "recall": {
+      "RP": 0.9999,
+      "WT": 0.9987
+     },
+     "verdict": {
+      "INDETERMINATE": 2,
+      "PASS": 8
+     }
+    },
+    "veto": {
+     "G_error": null,
+     "S_error": null,
+     "cones": {
+      "RP": 65.08,
+      "WT": 9.04
+     },
+     "count_bias": 1.9414,
+     "count_bias_defined": 10,
+     "count_bias_size": 1.9414,
+     "covered": 0,
+     "doublet": {
+      "RP": 0.0663,
+      "WT": 0.025
+     },
+     "false": {
+      "RP": 0.0468,
+      "WT": 0.0236
+     },
+     "recall": {
+      "RP": 0.3891,
+      "WT": 0.1109
+     },
+     "verdict": {}
+    },
+    "votes": {
+     "G_error": -0.0625,
+     "S_error": 0.0108,
+     "cones": {
+      "RP": 160.8,
+      "WT": 66.72
+     },
+     "count_bias": 0.2416,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.2416,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0766,
+      "WT": 0.0487
+     },
+     "false": {
+      "RP": 0.0536,
+      "WT": 0.0353
+     },
+     "recall": {
+      "RP": 0.9431,
+      "WT": 0.7991
+     },
+     "verdict": {
+      "INDETERMINATE": 1,
+      "PASS": 9
+     }
+    }
+   },
+   "predicted_veto_survival": {
+    "RP": 0.4111,
+    "WT": 0.0938
+   },
+   "reasons": {},
+   "replicates": 10,
+   "seed_retention": 0.988,
+   "status": {
+    "INDETERMINATE": 2,
+    "PASS": 8
+   }
+  },
+  "depth_soup": {
+   "H1": {
+    "PASS": 10
+   },
+   "H2": {
+    "PASS": 10
+   },
+   "H3": {
+    "INDETERMINATE": 1,
+    "PASS": 9
+   },
+   "agreement": {
+    "RP": 0.9946,
+    "WT": 0.9846
+   },
+   "doublet_leak": 0.1014,
+   "estimated_doublets": {
+    "RP": 0.0748,
+    "WT": 0.0514
+   },
+   "load_over_truth": {
+    "RP": 1.0591,
+    "WT": 1.323
+   },
+   "methods": {
+    "M1": {
+     "G_error": -0.0542,
+     "S_error": -0.0003,
+     "cones": {
+      "RP": 162.36,
+      "WT": 76.0
+     },
+     "count_bias": 0.0089,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.0089,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0669,
+      "WT": 0.0254
+     },
+     "false": {
+      "RP": 0.0,
+      "WT": 0.0
+     },
+     "recall": {
+      "RP": 1.0,
+      "WT": 0.9939
+     },
+     "verdict": {
+      "INDETERMINATE": 1,
+      "PASS": 9
+     }
+    },
+    "veto": {
+     "G_error": null,
+     "S_error": null,
+     "cones": {
+      "RP": 60.08,
+      "WT": 5.12
+     },
+     "count_bias": 2.6089,
+     "count_bias_defined": 10,
+     "count_bias_size": 2.6089,
+     "covered": 0,
+     "doublet": {
+      "RP": 0.0245,
+      "WT": 0.0079
+     },
+     "false": {
+      "RP": 0.0511,
+      "WT": 0.0259
+     },
+     "recall": {
+      "RP": 0.3674,
+      "WT": 0.0665
+     },
+     "verdict": {}
+    },
+    "votes": {
+     "G_error": -0.0907,
+     "S_error": -0.0168,
+     "cones": {
+      "RP": 162.04,
+      "WT": 57.78
+     },
+     "count_bias": 0.4096,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.4096,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0652,
+      "WT": 0.0404
+     },
+     "false": {
+      "RP": 0.0715,
+      "WT": 0.0586
+     },
+     "recall": {
+      "RP": 0.9235,
+      "WT": 0.6977
+     },
+     "verdict": {
+      "INDETERMINATE": 1,
+      "PASS": 9
+     }
+    }
+   },
+   "predicted_veto_survival": {
+    "RP": 0.378,
+    "WT": 0.0476
+   },
+   "reasons": {},
+   "replicates": 10,
+   "seed_retention": 0.9722,
+   "status": {
+    "INDETERMINATE": 1,
+    "PASS": 9
+   }
+  },
+  "doublets": {
+   "H1": {
+    "PASS": 10
+   },
+   "H2": {
+    "PASS": 10
+   },
+   "H3": {
+    "PASS": 8
+   },
+   "agreement": {
+    "RP": 0.9906,
+    "WT": 0.985
+   },
+   "doublet_leak": 0.1014,
+   "estimated_doublets": {
+    "RP": 0.1728,
+    "WT": 0.1101
+   },
+   "load_over_truth": {
+    "RP": 0.9984,
+    "WT": 1.0628
+   },
+   "methods": {
+    "M1": {
+     "G_error": -0.0745,
+     "S_error": -0.0123,
+     "cones": {
+      "RP": 162.86,
+      "WT": 76.6
+     },
+     "count_bias": 0.0029,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.0029,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.1698,
+      "WT": 0.1068
+     },
+     "false": {
+      "RP": 0.0,
+      "WT": 0.0
+     },
+     "recall": {
+      "RP": 0.9999,
+      "WT": 0.9978
+     },
+     "verdict": {
+      "PASS": 10
+     }
+    },
+    "veto": {
+     "G_error": null,
+     "S_error": null,
+     "cones": {
+      "RP": 66.7,
+      "WT": 8.24
+     },
+     "count_bias": 2.0287,
+     "count_bias_defined": 10,
+     "count_bias_size": 2.0287,
+     "covered": 0,
+     "doublet": {
+      "RP": 0.1537,
+      "WT": 0.057
+     },
+     "false": {
+      "RP": 0.0463,
+      "WT": 0.036
+     },
+     "recall": {
+      "RP": 0.3942,
+      "WT": 0.1052
+     },
+     "verdict": {}
+    },
+    "votes": {
+     "G_error": -0.1002,
+     "S_error": -0.0271,
+     "cones": {
+      "RP": 163.84,
+      "WT": 65.44
+     },
+     "count_bias": 0.2451,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.2451,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.1719,
+      "WT": 0.1258
+     },
+     "false": {
+      "RP": 0.0507,
+      "WT": 0.0357
+     },
+     "recall": {
+      "RP": 0.9414,
+      "WT": 0.7955
+     },
+     "verdict": {
+      "PASS": 10
+     }
+    }
+   },
+   "predicted_veto_survival": {
+    "RP": 0.3992,
+    "WT": 0.0813
+   },
+   "reasons": {
+    "DOUBLETS": 2
+   },
+   "replicates": 10,
+   "seed_retention": 0.9687,
+   "status": {
+    "INDETERMINATE": 2,
+    "PASS": 8
+   }
+  },
+  "inner_cone": {
+   "H1": {
+    "INDETERMINATE": 10
+   },
+   "H2": {
+    "PASS": 10
+   },
+   "H3": {},
+   "agreement": {
+    "RP": 0.596,
+    "WT": 0.6102
+   },
+   "doublet_leak": 0.1006,
+   "estimated_doublets": {
+    "RP": 1.648,
+    "WT": 0.5559
+   },
+   "load_over_truth": {
+    "RP": 0.9829,
+    "WT": 1.0087
+   },
+   "methods": {
+    "M1": {
+     "G_error": -0.1153,
+     "S_error": 0.0263,
+     "cones": {
+      "RP": 328.84,
+      "WT": 150.24
+     },
+     "count_bias": 0.0007,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.0007,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0443,
+      "WT": 0.0377
+     },
+     "false": {
+      "RP": 0.4781,
+      "WT": 0.4415
+     },
+     "recall": {
+      "RP": 1.0,
+      "WT": 0.9995
+     },
+     "verdict": {
+      "INDETERMINATE": 3,
+      "PASS": 7
+     }
+    },
+    "veto": {
+     "G_error": null,
+     "S_error": null,
+     "cones": {
+      "RP": 83.72,
+      "WT": 10.06
+     },
+     "count_bias": 1.9955,
+     "count_bias_defined": 10,
+     "count_bias_size": 1.9955,
+     "covered": 0,
+     "doublet": {
+      "RP": 0.054,
+      "WT": 0.0302
+     },
+     "false": {
+      "RP": 0.2234,
+      "WT": 0.1469
+     },
+     "recall": {
+      "RP": 0.4061,
+      "WT": 0.1113
+     },
+     "verdict": {}
+    },
+    "votes": {
+     "G_error": -0.1601,
+     "S_error": 0.0464,
+     "cones": {
+      "RP": 204.86,
+      "WT": 76.06
+     },
+     "count_bias": 0.2472,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.2472,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0585,
+      "WT": 0.0441
+     },
+     "false": {
+      "RP": 0.2514,
+      "WT": 0.1805
+     },
+     "recall": {
+      "RP": 0.9458,
+      "WT": 0.7977
+     },
+     "verdict": {
+      "INDETERMINATE": 3,
+      "PASS": 7
+     }
+    }
+   },
+   "predicted_veto_survival": {
+    "RP": 0.4115,
+    "WT": 0.0949
+   },
+   "reasons": {
+    "CALIBRATION_FAILED": 10,
+    "DOUBLETS": 10,
+    "IDENTIFICATION_UNSTABLE": 10
+   },
+   "replicates": 10,
+   "seed_retention": 0.4861,
+   "status": {
+    "INDETERMINATE": 10
+   }
+  },
+  "intrinsic": {
+   "H1": {
+    "INDETERMINATE": 3,
+    "PASS": 7
+   },
+   "H2": {
+    "REFUTED": 10
+   },
+   "H3": {},
+   "agreement": {
+    "RP": 0.8778,
+    "WT": 0.9928
+   },
+   "doublet_leak": 0.1059,
+   "estimated_doublets": {
+    "RP": 0.2518,
+    "WT": 0.0442
+   },
+   "load_over_truth": {
+    "RP": 0.9811,
+    "WT": 1.0214
+   },
+   "methods": {
+    "M1": {
+     "G_error": -0.1581,
+     "S_error": 0.068,
+     "cones": {
+      "RP": 145.66,
+      "WT": 78.06
+     },
+     "count_bias": -0.1085,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.1085,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0549,
+      "WT": 0.0394
+     },
+     "false": {
+      "RP": 0.0,
+      "WT": 0.0
+     },
+     "recall": {
+      "RP": 0.9248,
+      "WT": 0.9967
+     },
+     "verdict": {
+      "INDETERMINATE": 3,
+      "PASS": 7
+     }
+    },
+    "veto": {
+     "G_error": null,
+     "S_error": null,
+     "cones": {
+      "RP": 5.76,
+      "WT": 9.04
+     },
+     "count_bias": -2.5417,
+     "count_bias_defined": 10,
+     "count_bias_size": 2.5417,
+     "covered": 0,
+     "doublet": {
+      "RP": 0.0345,
+      "WT": 0.0251
+     },
+     "false": {
+      "RP": 0.4928,
+      "WT": 0.0285
+     },
+     "recall": {
+      "RP": 0.0191,
+      "WT": 0.1125
+     },
+     "verdict": {}
+    },
+    "votes": {
+     "G_error": -0.2512,
+     "S_error": 0.0695,
+     "cones": {
+      "RP": 110.1,
+      "WT": 65.96
+     },
+     "count_bias": -0.3271,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.3271,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0735,
+      "WT": 0.0479
+     },
+     "false": {
+      "RP": 0.0652,
+      "WT": 0.0382
+     },
+     "recall": {
+      "RP": 0.6353,
+      "WT": 0.7981
+     },
+     "verdict": {
+      "INDETERMINATE": 3,
+      "PASS": 7
+     }
+    }
+   },
+   "predicted_veto_survival": {
+    "RP": 0.4054,
+    "WT": 0.0943
+   },
+   "reasons": {
+    "AMBIENT_MODEL_REFUTED": 10,
+    "DOUBLETS": 8,
+    "IDENTIFICATION_UNSTABLE": 3
+   },
+   "replicates": 10,
+   "seed_retention": 0.9843,
+   "status": {
+    "INDETERMINATE": 10
+   }
+  },
+  "marker": {
+   "H1": {
+    "PASS": 10
+   },
+   "H2": {
+    "PASS": 10
+   },
+   "H3": {
+    "INDETERMINATE": 1,
+    "PASS": 9
+   },
+   "agreement": {
+    "RP": 0.9675,
+    "WT": 0.9936
+   },
+   "doublet_leak": 0.1032,
+   "estimated_doublets": {
+    "RP": 0.0934,
+    "WT": 0.0422
+   },
+   "load_over_truth": {
+    "RP": 0.9739,
+    "WT": 1.025
+   },
+   "methods": {
+    "M1": {
+     "G_error": 0.0059,
+     "S_error": 0.0015,
+     "cones": {
+      "RP": 154.94,
+      "WT": 77.68
+     },
+     "count_bias": -0.0046,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.0054,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0504,
+      "WT": 0.0413
+     },
+     "false": {
+      "RP": 0.0,
+      "WT": 0.0
+     },
+     "recall": {
+      "RP": 0.9941,
+      "WT": 0.9972
+     },
+     "verdict": {
+      "INDETERMINATE": 1,
+      "PASS": 9
+     }
+    },
+    "veto": {
+     "G_error": null,
+     "S_error": null,
+     "cones": {
+      "RP": 64.58,
+      "WT": 8.94
+     },
+     "count_bias": 1.9187,
+     "count_bias_defined": 10,
+     "count_bias_size": 1.9187,
+     "covered": 0,
+     "doublet": {
+      "RP": 0.0661,
+      "WT": 0.0318
+     },
+     "false": {
+      "RP": 0.024,
+      "WT": 0.0275
+     },
+     "recall": {
+      "RP": 0.3975,
+      "WT": 0.1099
+     },
+     "verdict": {}
+    },
+    "votes": {
+     "G_error": -0.0188,
+     "S_error": -0.0047,
+     "cones": {
+      "RP": 153.7,
+      "WT": 64.94
+     },
+     "count_bias": 0.2393,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.2393,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0782,
+      "WT": 0.0542
+     },
+     "false": {
+      "RP": 0.0262,
+      "WT": 0.0325
+     },
+     "recall": {
+      "RP": 0.9307,
+      "WT": 0.79
+     },
+     "verdict": {
+      "INDETERMINATE": 1,
+      "PASS": 9
+     }
+    }
+   },
+   "predicted_veto_survival": {
+    "RP": 0.4064,
+    "WT": 0.0905
+   },
+   "reasons": {},
+   "replicates": 10,
+   "seed_retention": 0.9876,
+   "status": {
+    "INDETERMINATE": 1,
+    "PASS": 9
+   }
+  },
+  "null": {
+   "H1": {
+    "PASS": 10
+   },
+   "H2": {
+    "PASS": 10
+   },
+   "H3": {
+    "REFUTED": 10
+   },
+   "agreement": {
+    "RP": 0.9967,
+    "WT": 0.9927
+   },
+   "doublet_leak": 0.1025,
+   "estimated_doublets": {
+    "RP": 0.0746,
+    "WT": 0.0419
+   },
+   "load_over_truth": {
+    "RP": 0.9751,
+    "WT": 1.0236
+   },
+   "methods": {
+    "M1": {
+     "G_error": -0.0201,
+     "S_error": -0.0188,
+     "cones": {
+      "RP": 165.22,
+      "WT": 77.32
+     },
+     "count_bias": 0.0026,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.0026,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0725,
+      "WT": 0.041
+     },
+     "false": {
+      "RP": 0.0,
+      "WT": 0.0
+     },
+     "recall": {
+      "RP": 0.9999,
+      "WT": 0.9981
+     },
+     "verdict": {
+      "REFUTED": 10
+     }
+    },
+    "veto": {
+     "G_error": null,
+     "S_error": null,
+     "cones": {
+      "RP": 70.56,
+      "WT": 8.4
+     },
+     "count_bias": 2.1227,
+     "count_bias_defined": 10,
+     "count_bias_size": 2.1227,
+     "covered": 0,
+     "doublet": {
+      "RP": 0.0619,
+      "WT": 0.0241
+     },
+     "false": {
+      "RP": 0.0557,
+      "WT": 0.0293
+     },
+     "recall": {
+      "RP": 0.4089,
+      "WT": 0.1047
+     },
+     "verdict": {}
+    },
+    "votes": {
+     "G_error": -0.0668,
+     "S_error": -0.0335,
+     "cones": {
+      "RP": 166.82,
+      "WT": 65.26
+     },
+     "count_bias": 0.2417,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.2417,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0755,
+      "WT": 0.0499
+     },
+     "false": {
+      "RP": 0.0561,
+      "WT": 0.032
+     },
+     "recall": {
+      "RP": 0.945,
+      "WT": 0.8007
+     },
+     "verdict": {
+      "REFUTED": 10
+     }
+    }
+   },
+   "predicted_veto_survival": {
+    "RP": 0.4112,
+    "WT": 0.0912
+   },
+   "reasons": {},
+   "replicates": 10,
+   "seed_retention": 0.987,
+   "status": {
+    "REFUTED": 10
+   }
+  },
+  "opsin": {
+   "H1": {
+    "PASS": 10
+   },
+   "H2": {
+    "PASS": 10
+   },
+   "H3": {
+    "INDETERMINATE": 1,
+    "PASS": 9
+   },
+   "agreement": {
+    "RP": 0.9184,
+    "WT": 0.9902
+   },
+   "doublet_leak": 0.1013,
+   "estimated_doublets": {
+    "RP": 0.0754,
+    "WT": 0.0418
+   },
+   "load_over_truth": {
+    "RP": 0.9838,
+    "WT": 1.0206
+   },
+   "methods": {
+    "M1": {
+     "G_error": -0.0248,
+     "S_error": -0.0117,
+     "cones": {
+      "RP": 158.72,
+      "WT": 75.36
+     },
+     "count_bias": 0.0017,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.0032,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0596,
+      "WT": 0.0434
+     },
+     "false": {
+      "RP": 0.0,
+      "WT": 0.0
+     },
+     "recall": {
+      "RP": 0.9991,
+      "WT": 0.9979
+     },
+     "verdict": {
+      "INDETERMINATE": 1,
+      "PASS": 9
+     }
+    },
+    "veto": {
+     "G_error": null,
+     "S_error": null,
+     "cones": {
+      "RP": 63.74,
+      "WT": 8.52
+     },
+     "count_bias": 1.9274,
+     "count_bias_defined": 10,
+     "count_bias_size": 1.9274,
+     "covered": 0,
+     "doublet": {
+      "RP": 0.0696,
+      "WT": 0.0258
+     },
+     "false": {
+      "RP": 0.0146,
+      "WT": 0.0407
+     },
+     "recall": {
+      "RP": 0.3887,
+      "WT": 0.1094
+     },
+     "verdict": {}
+    },
+    "votes": {
+     "G_error": -0.0101,
+     "S_error": -0.0291,
+     "cones": {
+      "RP": 150.84,
+      "WT": 63.46
+     },
+     "count_bias": 0.2,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.2,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0761,
+      "WT": 0.0482
+     },
+     "false": {
+      "RP": 0.0166,
+      "WT": 0.0384
+     },
+     "recall": {
+      "RP": 0.9157,
+      "WT": 0.798
+     },
+     "verdict": {
+      "INDETERMINATE": 1,
+      "PASS": 9
+     }
+    }
+   },
+   "predicted_veto_survival": {
+    "RP": 0.4089,
+    "WT": 0.0929
+   },
+   "reasons": {},
+   "replicates": 10,
+   "seed_retention": 0.9842,
+   "status": {
+    "INDETERMINATE": 1,
+    "PASS": 9
+   }
+  },
+  "overload": {
+   "H1": {
+    "PASS": 10
+   },
+   "H2": {
+    "PASS": 10
+   },
+   "H3": {},
+   "agreement": {
+    "RP": 0.9452,
+    "WT": 0.9455
+   },
+   "doublet_leak": 0.1024,
+   "estimated_doublets": {
+    "RP": 0.3952,
+    "WT": 0.177
+   },
+   "load_over_truth": {
+    "RP": 0.8542,
+    "WT": 0.8998
+   },
+   "methods": {
+    "M1": {
+     "G_error": -0.0909,
+     "S_error": -0.0415,
+     "cones": {
+      "RP": 140.12,
+      "WT": 65.66
+     },
+     "count_bias": 0.0703,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.1357,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0688,
+      "WT": 0.0497
+     },
+     "false": {
+      "RP": 0.0015,
+      "WT": 0.0053
+     },
+     "recall": {
+      "RP": 0.8688,
+      "WT": 0.8284
+     },
+     "verdict": {
+      "INDETERMINATE": 1,
+      "PASS": 9
+     }
+    },
+    "veto": {
+     "G_error": null,
+     "S_error": null,
+     "cones": {
+      "RP": 0.02,
+      "WT": 0.0
+     },
+     "count_bias": null,
+     "count_bias_defined": 0,
+     "count_bias_size": null,
+     "covered": 0,
+     "doublet": {
+      "RP": 0.0,
+      "WT": 0.0
+     },
+     "false": {
+      "RP": 0.02,
+      "WT": 0.0
+     },
+     "recall": {
+      "RP": 0.0,
+      "WT": 0.0
+     },
+     "verdict": {}
+    },
+    "votes": {
+     "G_error": -0.9901,
+     "S_error": -0.0007,
+     "cones": {
+      "RP": 122.64,
+      "WT": 22.78
+     },
+     "count_bias": 0.6041,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.7254,
+     "covered": 5,
+     "doublet": {
+      "RP": 0.0292,
+      "WT": 0.0506
+     },
+     "false": {
+      "RP": 0.6056,
+      "WT": 0.2709
+     },
+     "recall": {
+      "RP": 0.2983,
+      "WT": 0.206
+     },
+     "verdict": {
+      "PASS": 5
+     }
+    }
+   },
+   "predicted_veto_survival": {
+    "RP": 0.0,
+    "WT": 0.0
+   },
+   "reasons": {
+    "AMBIENT_OVERLOAD": 10,
+    "DOUBLETS": 10
+   },
+   "replicates": 10,
+   "seed_retention": 0.9377,
+   "status": {
+    "INDETERMINATE": 10
+   }
+  },
+  "rho_model": {
+   "H1": {
+    "PASS": 10
+   },
+   "H2": {
+    "PASS": 10
+   },
+   "H3": {
+    "PASS": 10
+   },
+   "agreement": {
+    "RP": 0.9937,
+    "WT": 0.9858
+   },
+   "doublet_leak": 0.1006,
+   "estimated_doublets": {
+    "RP": 0.0817,
+    "WT": 0.0529
+   },
+   "load_over_truth": {
+    "RP": 1.0137,
+    "WT": 1.0296
+   },
+   "methods": {
+    "M1": {
+     "G_error": -0.0766,
+     "S_error": -0.0448,
+     "cones": {
+      "RP": 159.2,
+      "WT": 76.98
+     },
+     "count_bias": 0.0141,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.0141,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0743,
+      "WT": 0.0389
+     },
+     "false": {
+      "RP": 0.0,
+      "WT": 0.0
+     },
+     "recall": {
+      "RP": 0.9983,
+      "WT": 0.9887
+     },
+     "verdict": {
+      "PASS": 10
+     }
+    },
+    "veto": {
+     "G_error": null,
+     "S_error": null,
+     "cones": {
+      "RP": 65.72,
+      "WT": 8.98
+     },
+     "count_bias": 1.9569,
+     "count_bias_defined": 10,
+     "count_bias_size": 1.9569,
+     "covered": 0,
+     "doublet": {
+      "RP": 0.0663,
+      "WT": 0.0367
+     },
+     "false": {
+      "RP": 0.0488,
+      "WT": 0.0082
+     },
+     "recall": {
+      "RP": 0.3941,
+      "WT": 0.1122
+     },
+     "verdict": {}
+    },
+    "votes": {
+     "G_error": -0.1101,
+     "S_error": -0.0477,
+     "cones": {
+      "RP": 160.18,
+      "WT": 65.66
+     },
+     "count_bias": 0.2362,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.2362,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0779,
+      "WT": 0.0467
+     },
+     "false": {
+      "RP": 0.0539,
+      "WT": 0.036
+     },
+     "recall": {
+      "RP": 0.9425,
+      "WT": 0.8013
+     },
+     "verdict": {
+      "INDETERMINATE": 1,
+      "PASS": 9
+     }
+    }
+   },
+   "predicted_veto_survival": {
+    "RP": 0.3959,
+    "WT": 0.0924
+   },
+   "reasons": {},
+   "replicates": 10,
+   "seed_retention": 0.982,
+   "status": {
+    "PASS": 10
+   }
+  },
+  "rod_marker_loss": {
+   "H1": {
+    "PASS": 10
+   },
+   "H2": {
+    "INDETERMINATE": 4,
+    "PASS": 6
+   },
+   "H3": {},
+   "agreement": {
+    "RP": 0.9938,
+    "WT": 0.992
+   },
+   "doublet_leak": 0.1032,
+   "estimated_doublets": {
+    "RP": 22.4278,
+    "WT": 0.0405
+   },
+   "load_over_truth": {
+    "RP": 0.9927,
+    "WT": 1.0133
+   },
+   "methods": {
+    "M1": {
+     "G_error": -0.0569,
+     "S_error": -0.0099,
+     "cones": {
+      "RP": 169.72,
+      "WT": 77.64
+     },
+     "count_bias": 0.0038,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.0038,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0984,
+      "WT": 0.0411
+     },
+     "false": {
+      "RP": 0.0,
+      "WT": 0.0
+     },
+     "recall": {
+      "RP": 1.0,
+      "WT": 0.9974
+     },
+     "verdict": {
+      "PASS": 10
+     }
+    },
+    "veto": {
+     "G_error": null,
+     "S_error": null,
+     "cones": {
+      "RP": 135.46,
+      "WT": 8.98
+     },
+     "count_bias": 2.9815,
+     "count_bias_defined": 10,
+     "count_bias_size": 2.9815,
+     "covered": 0,
+     "doublet": {
+      "RP": 0.0628,
+      "WT": 0.0228
+     },
+     "false": {
+      "RP": 0.0523,
+      "WT": 0.0088
+     },
+     "recall": {
+      "RP": 0.7833,
+      "WT": 0.1126
+     },
+     "verdict": {}
+    },
+    "votes": {
+     "G_error": -0.0991,
+     "S_error": -0.0088,
+     "cones": {
+      "RP": 177.9,
+      "WT": 65.56
+     },
+     "count_bias": 0.3018,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.3018,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0903,
+      "WT": 0.0503
+     },
+     "false": {
+      "RP": 0.056,
+      "WT": 0.0303
+     },
+     "recall": {
+      "RP": 0.9925,
+      "WT": 0.8067
+     },
+     "verdict": {
+      "INDETERMINATE": 2,
+      "PASS": 8
+     }
+    }
+   },
+   "predicted_veto_survival": {
+    "RP": 0.7971,
+    "WT": 0.0922
+   },
+   "reasons": {
+    "DOUBLETS": 10
+   },
+   "replicates": 10,
+   "seed_retention": 0.9888,
+   "status": {
+    "INDETERMINATE": 10
+   }
+  },
+  "shallow": {
+   "H1": {
+    "PASS": 10
+   },
+   "H2": {
+    "PASS": 10
+   },
+   "H3": {
+    "INDETERMINATE": 2,
+    "PASS": 8
+   },
+   "agreement": {
+    "RP": 0.9789,
+    "WT": 0.9936
+   },
+   "doublet_leak": 0.1016,
+   "estimated_doublets": {
+    "RP": 0.0834,
+    "WT": 0.04
+   },
+   "load_over_truth": {
+    "RP": 0.9691,
+    "WT": 1.013
+   },
+   "methods": {
+    "M1": {
+     "G_error": 0.0133,
+     "S_error": 0.0621,
+     "cones": {
+      "RP": 160.38,
+      "WT": 79.76
+     },
+     "count_bias": -0.0023,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.005,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0635,
+      "WT": 0.0393
+     },
+     "false": {
+      "RP": 0.0001,
+      "WT": 0.0
+     },
+     "recall": {
+      "RP": 0.9962,
+      "WT": 0.9978
+     },
+     "verdict": {
+      "INDETERMINATE": 2,
+      "PASS": 8
+     }
+    },
+    "veto": {
+     "G_error": null,
+     "S_error": null,
+     "cones": {
+      "RP": 66.34,
+      "WT": 8.54
+     },
+     "count_bias": 2.0588,
+     "count_bias_defined": 10,
+     "count_bias_size": 2.0588,
+     "covered": 0,
+     "doublet": {
+      "RP": 0.0529,
+      "WT": 0.0339
+     },
+     "false": {
+      "RP": 0.0344,
+      "WT": 0.0129
+     },
+     "recall": {
+      "RP": 0.4008,
+      "WT": 0.1037
+     },
+     "verdict": {}
+    },
+    "votes": {
+     "G_error": 0.008,
+     "S_error": 0.0723,
+     "cones": {
+      "RP": 159.18,
+      "WT": 66.8
+     },
+     "count_bias": 0.2291,
+     "count_bias_defined": 10,
+     "count_bias_size": 0.2291,
+     "covered": 10,
+     "doublet": {
+      "RP": 0.0775,
+      "WT": 0.0522
+     },
+     "false": {
+      "RP": 0.0393,
+      "WT": 0.0295
+     },
+     "recall": {
+      "RP": 0.9318,
+      "WT": 0.7961
+     },
+     "verdict": {
+      "INDETERMINATE": 2,
+      "PASS": 8
+     }
+    }
+   },
+   "predicted_veto_survival": {
+    "RP": 0.4139,
+    "WT": 0.0948
+   },
+   "reasons": {},
+   "replicates": 10,
+   "seed_retention": 0.9881,
+   "status": {
+    "INDETERMINATE": 2,
+    "PASS": 8
+   }
+  }
+ },
+ "trials": [
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.995072, "WT": 0.99366}, "doublet_leak": 0.099145, "estimated_doublets": {"RP": 0.093868, "WT": 0.037772}, "load_over_truth": {"RP": 1.02495, "WT": 1.037314}, "methods": {"M1": {"G_error": -0.073931, "S_error": -0.032619, "cones": {"RP": 159.6, "WT": 98.0}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.057368, "WT": 0.029327}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 69.8, "WT": 10.2}, "count_bias": 1.915847, "covered": false, "doublet": {"RP": 0.045183, "WT": 0.0}, "false": {"RP": 0.057354, "WT": 0.0}, "recall": {"RP": 0.414839, "WT": 0.109939}}, "votes": {"G_error": -0.121922, "S_error": -0.041817, "cones": {"RP": 160.2, "WT": 82.2}, "count_bias": 0.210912, "covered": true, "doublet": {"RP": 0.069942, "WT": 0.032029}, "false": {"RP": 0.053346, "WT": 0.034966}, "recall": {"RP": 0.933246, "WT": 0.806316}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.425517, "WT": 0.07905}, "reasons": [], "scenario": "base", "seed": 0, "seed_retention": 0.98978, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.995948, "WT": 0.989884}, "doublet_leak": 0.111996, "estimated_doublets": {"RP": 0.064276, "WT": 0.057411}, "load_over_truth": {"RP": 0.999278, "WT": 0.999173}, "methods": {"M1": {"G_error": 0.065868, "S_error": 0.017937, "cones": {"RP": 171.2, "WT": 67.0}, "count_bias": 0.003904, "covered": true, "doublet": {"RP": 0.051924, "WT": 0.048123}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.997297}, "verdict": "PASS"}, "veto": {"cones": {"RP": 76.0, "WT": 4.2}, "count_bias": 2.807197, "covered": false, "doublet": {"RP": 0.034464, "WT": 0.04}, "false": {"RP": 0.058025, "WT": 0.04}, "recall": {"RP": 0.424661, "WT": 0.060673}}, "votes": {"G_error": 0.137821, "S_error": 0.032815, "cones": {"RP": 175.0, "WT": 55.0}, "count_bias": 0.358936, "covered": true, "doublet": {"RP": 0.054132, "WT": 0.058968}, "false": {"RP": 0.060185, "WT": 0.077682}, "recall": {"RP": 0.954596, "WT": 0.744336}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.412174, "WT": 0.046021}, "reasons": [], "scenario": "base", "seed": 1, "seed_retention": 0.991741, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.995895, "WT": 0.99701}, "doublet_leak": 0.097953, "estimated_doublets": {"RP": 0.059883, "WT": 0.032049}, "load_over_truth": {"RP": 0.957277, "WT": 1.076671}, "methods": {"M1": {"G_error": -0.147894, "S_error": -0.173307, "cones": {"RP": 162.2, "WT": 100.4}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.085007, "WT": 0.021972}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 72.4, "WT": 11.0}, "count_bias": 2.040585, "covered": false, "doublet": {"RP": 0.083664, "WT": 0.053333}, "false": {"RP": 0.028037, "WT": 0.0}, "recall": {"RP": 0.435498, "WT": 0.105854}}, "votes": {"G_error": -0.201577, "S_error": -0.174751, "cones": {"RP": 163.8, "WT": 81.2}, "count_bias": 0.305885, "covered": true, "doublet": {"RP": 0.085521, "WT": 0.042162}, "false": {"RP": 0.043362, "WT": 0.014398}, "recall": {"RP": 0.962837, "WT": 0.778883}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.490046, "WT": 0.077424}, "reasons": [], "scenario": "base", "seed": 2, "seed_retention": 0.986652, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.998649, "WT": 0.995918}, "doublet_leak": 0.105859, "estimated_doublets": {"RP": 0.080225, "WT": 0.040662}, "load_over_truth": {"RP": 0.995624, "WT": 1.005862}, "methods": {"M1": {"G_error": -0.06267, "S_error": -0.093929, "cones": {"RP": 141.8, "WT": 58.2}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.079014, "WT": 0.038258}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 60.4, "WT": 10.8}, "count_bias": 1.143508, "covered": false, "doublet": {"RP": 0.061637, "WT": 0.0}, "false": {"RP": 0.046581, "WT": 0.05}, "recall": {"RP": 0.412853, "WT": 0.186881}}, "votes": {"G_error": -0.055402, "S_error": -0.051068, "cones": {"RP": 142.8, "WT": 53.4}, "count_bias": 0.121789, "covered": true, "doublet": {"RP": 0.081909, "WT": 0.063235}, "false": {"RP": 0.056798, "WT": 0.028987}, "recall": {"RP": 0.941876, "WT": 0.865629}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.408494, "WT": 0.172763}, "reasons": [], "scenario": "base", "seed": 3, "seed_retention": 0.985103, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.996514, "WT": 0.9914}, "doublet_leak": 0.102511, "estimated_doublets": {"RP": 0.084129, "WT": 0.044264}, "load_over_truth": {"RP": 0.939574, "WT": 1.006429}, "methods": {"M1": {"G_error": -0.043915, "S_error": 0.095012, "cones": {"RP": 113.8, "WT": 55.4}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.095448, "WT": 0.039702}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 48.8, "WT": 2.8}, "count_bias": 3.029584, "covered": false, "doublet": {"RP": 0.093972, "WT": 0.066667}, "false": {"RP": 0.042272, "WT": 0.0}, "recall": {"RP": 0.414131, "WT": 0.050716}}, "votes": {"G_error": -0.078772, "S_error": 0.07512, "cones": {"RP": 113.2, "WT": 42.8}, "count_bias": 0.352731, "covered": true, "doublet": {"RP": 0.101802, "WT": 0.041235}, "false": {"RP": 0.035714, "WT": 0.039866}, "recall": {"RP": 0.949053, "WT": 0.743204}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.480153, "WT": 0.046292}, "reasons": [], "scenario": "base", "seed": 4, "seed_retention": 0.986404, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "INDETERMINATE", "S_true": -0.9, "agreement": {"RP": 0.998209, "WT": 0.990522}, "doublet_leak": 0.094365, "estimated_doublets": {"RP": 0.080573, "WT": 0.040502}, "load_over_truth": {"RP": 0.960988, "WT": 1.052003}, "methods": {"M1": {"G_error": 0.004579, "S_error": 0.064536, "cones": {"RP": 157.0, "WT": 62.2}, "count_bias": 0.004983, "covered": true, "doublet": {"RP": 0.062468, "WT": 0.044366}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.996552}, "verdict": "INDETERMINATE"}, "veto": {"cones": {"RP": 45.8, "WT": 3.6}, "count_bias": 2.237732, "covered": false, "doublet": {"RP": 0.072993, "WT": 0.0}, "false": {"RP": 0.042934, "WT": 0.033333}, "recall": {"RP": 0.270254, "WT": 0.057299}}, "votes": {"G_error": -0.080902, "S_error": 0.049571, "cones": {"RP": 155.6, "WT": 46.8}, "count_bias": 0.3421, "covered": true, "doublet": {"RP": 0.072217, "WT": 0.042764}, "false": {"RP": 0.064035, "WT": 0.042552}, "recall": {"RP": 0.912604, "WT": 0.719946}, "verdict": "INDETERMINATE"}}, "predicted_veto_survival": {"RP": 0.305424, "WT": 0.033215}, "reasons": [], "scenario": "base", "seed": 5, "seed_retention": 0.984363, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": "INDETERMINATE", "S_true": -0.9, "agreement": {"RP": 0.995602, "WT": 0.994771}, "doublet_leak": 0.104759, "estimated_doublets": {"RP": 0.080307, "WT": 0.045764}, "load_over_truth": {"RP": 0.969542, "WT": 1.029828}, "methods": {"M1": {"G_error": 0.006554, "S_error": 0.020226, "cones": {"RP": 203.6, "WT": 95.8}, "count_bias": 0.007055, "covered": true, "doublet": {"RP": 0.067552, "WT": 0.049642}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.995122}, "verdict": "INDETERMINATE"}, "veto": {"cones": {"RP": 88.8, "WT": 12.6}, "count_bias": 1.681075, "covered": false, "doublet": {"RP": 0.048607, "WT": 0.011765}, "false": {"RP": 0.050375, "WT": 0.011765}, "recall": {"RP": 0.420682, "WT": 0.13119}}, "votes": {"G_error": -0.080388, "S_error": -0.001208, "cones": {"RP": 206.2, "WT": 84.4}, "count_bias": 0.160453, "covered": true, "doublet": {"RP": 0.071058, "WT": 0.055976}, "false": {"RP": 0.061159, "WT": 0.030502}, "recall": {"RP": 0.942951, "WT": 0.8437}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.434822, "WT": 0.133409}, "reasons": [], "scenario": "base", "seed": 6, "seed_retention": 0.987544, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.995911, "WT": 0.994636}, "doublet_leak": 0.108193, "estimated_doublets": {"RP": 0.070534, "WT": 0.044961}, "load_over_truth": {"RP": 0.966148, "WT": 1.026449}, "methods": {"M1": {"G_error": 0.035561, "S_error": 0.10895, "cones": {"RP": 151.8, "WT": 91.6}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.079114, "WT": 0.041554}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 61.0, "WT": 12.0}, "count_bias": 1.546479, "covered": false, "doublet": {"RP": 0.063986, "WT": 0.046667}, "false": {"RP": 0.059825, "WT": 0.0}, "recall": {"RP": 0.381821, "WT": 0.130714}}, "votes": {"G_error": 0.012277, "S_error": 0.11242, "cones": {"RP": 155.2, "WT": 80.4}, "count_bias": 0.186802, "covered": true, "doublet": {"RP": 0.079302, "WT": 0.049348}, "false": {"RP": 0.062115, "WT": 0.035015}, "recall": {"RP": 0.952755, "WT": 0.837044}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.399861, "WT": 0.116667}, "reasons": [], "scenario": "base", "seed": 7, "seed_retention": 0.98535, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.993784, "WT": 0.992197}, "doublet_leak": 0.103688, "estimated_doublets": {"RP": 0.062257, "WT": 0.029755}, "load_over_truth": {"RP": 0.982643, "WT": 1.01125}, "methods": {"M1": {"G_error": -0.016234, "S_error": 0.076054, "cones": {"RP": 173.8, "WT": 89.6}, "count_bias": 0.003246, "covered": true, "doublet": {"RP": 0.073648, "WT": 0.045719}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.997753}, "verdict": "PASS"}, "veto": {"cones": {"RP": 75.2, "WT": 7.8}, "count_bias": 2.394639, "covered": false, "doublet": {"RP": 0.089422, "WT": 0.02}, "false": {"RP": 0.02483, "WT": 0.072222}, "recall": {"RP": 0.413727, "WT": 0.078678}}, "votes": {"G_error": -0.066848, "S_error": 0.067027, "cones": {"RP": 173.6, "WT": 74.6}, "count_bias": 0.24652, "covered": true, "doublet": {"RP": 0.078892, "WT": 0.048734}, "false": {"RP": 0.040394, "WT": 0.029985}, "recall": {"RP": 0.951428, "WT": 0.801985}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.409124, "WT": 0.079311}, "reasons": [], "scenario": "base", "seed": 8, "seed_retention": 0.988855, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.995117, "WT": 0.992922}, "doublet_leak": 0.105679, "estimated_doublets": {"RP": 0.063166, "WT": 0.039774}, "load_over_truth": {"RP": 0.960296, "WT": 1.030973}, "methods": {"M1": {"G_error": 0.009477, "S_error": 0.081567, "cones": {"RP": 162.8, "WT": 76.2}, "count_bias": -0.001912, "covered": true, "doublet": {"RP": 0.0686, "WT": 0.049517}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.998675, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 52.6, "WT": 15.4}, "count_bias": 0.616859, "covered": false, "doublet": {"RP": 0.068713, "WT": 0.011111}, "false": {"RP": 0.058152, "WT": 0.028502}, "recall": {"RP": 0.302447, "WT": 0.197222}}, "votes": {"G_error": -0.089349, "S_error": 0.040155, "cones": {"RP": 162.4, "WT": 66.4}, "count_bias": 0.129624, "covered": true, "doublet": {"RP": 0.071208, "WT": 0.05211}, "false": {"RP": 0.058412, "WT": 0.019006}, "recall": {"RP": 0.93002, "WT": 0.850103}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.345314, "WT": 0.1537}, "reasons": [], "scenario": "base", "seed": 9, "seed_retention": 0.993939, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "REFUTED", "S_true": 0.0, "agreement": {"RP": 0.997182, "WT": 0.989217}, "doublet_leak": 0.105038, "estimated_doublets": {"RP": 0.072557, "WT": 0.028351}, "load_over_truth": {"RP": 1.050467, "WT": 1.030104}, "methods": {"M1": {"G_error": -0.004627, "S_error": 0.003382, "cones": {"RP": 174.2, "WT": 93.4}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.077176, "WT": 0.034926}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "REFUTED"}, "veto": {"cones": {"RP": 76.2, "WT": 10.0}, "count_bias": 1.949843, "covered": false, "doublet": {"RP": 0.063961, "WT": 0.028571}, "false": {"RP": 0.064935, "WT": 0.028571}, "recall": {"RP": 0.413773, "WT": 0.107103}}, "votes": {"G_error": -0.01307, "S_error": 0.006081, "cones": {"RP": 175.0, "WT": 80.4}, "count_bias": 0.215208, "covered": true, "doublet": {"RP": 0.079137, "WT": 0.040843}, "false": {"RP": 0.054087, "WT": 0.042849}, "recall": {"RP": 0.945056, "WT": 0.814092}, "verdict": "REFUTED"}}, "predicted_veto_survival": {"RP": 0.404419, "WT": 0.077113}, "reasons": [], "scenario": "null", "seed": 0, "seed_retention": 0.991464, "status": "REFUTED"},
+  {"H1": "PASS", "H2": "PASS", "H3": "REFUTED", "S_true": 0.0, "agreement": {"RP": 0.996574, "WT": 0.993906}, "doublet_leak": 0.105047, "estimated_doublets": {"RP": 0.079846, "WT": 0.04656}, "load_over_truth": {"RP": 0.995689, "WT": 1.040315}, "methods": {"M1": {"G_error": -0.027574, "S_error": -0.099788, "cones": {"RP": 167.2, "WT": 64.4}, "count_bias": 0.003023, "covered": true, "doublet": {"RP": 0.068846, "WT": 0.047873}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.998519, "WT": 0.996429}, "verdict": "REFUTED"}, "veto": {"cones": {"RP": 72.2, "WT": 4.6}, "count_bias": 2.663011, "covered": false, "doublet": {"RP": 0.069856, "WT": 0.066667}, "false": {"RP": 0.044184, "WT": 0.033333}, "recall": {"RP": 0.4088, "WT": 0.064545}}, "votes": {"G_error": -0.101986, "S_error": -0.152454, "cones": {"RP": 170.2, "WT": 52.4}, "count_bias": 0.258787, "covered": true, "doublet": {"RP": 0.074026, "WT": 0.039315}, "false": {"RP": 0.062697, "WT": 0.039162}, "recall": {"RP": 0.939154, "WT": 0.784935}, "verdict": "REFUTED"}}, "predicted_veto_survival": {"RP": 0.395925, "WT": 0.045494}, "reasons": [], "scenario": "null", "seed": 1, "seed_retention": 0.987663, "status": "REFUTED"},
+  {"H1": "PASS", "H2": "PASS", "H3": "REFUTED", "S_true": 0.0, "agreement": {"RP": 0.9975, "WT": 0.994718}, "doublet_leak": 0.100612, "estimated_doublets": {"RP": 0.049623, "WT": 0.030321}, "load_over_truth": {"RP": 0.956544, "WT": 1.006874}, "methods": {"M1": {"G_error": -0.033656, "S_error": -0.040927, "cones": {"RP": 169.6, "WT": 94.8}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.062604, "WT": 0.032083}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "REFUTED"}, "veto": {"cones": {"RP": 82.6, "WT": 10.8}, "count_bias": 2.083027, "covered": false, "doublet": {"RP": 0.035194, "WT": 0.015385}, "false": {"RP": 0.057426, "WT": 0.032051}, "recall": {"RP": 0.469559, "WT": 0.110825}}, "votes": {"G_error": -0.109242, "S_error": -0.054567, "cones": {"RP": 174.8, "WT": 81.0}, "count_bias": 0.205732, "covered": true, "doublet": {"RP": 0.060755, "WT": 0.019929}, "false": {"RP": 0.060576, "WT": 0.030206}, "recall": {"RP": 0.96541, "WT": 0.837106}, "verdict": "REFUTED"}}, "predicted_veto_survival": {"RP": 0.47717, "WT": 0.088152}, "reasons": [], "scenario": "null", "seed": 2, "seed_retention": 0.987796, "status": "REFUTED"},
+  {"H1": "PASS", "H2": "PASS", "H3": "REFUTED", "S_true": 0.0, "agreement": {"RP": 0.995543, "WT": 0.99512}, "doublet_leak": 0.094738, "estimated_doublets": {"RP": 0.082278, "WT": 0.033975}, "load_over_truth": {"RP": 0.995793, "WT": 1.03503}, "methods": {"M1": {"G_error": -0.096479, "S_error": -0.136387, "cones": {"RP": 158.6, "WT": 56.6}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.078568, "WT": 0.041198}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "REFUTED"}, "veto": {"cones": {"RP": 67.0, "WT": 9.8}, "count_bias": 1.244616, "covered": false, "doublet": {"RP": 0.065671, "WT": 0.0}, "false": {"RP": 0.045731, "WT": 0.016667}, "recall": {"RP": 0.409535, "WT": 0.172832}}, "votes": {"G_error": -0.164608, "S_error": -0.102729, "cones": {"RP": 157.0, "WT": 49.2}, "count_bias": 0.131103, "covered": true, "doublet": {"RP": 0.085549, "WT": 0.034464}, "false": {"RP": 0.035028, "WT": 0.00943}, "recall": {"RP": 0.946125, "WT": 0.863938}, "verdict": "REFUTED"}}, "predicted_veto_survival": {"RP": 0.418505, "WT": 0.167862}, "reasons": [], "scenario": "null", "seed": 3, "seed_retention": 0.987689, "status": "REFUTED"},
+  {"H1": "PASS", "H2": "PASS", "H3": "REFUTED", "S_true": 0.0, "agreement": {"RP": 0.996635, "WT": 0.988779}, "doublet_leak": 0.09946, "estimated_doublets": {"RP": 0.061296, "WT": 0.051675}, "load_over_truth": {"RP": 0.937539, "WT": 1.021279}, "methods": {"M1": {"G_error": -0.052301, "S_error": 0.038367, "cones": {"RP": 113.4, "WT": 57.0}, "count_bias": 0.003852, "covered": true, "doublet": {"RP": 0.071946, "WT": 0.030468}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.997333}, "verdict": "REFUTED"}, "veto": {"cones": {"RP": 56.4, "WT": 2.2}, "count_bias": 3.672803, "covered": false, "doublet": {"RP": 0.079547, "WT": 0.0}, "false": {"RP": 0.028962, "WT": 0.0}, "recall": {"RP": 0.480346, "WT": 0.037664}}, "votes": {"G_error": -0.084509, "S_error": -0.020327, "cones": {"RP": 114.2, "WT": 44.6}, "count_bias": 0.445501, "covered": true, "doublet": {"RP": 0.078706, "WT": 0.073339}, "false": {"RP": 0.041185, "WT": 0.047879}, "recall": {"RP": 0.95561, "WT": 0.701732}, "verdict": "REFUTED"}}, "predicted_veto_survival": {"RP": 0.481815, "WT": 0.039158}, "reasons": [], "scenario": "null", "seed": 4, "seed_retention": 0.959838, "status": "REFUTED"},
+  {"H1": "PASS", "H2": "PASS", "H3": "REFUTED", "S_true": 0.0, "agreement": {"RP": 0.997531, "WT": 0.990459}, "doublet_leak": 0.109733, "estimated_doublets": {"RP": 0.069502, "WT": 0.042895}, "load_over_truth": {"RP": 0.954194, "WT": 1.021387}, "methods": {"M1": {"G_error": -0.054343, "S_error": -0.001422, "cones": {"RP": 161.0, "WT": 63.4}, "count_bias": 0.015448, "covered": true, "doublet": {"RP": 0.083201, "WT": 0.032887}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.989349}, "verdict": "REFUTED"}, "veto": {"cones": {"RP": 52.0, "WT": 2.6}, "count_bias": 2.971146, "covered": false, "doublet": {"RP": 0.072819, "WT": 0.0}, "false": {"RP": 0.065749, "WT": 0.1}, "recall": {"RP": 0.305915, "WT": 0.039012}}, "votes": {"G_error": -0.158134, "S_error": -0.050931, "cones": {"RP": 158.8, "WT": 47.4}, "count_bias": 0.346086, "covered": true, "doublet": {"RP": 0.083138, "WT": 0.041854}, "false": {"RP": 0.069388, "WT": 0.019826}, "recall": {"RP": 0.913054, "WT": 0.718314}, "verdict": "REFUTED"}}, "predicted_veto_survival": {"RP": 0.308852, "WT": 0.035283}, "reasons": [], "scenario": "null", "seed": 5, "seed_retention": 0.992744, "status": "REFUTED"},
+  {"H1": "PASS", "H2": "PASS", "H3": "REFUTED", "S_true": 0.0, "agreement": {"RP": 0.995835, "WT": 0.99276}, "doublet_leak": 0.093271, "estimated_doublets": {"RP": 0.083062, "WT": 0.04057}, "load_over_truth": {"RP": 0.978291, "WT": 1.039989}, "methods": {"M1": {"G_error": 0.074061, "S_error": 0.127446, "cones": {"RP": 215.6, "WT": 89.2}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.075788, "WT": 0.044275}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "REFUTED"}, "veto": {"cones": {"RP": 92.4, "WT": 11.6}, "count_bias": 1.639904, "covered": false, "doublet": {"RP": 0.081955, "WT": 0.048128}, "false": {"RP": 0.05542, "WT": 0.0}, "recall": {"RP": 0.399634, "WT": 0.128234}}, "votes": {"G_error": 0.050257, "S_error": 0.116245, "cones": {"RP": 218.6, "WT": 77.0}, "count_bias": 0.209505, "covered": true, "doublet": {"RP": 0.078775, "WT": 0.04954}, "false": {"RP": 0.04662, "WT": 0.031196}, "recall": {"RP": 0.959768, "WT": 0.83004}, "verdict": "REFUTED"}}, "predicted_veto_survival": {"RP": 0.453298, "WT": 0.116585}, "reasons": [], "scenario": "null", "seed": 6, "seed_retention": 0.991053, "status": "REFUTED"},
+  {"H1": "PASS", "H2": "PASS", "H3": "REFUTED", "S_true": 0.0, "agreement": {"RP": 0.998538, "WT": 0.994124}, "doublet_leak": 0.111752, "estimated_doublets": {"RP": 0.102747, "WT": 0.068734}, "load_over_truth": {"RP": 0.94758, "WT": 0.997849}, "methods": {"M1": {"G_error": -0.022051, "S_error": 0.016124, "cones": {"RP": 143.6, "WT": 88.8}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.074475, "WT": 0.057886}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "REFUTED"}, "veto": {"cones": {"RP": 63.4, "WT": 10.8}, "count_bias": 1.758738, "covered": false, "doublet": {"RP": 0.05364, "WT": 0.022222}, "false": {"RP": 0.063905, "WT": 0.036364}, "recall": {"RP": 0.420205, "WT": 0.124173}}, "votes": {"G_error": -0.024602, "S_error": 0.044212, "cones": {"RP": 147.4, "WT": 77.4}, "count_bias": 0.200279, "covered": true, "doublet": {"RP": 0.084482, "WT": 0.083033}, "false": {"RP": 0.073494, "WT": 0.040382}, "recall": {"RP": 0.933101, "WT": 0.812155}, "verdict": "REFUTED"}}, "predicted_veto_survival": {"RP": 0.410495, "WT": 0.112283}, "reasons": [], "scenario": "null", "seed": 7, "seed_retention": 0.990799, "status": "REFUTED"},
+  {"H1": "PASS", "H2": "PASS", "H3": "REFUTED", "S_true": 0.0, "agreement": {"RP": 0.995888, "WT": 0.997603}, "doublet_leak": 0.108475, "estimated_doublets": {"RP": 0.071432, "WT": 0.0387}, "load_over_truth": {"RP": 0.976221, "WT": 1.005226}, "methods": {"M1": {"G_error": 0.013317, "S_error": -0.092395, "cones": {"RP": 170.4, "WT": 85.2}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.062417, "WT": 0.053887}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "REFUTED"}, "veto": {"cones": {"RP": 76.0, "WT": 8.0}, "count_bias": 2.188626, "covered": false, "doublet": {"RP": 0.039774, "WT": 0.033333}, "false": {"RP": 0.05544, "WT": 0.033333}, "recall": {"RP": 0.431401, "WT": 0.094632}}, "votes": {"G_error": -0.016507, "S_error": -0.135085, "cones": {"RP": 171.4, "WT": 72.0}, "count_bias": 0.244941, "covered": true, "doublet": {"RP": 0.05982, "WT": 0.06902}, "false": {"RP": 0.048856, "WT": 0.025802}, "recall": {"RP": 0.955772, "WT": 0.806529}, "verdict": "REFUTED"}}, "predicted_veto_survival": {"RP": 0.41701, "WT": 0.073859}, "reasons": [], "scenario": "null", "seed": 8, "seed_retention": 0.995262, "status": "REFUTED"},
+  {"H1": "PASS", "H2": "PASS", "H3": "REFUTED", "S_true": 0.0, "agreement": {"RP": 0.996193, "WT": 0.990182}, "doublet_leak": 0.096422, "estimated_doublets": {"RP": 0.073759, "WT": 0.0377}, "load_over_truth": {"RP": 0.958508, "WT": 1.037676}, "methods": {"M1": {"G_error": 0.003125, "S_error": -0.00229, "cones": {"RP": 178.6, "WT": 80.4}, "count_bias": 0.003481, "covered": true, "doublet": {"RP": 0.069956, "WT": 0.034347}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.99759}, "verdict": "REFUTED"}, "veto": {"cones": {"RP": 67.4, "WT": 13.6}, "count_bias": 1.054871, "covered": false, "doublet": {"RP": 0.056947, "WT": 0.027149}, "false": {"RP": 0.075638, "WT": 0.0125}, "recall": {"RP": 0.349802, "WT": 0.168374}}, "votes": {"G_error": -0.045989, "S_error": 0.014678, "cones": {"RP": 180.8, "WT": 71.2}, "count_bias": 0.160066, "covered": true, "doublet": {"RP": 0.070453, "WT": 0.047639}, "false": {"RP": 0.068621, "WT": 0.033357}, "recall": {"RP": 0.936828, "WT": 0.838447}, "verdict": "REFUTED"}}, "predicted_veto_survival": {"RP": 0.344939, "WT": 0.156684}, "reasons": [], "scenario": "null", "seed": 9, "seed_retention": 0.985964, "status": "REFUTED"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.995233, "WT": 0.994882}, "doublet_leak": 0.100328, "estimated_doublets": {"RP": 0.078245, "WT": 0.04408}, "load_over_truth": {"RP": 1.00276, "WT": 1.014085}, "methods": {"M1": {"G_error": -0.104878, "S_error": -0.059735, "cones": {"RP": 167.2, "WT": 91.2}, "count_bias": -0.002005, "covered": true, "doublet": {"RP": 0.068747, "WT": 0.041977}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.998611, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 17.6, "WT": 25.0}, "count_bias": -1.431869, "covered": false, "doublet": {"RP": 0.046667, "WT": 0.035668}, "false": {"RP": 0.072381, "WT": 0.021836}, "recall": {"RP": 0.099828, "WT": 0.269332}}, "votes": {"G_error": -0.34768, "S_error": -0.100744, "cones": {"RP": 158.4, "WT": 88.6}, "count_bias": -0.270409, "covered": true, "doublet": {"RP": 0.07267, "WT": 0.059667}, "false": {"RP": 0.173237, "WT": 0.028989}, "recall": {"RP": 0.767749, "WT": 0.92602}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.063781, "WT": 0.29189}, "reasons": [], "scenario": "acute", "seed": 0, "seed_retention": 0.990084, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.990429, "WT": 0.992393}, "doublet_leak": 0.09371, "estimated_doublets": {"RP": 0.089003, "WT": 0.039898}, "load_over_truth": {"RP": 0.998195, "WT": 1.000458}, "methods": {"M1": {"G_error": 0.006497, "S_error": 0.033902, "cones": {"RP": 179.8, "WT": 64.8}, "count_bias": -0.005074, "covered": true, "doublet": {"RP": 0.064943, "WT": 0.037813}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.996489, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 12.2, "WT": 15.4}, "count_bias": -2.044552, "covered": false, "doublet": {"RP": 0.023529, "WT": 0.0}, "false": {"RP": 0.173072, "WT": 0.033333}, "recall": {"RP": 0.058378, "WT": 0.240837}}, "votes": {"G_error": -0.266095, "S_error": 0.035142, "cones": {"RP": 174.6, "WT": 59.2}, "count_bias": -0.194335, "covered": true, "doublet": {"RP": 0.057383, "WT": 0.045772}, "false": {"RP": 0.19969, "WT": 0.027223}, "recall": {"RP": 0.768481, "WT": 0.879293}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.058944, "WT": 0.21822}, "reasons": [], "scenario": "acute", "seed": 1, "seed_retention": 0.987786, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "INDETERMINATE", "S_true": -0.9, "agreement": {"RP": 0.994239, "WT": 0.989347}, "doublet_leak": 0.09731, "estimated_doublets": {"RP": 0.070825, "WT": 0.037933}, "load_over_truth": {"RP": 0.974552, "WT": 1.029087}, "methods": {"M1": {"G_error": 0.070836, "S_error": 0.216987, "cones": {"RP": 169.6, "WT": 88.0}, "count_bias": -0.00942, "covered": true, "doublet": {"RP": 0.066642, "WT": 0.040385}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.993492, "WT": 1.0}, "verdict": "INDETERMINATE"}, "veto": {"cones": {"RP": 18.0, "WT": 29.2}, "count_bias": -1.807852, "covered": false, "doublet": {"RP": 0.040921, "WT": 0.036903}, "false": {"RP": 0.125667, "WT": 0.02103}, "recall": {"RP": 0.093234, "WT": 0.326431}}, "votes": {"G_error": -0.165739, "S_error": 0.195562, "cones": {"RP": 154.4, "WT": 82.8}, "count_bias": -0.296224, "covered": true, "doublet": {"RP": 0.056827, "WT": 0.04938}, "false": {"RP": 0.171514, "WT": 0.014451}, "recall": {"RP": 0.748642, "WT": 0.919277}, "verdict": "INDETERMINATE"}}, "predicted_veto_survival": {"RP": 0.077933, "WT": 0.302113}, "reasons": [], "scenario": "acute", "seed": 2, "seed_retention": 0.988919, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.992494, "WT": 0.992585}, "doublet_leak": 0.095436, "estimated_doublets": {"RP": 0.078338, "WT": 0.030763}, "load_over_truth": {"RP": 0.994667, "WT": 1.000316}, "methods": {"M1": {"G_error": -0.053773, "S_error": 0.06262, "cones": {"RP": 160.6, "WT": 53.6}, "count_bias": -0.003807, "covered": true, "doublet": {"RP": 0.078105, "WT": 0.038356}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.997365, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 12.4, "WT": 21.0}, "count_bias": -2.458795, "covered": false, "doublet": {"RP": 0.075, "WT": 0.041387}, "false": {"RP": 0.0775, "WT": 0.016026}, "recall": {"RP": 0.070222, "WT": 0.386052}}, "votes": {"G_error": -0.229814, "S_error": 0.013238, "cones": {"RP": 145.4, "WT": 53.0}, "count_bias": -0.281534, "covered": true, "doublet": {"RP": 0.06735, "WT": 0.057914}, "false": {"RP": 0.145344, "WT": 0.030897}, "recall": {"RP": 0.770386, "WT": 0.936394}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.049701, "WT": 0.409798}, "reasons": [], "scenario": "acute", "seed": 3, "seed_retention": 0.992453, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.989397, "WT": 1.0}, "doublet_leak": 0.095033, "estimated_doublets": {"RP": 0.085894, "WT": 0.037358}, "load_over_truth": {"RP": 0.980548, "WT": 1.04102}, "methods": {"M1": {"G_error": -0.150454, "S_error": -0.13091, "cones": {"RP": 111.4, "WT": 55.2}, "count_bias": -0.002978, "covered": true, "doublet": {"RP": 0.077906, "WT": 0.032801}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.997938, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 9.6, "WT": 11.0}, "count_bias": -1.381751, "covered": false, "doublet": {"RP": 0.084444, "WT": 0.0}, "false": {"RP": 0.071905, "WT": 0.016667}, "recall": {"RP": 0.079265, "WT": 0.206553}}, "votes": {"G_error": -0.348381, "S_error": -0.140925, "cones": {"RP": 104.2, "WT": 48.8}, "count_bias": -0.155496, "covered": true, "doublet": {"RP": 0.068064, "WT": 0.030223}, "false": {"RP": 0.162412, "WT": 0.020903}, "recall": {"RP": 0.780055, "WT": 0.868829}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.068989, "WT": 0.192106}, "reasons": [], "scenario": "acute", "seed": 4, "seed_retention": 0.996552, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.981313, "WT": 0.99211}, "doublet_leak": 0.100048, "estimated_doublets": {"RP": 0.078228, "WT": 0.044371}, "load_over_truth": {"RP": 0.980329, "WT": 1.017299}, "methods": {"M1": {"G_error": -0.026688, "S_error": 0.027314, "cones": {"RP": 149.0, "WT": 65.6}, "count_bias": -0.012322, "covered": true, "doublet": {"RP": 0.062172, "WT": 0.048312}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.991496, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 4.4, "WT": 9.0}, "count_bias": -2.723128, "covered": false, "doublet": {"RP": 0.033333, "WT": 0.045}, "false": {"RP": 0.25, "WT": 0.0}, "recall": {"RP": 0.021151, "WT": 0.139662}}, "votes": {"G_error": -0.483614, "S_error": 0.015394, "cones": {"RP": 136.8, "WT": 60.0}, "count_bias": -0.479922, "covered": true, "doublet": {"RP": 0.05183, "WT": 0.059954}, "false": {"RP": 0.297166, "WT": 0.026838}, "recall": {"RP": 0.630874, "WT": 0.87986}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.016194, "WT": 0.200835}, "reasons": [], "scenario": "acute", "seed": 5, "seed_retention": 0.988384, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.990738, "WT": 0.994425}, "doublet_leak": 0.113091, "estimated_doublets": {"RP": 0.08231, "WT": 0.059809}, "load_over_truth": {"RP": 0.974174, "WT": 1.044439}, "methods": {"M1": {"G_error": 0.011004, "S_error": 0.111821, "cones": {"RP": 203.4, "WT": 79.6}, "count_bias": -0.004708, "covered": true, "doublet": {"RP": 0.074164, "WT": 0.036827}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.996742, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 16.6, "WT": 29.8}, "count_bias": -2.38586, "covered": false, "doublet": {"RP": 0.037162, "WT": 0.036144}, "false": {"RP": 0.152877, "WT": 0.013753}, "recall": {"RP": 0.071983, "WT": 0.376222}}, "votes": {"G_error": -0.289036, "S_error": 0.119422, "cones": {"RP": 199.4, "WT": 75.8}, "count_bias": -0.286506, "covered": true, "doublet": {"RP": 0.061784, "WT": 0.056515}, "false": {"RP": 0.215669, "WT": 0.011848}, "recall": {"RP": 0.760048, "WT": 0.927018}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.061799, "WT": 0.346159}, "reasons": [], "scenario": "acute", "seed": 6, "seed_retention": 0.989038, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.990064, "WT": 0.990615}, "doublet_leak": 0.109243, "estimated_doublets": {"RP": 0.081661, "WT": 0.03829}, "load_over_truth": {"RP": 0.976069, "WT": 0.99227}, "methods": {"M1": {"G_error": -0.036327, "S_error": -0.010837, "cones": {"RP": 152.4, "WT": 95.8}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.066866, "WT": 0.035484}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 11.6, "WT": 29.6}, "count_bias": -2.638788, "covered": false, "doublet": {"RP": 0.077143, "WT": 0.026239}, "false": {"RP": 0.315952, "WT": 0.0}, "recall": {"RP": 0.049452, "WT": 0.307988}}, "votes": {"G_error": -0.420485, "S_error": -0.010678, "cones": {"RP": 148.8, "WT": 91.4}, "count_bias": -0.356001, "covered": true, "doublet": {"RP": 0.056492, "WT": 0.040384}, "false": {"RP": 0.247905, "WT": 0.016711}, "recall": {"RP": 0.72845, "WT": 0.932324}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.045795, "WT": 0.357611}, "reasons": [], "scenario": "acute", "seed": 7, "seed_retention": 0.995694, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.987671, "WT": 0.995464}, "doublet_leak": 0.102281, "estimated_doublets": {"RP": 0.08656, "WT": 0.03543}, "load_over_truth": {"RP": 0.966245, "WT": 1.048369}, "methods": {"M1": {"G_error": 0.01659, "S_error": 0.111729, "cones": {"RP": 167.6, "WT": 89.4}, "count_bias": -0.007694, "covered": true, "doublet": {"RP": 0.068621, "WT": 0.030716}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.994681, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 12.6, "WT": 26.8}, "count_bias": -2.119197, "covered": false, "doublet": {"RP": 0.048182, "WT": 0.030583}, "false": {"RP": 0.126364, "WT": 0.016}, "recall": {"RP": 0.06823, "WT": 0.296425}}, "votes": {"G_error": -0.240737, "S_error": 0.070526, "cones": {"RP": 155.6, "WT": 83.6}, "count_bias": -0.25964, "covered": true, "doublet": {"RP": 0.064943, "WT": 0.041915}, "false": {"RP": 0.172645, "WT": 0.017338}, "recall": {"RP": 0.757229, "WT": 0.906539}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.05451, "WT": 0.260634}, "reasons": [], "scenario": "acute", "seed": 8, "seed_retention": 0.982474, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.98984, "WT": 0.996256}, "doublet_leak": 0.103305, "estimated_doublets": {"RP": 0.081419, "WT": 0.03911}, "load_over_truth": {"RP": 0.972849, "WT": 0.989961}, "methods": {"M1": {"G_error": -0.051191, "S_error": -0.068285, "cones": {"RP": 165.4, "WT": 80.6}, "count_bias": -0.009576, "covered": true, "doublet": {"RP": 0.067585, "WT": 0.034803}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.993384, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 7.8, "WT": 34.0}, "count_bias": -3.374105, "covered": false, "doublet": {"RP": 0.078571, "WT": 0.041483}, "false": {"RP": 0.139286, "WT": 0.011288}, "recall": {"RP": 0.040231, "WT": 0.417122}}, "votes": {"G_error": -0.472601, "S_error": -0.072299, "cones": {"RP": 151.0, "WT": 79.2}, "count_bias": -0.511349, "covered": true, "doublet": {"RP": 0.053648, "WT": 0.063334}, "false": {"RP": 0.26839, "WT": 0.008056}, "recall": {"RP": 0.663311, "WT": 0.945472}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.031777, "WT": 0.408532}, "reasons": [], "scenario": "acute", "seed": 9, "seed_retention": 0.985331, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "INDETERMINATE", "S_true": -0.9, "agreement": {"RP": 0.961193, "WT": 0.993727}, "doublet_leak": 0.100231, "estimated_doublets": {"RP": 0.06838, "WT": 0.037186}, "load_over_truth": {"RP": 0.984104, "WT": 1.002977}, "methods": {"M1": {"G_error": 0.268412, "S_error": 0.28407, "cones": {"RP": 162.6, "WT": 94.6}, "count_bias": -0.003646, "covered": true, "doublet": {"RP": 0.043003, "WT": 0.048876}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.997476, "WT": 1.0}, "verdict": "INDETERMINATE"}, "veto": {"cones": {"RP": 76.6, "WT": 8.8}, "count_bias": 2.22463, "covered": false, "doublet": {"RP": 0.069013, "WT": 0.0}, "false": {"RP": 0.020454, "WT": 0.02}, "recall": {"RP": 0.447958, "WT": 0.095842}}, "votes": {"G_error": 0.18338, "S_error": 0.267066, "cones": {"RP": 160.2, "WT": 77.2}, "count_bias": 0.23749, "covered": true, "doublet": {"RP": 0.072671, "WT": 0.064216}, "false": {"RP": 0.023797, "WT": 0.016224}, "recall": {"RP": 0.928765, "WT": 0.787797}, "verdict": "INDETERMINATE"}}, "predicted_veto_survival": {"RP": 0.433117, "WT": 0.086907}, "reasons": [], "scenario": "marker", "seed": 0, "seed_retention": 0.983916, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.964135, "WT": 0.990902}, "doublet_leak": 0.103945, "estimated_doublets": {"RP": 0.095191, "WT": 0.047134}, "load_over_truth": {"RP": 0.983397, "WT": 1.023676}, "methods": {"M1": {"G_error": -0.059134, "S_error": -0.077697, "cones": {"RP": 167.6, "WT": 66.8}, "count_bias": -0.014639, "covered": true, "doublet": {"RP": 0.048434, "WT": 0.032792}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.989905, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 68.4, "WT": 5.4}, "count_bias": 2.202601, "covered": false, "doublet": {"RP": 0.080837, "WT": 0.0}, "false": {"RP": 0.019315, "WT": 0.0}, "recall": {"RP": 0.38327, "WT": 0.083264}}, "votes": {"G_error": 0.013294, "S_error": -0.068816, "cones": {"RP": 168.0, "WT": 53.6}, "count_bias": 0.348492, "covered": true, "doublet": {"RP": 0.073243, "WT": 0.040556}, "false": {"RP": 0.016785, "WT": 0.05879}, "recall": {"RP": 0.948912, "WT": 0.745279}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.402456, "WT": 0.045061}, "reasons": [], "scenario": "marker", "seed": 1, "seed_retention": 0.985319, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.967293, "WT": 0.990931}, "doublet_leak": 0.098824, "estimated_doublets": {"RP": 0.089756, "WT": 0.032091}, "load_over_truth": {"RP": 0.944779, "WT": 1.022529}, "methods": {"M1": {"G_error": 0.05318, "S_error": 0.042814, "cones": {"RP": 157.4, "WT": 90.4}, "count_bias": 0.002249, "covered": true, "doublet": {"RP": 0.053638, "WT": 0.056881}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.994904, "WT": 0.993354}, "verdict": "PASS"}, "veto": {"cones": {"RP": 69.4, "WT": 9.8}, "count_bias": 2.036194, "covered": false, "doublet": {"RP": 0.077585, "WT": 0.063333}, "false": {"RP": 0.014185, "WT": 0.025}, "recall": {"RP": 0.42209, "WT": 0.102908}}, "votes": {"G_error": 0.041444, "S_error": 0.062793, "cones": {"RP": 158.8, "WT": 75.4}, "count_bias": 0.268267, "covered": true, "doublet": {"RP": 0.086292, "WT": 0.069063}, "false": {"RP": 0.021175, "WT": 0.031384}, "recall": {"RP": 0.948058, "WT": 0.787188}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.473776, "WT": 0.082698}, "reasons": [], "scenario": "marker", "seed": 2, "seed_retention": 0.982436, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.969546, "WT": 0.998039}, "doublet_leak": 0.110166, "estimated_doublets": {"RP": 0.066722, "WT": 0.057436}, "load_over_truth": {"RP": 0.993717, "WT": 1.050562}, "methods": {"M1": {"G_error": 0.133422, "S_error": 0.145911, "cones": {"RP": 153.6, "WT": 58.8}, "count_bias": -0.002108, "covered": true, "doublet": {"RP": 0.041629, "WT": 0.040563}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.99854, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 59.8, "WT": 10.4}, "count_bias": 1.145058, "covered": false, "doublet": {"RP": 0.064429, "WT": 0.073016}, "false": {"RP": 0.027529, "WT": 0.044444}, "recall": {"RP": 0.365542, "WT": 0.165288}}, "votes": {"G_error": 0.136767, "S_error": 0.157018, "cones": {"RP": 151.4, "WT": 52.8}, "count_bias": 0.13844, "covered": true, "doublet": {"RP": 0.072579, "WT": 0.061812}, "false": {"RP": 0.020993, "WT": 0.036404}, "recall": {"RP": 0.932215, "WT": 0.846918}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.400135, "WT": 0.152175}, "reasons": [], "scenario": "marker", "seed": 3, "seed_retention": 0.989082, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.965036, "WT": 0.99338}, "doublet_leak": 0.104899, "estimated_doublets": {"RP": 0.104655, "WT": 0.053044}, "load_over_truth": {"RP": 0.929628, "WT": 1.019135}, "methods": {"M1": {"G_error": 0.006754, "S_error": 0.142996, "cones": {"RP": 110.8, "WT": 55.6}, "count_bias": -0.00337, "covered": true, "doublet": {"RP": 0.060332, "WT": 0.038336}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.994226, "WT": 0.996552}, "verdict": "PASS"}, "veto": {"cones": {"RP": 51.4, "WT": 3.2}, "count_bias": 2.99164, "covered": false, "doublet": {"RP": 0.045054, "WT": 0.0}, "false": {"RP": 0.008248, "WT": 0.0}, "recall": {"RP": 0.466156, "WT": 0.058608}}, "votes": {"G_error": -0.013857, "S_error": 0.156517, "cones": {"RP": 108.8, "WT": 41.4}, "count_bias": 0.356127, "covered": true, "doublet": {"RP": 0.080174, "WT": 0.042239}, "false": {"RP": 0.020033, "WT": 0.014687}, "recall": {"RP": 0.936562, "WT": 0.731697}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.476872, "WT": 0.041563}, "reasons": [], "scenario": "marker", "seed": 4, "seed_retention": 0.980619, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.976975, "WT": 0.990854}, "doublet_leak": 0.099761, "estimated_doublets": {"RP": 0.100736, "WT": 0.048865}, "load_over_truth": {"RP": 0.95961, "WT": 1.024427}, "methods": {"M1": {"G_error": -0.029608, "S_error": -0.076297, "cones": {"RP": 154.0, "WT": 64.2}, "count_bias": -0.001306, "covered": true, "doublet": {"RP": 0.040726, "WT": 0.050518}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.989425, "WT": 0.990321}, "verdict": "PASS"}, "veto": {"cones": {"RP": 50.2, "WT": 4.8}, "count_bias": 2.053911, "covered": false, "doublet": {"RP": 0.052231, "WT": 0.05}, "false": {"RP": 0.023976, "WT": 0.0}, "recall": {"RP": 0.308668, "WT": 0.074337}}, "votes": {"G_error": -0.104106, "S_error": -0.080704, "cones": {"RP": 149.8, "WT": 47.8}, "count_bias": 0.356302, "covered": true, "doublet": {"RP": 0.059964, "WT": 0.06841}, "false": {"RP": 0.039014, "WT": 0.020573}, "recall": {"RP": 0.903859, "WT": 0.706062}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.311081, "WT": 0.036321}, "reasons": [], "scenario": "marker", "seed": 5, "seed_retention": 0.99074, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.975247, "WT": 0.996229}, "doublet_leak": 0.11788, "estimated_doublets": {"RP": 0.100924, "WT": 0.028348}, "load_over_truth": {"RP": 1.056321, "WT": 1.025088}, "methods": {"M1": {"G_error": 0.033756, "S_error": 0.005831, "cones": {"RP": 200.4, "WT": 84.4}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.05788, "WT": 0.040394}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 88.2, "WT": 10.8}, "count_bias": 1.761924, "covered": false, "doublet": {"RP": 0.072699, "WT": 0.041667}, "false": {"RP": 0.018614, "WT": 0.047222}, "recall": {"RP": 0.424514, "WT": 0.12517}}, "votes": {"G_error": 0.02889, "S_error": 0.02162, "cones": {"RP": 198.2, "WT": 70.4}, "count_bias": 0.235851, "covered": true, "doublet": {"RP": 0.090507, "WT": 0.054422}, "false": {"RP": 0.015884, "WT": 0.033838}, "recall": {"RP": 0.938517, "WT": 0.796974}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.414106, "WT": 0.123356}, "reasons": [], "scenario": "marker", "seed": 6, "seed_retention": 0.988466, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.966542, "WT": 0.995731}, "doublet_leak": 0.095467, "estimated_doublets": {"RP": 0.105422, "WT": 0.040371}, "load_over_truth": {"RP": 0.956353, "WT": 1.036013}, "methods": {"M1": {"G_error": -0.282821, "S_error": -0.274694, "cones": {"RP": 137.4, "WT": 90.6}, "count_bias": -0.008621, "covered": true, "doublet": {"RP": 0.069743, "WT": 0.032731}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.994042, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 56.4, "WT": 11.8}, "count_bias": 1.687823, "covered": false, "doublet": {"RP": 0.071283, "WT": 0.014286}, "false": {"RP": 0.020844, "WT": 0.055952}, "recall": {"RP": 0.39812, "WT": 0.123574}}, "votes": {"G_error": -0.289957, "S_error": -0.315016, "cones": {"RP": 137.8, "WT": 79.4}, "count_bias": 0.184951, "covered": true, "doublet": {"RP": 0.09417, "WT": 0.042619}, "false": {"RP": 0.03073, "WT": 0.047932}, "recall": {"RP": 0.937733, "WT": 0.824904}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.400667, "WT": 0.106082}, "reasons": [], "scenario": "marker", "seed": 7, "seed_retention": 0.995596, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.964448, "WT": 0.991226}, "doublet_leak": 0.104697, "estimated_doublets": {"RP": 0.069331, "WT": 0.044208}, "load_over_truth": {"RP": 0.97861, "WT": 1.020894}, "methods": {"M1": {"G_error": -0.01481, "S_error": -0.046386, "cones": {"RP": 161.2, "WT": 84.6}, "count_bias": 0.001899, "covered": true, "doublet": {"RP": 0.042129, "WT": 0.029592}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.993504, "WT": 0.992197}, "verdict": "PASS"}, "veto": {"cones": {"RP": 69.4, "WT": 8.2}, "count_bias": 2.047657, "covered": false, "doublet": {"RP": 0.060778, "WT": 0.0}, "false": {"RP": 0.032914, "WT": 0.025}, "recall": {"RP": 0.405152, "WT": 0.097997}}, "votes": {"G_error": -0.09087, "S_error": -0.109144, "cones": {"RP": 159.8, "WT": 71.2}, "count_bias": 0.222634, "covered": true, "doublet": {"RP": 0.072188, "WT": 0.048034}, "false": {"RP": 0.029071, "WT": 0.027625}, "recall": {"RP": 0.9252, "WT": 0.792896}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.399212, "WT": 0.075386}, "reasons": [], "scenario": "marker", "seed": 8, "seed_retention": 0.990968, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.964425, "WT": 0.995275}, "doublet_leak": 0.096557, "estimated_doublets": {"RP": 0.133175, "WT": 0.032834}, "load_over_truth": {"RP": 0.952069, "WT": 1.024865}, "methods": {"M1": {"G_error": -0.050181, "S_error": -0.131281, "cones": {"RP": 144.4, "WT": 86.8}, "count_bias": -0.016624, "covered": true, "doublet": {"RP": 0.04609, "WT": 0.042546}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.988543, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 56.0, "WT": 16.2}, "count_bias": 1.03586, "covered": false, "doublet": {"RP": 0.06707, "WT": 0.075657}, "false": {"RP": 0.054184, "WT": 0.057864}, "recall": {"RP": 0.353694, "WT": 0.172505}}, "votes": {"G_error": -0.093352, "S_error": -0.138773, "cones": {"RP": 144.2, "WT": 80.2}, "count_bias": 0.044069, "covered": true, "doublet": {"RP": 0.079802, "WT": 0.050254}, "false": {"RP": 0.04437, "WT": 0.03719}, "recall": {"RP": 0.907255, "WT": 0.879961}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.35227, "WT": 0.155278}, "reasons": [], "scenario": "marker", "seed": 9, "seed_retention": 0.988383, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.926906, "WT": 0.988299}, "doublet_leak": 0.104845, "estimated_doublets": {"RP": 0.064568, "WT": 0.045466}, "load_over_truth": {"RP": 1.024202, "WT": 1.013497}, "methods": {"M1": {"G_error": -0.021201, "S_error": 0.050485, "cones": {"RP": 166.4, "WT": 84.4}, "count_bias": -0.001782, "covered": true, "doublet": {"RP": 0.059785, "WT": 0.049081}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.998765, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 69.6, "WT": 6.6}, "count_bias": 2.462015, "covered": false, "doublet": {"RP": 0.081159, "WT": 0.1}, "false": {"RP": 0.012693, "WT": 0.058333}, "recall": {"RP": 0.403867, "WT": 0.073299}}, "votes": {"G_error": 0.013579, "S_error": 0.08168, "cones": {"RP": 161.6, "WT": 70.4}, "count_bias": 0.211522, "covered": true, "doublet": {"RP": 0.08013, "WT": 0.047046}, "false": {"RP": 0.014492, "WT": 0.033227}, "recall": {"RP": 0.933153, "WT": 0.805894}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.426578, "WT": 0.07713}, "reasons": [], "scenario": "opsin", "seed": 0, "seed_retention": 0.979229, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.924612, "WT": 0.989681}, "doublet_leak": 0.090718, "estimated_doublets": {"RP": 0.073128, "WT": 0.03326}, "load_over_truth": {"RP": 1.005519, "WT": 1.021692}, "methods": {"M1": {"G_error": 0.093892, "S_error": 0.037945, "cones": {"RP": 168.4, "WT": 66.6}, "count_bias": -0.001771, "covered": true, "doublet": {"RP": 0.050108, "WT": 0.043218}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.998773, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 67.6, "WT": 5.2}, "count_bias": 2.437747, "covered": false, "doublet": {"RP": 0.059528, "WT": 0.05}, "false": {"RP": 0.011481, "WT": 0.04}, "recall": {"RP": 0.39215, "WT": 0.07238}}, "votes": {"G_error": 0.157176, "S_error": -0.00843, "cones": {"RP": 157.6, "WT": 55.0}, "count_bias": 0.251736, "covered": true, "doublet": {"RP": 0.068616, "WT": 0.05638}, "false": {"RP": 0.011584, "WT": 0.06205}, "recall": {"RP": 0.905716, "WT": 0.760698}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.418119, "WT": 0.047785}, "reasons": [], "scenario": "opsin", "seed": 1, "seed_retention": 0.988413, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.928949, "WT": 0.986016}, "doublet_leak": 0.09487, "estimated_doublets": {"RP": 0.090119, "WT": 0.036513}, "load_over_truth": {"RP": 0.949153, "WT": 1.021528}, "methods": {"M1": {"G_error": -0.095995, "S_error": -0.031202, "cones": {"RP": 165.4, "WT": 85.0}, "count_bias": 0.003958, "covered": true, "doublet": {"RP": 0.063704, "WT": 0.037011}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.99726}, "verdict": "PASS"}, "veto": {"cones": {"RP": 78.4, "WT": 11.4}, "count_bias": 1.906367, "covered": false, "doublet": {"RP": 0.06584, "WT": 0.022222}, "false": {"RP": 0.007738, "WT": 0.05}, "recall": {"RP": 0.473999, "WT": 0.126446}}, "votes": {"G_error": -0.121786, "S_error": -0.07561, "cones": {"RP": 158.4, "WT": 71.0}, "count_bias": 0.191911, "covered": true, "doublet": {"RP": 0.079376, "WT": 0.040335}, "false": {"RP": 0.012079, "WT": 0.019589}, "recall": {"RP": 0.928751, "WT": 0.813071}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.468552, "WT": 0.096204}, "reasons": [], "scenario": "opsin", "seed": 2, "seed_retention": 0.976916, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.921453, "WT": 0.991951}, "doublet_leak": 0.114039, "estimated_doublets": {"RP": 0.086971, "WT": 0.047985}, "load_over_truth": {"RP": 0.998542, "WT": 1.054938}, "methods": {"M1": {"G_error": -0.033706, "S_error": 0.008521, "cones": {"RP": 147.2, "WT": 62.0}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.06138, "WT": 0.034429}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 61.2, "WT": 11.6}, "count_bias": 1.055539, "covered": false, "doublet": {"RP": 0.073904, "WT": 0.0}, "false": {"RP": 0.013803, "WT": 0.0}, "recall": {"RP": 0.405807, "WT": 0.195241}}, "votes": {"G_error": -0.056945, "S_error": 0.005865, "cones": {"RP": 140.6, "WT": 53.4}, "count_bias": 0.144067, "covered": true, "doublet": {"RP": 0.075796, "WT": 0.048899}, "false": {"RP": 0.015907, "WT": 0.011551}, "recall": {"RP": 0.925038, "WT": 0.837127}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.411075, "WT": 0.156373}, "reasons": [], "scenario": "opsin", "seed": 3, "seed_retention": 0.990425, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.918893, "WT": 0.988266}, "doublet_leak": 0.096045, "estimated_doublets": {"RP": 0.057236, "WT": 0.041354}, "load_over_truth": {"RP": 0.938176, "WT": 1.018504}, "methods": {"M1": {"G_error": 0.026322, "S_error": -0.056301, "cones": {"RP": 122.8, "WT": 61.8}, "count_bias": 0.013528, "covered": true, "doublet": {"RP": 0.071001, "WT": 0.074664}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.990667}, "verdict": "PASS"}, "veto": {"cones": {"RP": 56.4, "WT": 3.8}, "count_bias": 3.033561, "covered": false, "doublet": {"RP": 0.091485, "WT": 0.028571}, "false": {"RP": 0.006787, "WT": 0.05}, "recall": {"RP": 0.444464, "WT": 0.05428}}, "votes": {"G_error": 0.086464, "S_error": -0.091791, "cones": {"RP": 117.4, "WT": 47.6}, "count_bias": 0.351274, "covered": true, "doublet": {"RP": 0.087613, "WT": 0.061827}, "false": {"RP": 0.010056, "WT": 0.052358}, "recall": {"RP": 0.927474, "WT": 0.727039}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.479498, "WT": 0.038514}, "reasons": [], "scenario": "opsin", "seed": 4, "seed_retention": 0.983846, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "INDETERMINATE", "S_true": -0.9, "agreement": {"RP": 0.909641, "WT": 0.986651}, "doublet_leak": 0.109663, "estimated_doublets": {"RP": 0.068013, "WT": 0.04675}, "load_over_truth": {"RP": 0.970331, "WT": 1.014092}, "methods": {"M1": {"G_error": 0.009005, "S_error": 0.123966, "cones": {"RP": 141.0, "WT": 59.2}, "count_bias": 0.000972, "covered": true, "doublet": {"RP": 0.064367, "WT": 0.019505}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.9971, "WT": 0.996429}, "verdict": "INDETERMINATE"}, "veto": {"cones": {"RP": 31.8, "WT": 3.6}, "count_bias": 1.951617, "covered": false, "doublet": {"RP": 0.045336, "WT": 0.0}, "false": {"RP": 0.030882, "WT": 0.083333}, "recall": {"RP": 0.21989, "WT": 0.056847}}, "votes": {"G_error": 0.006844, "S_error": 0.113424, "cones": {"RP": 130.8, "WT": 47.2}, "count_bias": 0.232892, "covered": true, "doublet": {"RP": 0.074792, "WT": 0.031425}, "false": {"RP": 0.029456, "WT": 0.038655}, "recall": {"RP": 0.884563, "WT": 0.752699}, "verdict": "INDETERMINATE"}}, "predicted_veto_survival": {"RP": 0.298932, "WT": 0.040445}, "reasons": [], "scenario": "opsin", "seed": 5, "seed_retention": 0.980682, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.929127, "WT": 0.993408}, "doublet_leak": 0.105426, "estimated_doublets": {"RP": 0.084457, "WT": 0.041085}, "load_over_truth": {"RP": 1.048157, "WT": 1.017037}, "methods": {"M1": {"G_error": -0.071855, "S_error": -0.108325, "cones": {"RP": 202.4, "WT": 88.4}, "count_bias": 0.003567, "covered": true, "doublet": {"RP": 0.048634, "WT": 0.038485}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.997531}, "verdict": "PASS"}, "veto": {"cones": {"RP": 88.0, "WT": 12.0}, "count_bias": 1.658359, "covered": false, "doublet": {"RP": 0.056392, "WT": 0.029947}, "false": {"RP": 0.015797, "WT": 0.018182}, "recall": {"RP": 0.423689, "WT": 0.134225}}, "votes": {"G_error": -0.051867, "S_error": -0.116357, "cones": {"RP": 193.8, "WT": 81.4}, "count_bias": 0.112065, "covered": true, "doublet": {"RP": 0.064257, "WT": 0.051505}, "false": {"RP": 0.018693, "WT": 0.053154}, "recall": {"RP": 0.92238, "WT": 0.853444}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.408882, "WT": 0.12344}, "reasons": [], "scenario": "opsin", "seed": 6, "seed_retention": 0.984346, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.905357, "WT": 0.997481}, "doublet_leak": 0.097323, "estimated_doublets": {"RP": 0.067406, "WT": 0.049564}, "load_over_truth": {"RP": 0.946944, "WT": 1.033851}, "methods": {"M1": {"G_error": 0.059968, "S_error": 0.141864, "cones": {"RP": 146.4, "WT": 79.2}, "count_bias": -0.004075, "covered": true, "doublet": {"RP": 0.060762, "WT": 0.065322}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.997179, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 58.6, "WT": 11.4}, "count_bias": 1.453598, "covered": false, "doublet": {"RP": 0.092217, "WT": 0.013333}, "false": {"RP": 0.014242, "WT": 0.085}, "recall": {"RP": 0.380725, "WT": 0.139007}}, "votes": {"G_error": 0.105087, "S_error": 0.138523, "cones": {"RP": 140.2, "WT": 69.0}, "count_bias": 0.1451, "covered": true, "doublet": {"RP": 0.078573, "WT": 0.056747}, "false": {"RP": 0.024644, "WT": 0.059014}, "recall": {"RP": 0.91199, "WT": 0.824728}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.415132, "WT": 0.111514}, "reasons": [], "scenario": "opsin", "seed": 7, "seed_retention": 0.98687, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.90885, "WT": 0.986866}, "doublet_leak": 0.098453, "estimated_doublets": {"RP": 0.079802, "WT": 0.032507}, "load_over_truth": {"RP": 0.994447, "WT": 1.013416}, "methods": {"M1": {"G_error": -0.131227, "S_error": -0.249003, "cones": {"RP": 173.0, "WT": 86.4}, "count_bias": 0.0027, "covered": true, "doublet": {"RP": 0.055992, "WT": 0.029154}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.998969, "WT": 0.997101}, "verdict": "PASS"}, "veto": {"cones": {"RP": 71.8, "WT": 7.8}, "count_bias": 2.148535, "covered": false, "doublet": {"RP": 0.060974, "WT": 0.0}, "false": {"RP": 0.014615, "WT": 0.022222}, "recall": {"RP": 0.402295, "WT": 0.090734}}, "votes": {"G_error": -0.132698, "S_error": -0.269928, "cones": {"RP": 162.2, "WT": 70.2}, "count_bias": 0.225969, "covered": true, "doublet": {"RP": 0.073572, "WT": 0.046503}, "false": {"RP": 0.010183, "WT": 0.023584}, "recall": {"RP": 0.908118, "WT": 0.77646}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.405057, "WT": 0.071841}, "reasons": [], "scenario": "opsin", "seed": 8, "seed_retention": 0.987016, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.910253, "WT": 0.993404}, "doublet_leak": 0.10191, "estimated_doublets": {"RP": 0.082139, "WT": 0.043438}, "load_over_truth": {"RP": 0.962173, "WT": 0.997294}, "methods": {"M1": {"G_error": -0.082722, "S_error": -0.034704, "cones": {"RP": 154.2, "WT": 80.6}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.060222, "WT": 0.043365}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 54.0, "WT": 11.8}, "count_bias": 1.166883, "covered": false, "doublet": {"RP": 0.068924, "WT": 0.014286}, "false": {"RP": 0.017996, "WT": 0.0}, "recall": {"RP": 0.340321, "WT": 0.151573}}, "votes": {"G_error": -0.10661, "S_error": -0.068517, "cones": {"RP": 145.8, "WT": 69.4}, "count_bias": 0.133273, "covered": true, "doublet": {"RP": 0.078225, "WT": 0.040887}, "false": {"RP": 0.01856, "WT": 0.030659}, "recall": {"RP": 0.909372, "WT": 0.829129}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.357283, "WT": 0.165495}, "reasons": [], "scenario": "opsin", "seed": 9, "seed_retention": 0.983844, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.996928, "WT": 0.987273}, "doublet_leak": 0.101851, "estimated_doublets": {"RP": 0.075566, "WT": 0.042398}, "load_over_truth": {"RP": 1.059208, "WT": 1.329406}, "methods": {"M1": {"G_error": 0.018499, "S_error": 0.076666, "cones": {"RP": 167.4, "WT": 94.6}, "count_bias": 0.012451, "covered": true, "doublet": {"RP": 0.070622, "WT": 0.023338}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.991406}, "verdict": "PASS"}, "veto": {"cones": {"RP": 70.6, "WT": 4.4}, "count_bias": 3.171556, "covered": false, "doublet": {"RP": 0.039147, "WT": 0.028571}, "false": {"RP": 0.064008, "WT": 0.0}, "recall": {"RP": 0.408691, "WT": 0.045359}}, "votes": {"G_error": -0.053127, "S_error": 0.138445, "cones": {"RP": 172.0, "WT": 66.6}, "count_bias": 0.499744, "covered": true, "doublet": {"RP": 0.064457, "WT": 0.042565}, "false": {"RP": 0.097842, "WT": 0.048353}, "recall": {"RP": 0.926856, "WT": 0.655502}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.398472, "WT": 0.038086}, "reasons": [], "scenario": "depth_soup", "seed": 0, "seed_retention": 0.968996, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.994645, "WT": 0.983461}, "doublet_leak": 0.103723, "estimated_doublets": {"RP": 0.08719, "WT": 0.076078}, "load_over_truth": {"RP": 1.00298, "WT": 1.237829}, "methods": {"M1": {"G_error": -0.044731, "S_error": 0.016302, "cones": {"RP": 179.4, "WT": 63.2}, "count_bias": 0.014334, "covered": true, "doublet": {"RP": 0.065462, "WT": 0.027607}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.990114}, "verdict": "PASS"}, "veto": {"cones": {"RP": 67.2, "WT": 3.2}, "count_bias": 2.859429, "covered": false, "doublet": {"RP": 0.017534, "WT": 0.0}, "false": {"RP": 0.045471, "WT": 0.0}, "recall": {"RP": 0.378148, "WT": 0.052106}}, "votes": {"G_error": 0.011187, "S_error": 0.033884, "cones": {"RP": 181.2, "WT": 47.8}, "count_bias": 0.49449, "covered": true, "doublet": {"RP": 0.063621, "WT": 0.046089}, "false": {"RP": 0.075382, "WT": 0.095599}, "recall": {"RP": 0.932541, "WT": 0.661929}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.403429, "WT": 0.023557}, "reasons": [], "scenario": "depth_soup", "seed": 1, "seed_retention": 0.943038, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.995336, "WT": 0.99215}, "doublet_leak": 0.096823, "estimated_doublets": {"RP": 0.068079, "WT": 0.040695}, "load_over_truth": {"RP": 1.075887, "WT": 1.393629}, "methods": {"M1": {"G_error": -0.078451, "S_error": -0.059403, "cones": {"RP": 174.4, "WT": 89.4}, "count_bias": 0.006642, "covered": true, "doublet": {"RP": 0.060908, "WT": 0.013725}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.995406}, "verdict": "PASS"}, "veto": {"cones": {"RP": 69.2, "WT": 3.6}, "count_bias": 3.383937, "covered": false, "doublet": {"RP": 0.020028, "WT": 0.0}, "false": {"RP": 0.034927, "WT": 0.066667}, "recall": {"RP": 0.399255, "WT": 0.038246}}, "votes": {"G_error": -0.099558, "S_error": -0.036852, "cones": {"RP": 173.8, "WT": 68.8}, "count_bias": 0.394256, "covered": true, "doublet": {"RP": 0.059783, "WT": 0.043138}, "false": {"RP": 0.051501, "WT": 0.029183}, "recall": {"RP": 0.942197, "WT": 0.7169}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.427863, "WT": 0.034402}, "reasons": [], "scenario": "depth_soup", "seed": 2, "seed_retention": 0.975888, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.994553, "WT": 0.989174}, "doublet_leak": 0.104821, "estimated_doublets": {"RP": 0.071538, "WT": 0.03702}, "load_over_truth": {"RP": 1.129662, "WT": 1.379372}, "methods": {"M1": {"G_error": -0.022095, "S_error": 0.077522, "cones": {"RP": 146.8, "WT": 56.2}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.053358, "WT": 0.033179}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 54.4, "WT": 6.8}, "count_bias": 1.525725, "covered": false, "doublet": {"RP": 0.025805, "WT": 0.0}, "false": {"RP": 0.042001, "WT": 0.0}, "recall": {"RP": 0.366173, "WT": 0.127174}}, "votes": {"G_error": -0.090858, "S_error": 0.083124, "cones": {"RP": 145.6, "WT": 46.4}, "count_bias": 0.220856, "covered": true, "doublet": {"RP": 0.055688, "WT": 0.04308}, "false": {"RP": 0.062513, "WT": 0.031176}, "recall": {"RP": 0.926084, "WT": 0.794632}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.358769, "WT": 0.091592}, "reasons": [], "scenario": "depth_soup", "seed": 3, "seed_retention": 0.986017, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.996123, "WT": 0.969643}, "doublet_leak": 0.101571, "estimated_doublets": {"RP": 0.05592, "WT": 0.066872}, "load_over_truth": {"RP": 1.129168, "WT": 1.305968}, "methods": {"M1": {"G_error": -0.169127, "S_error": -0.077263, "cones": {"RP": 124.2, "WT": 49.6}, "count_bias": 0.02373, "covered": true, "doublet": {"RP": 0.071726, "WT": 0.024572}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.983686}, "verdict": "PASS"}, "veto": {"cones": {"RP": 51.6, "WT": 2.2}, "count_bias": 3.211362, "covered": false, "doublet": {"RP": 0.038504, "WT": 0.0}, "false": {"RP": 0.044716, "WT": 0.0}, "recall": {"RP": 0.410349, "WT": 0.044303}}, "votes": {"G_error": -0.085412, "S_error": -0.145117, "cones": {"RP": 124.4, "WT": 34.8}, "count_bias": 0.603386, "covered": true, "doublet": {"RP": 0.069868, "WT": 0.038629}, "false": {"RP": 0.045671, "WT": 0.071544}, "recall": {"RP": 0.955831, "WT": 0.629135}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.412437, "WT": 0.015295}, "reasons": [], "scenario": "depth_soup", "seed": 4, "seed_retention": 0.957229, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.991395, "WT": 0.969307}, "doublet_leak": 0.099065, "estimated_doublets": {"RP": 0.082892, "WT": 0.045389}, "load_over_truth": {"RP": 1.047045, "WT": 1.329734}, "methods": {"M1": {"G_error": 0.065501, "S_error": 0.102533, "cones": {"RP": 162.8, "WT": 55.0}, "count_bias": 0.009693, "covered": true, "doublet": {"RP": 0.063832, "WT": 0.017306}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.993304}, "verdict": "PASS"}, "veto": {"cones": {"RP": 45.8, "WT": 1.6}, "count_bias": 3.306539, "covered": false, "doublet": {"RP": 0.004082, "WT": 0.0}, "false": {"RP": 0.058366, "WT": 0.0}, "recall": {"RP": 0.282429, "WT": 0.028546}}, "votes": {"G_error": 0.003327, "S_error": 0.067864, "cones": {"RP": 159.6, "WT": 37.0}, "count_bias": 0.580676, "covered": true, "doublet": {"RP": 0.066294, "WT": 0.020101}, "false": {"RP": 0.079331, "WT": 0.100146}, "recall": {"RP": 0.895274, "WT": 0.598625}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.275037, "WT": 0.01417}, "reasons": [], "scenario": "depth_soup", "seed": 5, "seed_retention": 0.970909, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "INDETERMINATE", "S_true": -0.9, "agreement": {"RP": 0.996975, "WT": 0.98706}, "doublet_leak": 0.103748, "estimated_doublets": {"RP": 0.100661, "WT": 0.048603}, "load_over_truth": {"RP": 1.044133, "WT": 1.308248}, "methods": {"M1": {"G_error": 0.018518, "S_error": 0.057664, "cones": {"RP": 197.2, "WT": 93.4}, "count_bias": 0.003283, "covered": true, "doublet": {"RP": 0.072019, "WT": 0.027907}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.997727}, "verdict": "INDETERMINATE"}, "veto": {"cones": {"RP": 74.2, "WT": 7.2}, "count_bias": 2.267848, "covered": false, "doublet": {"RP": 0.031483, "WT": 0.0}, "false": {"RP": 0.055969, "WT": 0.04}, "recall": {"RP": 0.370925, "WT": 0.077019}}, "votes": {"G_error": -0.075281, "S_error": -0.01107, "cones": {"RP": 198.6, "WT": 72.8}, "count_bias": 0.326524, "covered": true, "doublet": {"RP": 0.074336, "WT": 0.038367}, "false": {"RP": 0.071643, "WT": 0.033454}, "recall": {"RP": 0.926334, "WT": 0.73871}, "verdict": "INDETERMINATE"}}, "predicted_veto_survival": {"RP": 0.409361, "WT": 0.069835}, "reasons": [], "scenario": "depth_soup", "seed": 6, "seed_retention": 0.976884, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.99197, "WT": 0.986334}, "doublet_leak": 0.095584, "estimated_doublets": {"RP": 0.047134, "WT": 0.051711}, "load_over_truth": {"RP": 1.006432, "WT": 1.285185}, "methods": {"M1": {"G_error": -0.18811, "S_error": -0.179486, "cones": {"RP": 149.2, "WT": 93.0}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.075622, "WT": 0.035489}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 56.0, "WT": 9.0}, "count_bias": 2.003876, "covered": false, "doublet": {"RP": 0.024055, "WT": 0.05}, "false": {"RP": 0.061169, "WT": 0.05}, "recall": {"RP": 0.371105, "WT": 0.092527}}, "votes": {"G_error": -0.237285, "S_error": -0.22236, "cones": {"RP": 149.0, "WT": 72.6}, "count_bias": 0.348315, "covered": true, "doublet": {"RP": 0.071072, "WT": 0.050261}, "false": {"RP": 0.082324, "WT": 0.063994}, "recall": {"RP": 0.913415, "WT": 0.717488}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.381487, "WT": 0.066851}, "reasons": [], "scenario": "depth_soup", "seed": 7, "seed_retention": 0.981058, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.992838, "WT": 0.985884}, "doublet_leak": 0.089242, "estimated_doublets": {"RP": 0.080045, "WT": 0.041859}, "load_over_truth": {"RP": 1.075302, "WT": 1.323079}, "methods": {"M1": {"G_error": 0.020135, "S_error": 0.046078, "cones": {"RP": 165.8, "WT": 89.4}, "count_bias": 0.013677, "covered": true, "doublet": {"RP": 0.058298, "WT": 0.02255}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.990565}, "verdict": "PASS"}, "veto": {"cones": {"RP": 61.8, "WT": 4.8}, "count_bias": 2.739853, "covered": false, "doublet": {"RP": 0.020858, "WT": 0.0}, "false": {"RP": 0.051661, "WT": 0.0}, "recall": {"RP": 0.364032, "WT": 0.054496}}, "votes": {"G_error": 0.011281, "S_error": 0.028719, "cones": {"RP": 162.6, "WT": 67.2}, "count_bias": 0.413388, "covered": true, "doublet": {"RP": 0.057884, "WT": 0.039923}, "false": {"RP": 0.06007, "WT": 0.055162}, "recall": {"RP": 0.918552, "WT": 0.689702}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.380827, "WT": 0.030491}, "reasons": [], "scenario": "depth_soup", "seed": 8, "seed_retention": 0.982298, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.994879, "WT": 0.995865}, "doublet_leak": 0.11756, "estimated_doublets": {"RP": 0.078646, "WT": 0.063119}, "load_over_truth": {"RP": 1.021593, "WT": 1.337988}, "methods": {"M1": {"G_error": -0.162404, "S_error": -0.063894, "cones": {"RP": 156.4, "WT": 76.2}, "count_bias": 0.005162, "covered": true, "doublet": {"RP": 0.077472, "WT": 0.028205}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.996429}, "verdict": "PASS"}, "veto": {"cones": {"RP": 50.0, "WT": 8.4}, "count_bias": 1.619264, "covered": false, "doublet": {"RP": 0.023481, "WT": 0.0}, "false": {"RP": 0.052879, "WT": 0.102222}, "recall": {"RP": 0.322603, "WT": 0.105008}}, "votes": {"G_error": -0.291111, "S_error": -0.104781, "cones": {"RP": 153.6, "WT": 63.8}, "count_bias": 0.214789, "covered": true, "doublet": {"RP": 0.068907, "WT": 0.041999}, "false": {"RP": 0.088481, "WT": 0.057087}, "recall": {"RP": 0.898311, "WT": 0.77405}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.332555, "WT": 0.092039}, "reasons": [], "scenario": "depth_soup", "seed": 9, "seed_retention": 0.979713, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.995789, "WT": 0.991376}, "doublet_leak": 0.10047, "estimated_doublets": {"RP": 0.062818, "WT": 0.039929}, "load_over_truth": {"RP": 0.987989, "WT": 1.092129}, "methods": {"M1": {"G_error": -0.057653, "S_error": -0.061522, "cones": {"RP": 163.8, "WT": 94.2}, "count_bias": 0.005767, "covered": true, "doublet": {"RP": 0.080828, "WT": 0.036507}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.997409, "WT": 0.99343}, "verdict": "PASS"}, "veto": {"cones": {"RP": 69.2, "WT": 9.2}, "count_bias": 2.087141, "covered": false, "doublet": {"RP": 0.078218, "WT": 0.078571}, "false": {"RP": 0.048612, "WT": 0.0}, "recall": {"RP": 0.39903, "WT": 0.09391}}, "votes": {"G_error": -0.108885, "S_error": -0.082275, "cones": {"RP": 166.2, "WT": 83.4}, "count_bias": 0.200505, "covered": true, "doublet": {"RP": 0.074608, "WT": 0.05537}, "false": {"RP": 0.060327, "WT": 0.03568}, "recall": {"RP": 0.952515, "WT": 0.828922}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.422687, "WT": 0.062218}, "reasons": [], "scenario": "rho_model", "seed": 0, "seed_retention": 0.985415, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.99812, "WT": 0.975143}, "doublet_leak": 0.12382, "estimated_doublets": {"RP": 0.076261, "WT": 0.085825}, "load_over_truth": {"RP": 1.030134, "WT": 0.887103}, "methods": {"M1": {"G_error": 0.042579, "S_error": -0.12335, "cones": {"RP": 178.4, "WT": 60.0}, "count_bias": 0.029722, "covered": true, "doublet": {"RP": 0.070859, "WT": 0.039875}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.979609}, "verdict": "PASS"}, "veto": {"cones": {"RP": 75.2, "WT": 3.8}, "count_bias": 2.849975, "covered": false, "doublet": {"RP": 0.057982, "WT": 0.1}, "false": {"RP": 0.048477, "WT": 0.04}, "recall": {"RP": 0.406453, "WT": 0.056374}}, "votes": {"G_error": 0.109191, "S_error": -0.104036, "cones": {"RP": 177.8, "WT": 47.6}, "count_bias": 0.407128, "covered": true, "doublet": {"RP": 0.073672, "WT": 0.038611}, "false": {"RP": 0.049233, "WT": 0.086196}, "recall": {"RP": 0.940279, "WT": 0.709087}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.397844, "WT": 0.062547}, "reasons": [], "scenario": "rho_model", "seed": 1, "seed_retention": 0.983566, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.992959, "WT": 0.985477}, "doublet_leak": 0.10022, "estimated_doublets": {"RP": 0.085639, "WT": 0.037242}, "load_over_truth": {"RP": 1.016119, "WT": 1.198761}, "methods": {"M1": {"G_error": -0.146297, "S_error": -0.074172, "cones": {"RP": 168.2, "WT": 98.0}, "count_bias": 0.000642, "covered": true, "doublet": {"RP": 0.071036, "WT": 0.047562}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.995818, "WT": 0.995376}, "verdict": "PASS"}, "veto": {"cones": {"RP": 77.0, "WT": 9.4}, "count_bias": 2.211074, "covered": false, "doublet": {"RP": 0.061319, "WT": 0.048718}, "false": {"RP": 0.032557, "WT": 0.0}, "recall": {"RP": 0.440649, "WT": 0.095168}}, "votes": {"G_error": -0.18972, "S_error": -0.062759, "cones": {"RP": 167.2, "WT": 83.4}, "count_bias": 0.197033, "covered": true, "doublet": {"RP": 0.07827, "WT": 0.055595}, "false": {"RP": 0.042091, "WT": 0.020917}, "recall": {"RP": 0.938574, "WT": 0.818758}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.447275, "WT": 0.061603}, "reasons": [], "scenario": "rho_model", "seed": 2, "seed_retention": 0.978668, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.988978, "WT": 0.985429}, "doublet_leak": 0.08707, "estimated_doublets": {"RP": 0.077189, "WT": 0.042552}, "load_over_truth": {"RP": 1.024332, "WT": 1.030093}, "methods": {"M1": {"G_error": -0.110227, "S_error": -0.107278, "cones": {"RP": 146.4, "WT": 59.0}, "count_bias": 0.007559, "covered": true, "doublet": {"RP": 0.064252, "WT": 0.040923}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.998529, "WT": 0.993311}, "verdict": "PASS"}, "veto": {"cones": {"RP": 63.2, "WT": 11.4}, "count_bias": 1.118596, "covered": false, "doublet": {"RP": 0.060664, "WT": 0.028571}, "false": {"RP": 0.073898, "WT": 0.041905}, "recall": {"RP": 0.398249, "WT": 0.18341}}, "votes": {"G_error": -0.160699, "S_error": -0.153661, "cones": {"RP": 148.4, "WT": 53.2}, "count_bias": 0.165662, "covered": true, "doublet": {"RP": 0.071454, "WT": 0.06568}, "false": {"RP": 0.053977, "WT": 0.030936}, "recall": {"RP": 0.946281, "WT": 0.843628}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.398326, "WT": 0.159957}, "reasons": [], "scenario": "rho_model", "seed": 3, "seed_retention": 0.982448, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.992483, "WT": 0.990121}, "doublet_leak": 0.098178, "estimated_doublets": {"RP": 0.092044, "WT": 0.060497}, "load_over_truth": {"RP": 1.030777, "WT": 0.954496}, "methods": {"M1": {"G_error": -0.030433, "S_error": 0.004461, "cones": {"RP": 118.0, "WT": 54.0}, "count_bias": 0.03451, "covered": true, "doublet": {"RP": 0.082282, "WT": 0.040199}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.976363}, "verdict": "PASS"}, "veto": {"cones": {"RP": 53.6, "WT": 2.6}, "count_bias": 3.16991, "covered": false, "doublet": {"RP": 0.058564, "WT": 0.0}, "false": {"RP": 0.023135, "WT": 0.0}, "recall": {"RP": 0.458255, "WT": 0.050918}}, "votes": {"G_error": -0.020146, "S_error": -0.01184, "cones": {"RP": 117.8, "WT": 43.8}, "count_bias": 0.341027, "covered": true, "doublet": {"RP": 0.088819, "WT": 0.027264}, "false": {"RP": 0.025253, "WT": 0.040912}, "recall": {"RP": 0.966276, "WT": 0.762854}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.4458, "WT": 0.054497}, "reasons": [], "scenario": "rho_model", "seed": 4, "seed_retention": 0.984109, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.995923, "WT": 0.984889}, "doublet_leak": 0.095637, "estimated_doublets": {"RP": 0.105545, "WT": 0.037059}, "load_over_truth": {"RP": 1.025145, "WT": 1.013897}, "methods": {"M1": {"G_error": -0.20943, "S_error": -0.101925, "cones": {"RP": 146.8, "WT": 62.0}, "count_bias": 0.006628, "covered": true, "doublet": {"RP": 0.072448, "WT": 0.036534}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.997163, "WT": 0.992593}, "verdict": "PASS"}, "veto": {"cones": {"RP": 45.6, "WT": 3.4}, "count_bias": 2.35885, "covered": false, "doublet": {"RP": 0.079674, "WT": 0.0}, "false": {"RP": 0.039441, "WT": 0.0}, "recall": {"RP": 0.296422, "WT": 0.057786}}, "votes": {"G_error": -0.263204, "S_error": -0.089826, "cones": {"RP": 146.6, "WT": 50.0}, "count_bias": 0.263957, "covered": true, "doublet": {"RP": 0.076711, "WT": 0.040514}, "false": {"RP": 0.070919, "WT": 0.041886}, "recall": {"RP": 0.915185, "WT": 0.762167}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.284471, "WT": 0.038459}, "reasons": [], "scenario": "rho_model", "seed": 5, "seed_retention": 0.988182, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.992895, "WT": 0.98718}, "doublet_leak": 0.095549, "estimated_doublets": {"RP": 0.095313, "WT": 0.053934}, "load_over_truth": {"RP": 1.034124, "WT": 0.982982}, "methods": {"M1": {"G_error": -0.009839, "S_error": 0.090643, "cones": {"RP": 191.6, "WT": 88.4}, "count_bias": 0.003007, "covered": true, "doublet": {"RP": 0.083214, "WT": 0.041311}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.995526, "WT": 0.993453}, "verdict": "PASS"}, "veto": {"cones": {"RP": 86.2, "WT": 13.2}, "count_bias": 1.52241, "covered": false, "doublet": {"RP": 0.078092, "WT": 0.045833}, "false": {"RP": 0.046972, "WT": 0.0}, "recall": {"RP": 0.427205, "WT": 0.148712}}, "votes": {"G_error": -0.049252, "S_error": 0.108823, "cones": {"RP": 194.4, "WT": 74.8}, "count_bias": 0.22387, "covered": true, "doublet": {"RP": 0.08727, "WT": 0.060339}, "false": {"RP": 0.057861, "WT": 0.025386}, "recall": {"RP": 0.94188, "WT": 0.8065}, "verdict": "INDETERMINATE"}}, "predicted_veto_survival": {"RP": 0.420713, "WT": 0.143215}, "reasons": [], "scenario": "rho_model", "seed": 6, "seed_retention": 0.98075, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.992017, "WT": 0.988122}, "doublet_leak": 0.0969, "estimated_doublets": {"RP": 0.097396, "WT": 0.038807}, "load_over_truth": {"RP": 0.967136, "WT": 1.01868}, "methods": {"M1": {"G_error": -0.154405, "S_error": -0.095889, "cones": {"RP": 148.2, "WT": 92.6}, "count_bias": 0.006573, "covered": true, "doublet": {"RP": 0.077422, "WT": 0.034384}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.995455}, "verdict": "PASS"}, "veto": {"cones": {"RP": 57.6, "WT": 11.6}, "count_bias": 1.535395, "covered": false, "doublet": {"RP": 0.072735, "WT": 0.046753}, "false": {"RP": 0.07218, "WT": 0.0}, "recall": {"RP": 0.360644, "WT": 0.124417}}, "votes": {"G_error": -0.197425, "S_error": -0.086472, "cones": {"RP": 150.0, "WT": 79.2}, "count_bias": 0.207751, "covered": true, "doublet": {"RP": 0.083415, "WT": 0.035642}, "false": {"RP": 0.058587, "WT": 0.037602}, "recall": {"RP": 0.942849, "WT": 0.816399}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.398621, "WT": 0.118664}, "reasons": [], "scenario": "rho_model", "seed": 7, "seed_retention": 0.98951, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.994254, "WT": 0.978143}, "doublet_leak": 0.099385, "estimated_doublets": {"RP": 0.067705, "WT": 0.060275}, "load_over_truth": {"RP": 1.031431, "WT": 1.08831}, "methods": {"M1": {"G_error": -0.018289, "S_error": 0.040816, "cones": {"RP": 161.4, "WT": 80.2}, "count_bias": 0.037461, "covered": true, "doublet": {"RP": 0.071549, "WT": 0.040297}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.974368}, "verdict": "PASS"}, "veto": {"cones": {"RP": 67.0, "WT": 8.2}, "count_bias": 1.943106, "covered": false, "doublet": {"RP": 0.057505, "WT": 0.0}, "false": {"RP": 0.049351, "WT": 0.0}, "recall": {"RP": 0.400166, "WT": 0.104065}}, "votes": {"G_error": -0.062553, "S_error": 0.021708, "cones": {"RP": 162.0, "WT": 67.8}, "count_bias": 0.256133, "covered": true, "doublet": {"RP": 0.076563, "WT": 0.044114}, "false": {"RP": 0.050759, "WT": 0.032401}, "recall": {"RP": 0.944671, "WT": 0.791001}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.404846, "WT": 0.061597}, "reasons": [], "scenario": "rho_model", "seed": 8, "seed_retention": 0.970446, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.994064, "WT": 0.992481}, "doublet_leak": 0.108452, "estimated_doublets": {"RP": 0.057185, "WT": 0.073171}, "load_over_truth": {"RP": 0.989759, "WT": 1.030048}, "methods": {"M1": {"G_error": -0.072326, "S_error": -0.019873, "cones": {"RP": 169.2, "WT": 81.4}, "count_bias": 0.008744, "covered": true, "doublet": {"RP": 0.069019, "WT": 0.030973}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.998788, "WT": 0.992753}, "verdict": "PASS"}, "veto": {"cones": {"RP": 62.6, "WT": 17.0}, "count_bias": 0.773034, "covered": false, "doublet": {"RP": 0.058677, "WT": 0.018182}, "false": {"RP": 0.052982, "WT": 0.0}, "recall": {"RP": 0.353833, "WT": 0.207058}}, "votes": {"G_error": -0.158401, "S_error": -0.016845, "cones": {"RP": 171.4, "WT": 73.4}, "count_bias": 0.099428, "covered": true, "doublet": {"RP": 0.06806, "WT": 0.043612}, "false": {"RP": 0.070098, "WT": 0.007954}, "recall": {"RP": 0.936486, "WT": 0.874119}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.338845, "WT": 0.161368}, "reasons": [], "scenario": "rho_model", "seed": 9, "seed_retention": 0.97677, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.981288, "WT": 0.993952}, "doublet_leak": 0.100716, "estimated_doublets": {"RP": 0.081681, "WT": 0.033444}, "load_over_truth": {"RP": 0.989638, "WT": 1.027379}, "methods": {"M1": {"G_error": -0.025309, "S_error": -0.053571, "cones": {"RP": 165.0, "WT": 97.4}, "count_bias": -0.007425, "covered": true, "doublet": {"RP": 0.049494, "WT": 0.014483}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.994867, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 74.8, "WT": 7.8}, "count_bias": 2.437903, "covered": false, "doublet": {"RP": 0.040082, "WT": 0.0}, "false": {"RP": 0.035758, "WT": 0.0}, "recall": {"RP": 0.437719, "WT": 0.080782}}, "votes": {"G_error": -0.029092, "S_error": -0.035301, "cones": {"RP": 166.6, "WT": 82.4}, "count_bias": 0.2268, "covered": true, "doublet": {"RP": 0.06482, "WT": 0.027104}, "false": {"RP": 0.039712, "WT": 0.028858}, "recall": {"RP": 0.946752, "WT": 0.809027}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.439361, "WT": 0.081342}, "reasons": [], "scenario": "shallow", "seed": 0, "seed_retention": 0.990345, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.979815, "WT": 0.995795}, "doublet_leak": 0.097882, "estimated_doublets": {"RP": 0.098018, "WT": 0.052673}, "load_over_truth": {"RP": 0.99564, "WT": 1.012778}, "methods": {"M1": {"G_error": -0.099745, "S_error": 0.048814, "cones": {"RP": 166.2, "WT": 71.0}, "count_bias": -0.0019, "covered": true, "doublet": {"RP": 0.060915, "WT": 0.047628}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.998684, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 69.2, "WT": 5.2}, "count_bias": 2.650362, "covered": false, "doublet": {"RP": 0.041918, "WT": 0.046753}, "false": {"RP": 0.021651, "WT": 0.018182}, "recall": {"RP": 0.417038, "WT": 0.066426}}, "votes": {"G_error": -0.01408, "S_error": 0.113306, "cones": {"RP": 164.2, "WT": 57.8}, "count_bias": 0.279484, "covered": true, "doublet": {"RP": 0.082179, "WT": 0.053429}, "false": {"RP": 0.046592, "WT": 0.063335}, "recall": {"RP": 0.913814, "WT": 0.752878}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.409273, "WT": 0.047641}, "reasons": [], "scenario": "shallow", "seed": 1, "seed_retention": 0.989254, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.979461, "WT": 0.993383}, "doublet_leak": 0.101602, "estimated_doublets": {"RP": 0.083609, "WT": 0.030802}, "load_over_truth": {"RP": 0.959028, "WT": 1.027943}, "methods": {"M1": {"G_error": -0.215745, "S_error": -0.143582, "cones": {"RP": 167.2, "WT": 88.6}, "count_bias": 0.005019, "covered": true, "doublet": {"RP": 0.063908, "WT": 0.019437}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.998667, "WT": 0.995198}, "verdict": "PASS"}, "veto": {"cones": {"RP": 73.2, "WT": 8.4}, "count_bias": 2.242444, "covered": false, "doublet": {"RP": 0.042391, "WT": 0.048571}, "false": {"RP": 0.02216, "WT": 0.0}, "recall": {"RP": 0.435595, "WT": 0.092053}}, "votes": {"G_error": -0.199017, "S_error": -0.110707, "cones": {"RP": 167.6, "WT": 75.2}, "count_bias": 0.253515, "covered": true, "doublet": {"RP": 0.08263, "WT": 0.030713}, "false": {"RP": 0.026219, "WT": 0.037888}, "recall": {"RP": 0.95217, "WT": 0.798728}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.46897, "WT": 0.086684}, "reasons": [], "scenario": "shallow", "seed": 2, "seed_retention": 0.986265, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.982407, "WT": 0.991124}, "doublet_leak": 0.10914, "estimated_doublets": {"RP": 0.054691, "WT": 0.0372}, "load_over_truth": {"RP": 1.004992, "WT": 0.994911}, "methods": {"M1": {"G_error": 0.009848, "S_error": 0.076851, "cones": {"RP": 148.4, "WT": 57.6}, "count_bias": 0.004446, "covered": true, "doublet": {"RP": 0.054146, "WT": 0.050662}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.996923}, "verdict": "PASS"}, "veto": {"cones": {"RP": 62.2, "WT": 10.0}, "count_bias": 1.267849, "covered": false, "doublet": {"RP": 0.04193, "WT": 0.035385}, "false": {"RP": 0.034965, "WT": 0.02}, "recall": {"RP": 0.407392, "WT": 0.169181}}, "votes": {"G_error": -0.001994, "S_error": 0.092881, "cones": {"RP": 147.6, "WT": 52.6}, "count_bias": 0.120919, "covered": true, "doublet": {"RP": 0.061832, "WT": 0.07201}, "false": {"RP": 0.029236, "WT": 0.010243}, "recall": {"RP": 0.953639, "WT": 0.876968}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.415373, "WT": 0.164336}, "reasons": [], "scenario": "shallow", "seed": 3, "seed_retention": 0.982915, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.976527, "WT": 0.995015}, "doublet_leak": 0.094678, "estimated_doublets": {"RP": 0.059405, "WT": 0.043225}, "load_over_truth": {"RP": 0.945862, "WT": 1.014295}, "methods": {"M1": {"G_error": 0.130427, "S_error": 0.149264, "cones": {"RP": 126.4, "WT": 56.6}, "count_bias": 0.001906, "covered": true, "doublet": {"RP": 0.064774, "WT": 0.032116}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.994736, "WT": 0.993422}, "verdict": "PASS"}, "veto": {"cones": {"RP": 56.0, "WT": 4.6}, "count_bias": 2.458226, "covered": false, "doublet": {"RP": 0.053233, "WT": 0.05}, "false": {"RP": 0.021903, "WT": 0.033333}, "recall": {"RP": 0.434372, "WT": 0.079043}}, "votes": {"G_error": 0.15371, "S_error": 0.164557, "cones": {"RP": 123.0, "WT": 44.6}, "count_bias": 0.312901, "covered": true, "doublet": {"RP": 0.070989, "WT": 0.025737}, "false": {"RP": 0.023201, "WT": 0.047035}, "recall": {"RP": 0.937225, "WT": 0.754486}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.471352, "WT": 0.041294}, "reasons": [], "scenario": "shallow", "seed": 4, "seed_retention": 0.979528, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.985057, "WT": 0.990479}, "doublet_leak": 0.109243, "estimated_doublets": {"RP": 0.093991, "WT": 0.044694}, "load_over_truth": {"RP": 0.959889, "WT": 1.017806}, "methods": {"M1": {"G_error": 0.036491, "S_error": 0.072221, "cones": {"RP": 153.4, "WT": 64.2}, "count_bias": -0.005762, "covered": true, "doublet": {"RP": 0.068826, "WT": 0.045298}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.996014, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 50.0, "WT": 2.4}, "count_bias": 3.011827, "covered": false, "doublet": {"RP": 0.050579, "WT": 0.0}, "false": {"RP": 0.046645, "WT": 0.0}, "recall": {"RP": 0.314003, "WT": 0.03893}}, "votes": {"G_error": 0.023529, "S_error": 0.099258, "cones": {"RP": 153.0, "WT": 49.8}, "count_bias": 0.275323, "covered": true, "doublet": {"RP": 0.082936, "WT": 0.04897}, "false": {"RP": 0.062304, "WT": 0.028049}, "recall": {"RP": 0.911733, "WT": 0.753334}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.306797, "WT": 0.035637}, "reasons": [], "scenario": "shallow", "seed": 5, "seed_retention": 0.993218, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "INDETERMINATE", "S_true": -0.9, "agreement": {"RP": 0.976166, "WT": 0.996548}, "doublet_leak": 0.094949, "estimated_doublets": {"RP": 0.079599, "WT": 0.041985}, "load_over_truth": {"RP": 0.948932, "WT": 1.021637}, "methods": {"M1": {"G_error": 0.102187, "S_error": 0.203739, "cones": {"RP": 197.2, "WT": 95.2}, "count_bias": -0.003157, "covered": true, "doublet": {"RP": 0.070636, "WT": 0.039961}, "false": {"RP": 0.001111, "WT": 0.0}, "recall": {"RP": 0.997814, "WT": 1.0}, "verdict": "INDETERMINATE"}, "veto": {"cones": {"RP": 90.0, "WT": 14.4}, "count_bias": 1.550405, "covered": false, "doublet": {"RP": 0.071257, "WT": 0.022222}, "false": {"RP": 0.045856, "WT": 0.027778}, "recall": {"RP": 0.434195, "WT": 0.14824}}, "votes": {"G_error": 0.067205, "S_error": 0.17547, "cones": {"RP": 195.8, "WT": 84.8}, "count_bias": 0.127509, "covered": true, "doublet": {"RP": 0.081048, "WT": 0.057213}, "false": {"RP": 0.053681, "WT": 0.030659}, "recall": {"RP": 0.924504, "WT": 0.846301}, "verdict": "INDETERMINATE"}}, "predicted_veto_survival": {"RP": 0.455622, "WT": 0.129368}, "reasons": [], "scenario": "shallow", "seed": 6, "seed_retention": 0.993548, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.974941, "WT": 0.987711}, "doublet_leak": 0.103358, "estimated_doublets": {"RP": 0.089653, "WT": 0.040347}, "load_over_truth": {"RP": 0.951249, "WT": 0.990888}, "methods": {"M1": {"G_error": -0.069743, "S_error": -0.08335, "cones": {"RP": 148.2, "WT": 88.8}, "count_bias": -0.006865, "covered": true, "doublet": {"RP": 0.077245, "WT": 0.061359}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.990027, "WT": 0.994749}, "verdict": "PASS"}, "veto": {"cones": {"RP": 61.4, "WT": 9.8}, "count_bias": 1.855571, "covered": false, "doublet": {"RP": 0.067742, "WT": 0.035385}, "false": {"RP": 0.034708, "WT": 0.02}, "recall": {"RP": 0.399268, "WT": 0.110327}}, "votes": {"G_error": -0.106624, "S_error": -0.114345, "cones": {"RP": 148.2, "WT": 71.4}, "count_bias": 0.297669, "covered": true, "doublet": {"RP": 0.086591, "WT": 0.083219}, "false": {"RP": 0.036251, "WT": 0.013556}, "recall": {"RP": 0.940921, "WT": 0.765501}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.410933, "WT": 0.133034}, "reasons": [], "scenario": "shallow", "seed": 7, "seed_retention": 0.984396, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "INDETERMINATE", "S_true": -0.9, "agreement": {"RP": 0.97291, "WT": 0.996103}, "doublet_leak": 0.091734, "estimated_doublets": {"RP": 0.082027, "WT": 0.038567}, "load_over_truth": {"RP": 0.97212, "WT": 1.014425}, "methods": {"M1": {"G_error": 0.146501, "S_error": 0.266775, "cones": {"RP": 169.0, "WT": 85.2}, "count_bias": -0.011189, "covered": true, "doublet": {"RP": 0.061949, "WT": 0.042053}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.992274, "WT": 1.0}, "verdict": "INDETERMINATE"}, "veto": {"cones": {"RP": 69.0, "WT": 8.4}, "count_bias": 1.945087, "covered": false, "doublet": {"RP": 0.063873, "WT": 0.02}, "false": {"RP": 0.036526, "WT": 0.0}, "recall": {"RP": 0.388137, "WT": 0.100799}}, "votes": {"G_error": 0.097674, "S_error": 0.23771, "cones": {"RP": 163.8, "WT": 67.6}, "count_bias": 0.288024, "covered": true, "doublet": {"RP": 0.075589, "WT": 0.072953}, "false": {"RP": 0.032363, "WT": 0.020725}, "recall": {"RP": 0.914518, "WT": 0.749011}, "verdict": "INDETERMINATE"}}, "predicted_veto_survival": {"RP": 0.409804, "WT": 0.075147}, "reasons": [], "scenario": "shallow", "seed": 8, "seed_retention": 0.990231, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.979992, "WT": 0.995486}, "doublet_leak": 0.112459, "estimated_doublets": {"RP": 0.110953, "WT": 0.037434}, "load_over_truth": {"RP": 0.963223, "WT": 1.007535}, "methods": {"M1": {"G_error": 0.118026, "S_error": 0.084301, "cones": {"RP": 162.8, "WT": 93.0}, "count_bias": 0.001841, "covered": true, "doublet": {"RP": 0.062646, "WT": 0.040301}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.99871, "WT": 0.997436}, "verdict": "PASS"}, "veto": {"cones": {"RP": 57.6, "WT": 14.4}, "count_bias": 1.167936, "covered": false, "doublet": {"RP": 0.055724, "WT": 0.081111}, "false": {"RP": 0.043536, "WT": 0.01}, "recall": {"RP": 0.339958, "WT": 0.151301}}, "votes": {"G_error": 0.088486, "S_error": 0.100221, "cones": {"RP": 162.0, "WT": 81.8}, "count_bias": 0.109163, "covered": true, "doublet": {"RP": 0.086538, "WT": 0.05017}, "false": {"RP": 0.043147, "WT": 0.014358}, "recall": {"RP": 0.922402, "WT": 0.855182}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.351101, "WT": 0.153878}, "reasons": [], "scenario": "shallow", "seed": 9, "seed_retention": 0.990938, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.987817, "WT": 0.984356}, "doublet_leak": 0.099065, "estimated_doublets": {"RP": 0.152915, "WT": 0.107884}, "load_over_truth": {"RP": 1.070846, "WT": 1.073541}, "methods": {"M1": {"G_error": -0.028468, "S_error": 0.012574, "cones": {"RP": 164.8, "WT": 95.0}, "count_bias": 0.002978, "covered": true, "doublet": {"RP": 0.177045, "WT": 0.097574}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.997938}, "verdict": "PASS"}, "veto": {"cones": {"RP": 71.0, "WT": 8.2}, "count_bias": 2.298535, "covered": false, "doublet": {"RP": 0.153505, "WT": 0.087222}, "false": {"RP": 0.04273, "WT": 0.025}, "recall": {"RP": 0.421471, "WT": 0.085672}}, "votes": {"G_error": -0.071956, "S_error": 0.013989, "cones": {"RP": 166.4, "WT": 81.8}, "count_bias": 0.21899, "covered": true, "doublet": {"RP": 0.17874, "WT": 0.126656}, "false": {"RP": 0.048269, "WT": 0.01574}, "recall": {"RP": 0.950493, "WT": 0.816632}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.412407, "WT": 0.063898}, "reasons": [], "scenario": "doublets", "seed": 0, "seed_retention": 0.969956, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.989043, "WT": 0.989615}, "doublet_leak": 0.117882, "estimated_doublets": {"RP": 0.225683, "WT": 0.10941}, "load_over_truth": {"RP": 1.003719, "WT": 1.055196}, "methods": {"M1": {"G_error": 0.03179, "S_error": -0.068621, "cones": {"RP": 170.6, "WT": 70.8}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.182716, "WT": 0.147349}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 72.8, "WT": 4.8}, "count_bias": 2.467679, "covered": false, "doublet": {"RP": 0.179533, "WT": 0.0}, "false": {"RP": 0.035217, "WT": 0.08}, "recall": {"RP": 0.410582, "WT": 0.074226}}, "votes": {"G_error": 0.056905, "S_error": -0.131083, "cones": {"RP": 174.8, "WT": 55.4}, "count_bias": 0.425497, "covered": true, "doublet": {"RP": 0.18794, "WT": 0.15223}, "false": {"RP": 0.05417, "WT": 0.075401}, "recall": {"RP": 0.949456, "WT": 0.706948}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.396996, "WT": 0.04097}, "reasons": ["DOUBLETS"], "scenario": "doublets", "seed": 1, "seed_retention": 0.983239, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.994649, "WT": 0.980837}, "doublet_leak": 0.10332, "estimated_doublets": {"RP": 0.130783, "WT": 0.099006}, "load_over_truth": {"RP": 0.965, "WT": 1.056495}, "methods": {"M1": {"G_error": -0.078334, "S_error": 0.061892, "cones": {"RP": 167.2, "WT": 85.4}, "count_bias": 0.003704, "covered": true, "doublet": {"RP": 0.158287, "WT": 0.061844}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.997436}, "verdict": "PASS"}, "veto": {"cones": {"RP": 71.0, "WT": 8.2}, "count_bias": 2.103589, "covered": false, "doublet": {"RP": 0.141758, "WT": 0.078182}, "false": {"RP": 0.048037, "WT": 0.02}, "recall": {"RP": 0.407357, "WT": 0.094783}}, "votes": {"G_error": -0.109379, "S_error": 0.046828, "cones": {"RP": 166.6, "WT": 74.8}, "count_bias": 0.216808, "covered": true, "doublet": {"RP": 0.158585, "WT": 0.097309}, "false": {"RP": 0.044624, "WT": 0.026371}, "recall": {"RP": 0.942891, "WT": 0.811327}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.478069, "WT": 0.07914}, "reasons": [], "scenario": "doublets", "seed": 2, "seed_retention": 0.972309, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.988838, "WT": 0.981349}, "doublet_leak": 0.112287, "estimated_doublets": {"RP": 0.15678, "WT": 0.113949}, "load_over_truth": {"RP": 1.001399, "WT": 1.048194}, "methods": {"M1": {"G_error": -0.040733, "S_error": 0.012837, "cones": {"RP": 152.6, "WT": 64.0}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.174932, "WT": 0.134365}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 60.0, "WT": 12.2}, "count_bias": 0.917404, "covered": false, "doublet": {"RP": 0.165613, "WT": 0.075}, "false": {"RP": 0.033609, "WT": 0.022222}, "recall": {"RP": 0.37895, "WT": 0.200639}}, "votes": {"G_error": -0.094272, "S_error": -0.008411, "cones": {"RP": 150.6, "WT": 57.0}, "count_bias": 0.139225, "covered": true, "doublet": {"RP": 0.175898, "WT": 0.155197}, "false": {"RP": 0.038659, "WT": 0.016565}, "recall": {"RP": 0.939487, "WT": 0.853061}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.408781, "WT": 0.147398}, "reasons": [], "scenario": "doublets", "seed": 3, "seed_retention": 0.969045, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.987994, "WT": 0.98257}, "doublet_leak": 0.098268, "estimated_doublets": {"RP": 0.17489, "WT": 0.11346}, "load_over_truth": {"RP": 1.01913, "WT": 1.067403}, "methods": {"M1": {"G_error": -0.043503, "S_error": 0.021349, "cones": {"RP": 120.4, "WT": 61.4}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.149517, "WT": 0.111749}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 53.2, "WT": 2.4}, "count_bias": 3.287302, "covered": false, "doublet": {"RP": 0.119759, "WT": 0.0}, "false": {"RP": 0.054357, "WT": 0.0}, "recall": {"RP": 0.42989, "WT": 0.044033}}, "votes": {"G_error": -0.052741, "S_error": -0.000337, "cones": {"RP": 121.0, "WT": 48.8}, "count_bias": 0.342965, "covered": true, "doublet": {"RP": 0.150583, "WT": 0.103156}, "false": {"RP": 0.040636, "WT": 0.052425}, "recall": {"RP": 0.955043, "WT": 0.752974}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.432723, "WT": 0.034695}, "reasons": ["DOUBLETS"], "scenario": "doublets", "seed": 4, "seed_retention": 0.9639, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.990083, "WT": 0.982136}, "doublet_leak": 0.093226, "estimated_doublets": {"RP": 0.146571, "WT": 0.125472}, "load_over_truth": {"RP": 0.957442, "WT": 1.062061}, "methods": {"M1": {"G_error": -0.072115, "S_error": 0.048998, "cones": {"RP": 162.6, "WT": 54.6}, "count_bias": 0.017735, "covered": true, "doublet": {"RP": 0.163224, "WT": 0.122332}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.987782}, "verdict": "PASS"}, "veto": {"cones": {"RP": 51.2, "WT": 3.2}, "count_bias": 2.530059, "covered": false, "doublet": {"RP": 0.134092, "WT": 0.066667}, "false": {"RP": 0.047026, "WT": 0.05}, "recall": {"RP": 0.305708, "WT": 0.052928}}, "votes": {"G_error": -0.031683, "S_error": 0.051314, "cones": {"RP": 160.6, "WT": 46.2}, "count_bias": 0.312161, "covered": true, "doublet": {"RP": 0.167948, "WT": 0.158729}, "false": {"RP": 0.057255, "WT": 0.064645}, "recall": {"RP": 0.916004, "WT": 0.737781}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.297714, "WT": 0.027392}, "reasons": [], "scenario": "doublets", "seed": 5, "seed_retention": 0.941241, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.991656, "WT": 0.990848}, "doublet_leak": 0.104685, "estimated_doublets": {"RP": 0.184288, "WT": 0.097391}, "load_over_truth": {"RP": 1.05325, "WT": 1.053347}, "methods": {"M1": {"G_error": -0.09135, "S_error": -0.043113, "cones": {"RP": 203.6, "WT": 89.4}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.176581, "WT": 0.09491}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 90.8, "WT": 11.8}, "count_bias": 1.714796, "covered": false, "doublet": {"RP": 0.170989, "WT": 0.067879}, "false": {"RP": 0.047643, "WT": 0.013333}, "recall": {"RP": 0.426985, "WT": 0.130079}}, "votes": {"G_error": -0.121688, "S_error": -0.08272, "cones": {"RP": 208.0, "WT": 80.4}, "count_bias": 0.199629, "covered": true, "doublet": {"RP": 0.178165, "WT": 0.127299}, "false": {"RP": 0.0493, "WT": 0.030888}, "recall": {"RP": 0.959135, "WT": 0.835191}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.40223, "WT": 0.112557}, "reasons": [], "scenario": "doublets", "seed": 6, "seed_retention": 0.976839, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.989107, "WT": 0.987078}, "doublet_leak": 0.103455, "estimated_doublets": {"RP": 0.21171, "WT": 0.121833}, "load_over_truth": {"RP": 0.959415, "WT": 1.071952}, "methods": {"M1": {"G_error": -0.133923, "S_error": -0.107446, "cones": {"RP": 156.0, "WT": 85.0}, "count_bias": 0.001724, "covered": true, "doublet": {"RP": 0.18025, "WT": 0.118492}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.998561, "WT": 0.997368}, "verdict": "PASS"}, "veto": {"cones": {"RP": 63.2, "WT": 10.4}, "count_bias": 1.908001, "covered": false, "doublet": {"RP": 0.139102, "WT": 0.095294}, "false": {"RP": 0.032865, "WT": 0.087089}, "recall": {"RP": 0.408359, "WT": 0.108812}}, "votes": {"G_error": -0.190397, "S_error": -0.106647, "cones": {"RP": 158.8, "WT": 72.2}, "count_bias": 0.224382, "covered": true, "doublet": {"RP": 0.181637, "WT": 0.127086}, "false": {"RP": 0.053919, "WT": 0.027211}, "recall": {"RP": 0.947131, "WT": 0.810708}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.407987, "WT": 0.102256}, "reasons": [], "scenario": "doublets", "seed": 7, "seed_retention": 0.970634, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.992955, "WT": 0.985319}, "doublet_leak": 0.092287, "estimated_doublets": {"RP": 0.169365, "WT": 0.100788}, "load_over_truth": {"RP": 0.993117, "WT": 1.061249}, "methods": {"M1": {"G_error": -0.129123, "S_error": -0.023384, "cones": {"RP": 172.0, "WT": 79.6}, "count_bias": 0.00332, "covered": true, "doublet": {"RP": 0.15525, "WT": 0.070338}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.997701}, "verdict": "PASS"}, "veto": {"cones": {"RP": 71.8, "WT": 8.6}, "count_bias": 1.821273, "covered": false, "doublet": {"RP": 0.126149, "WT": 0.0}, "false": {"RP": 0.041133, "WT": 0.0}, "recall": {"RP": 0.410338, "WT": 0.116114}}, "votes": {"G_error": -0.155431, "S_error": -0.036947, "cones": {"RP": 170.8, "WT": 65.6}, "count_bias": 0.243722, "covered": true, "doublet": {"RP": 0.156528, "WT": 0.073892}, "false": {"RP": 0.040912, "WT": 0.017223}, "recall": {"RP": 0.942115, "WT": 0.795676}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.407663, "WT": 0.061466}, "reasons": [], "scenario": "doublets", "seed": 8, "seed_retention": 0.961201, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": "PASS", "S_true": -0.9, "agreement": {"RP": 0.993709, "WT": 0.985859}, "doublet_leak": 0.089742, "estimated_doublets": {"RP": 0.175344, "WT": 0.112269}, "load_over_truth": {"RP": 0.960326, "WT": 1.078183}, "methods": {"M1": {"G_error": -0.159432, "S_error": -0.038271, "cones": {"RP": 158.8, "WT": 80.8}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.179958, "WT": 0.108839}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 62.0, "WT": 12.6}, "count_bias": 1.238034, "covered": false, "doublet": {"RP": 0.206891, "WT": 0.09972}, "false": {"RP": 0.080661, "WT": 0.061905}, "recall": {"RP": 0.342343, "WT": 0.145136}}, "votes": {"G_error": -0.231524, "S_error": -0.017465, "cones": {"RP": 160.8, "WT": 72.2}, "count_bias": 0.127194, "covered": true, "doublet": {"RP": 0.183267, "WT": 0.136342}, "false": {"RP": 0.079118, "WT": 0.03018}, "recall": {"RP": 0.911805, "WT": 0.834858}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.347683, "WT": 0.143676}, "reasons": [], "scenario": "doublets", "seed": 9, "seed_retention": 0.978332, "status": "PASS"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.958157, "WT": 0.940408}, "doublet_leak": 0.103136, "estimated_doublets": {"RP": 0.314055, "WT": 0.152193}, "load_over_truth": {"RP": 0.866403, "WT": 0.908866}, "methods": {"M1": {"G_error": -0.059088, "S_error": -0.072127, "cones": {"RP": 156.6, "WT": 80.6}, "count_bias": 0.0938, "covered": true, "doublet": {"RP": 0.063009, "WT": 0.054656}, "false": {"RP": 0.001538, "WT": 0.00786}, "recall": {"RP": 0.89477, "WT": 0.838446}, "verdict": "PASS"}, "veto": {"cones": {"RP": 0.0, "WT": 0.0}, "count_bias": null, "covered": false, "doublet": {"RP": 0.0, "WT": 0.0}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.0, "WT": 0.0}}, "votes": {"G_error": -0.727999, "S_error": 0.077692, "cones": {"RP": 126.0, "WT": 25.2}, "count_bias": 0.747029, "covered": true, "doublet": {"RP": 0.023623, "WT": 0.055876}, "false": {"RP": 0.58441, "WT": 0.301199}, "recall": {"RP": 0.302277, "WT": 0.180106}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 4.1e-05, "WT": 0.0}, "reasons": ["AMBIENT_OVERLOAD", "DOUBLETS"], "scenario": "overload", "seed": 0, "seed_retention": 0.940008, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.945171, "WT": 0.905562}, "doublet_leak": 0.108196, "estimated_doublets": {"RP": 0.322145, "WT": 0.297932}, "load_over_truth": {"RP": 0.843688, "WT": 0.854361}, "methods": {"M1": {"G_error": -0.084912, "S_error": -0.084232, "cones": {"RP": 163.0, "WT": 49.6}, "count_bias": 0.201094, "covered": true, "doublet": {"RP": 0.086157, "WT": 0.073447}, "false": {"RP": 0.0, "WT": 0.013265}, "recall": {"RP": 0.896824, "WT": 0.780139}, "verdict": "PASS"}, "veto": {"cones": {"RP": 0.0, "WT": 0.0}, "count_bias": null, "covered": false, "doublet": {"RP": 0.0, "WT": 0.0}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.0, "WT": 0.0}}, "votes": {"cones": {"RP": 147.2, "WT": 15.2}, "count_bias": 1.366352, "covered": false, "doublet": {"RP": 0.02842, "WT": 0.051786}, "false": {"RP": 0.592841, "WT": 0.458532}, "recall": {"RP": 0.332877, "WT": 0.129113}}}, "predicted_veto_survival": {"RP": 5.4e-05, "WT": 0.0}, "reasons": ["AMBIENT_OVERLOAD", "DOUBLETS"], "scenario": "overload", "seed": 1, "seed_retention": 0.948471, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.94232, "WT": 0.961075}, "doublet_leak": 0.104743, "estimated_doublets": {"RP": 0.295781, "WT": 0.154961}, "load_over_truth": {"RP": 0.872862, "WT": 0.928507}, "methods": {"M1": {"G_error": -0.05698, "S_error": 0.019968, "cones": {"RP": 140.2, "WT": 71.4}, "count_bias": 0.146531, "covered": true, "doublet": {"RP": 0.059073, "WT": 0.038179}, "false": {"RP": 0.0, "WT": 0.002778}, "recall": {"RP": 0.899098, "WT": 0.812263}, "verdict": "PASS"}, "veto": {"cones": {"RP": 0.0, "WT": 0.0}, "count_bias": null, "covered": false, "doublet": {"RP": 0.0, "WT": 0.0}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.0, "WT": 0.0}}, "votes": {"G_error": -0.7793, "S_error": -0.042632, "cones": {"RP": 128.6, "WT": 26.2}, "count_bias": 0.822369, "covered": true, "doublet": {"RP": 0.030494, "WT": 0.070286}, "false": {"RP": 0.543833, "WT": 0.271857}, "recall": {"RP": 0.366482, "WT": 0.20725}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 8.2e-05, "WT": 0.0}, "reasons": ["AMBIENT_OVERLOAD", "DOUBLETS"], "scenario": "overload", "seed": 2, "seed_retention": 0.927704, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.947906, "WT": 0.95906}, "doublet_leak": 0.101518, "estimated_doublets": {"RP": 0.372015, "WT": 0.11595}, "load_over_truth": {"RP": 0.8837, "WT": 0.934498}, "methods": {"M1": {"G_error": -0.127991, "S_error": -0.158607, "cones": {"RP": 126.8, "WT": 56.8}, "count_bias": -0.04001, "covered": true, "doublet": {"RP": 0.048237, "WT": 0.04465}, "false": {"RP": 0.0, "WT": 0.003448}, "recall": {"RP": 0.870214, "WT": 0.894686}, "verdict": "PASS"}, "veto": {"cones": {"RP": 0.0, "WT": 0.0}, "count_bias": null, "covered": false, "doublet": {"RP": 0.0, "WT": 0.0}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.0, "WT": 0.0}}, "votes": {"cones": {"RP": 100.6, "WT": 20.6}, "count_bias": 0.171914, "covered": false, "doublet": {"RP": 0.019931, "WT": 0.04986}, "false": {"RP": 0.57001, "WT": 0.157484}, "recall": {"RP": 0.30069, "WT": 0.266912}}}, "predicted_veto_survival": {"RP": 3e-05, "WT": 1.6e-05}, "reasons": ["AMBIENT_OVERLOAD", "DOUBLETS"], "scenario": "overload", "seed": 3, "seed_retention": 0.936386, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.953883, "WT": 0.945336}, "doublet_leak": 0.101968, "estimated_doublets": {"RP": 0.199469, "WT": 0.235175}, "load_over_truth": {"RP": 0.90326, "WT": 0.851811}, "methods": {"M1": {"G_error": 0.032146, "S_error": 0.07636, "cones": {"RP": 110.2, "WT": 44.8}, "count_bias": 0.305346, "covered": true, "doublet": {"RP": 0.093224, "WT": 0.057695}, "false": {"RP": 0.001653, "WT": 0.004167}, "recall": {"RP": 0.933576, "WT": 0.755494}, "verdict": "INDETERMINATE"}, "veto": {"cones": {"RP": 0.0, "WT": 0.0}, "count_bias": null, "covered": false, "doublet": {"RP": 0.0, "WT": 0.0}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.0, "WT": 0.0}}, "votes": {"cones": {"RP": 91.6, "WT": 10.8}, "count_bias": 1.441043, "covered": false, "doublet": {"RP": 0.044553, "WT": 0.038333}, "false": {"RP": 0.547898, "WT": 0.317381}, "recall": {"RP": 0.353381, "WT": 0.130151}}}, "predicted_veto_survival": {"RP": 0.000102, "WT": 0.0}, "reasons": ["AMBIENT_OVERLOAD", "DOUBLETS"], "scenario": "overload", "seed": 4, "seed_retention": 0.948341, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.936729, "WT": 0.941431}, "doublet_leak": 0.109525, "estimated_doublets": {"RP": 0.554271, "WT": 0.25994}, "load_over_truth": {"RP": 0.788519, "WT": 0.845731}, "methods": {"M1": {"G_error": -0.23035, "S_error": -0.047405, "cones": {"RP": 131.0, "WT": 46.8}, "count_bias": 0.151184, "covered": true, "doublet": {"RP": 0.076028, "WT": 0.029616}, "false": {"RP": 0.001681, "WT": 0.012}, "recall": {"RP": 0.812469, "WT": 0.731637}, "verdict": "PASS"}, "veto": {"cones": {"RP": 0.0, "WT": 0.0}, "count_bias": null, "covered": false, "doublet": {"RP": 0.0, "WT": 0.0}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.0, "WT": 0.0}}, "votes": {"cones": {"RP": 101.2, "WT": 8.4}, "count_bias": 1.012608, "covered": false, "doublet": {"RP": 0.027916, "WT": 0.058333}, "false": {"RP": 0.679967, "WT": 0.234524}, "recall": {"RP": 0.198851, "WT": 0.098561}}}, "predicted_veto_survival": {"RP": 2e-06, "WT": 0.0}, "reasons": ["AMBIENT_OVERLOAD", "DOUBLETS"], "scenario": "overload", "seed": 5, "seed_retention": 0.928586, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.941624, "WT": 0.939536}, "doublet_leak": 0.103324, "estimated_doublets": {"RP": 0.398919, "WT": 0.165625}, "load_over_truth": {"RP": 0.85028, "WT": 0.9233}, "methods": {"M1": {"G_error": -0.071615, "S_error": -0.030219, "cones": {"RP": 179.2, "WT": 72.2}, "count_bias": 0.050456, "covered": true, "doublet": {"RP": 0.069719, "WT": 0.047824}, "false": {"RP": 0.001026, "WT": 0.0}, "recall": {"RP": 0.879433, "WT": 0.849208}, "verdict": "PASS"}, "veto": {"cones": {"RP": 0.2, "WT": 0.0}, "count_bias": null, "covered": false, "doublet": {"RP": 0.0, "WT": 0.0}, "false": {"RP": 0.2, "WT": 0.0}, "recall": {"RP": 0.0, "WT": 0.0}}, "votes": {"G_error": -0.95991, "S_error": -0.082618, "cones": {"RP": 175.2, "WT": 30.6}, "count_bias": 0.268176, "covered": true, "doublet": {"RP": 0.033396, "WT": 0.038337}, "false": {"RP": 0.598383, "WT": 0.223349}, "recall": {"RP": 0.339449, "WT": 0.281868}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 8e-05, "WT": 7e-06}, "reasons": ["AMBIENT_OVERLOAD", "DOUBLETS"], "scenario": "overload", "seed": 6, "seed_retention": 0.927767, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.948959, "WT": 0.955938}, "doublet_leak": 0.106653, "estimated_doublets": {"RP": 0.409716, "WT": 0.146688}, "load_over_truth": {"RP": 0.853886, "WT": 0.913187}, "methods": {"M1": {"G_error": 0.067222, "S_error": 0.137502, "cones": {"RP": 126.8, "WT": 83.6}, "count_bias": 0.004157, "covered": true, "doublet": {"RP": 0.06788, "WT": 0.074396}, "false": {"RP": 0.004846, "WT": 0.004853}, "recall": {"RP": 0.871289, "WT": 0.868782}, "verdict": "PASS"}, "veto": {"cones": {"RP": 0.0, "WT": 0.0}, "count_bias": null, "covered": false, "doublet": {"RP": 0.0, "WT": 0.0}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.0, "WT": 0.0}}, "votes": {"G_error": -1.015097, "S_error": 0.015076, "cones": {"RP": 121.6, "WT": 34.0}, "count_bias": 0.256849, "covered": true, "doublet": {"RP": 0.023169, "WT": 0.039693}, "false": {"RP": 0.650901, "WT": 0.318505}, "recall": {"RP": 0.294539, "WT": 0.246503}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 2.8e-05, "WT": 4e-06}, "reasons": ["AMBIENT_OVERLOAD", "DOUBLETS"], "scenario": "overload", "seed": 7, "seed_retention": 0.954386, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.945192, "WT": 0.947018}, "doublet_leak": 0.086724, "estimated_doublets": {"RP": 0.377117, "WT": 0.159687}, "load_over_truth": {"RP": 0.867028, "WT": 0.896432}, "methods": {"M1": {"G_error": -0.194777, "S_error": -0.262547, "cones": {"RP": 142.2, "WT": 77.2}, "count_bias": 0.077578, "covered": true, "doublet": {"RP": 0.064716, "WT": 0.041058}, "false": {"RP": 0.002645, "WT": 0.002326}, "recall": {"RP": 0.869115, "WT": 0.823614}, "verdict": "PASS"}, "veto": {"cones": {"RP": 0.0, "WT": 0.0}, "count_bias": null, "covered": false, "doublet": {"RP": 0.0, "WT": 0.0}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.0, "WT": 0.0}}, "votes": {"cones": {"RP": 114.0, "WT": 23.2}, "count_bias": 0.561193, "covered": false, "doublet": {"RP": 0.035835, "WT": 0.081804}, "false": {"RP": 0.595995, "WT": 0.203936}, "recall": {"RP": 0.274869, "WT": 0.18629}}}, "predicted_veto_survival": {"RP": 2.8e-05, "WT": 0.0}, "reasons": ["AMBIENT_OVERLOAD", "DOUBLETS"], "scenario": "overload", "seed": 8, "seed_retention": 0.906858, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.932077, "WT": 0.959742}, "doublet_leak": 0.098355, "estimated_doublets": {"RP": 0.708778, "WT": 0.081464}, "load_over_truth": {"RP": 0.812565, "WT": 0.941596}, "methods": {"M1": {"G_error": -0.182972, "S_error": 0.006224, "cones": {"RP": 125.2, "WT": 73.6}, "count_bias": -0.287172, "covered": true, "doublet": {"RP": 0.059664, "WT": 0.035175}, "false": {"RP": 0.001709, "WT": 0.002667}, "recall": {"RP": 0.761573, "WT": 0.929306}, "verdict": "PASS"}, "veto": {"cones": {"RP": 0.0, "WT": 0.0}, "count_bias": null, "covered": false, "doublet": {"RP": 0.0, "WT": 0.0}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.0, "WT": 0.0}}, "votes": {"G_error": -1.468351, "S_error": 0.028835, "cones": {"RP": 120.4, "WT": 33.6}, "count_bias": -0.60671, "covered": true, "doublet": {"RP": 0.024565, "WT": 0.021526}, "false": {"RP": 0.691657, "WT": 0.222366}, "recall": {"RP": 0.219129, "WT": 0.333686}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 1e-05, "WT": 1.2e-05}, "reasons": ["AMBIENT_OVERLOAD", "DOUBLETS"], "scenario": "overload", "seed": 9, "seed_retention": 0.95822, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "REFUTED", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.899579, "WT": 0.993456}, "doublet_leak": 0.101511, "estimated_doublets": {"RP": 0.251937, "WT": 0.038021}, "load_over_truth": {"RP": 1.06113, "WT": 1.0102}, "methods": {"M1": {"G_error": -0.25625, "S_error": -0.106033, "cones": {"RP": 152.6, "WT": 91.6}, "count_bias": -0.11042, "covered": true, "doublet": {"RP": 0.041524, "WT": 0.026923}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.922033, "WT": 0.995374}, "verdict": "PASS"}, "veto": {"cones": {"RP": 8.2, "WT": 11.2}, "count_bias": -2.022624, "covered": false, "doublet": {"RP": 0.0, "WT": 0.014286}, "false": {"RP": 0.364242, "WT": 0.0}, "recall": {"RP": 0.030171, "WT": 0.12259}}, "votes": {"G_error": -0.325445, "S_error": -0.076399, "cones": {"RP": 115.8, "WT": 76.8}, "count_bias": -0.340879, "covered": true, "doublet": {"RP": 0.068067, "WT": 0.029275}, "false": {"RP": 0.061714, "WT": 0.032491}, "recall": {"RP": 0.636809, "WT": 0.806536}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.402134, "WT": 0.080131}, "reasons": ["AMBIENT_MODEL_REFUTED", "DOUBLETS"], "scenario": "intrinsic", "seed": 0, "seed_retention": 0.989226, "status": "INDETERMINATE"},
+  {"H1": "INDETERMINATE", "H2": "REFUTED", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.837278, "WT": 0.987618}, "doublet_leak": 0.107161, "estimated_doublets": {"RP": 0.341927, "WT": 0.05363}, "load_over_truth": {"RP": 0.994292, "WT": 1.016137}, "methods": {"M1": {"G_error": -0.054114, "S_error": 0.18411, "cones": {"RP": 147.4, "WT": 71.8}, "count_bias": -0.175393, "covered": true, "doublet": {"RP": 0.061953, "WT": 0.0502}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.880044, "WT": 0.99381}, "verdict": "INDETERMINATE"}, "veto": {"cones": {"RP": 8.0, "WT": 5.4}, "count_bias": -1.558713, "covered": false, "doublet": {"RP": 0.043956, "WT": 0.0}, "false": {"RP": 0.4163, "WT": 0.0}, "recall": {"RP": 0.026733, "WT": 0.078752}}, "votes": {"G_error": -0.155395, "S_error": 0.153201, "cones": {"RP": 119.4, "WT": 59.8}, "count_bias": -0.23911, "covered": true, "doublet": {"RP": 0.079559, "WT": 0.075079}, "false": {"RP": 0.070628, "WT": 0.0503}, "recall": {"RP": 0.645108, "WT": 0.761399}, "verdict": "INDETERMINATE"}}, "predicted_veto_survival": {"RP": 0.407689, "WT": 0.044454}, "reasons": ["IDENTIFICATION_UNSTABLE", "AMBIENT_MODEL_REFUTED", "DOUBLETS"], "scenario": "intrinsic", "seed": 1, "seed_retention": 0.981748, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "REFUTED", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.88903, "WT": 0.996278}, "doublet_leak": 0.097464, "estimated_doublets": {"RP": 0.238221, "WT": 0.031599}, "load_over_truth": {"RP": 0.942055, "WT": 1.008097}, "methods": {"M1": {"G_error": -0.163106, "S_error": 0.155825, "cones": {"RP": 154.4, "WT": 85.8}, "count_bias": -0.095338, "covered": true, "doublet": {"RP": 0.057663, "WT": 0.042361}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.933523, "WT": 0.997297}, "verdict": "PASS"}, "veto": {"cones": {"RP": 5.4, "WT": 9.0}, "count_bias": -2.175415, "covered": false, "doublet": {"RP": 0.09, "WT": 0.066667}, "false": {"RP": 0.264444, "WT": 0.016667}, "recall": {"RP": 0.022795, "WT": 0.102971}}, "votes": {"G_error": -0.205585, "S_error": 0.166332, "cones": {"RP": 116.4, "WT": 70.6}, "count_bias": -0.300949, "covered": true, "doublet": {"RP": 0.083673, "WT": 0.045765}, "false": {"RP": 0.058022, "WT": 0.030975}, "recall": {"RP": 0.642073, "WT": 0.791005}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.475129, "WT": 0.102215}, "reasons": ["AMBIENT_MODEL_REFUTED", "DOUBLETS"], "scenario": "intrinsic", "seed": 2, "seed_retention": 0.992978, "status": "INDETERMINATE"},
+  {"H1": "INDETERMINATE", "H2": "REFUTED", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.846842, "WT": 0.998182}, "doublet_leak": 0.09584, "estimated_doublets": {"RP": 0.279236, "WT": 0.030267}, "load_over_truth": {"RP": 0.996782, "WT": 1.032595}, "methods": {"M1": {"G_error": -0.111793, "S_error": 0.179569, "cones": {"RP": 140.6, "WT": 65.2}, "count_bias": -0.149976, "covered": true, "doublet": {"RP": 0.052269, "WT": 0.036081}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.901265, "WT": 1.0}, "verdict": "INDETERMINATE"}, "veto": {"cones": {"RP": 4.2, "WT": 11.2}, "count_bias": -3.14225, "covered": false, "doublet": {"RP": 0.0, "WT": 0.030682}, "false": {"RP": 0.39, "WT": 0.02}, "recall": {"RP": 0.019167, "WT": 0.169223}}, "votes": {"G_error": -0.160636, "S_error": 0.22904, "cones": {"RP": 103.8, "WT": 58.4}, "count_bias": -0.478095, "covered": true, "doublet": {"RP": 0.073555, "WT": 0.038351}, "false": {"RP": 0.048784, "WT": 0.034293}, "recall": {"RP": 0.617143, "WT": 0.85962}, "verdict": "INDETERMINATE"}}, "predicted_veto_survival": {"RP": 0.408866, "WT": 0.15908}, "reasons": ["IDENTIFICATION_UNSTABLE", "AMBIENT_MODEL_REFUTED", "DOUBLETS"], "scenario": "intrinsic", "seed": 3, "seed_retention": 0.987729, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "REFUTED", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.912433, "WT": 0.994963}, "doublet_leak": 0.113807, "estimated_doublets": {"RP": 0.151344, "WT": 0.043792}, "load_over_truth": {"RP": 0.94138, "WT": 1.009814}, "methods": {"M1": {"G_error": 0.001468, "S_error": 0.188159, "cones": {"RP": 120.8, "WT": 60.6}, "count_bias": -0.056915, "covered": true, "doublet": {"RP": 0.056272, "WT": 0.041681}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.957394, "WT": 0.995918}, "verdict": "INDETERMINATE"}, "veto": {"cones": {"RP": 4.8, "WT": 4.4}, "count_bias": -2.184368, "covered": false, "doublet": {"RP": 0.166667, "WT": 0.0}, "false": {"RP": 0.547619, "WT": 0.02}, "recall": {"RP": 0.016829, "WT": 0.076494}}, "votes": {"G_error": -0.083718, "S_error": 0.216462, "cones": {"RP": 83.6, "WT": 47.4}, "count_bias": -0.264025, "covered": true, "doublet": {"RP": 0.057666, "WT": 0.048189}, "false": {"RP": 0.056029, "WT": 0.033653}, "recall": {"RP": 0.621474, "WT": 0.746281}, "verdict": "INDETERMINATE"}}, "predicted_veto_survival": {"RP": 0.47135, "WT": 0.046377}, "reasons": ["AMBIENT_MODEL_REFUTED"], "scenario": "intrinsic", "seed": 4, "seed_retention": 0.984396, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "REFUTED", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.880729, "WT": 0.992268}, "doublet_leak": 0.110351, "estimated_doublets": {"RP": 0.240671, "WT": 0.038155}, "load_over_truth": {"RP": 0.991438, "WT": 1.042095}, "methods": {"M1": {"G_error": -0.127463, "S_error": 0.073006, "cones": {"RP": 145.0, "WT": 61.6}, "count_bias": -0.107613, "covered": true, "doublet": {"RP": 0.050046, "WT": 0.044334}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.928122, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 7.2, "WT": 3.2}, "count_bias": -1.397874, "covered": false, "doublet": {"RP": 0.0, "WT": 0.1}, "false": {"RP": 0.62, "WT": 0.1}, "recall": {"RP": 0.017682, "WT": 0.046595}}, "votes": {"G_error": -0.227752, "S_error": 0.082286, "cones": {"RP": 113.4, "WT": 47.2}, "count_bias": -0.099132, "covered": true, "doublet": {"RP": 0.059934, "WT": 0.050953}, "false": {"RP": 0.076437, "WT": 0.067775}, "recall": {"RP": 0.659502, "WT": 0.706412}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.291058, "WT": 0.033199}, "reasons": ["AMBIENT_MODEL_REFUTED", "DOUBLETS"], "scenario": "intrinsic", "seed": 5, "seed_retention": 0.990539, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "REFUTED", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.899381, "WT": 0.992431}, "doublet_leak": 0.109865, "estimated_doublets": {"RP": 0.20149, "WT": 0.039945}, "load_over_truth": {"RP": 1.003081, "WT": 1.033757}, "methods": {"M1": {"G_error": -0.153629, "S_error": 0.186566, "cones": {"RP": 186.8, "WT": 87.6}, "count_bias": -0.077351, "covered": true, "doublet": {"RP": 0.068803, "WT": 0.034865}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.945862, "WT": 0.997959}, "verdict": "PASS"}, "veto": {"cones": {"RP": 6.4, "WT": 11.2}, "count_bias": -3.441906, "covered": false, "doublet": {"RP": 0.044444, "WT": 0.0}, "false": {"RP": 0.600556, "WT": 0.0125}, "recall": {"RP": 0.011828, "WT": 0.128542}}, "votes": {"G_error": -0.316146, "S_error": 0.114799, "cones": {"RP": 142.4, "WT": 75.8}, "count_bias": -0.345793, "covered": true, "doublet": {"RP": 0.086674, "WT": 0.04801}, "false": {"RP": 0.069606, "WT": 0.025201}, "recall": {"RP": 0.653349, "WT": 0.830308}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.425724, "WT": 0.120893}, "reasons": ["AMBIENT_MODEL_REFUTED"], "scenario": "intrinsic", "seed": 6, "seed_retention": 0.982767, "status": "INDETERMINATE"},
+  {"H1": "INDETERMINATE", "H2": "REFUTED", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.850368, "WT": 0.992207}, "doublet_leak": 0.101368, "estimated_doublets": {"RP": 0.319174, "WT": 0.053003}, "load_over_truth": {"RP": 0.949884, "WT": 1.001904}, "methods": {"M1": {"G_error": -0.169873, "S_error": 0.01018, "cones": {"RP": 127.0, "WT": 91.4}, "count_bias": -0.109922, "covered": true, "doublet": {"RP": 0.053705, "WT": 0.054067}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.924405, "WT": 0.99759}, "verdict": "PASS"}, "veto": {"cones": {"RP": 5.2, "WT": 11.2}, "count_bias": -2.747438, "covered": false, "doublet": {"RP": 0.0, "WT": 0.0}, "false": {"RP": 0.616667, "WT": 0.086667}, "recall": {"RP": 0.017432, "WT": 0.117059}}, "votes": {"G_error": -0.272354, "S_error": -0.007843, "cones": {"RP": 96.0, "WT": 79.8}, "count_bias": -0.442411, "covered": true, "doublet": {"RP": 0.086349, "WT": 0.051624}, "false": {"RP": 0.087913, "WT": 0.048934}, "recall": {"RP": 0.609291, "WT": 0.827949}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.409237, "WT": 0.124089}, "reasons": ["IDENTIFICATION_UNSTABLE", "AMBIENT_MODEL_REFUTED", "DOUBLETS"], "scenario": "intrinsic", "seed": 7, "seed_retention": 0.976603, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "REFUTED", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.868078, "WT": 0.986974}, "doublet_leak": 0.102118, "estimated_doublets": {"RP": 0.250783, "WT": 0.055973}, "load_over_truth": {"RP": 0.972576, "WT": 1.043412}, "methods": {"M1": {"G_error": -0.178007, "S_error": -0.006685, "cones": {"RP": 137.8, "WT": 82.0}, "count_bias": -0.117926, "covered": true, "doublet": {"RP": 0.049255, "WT": 0.036839}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.913677, "WT": 0.991498}, "verdict": "PASS"}, "veto": {"cones": {"RP": 5.2, "WT": 10.2}, "count_bias": -2.758632, "covered": false, "doublet": {"RP": 0.0, "WT": 0.022222}, "false": {"RP": 0.489048, "WT": 0.0}, "recall": {"RP": 0.01849, "WT": 0.125133}}, "votes": {"G_error": -0.289656, "S_error": -0.001489, "cones": {"RP": 107.2, "WT": 69.4}, "count_bias": -0.289433, "covered": true, "doublet": {"RP": 0.070529, "WT": 0.061858}, "false": {"RP": 0.060977, "WT": 0.020985}, "recall": {"RP": 0.650317, "WT": 0.794792}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.40885, "WT": 0.069056}, "reasons": ["AMBIENT_MODEL_REFUTED", "DOUBLETS"], "scenario": "intrinsic", "seed": 8, "seed_retention": 0.977483, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "REFUTED", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.893987, "WT": 0.993912}, "doublet_leak": 0.11908, "estimated_doublets": {"RP": 0.242955, "WT": 0.057406}, "load_over_truth": {"RP": 0.958193, "WT": 1.01554}, "methods": {"M1": {"G_error": -0.367941, "S_error": -0.18445, "cones": {"RP": 144.2, "WT": 83.0}, "count_bias": -0.083823, "covered": true, "doublet": {"RP": 0.057843, "WT": 0.026361}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 0.941253, "WT": 0.997561}, "verdict": "PASS"}, "veto": {"cones": {"RP": 3.0, "WT": 13.4}, "count_bias": -3.987741, "covered": false, "doublet": {"RP": 0.0, "WT": 0.016667}, "false": {"RP": 0.619048, "WT": 0.029167}, "recall": {"RP": 0.009933, "WT": 0.157589}}, "votes": {"G_error": -0.474978, "S_error": -0.181454, "cones": {"RP": 103.0, "WT": 74.4}, "count_bias": -0.471272, "covered": true, "doublet": {"RP": 0.068796, "WT": 0.029788}, "false": {"RP": 0.062277, "WT": 0.037324}, "recall": {"RP": 0.618027, "WT": 0.856791}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.353703, "WT": 0.163835}, "reasons": ["AMBIENT_MODEL_REFUTED", "DOUBLETS"], "scenario": "intrinsic", "seed": 9, "seed_retention": 0.979351, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "INDETERMINATE", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.995676, "WT": 0.98641}, "doublet_leak": 0.103068, "estimated_doublets": {"RP": 23.857805, "WT": 0.03672}, "load_over_truth": {"RP": 1.017693, "WT": 1.032045}, "methods": {"M1": {"G_error": -0.109574, "S_error": -0.014848, "cones": {"RP": 187.8, "WT": 88.8}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.114312, "WT": 0.035255}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 149.6, "WT": 8.6}, "count_bias": 2.976039, "covered": false, "doublet": {"RP": 0.076626, "WT": 0.0}, "false": {"RP": 0.036, "WT": 0.0}, "recall": {"RP": 0.7975, "WT": 0.101357}}, "votes": {"G_error": -0.159785, "S_error": -0.011387, "cones": {"RP": 193.0, "WT": 74.4}, "count_bias": 0.31435, "covered": true, "doublet": {"RP": 0.104946, "WT": 0.058666}, "false": {"RP": 0.040015, "WT": 0.025497}, "recall": {"RP": 0.9928, "WT": 0.798423}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.8187, "WT": 0.078683}, "reasons": ["DOUBLETS"], "scenario": "rod_marker_loss", "seed": 0, "seed_retention": 0.981213, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.995526, "WT": 0.983456}, "doublet_leak": 0.091551, "estimated_doublets": {"RP": 30.319391, "WT": 0.047551}, "load_over_truth": {"RP": 0.9911, "WT": 0.991131}, "methods": {"M1": {"G_error": -0.079626, "S_error": -0.073214, "cones": {"RP": 174.4, "WT": 67.2}, "count_bias": 0.004128, "covered": true, "doublet": {"RP": 0.103488, "WT": 0.052193}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.997143}, "verdict": "PASS"}, "veto": {"cones": {"RP": 136.8, "WT": 3.2}, "count_bias": 3.976561, "covered": false, "doublet": {"RP": 0.05241, "WT": 0.0}, "false": {"RP": 0.059336, "WT": 0.0}, "recall": {"RP": 0.782478, "WT": 0.049706}}, "votes": {"G_error": -0.110343, "S_error": -0.080413, "cones": {"RP": 182.2, "WT": 51.8}, "count_bias": 0.425538, "covered": true, "doublet": {"RP": 0.090512, "WT": 0.046303}, "false": {"RP": 0.058541, "WT": 0.043932}, "recall": {"RP": 0.99334, "WT": 0.739602}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.795355, "WT": 0.047555}, "reasons": ["DOUBLETS"], "scenario": "rod_marker_loss", "seed": 1, "seed_retention": 0.988463, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "INDETERMINATE", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.991648, "WT": 0.9945}, "doublet_leak": 0.115248, "estimated_doublets": {"RP": 32.17184, "WT": 0.027978}, "load_over_truth": {"RP": 0.987058, "WT": 0.983033}, "methods": {"M1": {"G_error": -0.110556, "S_error": 0.020985, "cones": {"RP": 179.2, "WT": 92.2}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.116709, "WT": 0.030027}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 150.0, "WT": 10.4}, "count_bias": 2.91008, "covered": false, "doublet": {"RP": 0.073773, "WT": 0.022222}, "false": {"RP": 0.047756, "WT": 0.0}, "recall": {"RP": 0.832712, "WT": 0.110783}}, "votes": {"G_error": -0.160522, "S_error": 0.027961, "cones": {"RP": 188.4, "WT": 74.8}, "count_bias": 0.337775, "covered": true, "doublet": {"RP": 0.108404, "WT": 0.039}, "false": {"RP": 0.053609, "WT": 0.018546}, "recall": {"RP": 0.997376, "WT": 0.789184}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.82489, "WT": 0.092561}, "reasons": ["DOUBLETS"], "scenario": "rod_marker_loss", "seed": 2, "seed_retention": 0.995395, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "INDETERMINATE", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.994176, "WT": 0.996663}, "doublet_leak": 0.108408, "estimated_doublets": {"RP": 22.239441, "WT": 0.038433}, "load_over_truth": {"RP": 0.965372, "WT": 1.0133}, "methods": {"M1": {"G_error": -0.010422, "S_error": -0.058986, "cones": {"RP": 157.2, "WT": 58.2}, "count_bias": 0.004817, "covered": true, "doublet": {"RP": 0.094287, "WT": 0.046595}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.996667}, "verdict": "PASS"}, "veto": {"cones": {"RP": 122.0, "WT": 12.4}, "count_bias": 1.876407, "covered": false, "doublet": {"RP": 0.049508, "WT": 0.0}, "false": {"RP": 0.034047, "WT": 0.015385}, "recall": {"RP": 0.785295, "WT": 0.213884}}, "votes": {"G_error": -0.001573, "S_error": -0.047911, "cones": {"RP": 161.0, "WT": 52.4}, "count_bias": 0.187635, "covered": true, "doublet": {"RP": 0.085831, "WT": 0.040583}, "false": {"RP": 0.034681, "WT": 0.025789}, "recall": {"RP": 0.994262, "WT": 0.873005}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.81606, "WT": 0.163662}, "reasons": ["DOUBLETS"], "scenario": "rod_marker_loss", "seed": 3, "seed_retention": 0.993691, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "INDETERMINATE", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.9905, "WT": 0.984436}, "doublet_leak": 0.08816, "estimated_doublets": {"RP": 15.797999, "WT": 0.037614}, "load_over_truth": {"RP": 1.007971, "WT": 1.012283}, "methods": {"M1": {"G_error": -0.010161, "S_error": -0.126915, "cones": {"RP": 127.2, "WT": 56.0}, "count_bias": 0.01136, "covered": true, "doublet": {"RP": 0.084629, "WT": 0.050133}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.992157}, "verdict": "PASS"}, "veto": {"cones": {"RP": 103.4, "WT": 2.8}, "count_bias": 3.987324, "covered": false, "doublet": {"RP": 0.05135, "WT": 0.0}, "false": {"RP": 0.059391, "WT": 0.0}, "recall": {"RP": 0.785905, "WT": 0.049553}}, "votes": {"G_error": -0.034275, "S_error": -0.114057, "cones": {"RP": 132.6, "WT": 46.2}, "count_bias": 0.367328, "covered": true, "doublet": {"RP": 0.08126, "WT": 0.065826}, "false": {"RP": 0.048618, "WT": 0.047984}, "recall": {"RP": 0.991245, "WT": 0.76843}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.813176, "WT": 0.043088}, "reasons": ["DOUBLETS"], "scenario": "rod_marker_loss", "seed": 4, "seed_retention": 0.981091, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.995439, "WT": 0.99315}, "doublet_leak": 0.112476, "estimated_doublets": {"RP": 5.973452, "WT": 0.059923}, "load_over_truth": {"RP": 0.949405, "WT": 1.027484}, "methods": {"M1": {"G_error": -0.049504, "S_error": 0.08423, "cones": {"RP": 171.6, "WT": 61.2}, "count_bias": 0.014705, "covered": true, "doublet": {"RP": 0.091398, "WT": 0.033039}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.989859}, "verdict": "PASS"}, "veto": {"cones": {"RP": 133.4, "WT": 3.2}, "count_bias": 3.984286, "covered": false, "doublet": {"RP": 0.064836, "WT": 0.106667}, "false": {"RP": 0.056624, "WT": 0.0}, "recall": {"RP": 0.751491, "WT": 0.047483}}, "votes": {"G_error": -0.070562, "S_error": 0.079538, "cones": {"RP": 181.2, "WT": 49.0}, "count_bias": 0.430875, "covered": true, "doublet": {"RP": 0.080715, "WT": 0.057384}, "false": {"RP": 0.069299, "WT": 0.04835}, "recall": {"RP": 0.987032, "WT": 0.732192}, "verdict": "INDETERMINATE"}}, "predicted_veto_survival": {"RP": 0.735229, "WT": 0.033969}, "reasons": ["DOUBLETS"], "scenario": "rod_marker_loss", "seed": 5, "seed_retention": 0.984091, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.994242, "WT": 0.993115}, "doublet_leak": 0.102894, "estimated_doublets": {"RP": 25.538815, "WT": 0.047023}, "load_over_truth": {"RP": 0.995303, "WT": 1.020073}, "methods": {"M1": {"G_error": -0.053795, "S_error": -0.085816, "cones": {"RP": 212.0, "WT": 90.2}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.090095, "WT": 0.041158}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 171.0, "WT": 12.2}, "count_bias": 2.561206, "covered": false, "doublet": {"RP": 0.054542, "WT": 0.02}, "false": {"RP": 0.053895, "WT": 0.036667}, "recall": {"RP": 0.790558, "WT": 0.133947}}, "votes": {"G_error": -0.103113, "S_error": -0.090826, "cones": {"RP": 223.8, "WT": 78.6}, "count_bias": 0.240179, "covered": true, "doublet": {"RP": 0.084579, "WT": 0.049132}, "false": {"RP": 0.05854, "WT": 0.023243}, "recall": {"RP": 0.994609, "WT": 0.842076}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.804795, "WT": 0.122888}, "reasons": ["DOUBLETS"], "scenario": "rod_marker_loss", "seed": 6, "seed_retention": 0.988844, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.9917, "WT": 0.994263}, "doublet_leak": 0.102882, "estimated_doublets": {"RP": 9.648928, "WT": 0.043226}, "load_over_truth": {"RP": 0.991898, "WT": 1.016269}, "methods": {"M1": {"G_error": -0.00057, "S_error": 0.008301, "cones": {"RP": 156.4, "WT": 92.2}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.090825, "WT": 0.030693}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 126.2, "WT": 15.4}, "count_bias": 2.201857, "covered": false, "doublet": {"RP": 0.065512, "WT": 0.029947}, "false": {"RP": 0.070014, "WT": 0.0}, "recall": {"RP": 0.767937, "WT": 0.166917}}, "votes": {"G_error": -0.072304, "S_error": 0.028637, "cones": {"RP": 165.6, "WT": 80.0}, "count_bias": 0.233505, "covered": true, "doublet": {"RP": 0.081155, "WT": 0.042602}, "false": {"RP": 0.070129, "WT": 0.020058}, "recall": {"RP": 0.988556, "WT": 0.840832}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.801146, "WT": 0.1128}, "reasons": ["DOUBLETS"], "scenario": "rod_marker_loss", "seed": 7, "seed_retention": 0.993361, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.992551, "WT": 0.996545}, "doublet_leak": 0.095894, "estimated_doublets": {"RP": 38.37212, "WT": 0.030582}, "load_over_truth": {"RP": 1.047352, "WT": 1.012306}, "methods": {"M1": {"G_error": -0.16118, "S_error": 0.02574, "cones": {"RP": 173.6, "WT": 86.6}, "count_bias": 0.00314, "covered": true, "doublet": {"RP": 0.098925, "WT": 0.037557}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 0.997826}, "verdict": "PASS"}, "veto": {"cones": {"RP": 140.2, "WT": 8.0}, "count_bias": 3.155363, "covered": false, "doublet": {"RP": 0.069556, "WT": 0.022222}, "false": {"RP": 0.042024, "WT": 0.022222}, "recall": {"RP": 0.79484, "WT": 0.089211}}, "votes": {"G_error": -0.218458, "S_error": -0.015761, "cones": {"RP": 182.6, "WT": 72.8}, "count_bias": 0.31243, "covered": true, "doublet": {"RP": 0.098679, "WT": 0.050248}, "false": {"RP": 0.048007, "WT": 0.024907}, "recall": {"RP": 0.996088, "WT": 0.802134}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.782874, "WT": 0.070402}, "reasons": ["DOUBLETS"], "scenario": "rod_marker_loss", "seed": 8, "seed_retention": 0.98852, "status": "INDETERMINATE"},
+  {"H1": "PASS", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.996164, "WT": 0.997429}, "doublet_leak": 0.111168, "estimated_doublets": {"RP": 20.357979, "WT": 0.03603}, "load_over_truth": {"RP": 0.973684, "WT": 1.024891}, "methods": {"M1": {"G_error": 0.016241, "S_error": 0.121691, "cones": {"RP": 157.8, "WT": 83.8}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.099594, "WT": 0.054833}, "false": {"RP": 0.0, "WT": 0.0}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 122.0, "WT": 13.6}, "count_bias": 2.186243, "covered": false, "doublet": {"RP": 0.069864, "WT": 0.026667}, "false": {"RP": 0.064195, "WT": 0.013333}, "recall": {"RP": 0.744781, "WT": 0.163645}}, "votes": {"G_error": -0.060276, "S_error": 0.135841, "cones": {"RP": 168.6, "WT": 75.6}, "count_bias": 0.168285, "covered": true, "doublet": {"RP": 0.087057, "WT": 0.053184}, "false": {"RP": 0.078412, "WT": 0.024509}, "recall": {"RP": 0.989977, "WT": 0.88098}, "verdict": "INDETERMINATE"}}, "predicted_veto_survival": {"RP": 0.779118, "WT": 0.156227}, "reasons": ["DOUBLETS"], "scenario": "rod_marker_loss", "seed": 9, "seed_retention": 0.992874, "status": "INDETERMINATE"},
+  {"H1": "INDETERMINATE", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.600341, "WT": 0.645026}, "doublet_leak": 0.100487, "estimated_doublets": {"RP": 2.154428, "WT": 0.607706}, "load_over_truth": {"RP": 0.986027, "WT": 1.018382}, "methods": {"M1": {"G_error": -0.224455, "S_error": 0.030539, "cones": {"RP": 256.4, "WT": 119.6}, "count_bias": 0.003174, "covered": true, "doublet": {"RP": 0.058447, "WT": 0.045019}, "false": {"RP": 0.347765, "WT": 0.223266}, "recall": {"RP": 1.0, "WT": 0.997802}, "verdict": "PASS"}, "veto": {"cones": {"RP": 90.6, "WT": 10.0}, "count_bias": 2.038962, "covered": false, "doublet": {"RP": 0.054453, "WT": 0.028571}, "false": {"RP": 0.219348, "WT": 0.075325}, "recall": {"RP": 0.42979, "WT": 0.104585}}, "votes": {"G_error": -0.08517, "S_error": 0.030459, "cones": {"RP": 204.6, "WT": 84.8}, "count_bias": 0.301481, "covered": true, "doublet": {"RP": 0.06528, "WT": 0.046985}, "false": {"RP": 0.231907, "WT": 0.155204}, "recall": {"RP": 0.944251, "WT": 0.766183}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.424347, "WT": 0.082179}, "reasons": ["CALIBRATION_FAILED", "IDENTIFICATION_UNSTABLE", "DOUBLETS"], "scenario": "inner_cone", "seed": 0, "seed_retention": 0.4344, "status": "INDETERMINATE"},
+  {"H1": "INDETERMINATE", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.601582, "WT": 0.576509}, "doublet_leak": 0.101715, "estimated_doublets": {"RP": 0.757906, "WT": 0.493535}, "load_over_truth": {"RP": 1.002648, "WT": 1.043668}, "methods": {"M1": {"G_error": 0.250256, "S_error": 0.148055, "cones": {"RP": 471.4, "WT": 227.8}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.036095, "WT": 0.032432}, "false": {"RP": 0.623567, "WT": 0.672421}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "INDETERMINATE"}, "veto": {"cones": {"RP": 93.4, "WT": 7.6}, "count_bias": 2.402462, "covered": false, "doublet": {"RP": 0.049405, "WT": 0.033333}, "false": {"RP": 0.245928, "WT": 0.287381}, "recall": {"RP": 0.411227, "WT": 0.07778}}, "votes": {"G_error": -0.006467, "S_error": 0.180552, "cones": {"RP": 227.8, "WT": 75.0}, "count_bias": 0.277511, "covered": true, "doublet": {"RP": 0.057885, "WT": 0.037189}, "false": {"RP": 0.270197, "WT": 0.257642}, "recall": {"RP": 0.953994, "WT": 0.787057}, "verdict": "INDETERMINATE"}}, "predicted_veto_survival": {"RP": 0.394416, "WT": 0.047602}, "reasons": ["CALIBRATION_FAILED", "IDENTIFICATION_UNSTABLE", "DOUBLETS"], "scenario": "inner_cone", "seed": 1, "seed_retention": 0.563643, "status": "INDETERMINATE"},
+  {"H1": "INDETERMINATE", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.604891, "WT": 0.662071}, "doublet_leak": 0.099043, "estimated_doublets": {"RP": 2.344096, "WT": 0.50176}, "load_over_truth": {"RP": 0.956117, "WT": 0.998655}, "methods": {"M1": {"G_error": -0.284562, "S_error": -0.012652, "cones": {"RP": 236.6, "WT": 111.8}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.063445, "WT": 0.044529}, "false": {"RP": 0.267738, "WT": 0.156559}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 95.8, "WT": 10.2}, "count_bias": 2.011638, "covered": false, "doublet": {"RP": 0.070101, "WT": 0.0}, "false": {"RP": 0.204047, "WT": 0.015385}, "recall": {"RP": 0.440354, "WT": 0.109204}}, "votes": {"G_error": -0.250691, "S_error": 0.024218, "cones": {"RP": 207.4, "WT": 88.2}, "count_bias": 0.212392, "covered": true, "doublet": {"RP": 0.066541, "WT": 0.047851}, "false": {"RP": 0.201746, "WT": 0.113367}, "recall": {"RP": 0.957824, "WT": 0.826702}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.490124, "WT": 0.088869}, "reasons": ["CALIBRATION_FAILED", "IDENTIFICATION_UNSTABLE", "DOUBLETS"], "scenario": "inner_cone", "seed": 2, "seed_retention": 0.456579, "status": "INDETERMINATE"},
+  {"H1": "INDETERMINATE", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.591892, "WT": 0.584875}, "doublet_leak": 0.099223, "estimated_doublets": {"RP": 1.322818, "WT": 0.593546}, "load_over_truth": {"RP": 1.004834, "WT": 0.996921}, "methods": {"M1": {"G_error": 0.018993, "S_error": 0.066419, "cones": {"RP": 318.6, "WT": 132.4}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.038292, "WT": 0.036759}, "false": {"RP": 0.525921, "WT": 0.535764}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 79.0, "WT": 12.6}, "count_bias": 1.160353, "covered": false, "doublet": {"RP": 0.047625, "WT": 0.0125}, "false": {"RP": 0.17721, "WT": 0.086111}, "recall": {"RP": 0.442099, "WT": 0.197796}}, "votes": {"G_error": -0.131962, "S_error": 0.114169, "cones": {"RP": 182.2, "WT": 57.6}, "count_bias": 0.154636, "covered": true, "doublet": {"RP": 0.055929, "WT": 0.038449}, "false": {"RP": 0.219428, "WT": 0.120458}, "recall": {"RP": 0.947795, "WT": 0.85146}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.411949, "WT": 0.159255}, "reasons": ["CALIBRATION_FAILED", "IDENTIFICATION_UNSTABLE", "DOUBLETS"], "scenario": "inner_cone", "seed": 3, "seed_retention": 0.475774, "status": "INDETERMINATE"},
+  {"H1": "INDETERMINATE", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.564081, "WT": 0.577014}, "doublet_leak": 0.099183, "estimated_doublets": {"RP": 0.990203, "WT": 0.378901}, "load_over_truth": {"RP": 0.95084, "WT": 0.999374}, "methods": {"M1": {"G_error": -0.106555, "S_error": 0.163123, "cones": {"RP": 411.6, "WT": 184.8}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.023752, "WT": 0.023967}, "false": {"RP": 0.732261, "WT": 0.693135}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "INDETERMINATE"}, "veto": {"cones": {"RP": 60.4, "WT": 5.0}, "count_bias": 2.654308, "covered": false, "doublet": {"RP": 0.053137, "WT": 0.033333}, "false": {"RP": 0.19567, "WT": 0.19}, "recall": {"RP": 0.452191, "WT": 0.071828}}, "votes": {"G_error": 0.082462, "S_error": 0.183613, "cones": {"RP": 137.4, "WT": 56.2}, "count_bias": 0.325743, "covered": true, "doublet": {"RP": 0.058795, "WT": 0.04976}, "false": {"RP": 0.236764, "WT": 0.235805}, "recall": {"RP": 0.965668, "WT": 0.770494}, "verdict": "INDETERMINATE"}}, "predicted_veto_survival": {"RP": 0.486629, "WT": 0.044157}, "reasons": ["CALIBRATION_FAILED", "IDENTIFICATION_UNSTABLE", "DOUBLETS"], "scenario": "inner_cone", "seed": 4, "seed_retention": 0.555025, "status": "INDETERMINATE"},
+  {"H1": "INDETERMINATE", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.598257, "WT": 0.59531}, "doublet_leak": 0.110354, "estimated_doublets": {"RP": 1.309288, "WT": 0.524857}, "load_over_truth": {"RP": 0.962315, "WT": 1.0244}, "methods": {"M1": {"G_error": -0.194977, "S_error": -0.021385, "cones": {"RP": 370.6, "WT": 137.0}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.0361, "WT": 0.033353}, "false": {"RP": 0.560366, "WT": 0.54999}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 66.6, "WT": 3.4}, "count_bias": 2.929185, "covered": false, "doublet": {"RP": 0.051725, "WT": 0.0}, "false": {"RP": 0.254937, "WT": 0.2}, "recall": {"RP": 0.30923, "WT": 0.040598}}, "votes": {"G_error": -0.325578, "S_error": 0.026235, "cones": {"RP": 214.2, "WT": 54.6}, "count_bias": 0.344864, "covered": true, "doublet": {"RP": 0.054139, "WT": 0.032546}, "false": {"RP": 0.300734, "WT": 0.195272}, "recall": {"RP": 0.923929, "WT": 0.727485}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.299132, "WT": 0.036264}, "reasons": ["CALIBRATION_FAILED", "IDENTIFICATION_UNSTABLE", "DOUBLETS"], "scenario": "inner_cone", "seed": 5, "seed_retention": 0.516378, "status": "INDETERMINATE"},
+  {"H1": "INDETERMINATE", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.612028, "WT": 0.625219}, "doublet_leak": 0.103182, "estimated_doublets": {"RP": 2.034895, "WT": 0.6422}, "load_over_truth": {"RP": 1.015048, "WT": 1.011616}, "methods": {"M1": {"G_error": -0.193649, "S_error": -0.093449, "cones": {"RP": 311.8, "WT": 144.2}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.050357, "WT": 0.03942}, "false": {"RP": 0.353922, "WT": 0.352374}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 110.8, "WT": 16.2}, "count_bias": 1.394623, "covered": false, "doublet": {"RP": 0.056225, "WT": 0.038258}, "false": {"RP": 0.242669, "WT": 0.089353}, "recall": {"RP": 0.420397, "WT": 0.159896}}, "votes": {"G_error": -0.378387, "S_error": -0.129655, "cones": {"RP": 255.4, "WT": 92.6}, "count_bias": 0.18314, "covered": true, "doublet": {"RP": 0.053139, "WT": 0.047272}, "false": {"RP": 0.26128, "WT": 0.168123}, "recall": {"RP": 0.942649, "WT": 0.83027}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.432777, "WT": 0.126144}, "reasons": ["CALIBRATION_FAILED", "IDENTIFICATION_UNSTABLE", "DOUBLETS"], "scenario": "inner_cone", "seed": 6, "seed_retention": 0.459103, "status": "INDETERMINATE"},
+  {"H1": "INDETERMINATE", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.588582, "WT": 0.595794}, "doublet_leak": 0.096742, "estimated_doublets": {"RP": 1.546085, "WT": 0.580258}, "load_over_truth": {"RP": 0.984606, "WT": 1.004783}, "methods": {"M1": {"G_error": -0.159574, "S_error": -0.049744, "cones": {"RP": 348.4, "WT": 174.8}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.037816, "WT": 0.036321}, "false": {"RP": 0.561957, "WT": 0.525041}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "PASS"}, "veto": {"cones": {"RP": 77.6, "WT": 10.6}, "count_bias": 1.883258, "covered": false, "doublet": {"RP": 0.051531, "WT": 0.066667}, "false": {"RP": 0.228547, "WT": 0.15}, "recall": {"RP": 0.399911, "WT": 0.108404}}, "votes": {"G_error": -0.108123, "S_error": -0.022846, "cones": {"RP": 194.4, "WT": 84.6}, "count_bias": 0.25672, "covered": true, "doublet": {"RP": 0.061817, "WT": 0.061896}, "false": {"RP": 0.268028, "WT": 0.227919}, "recall": {"RP": 0.93639, "WT": 0.783747}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.405581, "WT": 0.122723}, "reasons": ["CALIBRATION_FAILED", "IDENTIFICATION_UNSTABLE", "DOUBLETS"], "scenario": "inner_cone", "seed": 7, "seed_retention": 0.513583, "status": "INDETERMINATE"},
+  {"H1": "INDETERMINATE", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.601146, "WT": 0.633661}, "doublet_leak": 0.099661, "estimated_doublets": {"RP": 1.671719, "WT": 0.545619}, "load_over_truth": {"RP": 0.995207, "WT": 0.976224}, "methods": {"M1": {"G_error": -0.22472, "S_error": -0.038203, "cones": {"RP": 291.2, "WT": 135.8}, "count_bias": 0.003399, "covered": true, "doublet": {"RP": 0.043871, "WT": 0.046098}, "false": {"RP": 0.421203, "WT": 0.325396}, "recall": {"RP": 1.0, "WT": 0.997647}, "verdict": "PASS"}, "veto": {"cones": {"RP": 85.4, "WT": 7.8}, "count_bias": 2.319254, "covered": false, "doublet": {"RP": 0.053039, "WT": 0.044444}, "false": {"RP": 0.242154, "WT": 0.165404}, "recall": {"RP": 0.386259, "WT": 0.077395}}, "votes": {"G_error": -0.158324, "S_error": -0.031076, "cones": {"RP": 210.2, "WT": 85.2}, "count_bias": 0.269846, "covered": true, "doublet": {"RP": 0.053387, "WT": 0.042253}, "false": {"RP": 0.241648, "WT": 0.168254}, "recall": {"RP": 0.951272, "WT": 0.788993}, "verdict": "PASS"}}, "predicted_veto_survival": {"RP": 0.410267, "WT": 0.078727}, "reasons": ["CALIBRATION_FAILED", "IDENTIFICATION_UNSTABLE", "DOUBLETS"], "scenario": "inner_cone", "seed": 8, "seed_retention": 0.460016, "status": "INDETERMINATE"},
+  {"H1": "INDETERMINATE", "H2": "PASS", "H3": null, "S_true": -0.9, "agreement": {"RP": 0.597403, "WT": 0.606138}, "doublet_leak": 0.095918, "estimated_doublets": {"RP": 2.348421, "WT": 0.690272}, "load_over_truth": {"RP": 0.971212, "WT": 1.012771}, "methods": {"M1": {"G_error": -0.033324, "S_error": 0.0707, "cones": {"RP": 271.8, "WT": 134.2}, "count_bias": 0.0, "covered": true, "doublet": {"RP": 0.05517, "WT": 0.039077}, "false": {"RP": 0.385928, "WT": 0.381367}, "recall": {"RP": 1.0, "WT": 1.0}, "verdict": "INDETERMINATE"}, "veto": {"cones": {"RP": 77.6, "WT": 17.2}, "count_bias": 1.160987, "covered": false, "doublet": {"RP": 0.052546, "WT": 0.044722}, "false": {"RP": 0.223014, "WT": 0.209881}, "recall": {"RP": 0.369603, "WT": 0.165289}}, "votes": {"G_error": -0.238298, "S_error": 0.08862, "cones": {"RP": 215.0, "WT": 81.8}, "count_bias": 0.145308, "covered": true, "doublet": {"RP": 0.057648, "WT": 0.036996}, "false": {"RP": 0.281961, "WT": 0.163409}, "recall": {"RP": 0.934212, "WT": 0.844701}, "verdict": "INDETERMINATE"}}, "predicted_veto_survival": {"RP": 0.359538, "WT": 0.162929}, "reasons": ["CALIBRATION_FAILED", "IDENTIFICATION_UNSTABLE", "DOUBLETS"], "scenario": "inner_cone", "seed": 9, "seed_retention": 0.426807, "status": "INDETERMINATE"}
+ ]
+}
