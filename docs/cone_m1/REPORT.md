@@ -6,7 +6,7 @@ Protocol `CONE-M1/1`, locked before this work in [PROTOCOL.md](PROTOCOL.md). Res
 
 - **F1, synthetic.** All 11 locked criteria passed. In the `base` scenario the binary veto kept 11% of the clean cones in WT and 39% in RP. M1 kept 100% and 100%. Under the veto, no simulated cohort in any scenario kept 20 cones in every animal, so *Gnat2* could not be compared at all. The older vote rule kept 80% and 94% with full coverage, and it estimated $S$ equally well. In the `inner_cone` scenario M1 failed: 44% and 48% of its cones were false. The simulation contains the problem that M1 was built to solve. It tests the logic and the code, not the biology.
 - **F2, recorded aggregates.** The D03 record is compatible with ambient RNA as the cause of the cone loss. It cannot prove it, and it shows the loss in both genotypes.
-- **New public data.** BLOCKED. No new cohort was opened. No outcome was tested in a real animal. H1, H2 and H3 have no verdict on real data.
+- **New public data.** BLOCKED for lack of an eligible cohort. The GEO design records of the four candidates were read, and none is eligible. No count was opened. No outcome was tested in a real animal. H1, H2 and H3 have no verdict on real data.
 
 M1 was tested on synthetic data only (F1). It is not validated for real retina.
 
@@ -148,12 +148,24 @@ From the process:
 
 | Item | State | Cause |
 |---|---|---|
-| GEO records of GSE161622, GSE97534, GSE254669 and GSE186612 | BLOCKED | `ftp.ncbi.nlm.nih.gov` refused by the network policy ([exact errors](../../manifests/cone_m1/access.json)) |
-| Test of H1, H2 and H3 in a new cohort | BLOCKED | no eligible cohort is known. The four candidates are sorted or bulk RNA-seq, or not an RP model. The registered GEO search was not run |
+| Test of H1, H2 and H3 in a new cohort | BLOCKED | no eligible cohort is known. The four candidates are not eligible (below). The registered GEO search was not run, because its interface is on another NCBI host that the network policy refuses |
 | M1 on GSE183206 | BLOCKED | no unfiltered matrix was found, and the public reads were not reprocessed. A run would be post hoc |
 | Gates G4 and G6 of Cycle 4 | BLOCKED | unchanged by this work |
 
-Access to NCBI alone does not unblock H3. No extract that was read describes any of the four candidates as droplet data, and M1 needs droplets ([screen](../../manifests/cone_m1/cohorts.json)). It would allow the registered search for another cohort. The sorted cones of the candidates could serve as an independent reference for cone identity genes, under a separate protocol.
+### The four named candidates
+
+The first attempt to read the GEO records failed, because the network policy refused the host ([exact errors](../../manifests/cone_m1/access.json)). The owner then allowed `ftp.ncbi.nlm.nih.gov`, and the design fields were read. This happened after the lock and after the sealed benchmark ([reading](../../manifests/cone_m1/screen.json)).
+
+| Accession | Design in the GEO record | Eligible |
+|---|---|---|
+| GSE161622 | 17 samples of FACS sorted cones, rd1 at P21 and Rho-/- at P90, Txnip or control vector | no: no wild-type arm, no droplets |
+| GSE97534 | 39 samples of purified healthy cones, P0 to P12 | no: no degeneration, no droplets |
+| GSE254669 | 254 samples marked as single cell, labelled cones, retina and pigment epithelium of *Mct8* and *Tshr* mutants | no: not an RP model |
+| GSE186612 | 5 samples of CAR+ cells, one strain at P30, center against periphery | no: no wild-type arm, no droplets |
+
+**Correction.** The locked protocol says that GSE254669 is "not described as single cell". The record marks its libraries as single cell. The decision does not change, and the locked text stays as it was. That no series uses droplets is inferred from the sample tables, with one sample for each sorted pool or cell.
+
+The sorted cones of these series could serve as an independent reference for cone identity genes, under a separate protocol.
 
 ## 5. Reproduction
 
@@ -180,5 +192,5 @@ The sheet joins libraries to animals and names the BioProject of the series, so 
 ## 6. What was not checked
 
 - No real count matrix was read by this code. The readers were tested on synthetic 10x files.
-- The GEO records were not read. The screen of the candidates rests on index and paper extracts.
+- Only design fields of the four GEO records were read. The registered search for other cohorts was not run.
 - The simulator was written by the authors of the method. An independent simulator could disagree.

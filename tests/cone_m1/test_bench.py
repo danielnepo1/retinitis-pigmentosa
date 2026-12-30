@@ -9,7 +9,7 @@ from unittest import TestCase
 
 import numpy as np
 
-from retina_cone_m1 import DATA, PLAN, ROOT, bench
+from retina_cone_m1 import DATA, PLAN, ROOT, bench, intake
 
 DOCS = [ROOT / "docs/cone_m1" / name for name in ("PROTOCOL.md", "REPORT.md")]
 SEALED = json.loads((DATA / "bench.json").read_bytes())
@@ -113,6 +113,17 @@ class Documents(TestCase):
                 if path.is_file() and "__pycache__" not in path.parts:
                     self.assertIn(path.suffix, (".py", ".md", ".json", ".sha256"))
                     self.assertNotIn(private, path.read_text(encoding="utf-8"))
+
+    def test_design_reading_holds_no_result_and_admits_nothing(self):
+        record = json.loads((DATA / "screen.json").read_bytes())
+        locked = json.loads((DATA / "cohorts.json").read_bytes())
+        self.assertEqual([x["accession"] for x in record["series"]], [x["accession"] for x in locked["screened"]])
+        self.assertEqual((record["eligible"], record["counts_downloaded"]), ([], 0))
+        report = DOCS[1].read_text(encoding="utf-8")
+        for x in record["series"]:
+            self.assertEqual((x["status"], x["decision"]), ("READ", "NOT_ELIGIBLE"))
+            self.assertLessEqual({"!" + k for k in x["design"]}, set(intake.DESIGN))
+            self.assertIn(f"| {x['accession']} | {x['samples']} samples", report)
 
     def test_network_record_holds_no_data(self):
         record = json.loads((DATA / "access.json").read_bytes())

@@ -1,0 +1,178 @@
+{
+ "protocol": "CONE-M1/1",
+ "read_on": "2026-12-30",
+ "command": "python3 -m retina_cone_m1 screen GSE161622 GSE97534 GSE254669 GSE186612",
+ "scope": "Design fields of the GEO family files, read after the lock and after the sealed benchmark, when the owner allowed ftp.ncbi.nlm.nih.gov. No summary, count or outcome value was read. Values below are sample counts.",
+ "counts_downloaded": 0,
+ "eligible": [],
+ "series": [
+  {
+   "accession": "GSE161622",
+   "status": "READ",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE161nnn/GSE161622/soft/GSE161622_family.soft.gz",
+   "samples": 17,
+   "design": {
+    "Sample_characteristics_ch1": {
+     "age: post natal day 21": 9,
+     "age: post natal day 90": 8,
+     "cell type: retinal cones": 17,
+     "labeling: cone-specific H2BGFP for FACS sorting": 17,
+     "strain/genotype: Rho-/-": 8,
+     "strain/genotype: rd1 (FVB)": 9,
+     "treatment: Control": 10,
+     "treatment: Txnip": 7
+    },
+    "Sample_library_source": {
+     "transcriptomic": 17
+    },
+    "Sample_library_strategy": {
+     "RNA-Seq": 17
+    },
+    "Sample_molecule_ch1": {
+     "total RNA": 17
+    },
+    "Sample_organism_ch1": {
+     "Mus musculus": 17
+    },
+    "Series_type": {
+     "Expression profiling by high throughput sequencing": 1
+    }
+   },
+   "decision": "NOT_ELIGIBLE",
+   "reading": "Confirmed. FACS sorted cones of rd1 and Rho-/-. Every sample is a disease model with Txnip or control vector, so the series has no wild-type arm."
+  },
+  {
+   "accession": "GSE97534",
+   "status": "READ",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE97nnn/GSE97534/soft/GSE97534_family.soft.gz",
+   "samples": 39,
+   "design": {
+    "Sample_characteristics_ch1": {
+     "Sex: mixed": 39,
+     "cell type: Cone photoreceptor": 39,
+     "developmental stage: P0": 3,
+     "developmental stage: P1": 3,
+     "developmental stage: P10": 3,
+     "developmental stage: P11": 3,
+     "developmental stage: P12": 3,
+     "developmental stage: P2": 3,
+     "developmental stage: P3": 3,
+     "developmental stage: P4": 3,
+     "developmental stage: P5": 3,
+     "developmental stage: P6": 3,
+     "developmental stage: P7": 3,
+     "developmental stage: P8": 3,
+     "developmental stage: P9": 3,
+     "strain: Chrnb4-GFP hetero": 39,
+     "tissue: Retina": 39
+    },
+    "Sample_library_source": {
+     "transcriptomic": 39
+    },
+    "Sample_library_strategy": {
+     "RNA-Seq": 39
+    },
+    "Sample_molecule_ch1": {
+     "total RNA": 39
+    },
+    "Sample_organism_ch1": {
+     "Mus musculus": 39
+    },
+    "Series_type": {
+     "Expression profiling by high throughput sequencing": 1
+    }
+   },
+   "decision": "NOT_ELIGIBLE",
+   "reading": "Confirmed. Purified cones of healthy mice from P0 to P12. No degeneration arm."
+  },
+  {
+   "accession": "GSE254669",
+   "status": "READ",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254669/soft/GSE254669_family.soft.gz",
+   "samples": 254,
+   "design": {
+    "Sample_characteristics_ch1": {
+     "age: 2 month": 172,
+     "age: 3 month": 26,
+     "age: 4 month": 1,
+     "age: 5 month": 1,
+     "age: 6 month": 1,
+     "age: 7 month": 1,
+     "age: 8 month": 1,
+     "age: 9 month": 1,
+     "age: P14": 50,
+     "cell type: Superior-RPE": 5,
+     "cell type: Superior-retina": 11,
+     "cell type: inferior-RPE": 5,
+     "cell type: inferior-cone": 87,
+     "cell type: inferior-retina": 11,
+     "cell type: inferior_retina": 25,
+     "cell type: superior-cone": 85,
+     "cell type: superior_retina": 25,
+     "genotype: Mct8 fl/null": 12,
+     "genotype: Mct8 fl/null;Best1cre": 16,
+     "genotype: Mct8 fl/y": 10,
+     "genotype: Mct8 fl/y;Best1cre": 12,
+     "genotype: Mct8-/y": 8,
+     "genotype: Mct8ko: Trb2Cre-het: Ai6": 85,
+     "genotype: Tshr-/-": 6,
+     "genotype: ctrl: Trb2Cre-het: Ai6": 87,
+     "genotype: wt": 18,
+     "strain: 129S1/SvImJ": 50,
+     "strain: C57BL/6J": 204,
+     "tissue: RPE": 10,
+     "tissue: retina": 244
+    },
+    "Sample_library_source": {
+     "transcriptomic single cell": 254
+    },
+    "Sample_library_strategy": {
+     "RNA-Seq": 254
+    },
+    "Sample_molecule_ch1": {
+     "total RNA": 254
+    },
+    "Sample_organism_ch1": {
+     "Mus musculus": 254
+    },
+    "Series_type": {
+     "Expression profiling by high throughput sequencing": 1
+    }
+   },
+   "decision": "NOT_ELIGIBLE",
+   "reading": "Corrected. The library source is transcriptomic single cell, which the locked table did not say. The decision stays: the cones carry a genetic label and one sample each, which suggests plates and not droplets, and the mutants are in the thyroid hormone pathway (Mct8, Tshr), not in retinitis pigmentosa."
+  },
+  {
+   "accession": "GSE186612",
+   "status": "READ",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE186nnn/GSE186612/soft/GSE186612_family.soft.gz",
+   "samples": 5,
+   "design": {
+    "Sample_characteristics_ch1": {
+     "age: P30": 5,
+     "rna marker: CAR+": 5,
+     "strain: CD1": 5,
+     "tissue: central retinas": 3,
+     "tissue: peripheral retinas": 2
+    },
+    "Sample_library_source": {
+     "transcriptomic": 5
+    },
+    "Sample_library_strategy": {
+     "RNA-Seq": 5
+    },
+    "Sample_molecule_ch1": {
+     "total RNA": 5
+    },
+    "Sample_organism_ch1": {
+     "Mus musculus": 5
+    },
+    "Series_type": {
+     "Expression profiling by high throughput sequencing": 1
+    }
+   },
+   "decision": "NOT_ELIGIBLE",
+   "reading": "Confirmed. Five libraries of CAR+ cells from one strain at P30, center against periphery. No wild-type arm."
+  }
+ ]
+}
