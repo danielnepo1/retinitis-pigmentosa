@@ -1,0 +1,36 @@
+test_read_only_authenticated_publication (test_matrix.OriginsMatrixTest.test_read_only_authenticated_publication) ... 127.0.0.1 - - [30/Dec/2026 06:03:53] "GET /v4/origins HTTP/1.1" 401 -
+127.0.0.1 - - [30/Dec/2026 06:03:53] "POST /v4/origins HTTP/1.1" 401 -
+127.0.0.1 - - [30/Dec/2026 06:03:53] "GET /v4/origins HTTP/1.1" 401 -
+127.0.0.1 - - [30/Dec/2026 06:03:53] "POST /v4/origins HTTP/1.1" 401 -
+127.0.0.1 - - [30/Dec/2026 06:03:53] "POST /v4/origins HTTP/1.1" 405 -
+127.0.0.1 - - [30/Dec/2026 06:03:53] "GET /v4/origins/dashboard.json HTTP/1.1" 404 -
+127.0.0.1 - - [30/Dec/2026 06:03:53] "GET /v4/origins HTTP/1.1" 200 -
+ok
+test_rejects_changed_or_unlisted_panel (test_matrix.OriginsMatrixTest.test_rejects_changed_or_unlisted_panel) ... 127.0.0.1 - - [30/Dec/2026 06:03:53] "GET /v4/origins HTTP/1.1" 400 -
+127.0.0.1 - - [30/Dec/2026 06:03:53] "GET /v4/origins HTTP/1.1" 400 -
+ok
+test_rejects_file_outside_catalog_path (test_matrix.OriginsMatrixTest.test_rejects_file_outside_catalog_path) ... 127.0.0.1 - - [30/Dec/2026 06:03:53] "GET /v4/origins HTTP/1.1" 400 -
+ok
+test_blocked_targets_do_not_influence_fit (test_origins.Measurements.test_blocked_targets_do_not_influence_fit) ... ok
+test_constant_control_and_constant_feature (test_origins.Measurements.test_constant_control_and_constant_feature) ... ok
+test_denominators_and_uncertainty (test_origins.Measurements.test_denominators_and_uncertainty) ... ok
+test_lactate_does_not_mirror_3pg (test_origins.Measurements.test_lactate_does_not_mirror_3pg) ... ok
+test_marginals_not_cell_fates (test_origins.Measurements.test_marginals_not_cell_fates) ... ok
+test_response_is_not_a_predictor (test_origins.Measurements.test_response_is_not_a_predictor) ... ok
+test_stock_not_turnover (test_origins.Measurements.test_stock_not_turnover) ... ok
+test_transfer_stays_negative_and_chen_blocked (test_origins.Measurements.test_transfer_stays_negative_and_chen_blocked) ... ok
+test_graph_keeps_rivals_uncertainty_and_feedback (test_origins.Records.test_graph_keeps_rivals_uncertainty_and_feedback) ... ok
+test_missing_edge_despite_all_compartments (test_origins.Records.test_missing_edge_despite_all_compartments) ... ok
+test_no_unknown_references (test_origins.Records.test_no_unknown_references) ... ok
+test_replay_and_no_promotion (test_origins.Records.test_replay_and_no_promotion) ... ok
+test_scope (test_origins.Records.test_scope) ... ok
+test_tamper_blocks_before_analysis (test_origins.Records.test_tamper_blocks_before_analysis) ... ok
+test_blind_boundary (test_origins.Synthetic.test_blind_boundary) ... ok
+test_derivatives_and_domain (test_origins.Synthetic.test_derivatives_and_domain) ... ok
+test_equivalent_architectures_and_selective_input (test_origins.Synthetic.test_equivalent_architectures_and_selective_input) ... ok
+test_separate_states_and_clock (test_origins.Synthetic.test_separate_states_and_clock) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.903s
+
+OK

@@ -1,0 +1,11 @@
+{
+  "clinical_n": 0,
+  "domain": "Synthetic F1 · Limited to the registered scenario, time window and instruments. No biological calibration.",
+  "evaluation_sha256": "3b829e8e8ca611c423e50b4d76757151e58d626a80df11f427e96dafbbe750da",
+  "evidence": "F1",
+  "files": 5,
+  "id": "estrutura-deriva",
+  "notice": "Computational research · Not for clinical use",
+  "sha256": "7d567ac86f2d65439b2f3ebfda71aa115b0e94d3f64b16e1364a53f20fde4d20",
+  "status": "PASS"
+}

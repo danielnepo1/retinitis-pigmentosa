@@ -1,0 +1,11 @@
+{
+  "clinical_n": 0,
+  "domain": "Synthetic F1 · Limited to the registered scenario, time window and instruments. No biological calibration.",
+  "evaluation_sha256": "f8b03f1e434bc60c84a046c06900e97667839fa4d1ed88c92bd740886131bc32",
+  "evidence": "F1",
+  "files": 5,
+  "id": "glia-cruzada",
+  "notice": "Computational research · Not for clinical use",
+  "sha256": "6f659c0d31401732c83c015371960d21a961e739a4042c82b8623fe7e596442e",
+  "status": "PASS"
+}

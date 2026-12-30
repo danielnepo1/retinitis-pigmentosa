@@ -6,6 +6,7 @@ import re
 from . import DATA, ROOT
 
 BASE = {
+    "manifests/discovery/cycle4.sha256": "f52ce6661b80b99d25a51dd0c1f10b424de10f26cb78b2f1d22b3de37a2cb2ec",
     "manifests/discovery/cycle3.sha256": "996eec1226daff7de4e88d32f930d42d0fcdcab74b37d8d74726140a09d10531",
     "docs/consultation/edition-1.sha256": "1e08f0d5af72a8974f6e827c5558bd9f49dd9c8fcdbe137f00b340e354ca6a52",
     "manifests/discovery/cycle2.sha256": "6dd3a1ec6944efe04325d0efafd232b473f5d3995e8f7e253488383f88f30fa9",
@@ -204,5 +205,45 @@ def cycle_four(previous, lines):
     return previous | entries
 
 
-def updates():
+def cycle_four_edition():
     return cycle_four(cycle_three_edition(), (DATA / "cycle4.sha256").read_text().splitlines())
+
+
+# Observatory is a reader of the sealed cycles. It can replace only integration
+# files and this verifier. It cannot supersede a protocol or a research result.
+OBS_REPLACE = {
+    "README.md", ".claude/tools/claims.json", "retina_discovery/revision.py",
+    "tests/cycle4/test_prereg.py", "retina_matrix/server.py",
+    "retina_matrix/web/app.js", "retina_matrix/web/style.css",
+}
+OBS_ADD = {
+    "tests/consultation/browser.py",  # Existing regression, first covered by this edition.
+    "retina_discovery/observatory_design.py",
+    "retina_discovery/observatory.py", "retina_discovery/observatory_analysis.py",
+    "retina_matrix/web/observatory.js", "retina_matrix/web/observatory.css",
+    "scripts/observatory_review.py", "scripts/observatory_export.py",
+    *(f"tests/observatory/{name}.py" for name in ("test_analysis", "test_atlas", "browser")),
+    *(f"manifests/discovery/observatory/{name}.json"
+      for name in ("import", "sources", "hypotheses", "evidence")),
+    *(f"docs/discovery/observatory/{name}.md"
+      for name in ("README", "ANALYSIS", "CAUSAL", "REVIEW", "HANDOFF")),
+}
+
+
+def observatory(previous, lines):
+    if not OBS_REPLACE.issubset(previous) or OBS_ADD.intersection(previous):
+        raise ValueError("Unexpected pre-Observatory inventory")
+    entries = {}
+    for line in lines:
+        checksum, name = line.split("  ", 1)
+        if (not re.fullmatch("[0-9a-f]{64}", checksum) or name in entries
+                or name not in OBS_REPLACE | OBS_ADD):
+            raise ValueError(f"Invalid Observatory entry for {name}")
+        entries[name] = checksum
+    if entries.keys() != OBS_REPLACE | OBS_ADD:
+        raise ValueError("Incomplete Observatory receipt")
+    return previous | entries
+
+
+def updates():
+    return observatory(cycle_four_edition(), (DATA / "observatory.sha256").read_text().splitlines())

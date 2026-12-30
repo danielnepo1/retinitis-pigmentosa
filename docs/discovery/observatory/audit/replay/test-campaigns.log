@@ -1,0 +1,42 @@
+test_constant_and_insufficient (test_candidates.Candidates.test_constant_and_insufficient) ... ok
+test_exactly_one_highest_level_held (test_candidates.Candidates.test_exactly_one_highest_level_held) ... ok
+test_fail_closed (test_candidates.Candidates.test_fail_closed) ... ok
+test_inputs_and_dsl (test_candidates.Candidates.test_inputs_and_dsl) ... ok
+test_missing_test_time_does_not_change_fit (test_candidates.Candidates.test_missing_test_time_does_not_change_fit) ... ok
+test_mutation_and_no_holdout_leak (test_candidates.Candidates.test_mutation_and_no_holdout_leak) ... ok
+test_no_extrapolation_or_imputation (test_candidates.Candidates.test_no_extrapolation_or_imputation) ... ok
+test_no_post_baseline_holdout_blocks_score_only (test_candidates.Candidates.test_no_post_baseline_holdout_blocks_score_only) ... ok
+test_process_boundary (test_candidates.Candidates.test_process_boundary) ... ok
+test_replay_and_identity (test_candidates.Candidates.test_replay_and_identity) ... ok
+test_bibliography (test_evidence.TestEvidence.test_bibliography) ... ok
+test_reanalysis_is_not_calibration (test_evidence.TestEvidence.test_reanalysis_is_not_calibration) ... ok
+test_reference_tampering (test_evidence.TestEvidence.test_reference_tampering) ... ok
+test_scale_limits (test_evidence.TestEvidence.test_scale_limits) ... ok
+test_surface_and_transfer (test_evidence.TestEvidence.test_surface_and_transfer) ... ok
+test_unfavourable_results (test_evidence.TestEvidence.test_unfavourable_results) ... ok
+test_contract_and_scope (test_instruments.TestInstruments.test_contract_and_scope) ... ok
+test_rejects_divergent_source (test_instruments.TestInstruments.test_rejects_divergent_source) ... ok
+test_surface_positions_and_uncertainty (test_instruments.TestInstruments.test_surface_positions_and_uncertainty) ... ok
+test_yeast_holdouts (test_instruments.TestInstruments.test_yeast_holdouts) ... ok
+test_archive_requires_explicit_defaults (test_regressions.RegressionTest.test_archive_requires_explicit_defaults) ... ok
+test_comparison_requires_distinct_ids (test_regressions.RegressionTest.test_comparison_requires_distinct_ids) ... ok
+test_comparison_requires_same_approved_models (test_regressions.RegressionTest.test_comparison_requires_same_approved_models) ... ok
+test_pause_before_report_commit (test_regressions.RegressionTest.test_pause_before_report_commit) ... ok
+test_review_and_adoption_are_version_bound (test_regressions.RegressionTest.test_review_and_adoption_are_version_bound) ... ok
+test_budget_and_free_space (test_runner.RunnerTest.test_budget_and_free_space) ... ok
+test_corrupt_pending_design_or_checkpoint (test_runner.RunnerTest.test_corrupt_pending_design_or_checkpoint) ... ok
+test_crash_after_checkpoint_before_commit (test_runner.RunnerTest.test_crash_after_checkpoint_before_commit) ... ok
+test_freeze_corruption_and_recovery (test_runner.RunnerTest.test_freeze_corruption_and_recovery) ... ok
+test_independent_approval_and_frozen_registry (test_runner.RunnerTest.test_independent_approval_and_frozen_registry) ... ok
+test_level_32_not_used_in_design_or_fit (test_runner.RunnerTest.test_level_32_not_used_in_design_or_fit) ... ok
+test_pause_cancel_and_single_executor (test_runner.RunnerTest.test_pause_cancel_and_single_executor) ... ok
+test_policy_comparison (test_runner.RunnerTest.test_policy_comparison) ... ok
+test_replay_export_and_tamper (test_runner.RunnerTest.test_replay_export_and_tamper) ... ok
+test_abort_and_interrupt (test_series.SeriesTest.test_abort_and_interrupt) ... ok
+test_boundaries_and_atomicity (test_series.SeriesTest.test_boundaries_and_atomicity) ... ok
+test_cadence_and_recovery (test_series.SeriesTest.test_cadence_and_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 11.829s
+
+OK

@@ -1,0 +1,31 @@
+test_coordinate_and_count_validation (test_g4.Bundle.test_coordinate_and_count_validation) ... ok
+test_false_removal_and_residual_are_measured (test_g4.Bundle.test_false_removal_and_residual_are_measured) ... ok
+test_h5_mtx_and_compressed_mtx_agree (test_g4.Bundle.test_h5_mtx_and_compressed_mtx_agree) ... ok
+test_identity_order_and_sex_are_fixed (test_g4.Bundle.test_identity_order_and_sex_are_fixed) ... ok
+test_missing_and_insufficient_empty_droplets (test_g4.Bundle.test_missing_and_insufficient_empty_droplets) ... ok
+test_missing_raw_and_manifest_tampering (test_g4.Bundle.test_missing_raw_and_manifest_tampering) ... ok
+test_optional_controls_cannot_be_inferred_from_empty_droplets (test_g4.Bundle.test_optional_controls_cannot_be_inferred_from_empty_droplets) ... ok
+test_outcome_mutation_cannot_change_qc_background_doublets_or_votes (test_g4.Bundle.test_outcome_mutation_cannot_change_qc_background_doublets_or_votes) ... ok
+test_resigned_bad_map_and_aggr (test_g4.Bundle.test_resigned_bad_map_and_aggr) ... ok
+test_depth_cannot_create_an_extra_animal (test_g4.Estimator.test_depth_cannot_create_an_extra_animal) ... ok
+test_fraction_boundaries_and_locality (test_g4.Estimator.test_fraction_boundaries_and_locality) ... ok
+test_marker_conflict_opsin_union_and_forbidden_targets (test_g4.Estimator.test_marker_conflict_opsin_union_and_forbidden_targets) ... ok
+test_bad_counts_and_leaked_assignments (test_g6.Contrasts.test_bad_counts_and_leaked_assignments) ... ok
+test_comparator_increase_alone_cannot_pass (test_g6.Contrasts.test_comparator_increase_alone_cannot_pass) ... ok
+test_equivalent_cells_and_strata_give_identical_animal_scores (test_g6.Contrasts.test_equivalent_cells_and_strata_give_identical_animal_scores) ... ok
+test_interval_precision_and_composition_abstentions_are_distinct (test_g6.Contrasts.test_interval_precision_and_composition_abstentions_are_distinct) ... ok
+test_secondary_order_can_disagree_without_rescuing_or_vetoing_S (test_g6.Contrasts.test_secondary_order_can_disagree_without_rescuing_or_vetoing_S) ... ok
+test_all_cycle_three_sources_and_aliases_are_ineligible (test_g6.Eligibility.test_all_cycle_three_sources_and_aliases_are_ineligible) ... ok
+test_duplicate_json_keys_are_not_silently_overwritten (test_g6.Eligibility.test_duplicate_json_keys_are_not_silently_overwritten) ... ok
+test_first_eligible_only_no_replacement_even_on_failure (test_g6.Eligibility.test_first_eligible_only_no_replacement_even_on_failure) ... ok
+test_nonindependent_or_biased_design_blocks (test_g6.Eligibility.test_nonindependent_or_biased_design_blocks) ... ok
+test_stage_custody_and_identifier_constraints (test_g6.Eligibility.test_stage_custody_and_identifier_constraints) ... ok
+test_byte_replay_and_synthetic_scope (test_prereg.Receipt.test_byte_replay_and_synthetic_scope) ... ok
+test_input_contracts_pinned_separately (test_prereg.Receipt.test_input_contracts_pinned_separately) ... ok
+test_overlay_preserves_cycle_three_and_only_covers_reviewed_paths (test_prereg.Receipt.test_overlay_preserves_cycle_three_and_only_covers_reviewed_paths) ... ok
+test_status_changes_or_grade_promotions_are_rejected (test_prereg.Receipt.test_status_changes_or_grade_promotions_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 2.010s
+
+OK

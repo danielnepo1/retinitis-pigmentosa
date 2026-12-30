@@ -1,0 +1,29 @@
+test_limit_and_independent_units (test_glia.MixtureTest.test_limit_and_independent_units) ... ok
+test_missing_or_repeated_class (test_glia.MixtureTest.test_missing_or_repeated_class) ... ok
+test_mixture_only_and_small_class (test_glia.MixtureTest.test_mixture_only_and_small_class) ... ok
+test_no_duplicate_rpgr_library_and_balance (test_glia.MixtureTest.test_no_duplicate_rpgr_library_and_balance) ... ok
+test_captured_wells_and_unequal_followup (test_glia.ProxTest.test_captured_wells_and_unequal_followup) ... ok
+test_equal_gsm_weights_and_unavailable (test_glia.ProxTest.test_equal_gsm_weights_and_unavailable) ... ok
+test_joint_detection_and_strict_threshold (test_glia.ProxTest.test_joint_detection_and_strict_threshold) ... ok
+test_boundaries_and_full_library (test_glia.RdsTest.test_boundaries_and_full_library) ... ok
+test_duplicate_coordinates_and_invalid_counts (test_glia.RdsTest.test_duplicate_coordinates_and_invalid_counts) ... ok
+test_cone_anchor_ignores_both_test_media (test_metab.DomainTests.test_cone_anchor_ignores_both_test_media) ... ok
+test_duplicate_or_missing_condition (test_metab.DomainTests.test_duplicate_or_missing_condition) ... ok
+test_nad_response_has_no_target_atp (test_metab.DomainTests.test_nad_response_has_no_target_atp) ... ok
+test_no_pooling_by_column (test_metab.DomainTests.test_no_pooling_by_column) ... ok
+test_nonpositive_slope_and_conflicting_scale (test_metab.DomainTests.test_nonpositive_slope_and_conflicting_scale) ... ok
+test_null_nad_change (test_metab.DomainTests.test_null_nad_change) ... ok
+test_scale_and_lactate_holdout (test_metab.DomainTests.test_scale_and_lactate_holdout) ... ok
+test_escopo_controles_e_privacidade (test_transfer.Retina.test_escopo_controles_e_privacidade) ... ok
+test_pareamento_regular_e_ausencia (test_transfer.Retina.test_pareamento_regular_e_ausencia) ... ok
+test_bloqueia_posicao_ate_sem_covariavel (test_transfer.Transferencia.test_bloqueia_posicao_ate_sem_covariavel) ... ok
+test_conflito_publicado (test_transfer.Transferencia.test_conflito_publicado) ... ok
+test_duplicatas_de_posicao_no_reajuste (test_transfer.Transferencia.test_duplicatas_de_posicao_no_reajuste) ... ok
+test_nulo_e_ausencia (test_transfer.Transferencia.test_nulo_e_ausencia) ... ok
+test_rotulo_externo_inacessivel (test_transfer.Transferencia.test_rotulo_externo_inacessivel) ... ok
+test_teste_publicado (test_transfer.Transferencia.test_teste_publicado) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.239s
+
+OK

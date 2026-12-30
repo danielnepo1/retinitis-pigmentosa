@@ -1,0 +1,116 @@
+test_censoring_is_distinct_from_zero (test_analysis.AnalysisTest.test_censoring_is_distinct_from_zero) ... ok
+test_minimum_effect_and_direction (test_analysis.AnalysisTest.test_minimum_effect_and_direction) ... ok
+test_optional_controls (test_analysis.AnalysisTest.test_optional_controls) ... ok
+test_qc_first_and_invalid_rows (test_analysis.AnalysisTest.test_qc_first_and_invalid_rows) ... ok
+test_sensitivities_can_withhold_support (test_analysis.AnalysisTest.test_sensitivities_can_withhold_support) ... ok
+test_weighting_bootstrap_and_held_out_baseline (test_analysis.AnalysisTest.test_weighting_bootstrap_and_held_out_baseline) ... ok
+test_access_boundaries (test_api.MatrixAPI.test_access_boundaries) ... ok
+test_authentication (test_api.MatrixAPI.test_authentication) ... ok
+test_legacy_interfaces_and_worker (test_api.MatrixAPI.test_legacy_interfaces_and_worker) ... ok
+test_without_originals (test_api.MatrixAPI.test_without_originals) ... ok
+test_local_views (test_api.OriginalsAPI.test_local_views) ... skipped 'Defina OCT5K_ZIP, RASTI_ROOT e ERG_FILE.'
+test_addressable_streams_and_replay (test_bench.BenchTests.test_addressable_streams_and_replay) ... ok
+test_blind_boundary_and_balanced_blocks (test_bench.BenchTests.test_blind_boundary_and_balanced_blocks) ... ok
+test_digitization_and_censoring (test_bench.BenchTests.test_digitization_and_censoring) ... ok
+test_exposure_and_specificity (test_bench.BenchTests.test_exposure_and_specificity) ... ok
+test_faults_block_opening_and_still_cost (test_bench.BenchTests.test_faults_block_opening_and_still_cost) ... ok
+test_loss_and_budget (test_bench.BenchTests.test_loss_and_budget) ... ok
+test_no_perfect_instrument_or_extra_channels (test_bench.BenchTests.test_no_perfect_instrument_or_extra_channels) ... ok
+test_graphical_replay_no_animal_validation (test_energy.EnergyTests.test_graphical_replay_no_animal_validation) ... ok
+test_metric_is_time_weighted (test_energy.EnergyTests.test_metric_is_time_weighted) ... ok
+test_parameters_recovered_only_in_observable_space (test_energy.EnergyTests.test_parameters_recovered_only_in_observable_space) ... ok
+test_sensor_domain_and_balance (test_energy.EnergyTests.test_sensor_domain_and_balance) ... ok
+test_sources_are_pinned (test_energy.EnergyTests.test_sources_are_pinned) ... ok
+test_supplement_windows_are_distinct (test_energy.EnergyTests.test_supplement_windows_are_distinct) ... ok
+test_unseen_response_cannot_change_predictions (test_energy.EnergyTests.test_unseen_response_cannot_change_predictions) ... ok
+test_disjoint_and_grouped (test_energy_series.InternalContractTests.test_disjoint_and_grouped) ... ok
+test_future_change_only_changes_evaluation (test_energy_series.InternalContractTests.test_future_change_only_changes_evaluation) ... ok
+test_invalid_series_rejected (test_energy_series.InternalContractTests.test_invalid_series_rejected) ... ok
+test_repeated_sessions_do_not_multiply_animals (test_energy_series.InternalContractTests.test_repeated_sessions_do_not_multiply_animals) ... ok
+test_rejects_unit_and_linkage_errors (test_erg.ReaderTest.test_rejects_unit_and_linkage_errors) ... ok
+test_source_integrity (test_erg.ReaderTest.test_source_integrity) ... ok
+test_units_and_result_identity (test_erg.ReaderTest.test_units_and_result_identity) ... ok
+test_original_file (test_erg.ReportTest.test_original_file) ... skipped 'Defina ERG_FILE com o exemplo Celeris PRAC1.TXT.'
+test_published_scope (test_erg.ReportTest.test_published_scope) ... ok
+test_median_and_closed_window (test_erg.WaveTest.test_median_and_closed_window) ... ok
+test_only_earlier_results_of_same_channel_and_step (test_erg.WaveTest.test_only_earlier_results_of_same_channel_and_step) ... ok
+test_rejects_irregular_or_incomplete_trace (test_erg.WaveTest.test_rejects_irregular_or_incomplete_trace) ... ok
+test_tie_uses_first_minimum (test_erg.WaveTest.test_tie_uses_first_minimum) ... ok
+test_aggregate_only (test_oct.GeometryTest.test_aggregate_only) ... ok
+test_compare_before_averaging (test_oct.GeometryTest.test_compare_before_averaging) ... ok
+test_exact_planes_and_clipping (test_oct.GeometryTest.test_exact_planes_and_clipping) ... ok
+test_full_dataset (test_oct.GeometryTest.test_full_dataset) ... skipped 'Defina OCT5K_ZIP para executar nos dados originais.'
+test_local_disagreement (test_oct.GeometryTest.test_local_disagreement) ... ok
+test_masks_and_missingness (test_oct.GeometryTest.test_masks_and_missingness) ... ok
+test_sealed_predictions (test_oct.GeometryTest.test_sealed_predictions) ... ok
+test_wrong_archive (test_oct.GeometryTest.test_wrong_archive) ... ok
+test_contrast_and_bounds (test_oct_auto.AutomaticTest.test_contrast_and_bounds) ... ok
+test_format (test_oct_auto.AutomaticTest.test_format) ... ok
+test_full_reconstruction (test_oct_auto.AutomaticTest.test_full_reconstruction) ... skipped 'Defina OCT5K_ZIP e RASTI_ROOT para reproduzir em TIFFs reais.'
+test_holdout_not_sent_to_segmenter (test_oct_auto.AutomaticTest.test_holdout_not_sent_to_segmenter) ... ok
+test_printed_benchmark (test_oct_auto.AutomaticTest.test_printed_benchmark) ... ok
+test_cli_example (test_power.PowerTests.test_cli_example) ... ok
+test_compare_direct_bootstrap (test_power.PowerTests.test_compare_direct_bootstrap) ... ok
+test_input_guards (test_power.PowerTests.test_input_guards) ... ok
+test_monte_carlo_endpoints (test_power.PowerTests.test_monte_carlo_endpoints) ... ok
+test_reproducibility_and_direction (test_power.PowerTests.test_reproducibility_and_direction) ... ok
+test_access_gate_no_real_input (test_progression.ProgressionTests.test_access_gate_no_real_input) ... ok
+test_central_repeat_quality_and_censoring (test_progression.ProgressionTests.test_central_repeat_quality_and_censoring) ... ok
+test_counterexample_transition_is_useless (test_progression.ProgressionTests.test_counterexample_transition_is_useless) ... ok
+test_flow_and_robustness (test_progression.ProgressionTests.test_flow_and_robustness) ... ok
+test_insufficient_or_singular_no_bootstrap (test_progression.ProgressionTests.test_insufficient_or_singular_no_bootstrap) ... ok
+test_original_eye_transition_eligibility_and_window (test_progression.ProgressionTests.test_original_eye_transition_eligibility_and_window) ... ok
+test_test_labels_cannot_affect_own_fold (test_progression.ProgressionTests.test_test_labels_cannot_affect_own_fold) ... ok
+test_calibration_labels_never_change_internal_fit (test_rho.RhoTests.test_calibration_labels_never_change_internal_fit) ... ok
+test_holdout_by_position_and_segment (test_rho.RhoTests.test_holdout_by_position_and_segment) ... ok
+test_plot_and_equal_position_weight (test_rho.RhoTests.test_plot_and_equal_position_weight) ... ok
+test_real_replay (test_rho.RhoTests.test_real_replay) ... ok
+test_reject_overlap_nonfinite_and_stale (test_rho.RhoTests.test_reject_overlap_nonfinite_and_stale) ... ok
+test_scoring_and_shift (test_rho.RhoTests.test_scoring_and_shift) ... ok
+test_transfer_seal_does_not_see_holdout (test_rho.RhoTests.test_transfer_seal_does_not_see_holdout) ... ok
+test_cli_is_stdlib_only_and_replays_bitwise (test_scientist.ScientistTest.test_cli_is_stdlib_only_and_replays_bitwise) ... ok
+test_closed_contract_and_budget (test_scientist.ScientistTest.test_closed_contract_and_budget) ... ok
+test_every_deviation_is_frozen_separately (test_scientist.ScientistTest.test_every_deviation_is_frozen_separately) ... ok
+test_immutable_preregistration_and_independent_hash (test_scientist.ScientistTest.test_immutable_preregistration_and_independent_hash) ... ok
+test_no_virtual_money_or_animals_after_exhaustion (test_scientist.ScientistTest.test_no_virtual_money_or_animals_after_exhaustion) ... ok
+test_pseudoreplication_and_animal_budget (test_scientist.ScientistTest.test_pseudoreplication_and_animal_budget) ... ok
+test_published_protocols_and_negative_controls (test_scientist.ScientistTest.test_published_protocols_and_negative_controls) ... ok
+test_rejected_calibration_preserves_blinding_and_cost (test_scientist.ScientistTest.test_rejected_calibration_preserves_blinding_and_cost) ... ok
+test_selector_confronts_fixed_predictions_in_fresh_animals (test_scientist.ScientistTest.test_selector_confronts_fixed_predictions_in_fresh_animals) ... ok
+test_tampered_reading_refused_before_opening (test_scientist.ScientistTest.test_tampered_reading_refused_before_opening) ... ok
+test_blindness_survives_inspection (test_scientist_web.ScientistWebTest.test_blindness_survives_inspection) ... 127.0.0.1 - - [30/Dec/2026 06:03:51] "GET /v4/studies HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 06:03:51] "POST /v4/evaluate HTTP/1.1" 405 -
+127.0.0.1 - - [30/Dec/2026 06:03:51] "GET /v4/studies HTTP/1.1" 200 -
+ok
+test_read_only_authenticated_summaries (test_scientist_web.ScientistWebTest.test_read_only_authenticated_summaries) ... 127.0.0.1 - - [30/Dec/2026 06:03:51] "GET /v4/studies HTTP/1.1" 401 -
+127.0.0.1 - - [30/Dec/2026 06:03:51] "GET /matrix/scientist.js HTTP/1.1" 401 -
+127.0.0.1 - - [30/Dec/2026 06:03:51] "POST /v4/studies HTTP/1.1" 401 -
+127.0.0.1 - - [30/Dec/2026 06:03:51] "GET /v4/studies/raw HTTP/1.1" 404 -
+127.0.0.1 - - [30/Dec/2026 06:03:51] "POST /v4/studies HTTP/1.1" 405 -
+127.0.0.1 - - [30/Dec/2026 06:03:51] "GET /v4/studies HTTP/1.1" 200 -
+ok
+test_different_source_fails_closed (test_tissue.TissueTests.test_different_source_fails_closed) ... ok
+test_glia_stage_and_annotation_change (test_tissue.TissueTests.test_glia_stage_and_annotation_change) ... ok
+test_idua_coverage_flip_and_omission_floor (test_tissue.TissueTests.test_idua_coverage_flip_and_omission_floor) ... ok
+test_organoid_omissions_not_confidence_intervals (test_tissue.TissueTests.test_organoid_omissions_not_confidence_intervals) ... ok
+test_reproduction_and_privacy (test_tissue.TissueTests.test_reproduction_and_privacy) ... ok
+test_abstention (test_validation.GateTest.test_abstention) ... ok
+test_abstention_does_not_release_unit (test_validation.GateTest.test_abstention_does_not_release_unit) ... ok
+test_contract (test_validation.GateTest.test_contract) ... ok
+test_decisions (test_validation.GateTest.test_decisions) ... ok
+test_hidden_target_and_weight (test_validation.GateTest.test_hidden_target_and_weight) ... ok
+test_partial_overlap_across_plans (test_validation.GateTest.test_partial_overlap_across_plans) ... ok
+test_reserved_twice (test_validation.GateTest.test_reserved_twice) ... ok
+test_strict_json_and_extremes (test_validation.GateTest.test_strict_json_and_extremes) ... ok
+test_bad_zip_no_partial_output (test_volumes.VolumesTest.test_bad_zip_no_partial_output) ... ok
+test_distinguish_anchor_error_and_degradation (test_volumes.VolumesTest.test_distinguish_anchor_error_and_degradation) ... ok
+test_invalid_coordinates_are_not_dropped (test_volumes.VolumesTest.test_invalid_coordinates_are_not_dropped) ... ok
+test_manual_csv (test_volumes.VolumesTest.test_manual_csv) ... skipped 'Defina OCT5K_ZIP.'
+test_missing_consensus_and_signed_error (test_volumes.VolumesTest.test_missing_consensus_and_signed_error) ... ok
+test_partition_integrity (test_volumes.VolumesTest.test_partition_integrity) ... ok
+test_with_originals (test_volumes.VolumesTest.test_with_originals) ... skipped 'Defina OCT5K_ZIP e RASTI_ROOT.'
+
+----------------------------------------------------------------------
+Ran 102 tests in 15.650s
+
+OK (skipped=6)

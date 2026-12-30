@@ -1,0 +1,30 @@
+{
+  "edition": "PASS",
+  "skipped": [
+    "oct",
+    "oct_auto",
+    "erg"
+  ],
+  "recomputed": [
+    {
+      "key": "rho",
+      "status": "PASS",
+      "sha256": "635b778b87c136e61bfeb47cca0b1b1024a2beafd560cf0f1af9db7ca08aa942"
+    },
+    {
+      "key": "energy",
+      "status": "PASS",
+      "sha256": "915ebe2e966d3d870a3f733b3f6ea5affeb26f0cc22297129b08049ff5cb2c8a"
+    },
+    {
+      "key": "tissue",
+      "status": "PASS",
+      "sha256": "b1c9fcefa40994e63c7548a9017eb1ffa1d489f02ee50e70af0b59a1178d795f"
+    },
+    {
+      "key": "progression",
+      "status": "PASS",
+      "sha256": "0b0cf6a4f251bb8b7327db2fd8111d0296b31ba23e275d9010c721a2b3cf2a05"
+    }
+  ]
+}

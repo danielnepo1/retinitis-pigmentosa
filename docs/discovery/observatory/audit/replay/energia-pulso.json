@@ -1,0 +1,11 @@
+{
+  "clinical_n": 0,
+  "domain": "Synthetic F1 · Limited to the registered scenario, time window and instruments. No biological calibration.",
+  "evaluation_sha256": "39fd1a3040d63bdb91db86aee36b7f01a840d52c16be7212387a0a8c1ace7ec1",
+  "evidence": "F1",
+  "files": 5,
+  "id": "energia-pulso",
+  "notice": "Computational research · Not for clinical use",
+  "sha256": "336da432b8f0deab37d7abcf95bd3e023d8d842773e6fb395f947c8cad23cae9",
+  "status": "PASS"
+}

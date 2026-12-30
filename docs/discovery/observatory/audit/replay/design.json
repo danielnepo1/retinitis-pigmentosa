@@ -1,0 +1,201 @@
+{
+  "anatomy": "Two invented cone strata",
+  "clinical_n": 0,
+  "controls": "Invariant reference and identity comparison",
+  "eligible": false,
+  "genotype": "None",
+  "hypothesis": "H3",
+  "id": "OBS-H3-F1",
+  "independent_unit": "None observed",
+  "level": "F1",
+  "license": "Project code license. No external measurements.",
+  "limits": "Constructed example. No biological calibration, independent validation or estimated probability.",
+  "measure": "log2 contrast",
+  "method": "Nested, noiseless finite mixtures with an intact census and separate captured profiles",
+  "n": "One synthetic field per arm, eight units per stratum",
+  "question": "Can identical captured RNA contrasts hide different intact G shifts?",
+  "result": "Identical pooled contrasts. Only the recovery-weight scenario loses the CP split at common weights. Only that scenario has lower intact G.",
+  "review": "Synthetic design check",
+  "scenarios": {
+    "hidden": {
+      "census": {
+        "CP": 0.0,
+        "GC": 0.0,
+        "GP": 0.0,
+        "absolute_G": 0.0
+      },
+      "pools": {
+        "expanded": {
+          "common": {
+            "CP": -0.15200309344504995,
+            "GC": -0.84799690655495,
+            "GP": -1.0,
+            "absolute_G": -1.0
+          },
+          "predicted": {
+            "CP": 0.0,
+            "GC": 0.0,
+            "GP": 0.0,
+            "absolute_G": 0.0
+          },
+          "recovered": [
+            4,
+            4
+          ],
+          "simulated": {
+            "CP": -0.15200309344504995,
+            "GC": -0.84799690655495,
+            "GP": -1.0,
+            "absolute_G": -1.0
+          }
+        },
+        "shared": {
+          "common": {
+            "CP": 0.2630344058337938,
+            "GC": -1.2630344058337937,
+            "GP": -1.0,
+            "absolute_G": -1.0
+          },
+          "predicted": {
+            "CP": 0.0,
+            "GC": 0.0,
+            "GP": 0.0,
+            "absolute_G": 0.0
+          },
+          "recovered": [
+            2,
+            2
+          ],
+          "simulated": {
+            "CP": 0.2630344058337938,
+            "GC": -1.2630344058337937,
+            "GP": -1.0,
+            "absolute_G": -1.0
+          }
+        }
+      }
+    },
+    "identity": {
+      "census": {
+        "CP": 0.0,
+        "GC": 0.0,
+        "GP": 0.0,
+        "absolute_G": 0.0
+      },
+      "pools": {
+        "expanded": {
+          "common": {
+            "CP": 0.0,
+            "GC": 0.0,
+            "GP": 0.0,
+            "absolute_G": 0.0
+          },
+          "predicted": {
+            "CP": 0.0,
+            "GC": 0.0,
+            "GP": 0.0,
+            "absolute_G": 0.0
+          },
+          "recovered": [
+            4,
+            4
+          ],
+          "simulated": {
+            "CP": 0.0,
+            "GC": 0.0,
+            "GP": 0.0,
+            "absolute_G": 0.0
+          }
+        },
+        "shared": {
+          "common": {
+            "CP": 0.0,
+            "GC": 0.0,
+            "GP": 0.0,
+            "absolute_G": 0.0
+          },
+          "predicted": {
+            "CP": 0.0,
+            "GC": 0.0,
+            "GP": 0.0,
+            "absolute_G": 0.0
+          },
+          "recovered": [
+            2,
+            2
+          ],
+          "simulated": {
+            "CP": 0.0,
+            "GC": 0.0,
+            "GP": 0.0,
+            "absolute_G": 0.0
+          }
+        }
+      }
+    },
+    "weights": {
+      "census": {
+        "CP": 0.0,
+        "GC": -1.0,
+        "GP": -1.0,
+        "absolute_G": -1.0
+      },
+      "pools": {
+        "expanded": {
+          "common": {
+            "CP": 0.0,
+            "GC": -1.0,
+            "GP": -1.0,
+            "absolute_G": -1.0
+          },
+          "predicted": {
+            "CP": -0.15200309344504995,
+            "GC": -0.84799690655495,
+            "GP": -1.0,
+            "absolute_G": -1.0
+          },
+          "recovered": [
+            3,
+            5
+          ],
+          "simulated": {
+            "CP": -0.15200309344504995,
+            "GC": -0.84799690655495,
+            "GP": -1.0,
+            "absolute_G": -1.0
+          }
+        },
+        "shared": {
+          "common": {
+            "CP": 0.0,
+            "GC": -1.0,
+            "GP": -1.0,
+            "absolute_G": -1.0
+          },
+          "predicted": {
+            "CP": 0.2630344058337938,
+            "GC": -1.2630344058337937,
+            "GP": -1.0,
+            "absolute_G": -1.0
+          },
+          "recovered": [
+            3,
+            1
+          ],
+          "simulated": {
+            "CP": 0.2630344058337938,
+            "GC": -1.2630344058337937,
+            "GP": -1.0,
+            "absolute_G": -1.0
+          }
+        }
+      }
+    }
+  },
+  "source": "retina_discovery/observatory_design.py:1",
+  "species": "Synthetic",
+  "stage": "None",
+  "transforms": "Pool linear means, then take log2 ratios or reweight captured means equally first",
+  "uncertainty": "Exact means with floating log2 display. No sampling distribution or seed.",
+  "version": 1
+}

@@ -1,6 +1,76 @@
 {
   "note": "Numbers stated in prose, each tied to the table that supports it. Add an entry whenever a document states a count. A source is [path, column] or [path, [columns]] with an optional {column: value} filter. Ops: rows, distinct, added, json.",
   "claims": [
+    {
+      "id": "obs_shared",
+      "doc": "docs/discovery/observatory/README.md",
+      "pattern": "([0-9]+) linked PMIDs",
+      "source": "Observatory inventory · shared",
+      "compute": {
+        "op": "json",
+        "path": "manifests/discovery/observatory/sources.json",
+        "key": [
+          "summary",
+          "shared"
+        ]
+      }
+    },
+    {
+      "id": "obs_papers",
+      "doc": "docs/discovery/observatory/README.md",
+      "pattern": "([0-9]+) distinct papers",
+      "source": "Observatory inventory · papers",
+      "compute": {
+        "op": "json",
+        "path": "manifests/discovery/observatory/sources.json",
+        "key": [
+          "summary",
+          "papers"
+        ]
+      }
+    },
+    {
+      "id": "obs_bodies",
+      "doc": "docs/discovery/observatory/README.md",
+      "pattern": "([0-9]+) PMC bodies",
+      "source": "Observatory inventory · bodies",
+      "compute": {
+        "op": "json",
+        "path": "manifests/discovery/observatory/sources.json",
+        "key": [
+          "summary",
+          "bodies"
+        ]
+      }
+    },
+    {
+      "id": "obs_findings",
+      "doc": "docs/discovery/observatory/README.md",
+      "pattern": "([0-9]+) findings",
+      "source": "Observatory inventory · findings",
+      "compute": {
+        "op": "json",
+        "path": "manifests/discovery/observatory/sources.json",
+        "key": [
+          "summary",
+          "findings"
+        ]
+      }
+    },
+    {
+      "id": "obs_hypotheses",
+      "doc": "docs/discovery/observatory/README.md",
+      "pattern": "([0-9]+) testable hypotheses",
+      "source": "Observatory inventory · hypotheses",
+      "compute": {
+        "op": "json",
+        "path": "manifests/discovery/observatory/sources.json",
+        "key": [
+          "summary",
+          "hypotheses"
+        ]
+      }
+    },
     {"id": "d03_barcodes", "doc": "docs/discovery/CYCLE2.md", "pattern": "contains ([0-9,]+) barcodes",
      "source": "D03 aggregate · barcodes",
      "compute": {"op": "json", "path": "manifests/discovery/d03_result.json", "key": ["barcodes"]}},

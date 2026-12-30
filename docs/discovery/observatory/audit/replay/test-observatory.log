@@ -1,0 +1,32 @@
+test_cli_is_deterministic_and_separates_evidence (test_analysis.AggregateAnalysis.test_cli_is_deterministic_and_separates_evidence) ... ok
+test_common_dilution_and_null_category_controls (test_analysis.AggregateAnalysis.test_common_dilution_and_null_category_controls) ... ok
+test_d02_exact_witnesses_and_weak_identification (test_analysis.AggregateAnalysis.test_d02_exact_witnesses_and_weak_identification) ... ok
+test_d02_ranges_by_solving_for_bias_first (test_analysis.AggregateAnalysis.test_d02_ranges_by_solving_for_bias_first) ... ok
+test_d02_zero_frontiers (test_analysis.AggregateAnalysis.test_d02_zero_frontiers) ... ok
+test_d04_common_baseline_constructive_check (test_analysis.AggregateAnalysis.test_d04_common_baseline_constructive_check) ... ok
+test_d04_profile_spans_by_mixing_on_a_simplex (test_analysis.AggregateAnalysis.test_d04_profile_spans_by_mixing_on_a_simplex) ... ok
+test_d04_reported_weights_reconstruct_only_the_comparator (test_analysis.AggregateAnalysis.test_d04_reported_weights_reconstruct_only_the_comparator) ... ok
+test_first_ties_by_vertex_search (test_analysis.AggregateAnalysis.test_first_ties_by_vertex_search) ... ok
+test_mixed_calls_change_comparator_and_direction (test_analysis.AggregateAnalysis.test_mixed_calls_change_comparator_and_direction) ... ok
+test_six_orders_independent_of_factorial_algorithm (test_analysis.AggregateAnalysis.test_six_orders_independent_of_factorial_algorithm) ... ok
+test_source_integrity_and_coverage_fail_closed (test_analysis.AggregateAnalysis.test_source_integrity_and_coverage_fail_closed) ... ok
+test_acyclic_and_traceable (test_atlas.Observatory.test_acyclic_and_traceable) ... ok
+test_aggregate_pins_fail_closed (test_atlas.Observatory.test_aggregate_pins_fail_closed) ... ok
+test_compare_share_reports_drift_without_echoing_body (test_atlas.Observatory.test_compare_share_reports_drift_without_echoing_body) ... ok
+test_corpus_and_sources (test_atlas.Observatory.test_corpus_and_sources) ... ok
+test_design_null_and_missing_coverage (test_atlas.Observatory.test_design_null_and_missing_coverage) ... ok
+test_gene_and_age_maps (test_atlas.Observatory.test_gene_and_age_maps) ... ok
+test_import_excludes_numbers_without_identifiers (test_atlas.Observatory.test_import_excludes_numbers_without_identifiers) ... ok
+test_ledger_and_estimands (test_atlas.Observatory.test_ledger_and_estimands) ... ok
+test_missing_cone_data_and_reversal (test_atlas.Observatory.test_missing_cone_data_and_reversal) ... ok
+test_no_promotion_or_unknown_source (test_atlas.Observatory.test_no_promotion_or_unknown_source) ... ok
+test_no_untracked_edition (test_atlas.Observatory.test_no_untracked_edition) ... ok
+test_offline_same_data_and_script_safety (test_atlas.Observatory.test_offline_same_data_and_script_safety) ... ok
+test_reject_citation_identity_collision (test_atlas.Observatory.test_reject_citation_identity_collision) ... ok
+test_reused_data_cannot_lose_link (test_atlas.Observatory.test_reused_data_cannot_lose_link) ... ok
+test_two_constructions_have_the_same_captured_contrasts (test_atlas.Observatory.test_two_constructions_have_the_same_captured_contrasts) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.462s
+
+OK

@@ -1,0 +1,38 @@
+test_capacity_is_confounded_with_rates (test_metabolism.MetabolismoTest.test_capacity_is_confounded_with_rates) ... ok
+test_invalid (test_metabolism.MetabolismoTest.test_invalid) ... ok
+test_mass_and_nonnegative_even_large_step (test_metabolism.MetabolismoTest.test_mass_and_nonnegative_even_large_step) ... ok
+test_no_carbon_or_reduced_pool_no_production (test_metabolism.MetabolismoTest.test_no_carbon_or_reduced_pool_no_production) ... ok
+test_null_and_reduced_models_ignore_missing_mechanism (test_metabolism.MetabolismoTest.test_null_and_reduced_models_ignore_missing_mechanism) ... ok
+test_numerical_refinement_and_synthetic_null (test_metabolism.MetabolismoTest.test_numerical_refinement_and_synthetic_null) ... ok
+test_predictions_and_folds (test_rho.PublishedTables.test_predictions_and_folds) ... ok
+test_exclude_whole_target_set (test_rho.SyntheticRho.test_exclude_whole_target_set) ... ok
+test_hgvs (test_rho.SyntheticRho.test_hgvs) ... ok
+test_leakage (test_rho.SyntheticRho.test_leakage) ... ok
+test_missing_duplicates (test_rho.SyntheticRho.test_missing_duplicates) ... ok
+test_null_and_position_weights (test_rho.SyntheticRho.test_null_and_position_weights) ... ok
+test_missing_series_is_not_independent_replication (test_rna.MissingSeries.test_missing_series_is_not_independent_replication) ... ok
+test_annotation_requires_two_markers_and_margin (test_rna.RnaMethods.test_annotation_requires_two_markers_and_margin) ... ok
+test_cpm_full_library_not_panel_denominator (test_rna.RnaMethods.test_cpm_full_library_not_panel_denominator) ... ok
+test_direction_does_not_average_away_disagreement (test_rna.RnaMethods.test_direction_does_not_average_away_disagreement) ... ok
+test_lodo_omits_whole_datasets_and_preserves_vst (test_rna.RnaMethods.test_lodo_omits_whole_datasets_and_preserves_vst) ... ok
+test_module_requires_three_eligible_genes (test_rna.RnaMethods.test_module_requires_three_eligible_genes) ... ok
+test_target_genes_cannot_assign_cells (test_rna.RnaMethods.test_target_genes_cannot_assign_cells) ... ok
+test_composition_and_units (test_rna.RnaOutputs.test_composition_and_units) ... ok
+test_no_mixed_units_in_module_summary (test_rna.RnaOutputs.test_no_mixed_units_in_module_summary) ... ok
+test_rdh12_identity (test_rna.RnaOutputs.test_rdh12_identity) ... ok
+test_sc_contrasts_have_no_cell_pvalues (test_rna.RnaOutputs.test_sc_contrasts_have_no_cell_pvalues) ... ok
+test_access_blocked (test_rush_contract.RushContract.test_access_blocked) ... ok
+test_baseline_leakage_rejected (test_rush_contract.RushContract.test_baseline_leakage_rejected) ... ok
+test_ftp_boundaries_and_insufficient (test_rush_contract.RushContract.test_ftp_boundaries_and_insufficient) ... ok
+test_grid_missing_and_duplicates_rejected (test_rush_contract.RushContract.test_grid_missing_and_duplicates_rejected) ... ok
+test_grouping_stable_with_repeated_eyes_visits (test_rush_contract.RushContract.test_grouping_stable_with_repeated_eyes_visits) ... ok
+test_original_eye_not_best_followup (test_rush_contract.RushContract.test_original_eye_not_best_followup) ... ok
+test_pairing_identity_and_direction (test_rush_contract.RushContract.test_pairing_identity_and_direction) ... ok
+test_reliability_and_repeat_requirements (test_rush_contract.RushContract.test_reliability_and_repeat_requirements) ... ok
+test_ties_preserved (test_rush_contract.RushContract.test_ties_preserved) ... ok
+test_units_missing_quality_duplicates_window (test_rush_visits.VisitContract.test_units_missing_quality_duplicates_window) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.647s
+
+OK

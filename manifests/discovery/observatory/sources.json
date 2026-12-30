@@ -1,0 +1,1476 @@
+{
+  "version": 1,
+  "retrieved_utc": "2026-12-30",
+  "provider": "PubMed get_articles / PubMed Central get_full_text_articles",
+  "papers": [
+    {
+      "pmid": "41578023",
+      "pmcid": "PMC13050529",
+      "doi": "10.1038/s41588-025-02454-1",
+      "title": "Single-cell atlas of the transcriptome and chromatin accessibility in the human retina.",
+      "journal": "Nature genetics",
+      "publication_date": "2026 Feb",
+      "authors": [
+        "Jin Li",
+        "Jun Wang",
+        "Ignacio L Ibarra",
+        "Xuesen Cheng",
+        "Malte D Luecken",
+        "Jiaxiong Lu",
+        "Aboozar Monavarfeshani",
+        "Wenjun Yan",
+        "Yiqiao Zheng",
+        "Zhen Zuo",
+        "Samantha Lynn Zayas Colborn",
+        "Berenice Sarahi Cortez",
+        "Leah A Owen",
+        "Brittney Wick",
+        "Xuan Bao",
+        "Jongsu Choi",
+        "Maximilian Haeussler",
+        "Nicholas M Tran",
+        "Karthik Shekhar",
+        "Joshua R Sanes",
+        "J Timothy Stout",
+        "Shiming Chen",
+        "Yumei Li",
+        "Margaret M DeAngelis",
+        "Fabian J Theis",
+        "Rui Chen"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41578023/",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "origin": "share",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 60843,
+      "license": "PMC text mining only assumed. Check publisher for reuse.",
+      "abstract_utf8_sha256": "8eeb31f52b3df184e35b9c11374d02e371349f22b346840a984b1c5798b664d3",
+      "matches": [
+        "literature/index.csv:794"
+      ]
+    },
+    {
+      "pmid": "35413909",
+      "pmcid": "PMC9006580",
+      "doi": "10.1186/s12915-022-01280-9",
+      "title": "Single-cell RNA sequencing of the retina in a model of retinitis pigmentosa reveals early responses to degeneration in rods and cones.",
+      "journal": "BMC biology",
+      "publication_date": "2022 Apr 12",
+      "authors": [
+        "Duygu Karademir",
+        "Vyara Todorova",
+        "Lynn J A Ebner",
+        "Marijana Samardzija",
+        "Christian Grimm"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35413909/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "origin": "share",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 68880,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_utf8_sha256": "a2437320d9539e9f04039a665c62fc21a034a7dcc534cba92b5853d26a1c2bb1",
+      "matches": [
+        "data/publications.csv:3621",
+        "manifests/discovery/cycle3/papers.json:15"
+      ]
+    },
+    {
+      "pmid": "25957687",
+      "pmcid": null,
+      "doi": "10.1016/j.cell.2015.03.023",
+      "title": "Rod-derived cone viability factor promotes cone survival by stimulating aerobic glycolysis.",
+      "journal": "Cell",
+      "publication_date": "2015 May 07",
+      "authors": [
+        "Najate Aït-Ali",
+        "Ram Fridlich",
+        "Géraldine Millet-Puel",
+        "Emmanuelle Clérin",
+        "François Delalande",
+        "Céline Jaillard",
+        "Frédéric Blond",
+        "Ludivine Perrocheau",
+        "Sacha Reichman",
+        "Leah C Byrne",
+        "Anne Olivier-Bandini",
+        "Jacques Bellalou",
+        "Emmanuel Moyse",
+        "Frédéric Bouillaud",
+        "Xavier Nicol",
+        "Deniz Dalkara",
+        "Alain van Dorsselaer",
+        "José-Alain Sahel",
+        "Thierry Léveillard"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25957687/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "origin": "share",
+      "access": "PubMed abstract, no linked PMCID",
+      "body_chars": null,
+      "license": "Reuse unverified. Consult original rights holder.",
+      "abstract_utf8_sha256": "9cc378a26b6122b5110cf918a8d1f2fa1a32973eb75c64dcd731fab1a50dd705",
+      "matches": [
+        "data/publications.csv:8253",
+        "literature/index.csv:6084",
+        "manifests/discovery/cycle3/papers.json:22"
+      ]
+    },
+    {
+      "pmid": "42288845",
+      "pmcid": "PMC13556085",
+      "doi": "10.1186/s12974-026-03903-2",
+      "title": "TREM2 restrains myeloid inflammasome activation to protect against photoreceptor degeneration.",
+      "journal": "Journal of neuroinflammation",
+      "publication_date": "2026 Jun 13",
+      "authors": [
+        "Tianxi Wang",
+        "Liyun Su",
+        "Manon Szczepan",
+        "Xingyan Wang",
+        "Austin T Gregg",
+        "Jessica Guo",
+        "Lois E H Smith",
+        "Ye Sun"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42288845/",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "origin": "share",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 70991,
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "abstract_utf8_sha256": "cc5319edd95f2bb660f544621cee06ec96c6846a0a4ceefacef732a9139dd6fa",
+      "matches": [
+        "literature/index.csv:469"
+      ]
+    },
+    {
+      "pmid": "36293024",
+      "pmcid": "PMC9603353",
+      "doi": "10.3390/ijms232012170",
+      "title": "Single-Cell Transcriptomic Profiling in Inherited Retinal Degeneration Reveals Distinct Metabolic Pathways in Rod and Cone Photoreceptors.",
+      "journal": "International journal of molecular sciences",
+      "publication_date": "2022 Oct 12",
+      "authors": [
+        "Yiyi Chen",
+        "Yujie Dong",
+        "Jie Yan",
+        "Lan Wang",
+        "Shirley Yu",
+        "Kangwei Jiao",
+        "François Paquet-Durand"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36293024/",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "origin": "share",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 30720,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_utf8_sha256": "164e8f59cbe969da72a733c90016fbaf692a4d1633564f9445ff6535e15a8fa6",
+      "matches": []
+    },
+    {
+      "pmid": "42842903",
+      "pmcid": null,
+      "doi": "10.1056/NEJMoa2602215",
+      "title": "Optogenetic Therapy for Restoring Aspects of Visual Function.",
+      "journal": "The New England journal of medicine",
+      "publication_date": "2026 Oct 08",
+      "authors": [
+        "José-Alain Sahel",
+        "Stefan Futterknecht",
+        "Isabelle Audo",
+        "Joseph N Martel",
+        "Shouyu Ling",
+        "Chloé Pagot",
+        "Angelo Arleo",
+        "Elise Boulanger-Scemama",
+        "Antonin Duret",
+        "Jean-Baptiste de Saint Aubert",
+        "Alexandre Delaux",
+        "Simona Degli Esposti",
+        "Cécilia Coen",
+        "Caroline de Montleau",
+        "Dana Aravich",
+        "William Smith",
+        "Cecile Hayem",
+        "Magali Taiel",
+        "Marlene Behrmann",
+        "Botond Roska"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42842903/",
+      "publication_types": [
+        "Clinical Trial, Phase I",
+        "Journal Article",
+        "Multicenter Study",
+        "Video-Audio Media"
+      ],
+      "origin": "share",
+      "access": "PubMed abstract, no linked PMCID",
+      "body_chars": null,
+      "license": "Reuse unverified. Consult original rights holder.",
+      "abstract_utf8_sha256": "c8810d902b689d66e9230eec2c23cffaf37fe0bd947b16c8fff642c63f0738e1",
+      "matches": [
+        "data/publications.csv:135",
+        "literature/index.csv:190",
+        "manifests/phase5_ext/pubmed.csv:6"
+      ]
+    },
+    {
+      "pmid": "38871269",
+      "pmcid": null,
+      "doi": "10.1016/j.ajo.2024.05.034",
+      "title": "Phase 1/2 AAV5-hRKp.RPGR (Botaretigene Sparoparvovec) Gene Therapy: Safety and Efficacy in RPGR-Associated X-Linked Retinitis Pigmentosa.",
+      "journal": "American journal of ophthalmology",
+      "publication_date": "2024 Nov",
+      "authors": [
+        "Michel Michaelides",
+        "Cagri G Besirli",
+        "Yesa Yang",
+        "Thales A C DE Guimaraes",
+        "Sui Chien Wong",
+        "Rachel M Huckfeldt",
+        "Jason I Comander",
+        "José-Alain Sahel",
+        "Syed Mahmood Shah",
+        "James J L Tee",
+        "Neruban Kumaran",
+        "Anastasios Georgiadis",
+        "Pansy Minnick",
+        "Robert Zeldin",
+        "Stuart Naylor",
+        "Jialin Xu",
+        "Michael Clark",
+        "Eddy Anglade",
+        "Peggy Wong",
+        "Penny R Fleck",
+        "Albert Fung",
+        "Colleen Peluso",
+        "Angelos Kalitzeos",
+        "Michalis Georgiou",
+        "Caterina Ripamonti",
+        "Alexander J Smith",
+        "Robin R Ali",
+        "Alexandria Forbes",
+        "James Bainbridge"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38871269/",
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase II",
+        "Clinical Trial, Phase I",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "origin": "share",
+      "access": "PubMed abstract, no linked PMCID",
+      "body_chars": null,
+      "license": "Reuse unverified. Consult original rights holder.",
+      "abstract_utf8_sha256": "a2e92e162c459712498fc00de633a27b7e89babf6d0a8cbdfec18159c02bd0a7",
+      "matches": [
+        "data/publications.csv:1986"
+      ]
+    },
+    {
+      "pmid": "31805012",
+      "pmcid": "PMC7269599",
+      "doi": "10.1172/JCI132990",
+      "title": "Oral N-acetylcysteine improves cone function in retinitis pigmentosa patients in phase I trial.",
+      "journal": "The Journal of clinical investigation",
+      "publication_date": "2020 Mar 02",
+      "authors": [
+        "Peter A Campochiaro",
+        "Mustafa Iftikhar",
+        "Gulnar Hafiz",
+        "Anam Akhlaq",
+        "Grace Tsai",
+        "Dagmar Wehling",
+        "Lili Lu",
+        "G Michael Wall",
+        "Mandeep S Singh",
+        "Xiangrong Kong"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31805012/",
+      "publication_types": [
+        "Clinical Trial",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "origin": "share",
+      "access": "PubMed abstract, PMC retrieval failed (502)",
+      "body_chars": null,
+      "license": "Reuse unverified. Consult original rights holder.",
+      "abstract_utf8_sha256": "4eaf6a2da2a167cb1b4e0fcece873657041c2f0e0c1defb93ce5c0c280c77ca0",
+      "matches": [
+        "data/publications.csv:5453",
+        "literature/index.csv:4405"
+      ]
+    },
+    {
+      "pmid": "41282901",
+      "pmcid": "PMC12637740",
+      "doi": "10.1101/2025.11.05.25339486",
+      "title": "Protocol for NAC Attack, a phase-3, multicenter randomized, parallel, double masked, placebo controlled trial evaluating the efficacy and safety of oral N-acetylcysteine (NAC) in patients with retinitis pigmentosa.",
+      "journal": "medRxiv : the preprint server for health sciences",
+      "publication_date": "2025 Nov 06",
+      "authors": [
+        "Xiangrong Kong",
+        "Folahan Ibukun",
+        "Muhammad J Khan",
+        "Gulnar Hafiz",
+        "Dagmar Wehling",
+        "Kurt Dreger",
+        "Mandeep Singh",
+        "David Birch",
+        "Glenn Jaffe",
+        "Fahd Naufal",
+        "Elias I Traboulsi",
+        "Jacque Duncan",
+        "Rob Hufnagel",
+        "Joseph Carroll",
+        "Yuchen Lu",
+        "Rodrigo Matsui",
+        "Lawrence H Moulton",
+        "Barbara Hawkins",
+        "Peter A Campochiaro",
+        "NAC Attack Study Investigative Group"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41282901/",
+      "publication_types": [
+        "Journal Article",
+        "Preprint"
+      ],
+      "origin": "share",
+      "access": "PubMed abstract, PMC retrieval failed (502)",
+      "body_chars": null,
+      "license": "Reuse unverified. Consult original rights holder.",
+      "abstract_utf8_sha256": "a3b3aaf918183a2e14ddcab444e026a62be4728d78d11373389d82744bc187f6",
+      "matches": [
+        "data/publications.csv:833",
+        "literature/index.csv:936"
+      ]
+    },
+    {
+      "pmid": "28712537",
+      "pmcid": "PMC5726391",
+      "doi": "10.1016/S0140-6736(17)31868-8",
+      "title": "Efficacy and safety of voretigene neparvovec (AAV2-hRPE65v2) in patients with RPE65-mediated inherited retinal dystrophy: a randomised, controlled, open-label, phase 3 trial.",
+      "journal": "Lancet (London, England)",
+      "publication_date": "2017 Aug 26",
+      "authors": [
+        "Stephen Russell",
+        "Jean Bennett",
+        "Jennifer A Wellman",
+        "Daniel C Chung",
+        "Zi-Fan Yu",
+        "Amy Tillman",
+        "Janet Wittes",
+        "Julie Pappas",
+        "Okan Elci",
+        "Sarah McCague",
+        "Dominique Cross",
+        "Kathleen A Marshall",
+        "Jean Walshire",
+        "Taylor L Kehoe",
+        "Hannah Reichert",
+        "Maria Davis",
+        "Leslie Raffini",
+        "Lindsey A George",
+        "F Parker Hudson",
+        "Laura Dingfield",
+        "Xiaosong Zhu",
+        "Julia A Haller",
+        "Elliott H Sohn",
+        "Vinit B Mahajan",
+        "Wanda Pfeifer",
+        "Michelle Weckmann",
+        "Chris Johnson",
+        "Dina Gewaily",
+        "Arlene Drack",
+        "Edwin Stone",
+        "Katie Wachtel",
+        "Francesca Simonelli",
+        "Bart P Leroy",
+        "J Fraser Wright",
+        "Katherine A High",
+        "Albert M Maguire"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28712537/",
+      "publication_types": [
+        "Clinical Trial, Phase III",
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "origin": "share",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 35483,
+      "license": "PMC text mining only assumed. Check publisher for reuse.",
+      "abstract_utf8_sha256": "b93992e8140f15b0388d3aadf971af0af8865a940275fd5df5eb1a65d213ebdc",
+      "matches": [
+        "data/publications.csv:6964"
+      ]
+    },
+    {
+      "pmid": "38812536",
+      "pmcid": "PMC11134544",
+      "doi": "10.1016/j.isci.2024.109916",
+      "title": "Comprehensive single-cell atlas of the mouse retina.",
+      "journal": "iScience",
+      "publication_date": "2024 Jun 21",
+      "authors": [
+        "Jin Li",
+        "Jongsu Choi",
+        "Xuesen Cheng",
+        "Justin Ma",
+        "Shahil Pema",
+        "Joshua R Sanes",
+        "Graeme Mardon",
+        "Benjamin J Frankfort",
+        "Nicholas M Tran",
+        "Yumei Li",
+        "Rui Chen"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38812536/",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "origin": "share",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 43923,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_utf8_sha256": "9a1bc38c8823d96a1404780f326d0d1b06698dabd3eb2185f5fa175742399c93",
+      "matches": []
+    },
+    {
+      "pmid": "32946783",
+      "pmcid": "PMC7505495",
+      "doi": "10.1016/j.cell.2020.08.013",
+      "title": "Cell Types of the Human Retina and Its Organoids at Single-Cell Resolution.",
+      "journal": "Cell",
+      "publication_date": "2020 Sep 17",
+      "authors": [
+        "Cameron S Cowan",
+        "Magdalena Renner",
+        "Martina De Gennaro",
+        "Brigitte Gross-Scherf",
+        "David Goldblum",
+        "Yanyan Hou",
+        "Martin Munz",
+        "Tiago M Rodrigues",
+        "Jacek Krol",
+        "Tamas Szikra",
+        "Rachel Cuttat",
+        "Annick Waldt",
+        "Panagiotis Papasaikas",
+        "Roland Diggelmann",
+        "Claudia P Patino-Alvarez",
+        "Patricia Galliker",
+        "Stefan E Spirig",
+        "Dinko Pavlinic",
+        "Nadine Gerber-Hollbach",
+        "Sven Schuierer",
+        "Aldin Srdanovic",
+        "Marton Balogh",
+        "Riccardo Panero",
+        "Akos Kusnyerik",
+        "Arnold Szabo",
+        "Michael B Stadler",
+        "Selim Orgül",
+        "Simone Picelli",
+        "Pascal W Hasler",
+        "Andreas Hierlemann",
+        "Hendrik P N Scholl",
+        "Guglielmo Roma",
+        "Florian Nigsch",
+        "Botond Roska"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32946783/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "origin": "share",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 156403,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_utf8_sha256": "e17f979ee7ee0dfe80cb5579ca4aff350c98e4bd5ae39effd1fca481b66c0b3e",
+      "matches": []
+    },
+    {
+      "pmid": "31436334",
+      "pmcid": "PMC6745503",
+      "doi": "10.15252/embj.2018100811",
+      "title": "A single-cell transcriptome atlas of the adult human retina.",
+      "journal": "The EMBO journal",
+      "publication_date": "2019 Sep 16",
+      "authors": [
+        "Samuel W Lukowski",
+        "Camden Y Lo",
+        "Alexei A Sharov",
+        "Quan Nguyen",
+        "Lyujie Fang",
+        "Sandy Sc Hung",
+        "Ling Zhu",
+        "Ting Zhang",
+        "Ulrike Grünert",
+        "Tu Nguyen",
+        "Anne Senabouth",
+        "Jafar S Jabbari",
+        "Emily Welby",
+        "Jane C Sowden",
+        "Hayley S Waugh",
+        "Adrienne Mackey",
+        "Graeme Pollock",
+        "Trevor D Lamb",
+        "Peng-Yuan Wang",
+        "Alex W Hewitt",
+        "Mark C Gillies",
+        "Joseph E Powell",
+        "Raymond Cb Wong"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31436334/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "origin": "share",
+      "access": "PubMed abstract, PMC retrieval failed (502)",
+      "body_chars": null,
+      "license": "Reuse unverified. Consult original rights holder.",
+      "abstract_utf8_sha256": "112d296477be7c011aee96cff226923b853cded086e7fc11a07e586bf3a05cc2",
+      "matches": []
+    },
+    {
+      "pmid": "40251274",
+      "pmcid": "PMC12008306",
+      "doi": "10.1038/s42003-025-07887-2",
+      "title": "Spatial transcriptomics reveals regionally altered gene expression that drives retinal degeneration.",
+      "journal": "Communications biology",
+      "publication_date": "2025 Apr 18",
+      "authors": [
+        "Ulrike Schumann",
+        "Lixinyu Liu",
+        "Riemke Aggio-Bruce",
+        "Adrian V Cioanca",
+        "Artur Shariev",
+        "Michele C Madigan",
+        "Krisztina Valter",
+        "Jiayu Wen",
+        "Riccardo Natoli"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40251274/",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "origin": "share",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 87796,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_utf8_sha256": "1be8934ae8501326c9b4495a479837e04fb88be709919507c71a4e10af5beaed",
+      "matches": []
+    },
+    {
+      "pmid": "26139610",
+      "pmcid": "PMC4568951",
+      "doi": "10.15252/emmm.201505298",
+      "title": "Microglial phagocytosis of living photoreceptors contributes to inherited retinal degeneration.",
+      "journal": "EMBO molecular medicine",
+      "publication_date": "2015 Sep",
+      "authors": [
+        "Lian Zhao",
+        "Matthew K Zabel",
+        "Xu Wang",
+        "Wenxin Ma",
+        "Parth Shah",
+        "Robert N Fariss",
+        "Haohua Qian",
+        "Christopher N Parkhurst",
+        "Wen-Biao Gan",
+        "Wai T Wong"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26139610/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "origin": "share",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 69606,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_utf8_sha256": "b1c1fec6d4823c557b247d53dad5246c3907a2b94a75a514b559ce6150178c19",
+      "matches": [
+        "data/publications.csv:8161",
+        "literature/index.csv:6047",
+        "manifests/discovery/cycle3/papers.json:50"
+      ]
+    },
+    {
+      "pmid": "36977418",
+      "pmcid": "PMC10133175",
+      "doi": "10.1016/j.cub.2023.03.007",
+      "title": "Cones and cone pathways remain functional in advanced retinal degeneration.",
+      "journal": "Current biology : CB",
+      "publication_date": "2023 Apr 24",
+      "authors": [
+        "Erika M Ellis",
+        "Antonio E Paniagua",
+        "Miranda L Scalabrino",
+        "Mishek Thapa",
+        "Jay Rathinavelu",
+        "Yuekan Jiao",
+        "David S Williams",
+        "Greg D Field",
+        "Gordon L Fain",
+        "Alapakkam P Sampath"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36977418/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "origin": "share",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 40011,
+      "license": "PMC text mining only assumed. Check publisher for reuse.",
+      "abstract_utf8_sha256": "305993f40d2033418e5415f7ff2897885f23044e4158b011cdced099c4912e20",
+      "matches": [
+        "data/publications.csv:2896"
+      ]
+    },
+    {
+      "pmid": "40570846",
+      "pmcid": "PMC12276929",
+      "doi": "10.1016/j.cub.2025.05.057",
+      "title": "Photoreceptor degeneration induces homeostatic rewiring of rod bipolar cells.",
+      "journal": "Current biology : CB",
+      "publication_date": "2025 Jul 07",
+      "authors": [
+        "Paul J Bonezzi",
+        "Rikard Frederiksen",
+        "Annabelle N Tran",
+        "Kyle Kim",
+        "Gordon L Fain",
+        "Alapakkam P Sampath"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40570846/",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "origin": "share",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 17878,
+      "license": "PMC text mining only assumed. Check publisher for reuse.",
+      "abstract_utf8_sha256": "1e025c7371b082dc8bcea17b4c345c13261747923440ff5ee29e599c7f596ff9",
+      "matches": [
+        "data/publications.csv:1164"
+      ]
+    },
+    {
+      "pmid": "38276069",
+      "pmcid": "PMC10819364",
+      "doi": "10.3390/medicina60010189",
+      "title": "Retinitis Pigmentosa: From Pathomolecular Mechanisms to Therapeutic Strategies.",
+      "journal": "Medicina (Kaunas, Lithuania)",
+      "publication_date": "2024 Jan 22",
+      "authors": [
+        "Enzo Maria Vingolo",
+        "Simona Mascolo",
+        "Filippo Miccichè",
+        "Gregorio Manco"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38276069/",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "origin": "share",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 27058,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_utf8_sha256": "35c95d56fd3a8e4599f4b4ca36eb7bdbb21da47162bd2658e9c64f3c89376172",
+      "matches": [
+        "data/publications.csv:2275"
+      ]
+    },
+    {
+      "pmid": "40133314",
+      "pmcid": "PMC11937340",
+      "doi": "10.1038/s41467-025-58290-8",
+      "title": "Restoration of retinal regenerative potential of Müller glia by disrupting intercellular Prox1 transfer.",
+      "journal": "Nature communications",
+      "publication_date": "2025 Mar 25",
+      "authors": [
+        "Eun Jung Lee",
+        "Museong Kim",
+        "Sooyeon Park",
+        "Ji Hyeon Shim",
+        "Hyun-Ju Cho",
+        "Jung Ah Park",
+        "Kihyun Park",
+        "Dongeun Lee",
+        "Jeong Hwan Kim",
+        "Haeun Jeong",
+        "Fumio Matsuzaki",
+        "Seon-Young Kim",
+        "Jaehoon Kim",
+        "Hanseul Yang",
+        "Jeong-Soo Lee",
+        "Jin Woo Kim"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40133314/",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "origin": "context",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 71464,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_utf8_sha256": "72196d1590d7db06f4b93f4dd6a7540a30963c6614fb60838006b7b60a629bfc",
+      "matches": [
+        "data/publications.csv:1402",
+        "literature/index.csv:1437",
+        "manifests/phase5_ext/pubmed.csv:14",
+        "manifests/discovery/cycle3/papers.json:64"
+      ]
+    },
+    {
+      "pmid": "42838055",
+      "pmcid": "PMC13856387",
+      "doi": "10.1016/j.ajhg.2026.09.008",
+      "title": "Hypomorphic IDUA genotypes are associated with retinitis pigmentosa in individuals without syndromic mucopolysaccharidosis type I.",
+      "journal": "American journal of human genetics",
+      "publication_date": "2026 Nov 05",
+      "authors": [
+        "Siying Lin",
+        "Seok-Ho Yu",
+        "Andrew C Browning",
+        "Riccardo Sangermano",
+        "Andrzej B Poplawski",
+        "Karolina M Stepien",
+        "Peter Kiraly",
+        "Anna R Ridgeway",
+        "Patrick Rump",
+        "Marianthi Karali",
+        "Francesca Simonelli",
+        "Laura K Finnegan",
+        "G Jane Farrar",
+        "Naomi Chadderton",
+        "Paul F Kenna",
+        "Emma Duignan",
+        "Eleanor McCance",
+        "M Dominik Fischer",
+        "Robin Lachmann",
+        "Yael Finezilber",
+        "Shaun M Leo",
+        "Anthony G Robson",
+        "Nishan Guha",
+        "Elaine Murphy",
+        "Sian Sperring",
+        "Kim Rodenburg",
+        "Aleksandr Jestin",
+        "Lonneke Haer-Wigman",
+        "Jan Willem R Pott",
+        "Marlies M B Habing",
+        "Emily M Place",
+        "Rachel M Huckfeldt",
+        "Sandro Banfi",
+        "Marcela Votruba",
+        "Kinga M Bujakowska",
+        "Heather Flanagan-Steet",
+        "Omar A Mahroo",
+        "Andrew R Webster",
+        "Susanne Roosing",
+        "Richard Steet",
+        "Gavin Arno"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42838055/",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "origin": "context",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 37828,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_utf8_sha256": "5f8cadecf2b8e9be66888744848350eca87b9d338e1bbf771b3b05289aed1a48",
+      "matches": [
+        "data/publications.csv:137",
+        "manifests/phase5_ext/pubmed.csv:13"
+      ]
+    },
+    {
+      "pmid": "36775060",
+      "pmcid": "PMC10616710",
+      "doi": "10.1016/j.ajpath.2023.01.012",
+      "title": "Transcriptomic and Chromatin Accessibility Analysis of the Human Macular and Peripheral Retinal Pigment Epithelium at the Single-Cell Level.",
+      "journal": "The American journal of pathology",
+      "publication_date": "2023 Nov",
+      "authors": [
+        "Nathaniel K Mullin",
+        "Andrew P Voigt",
+        "Erin A Boese",
+        "Xiuying Liu",
+        "Edwin M Stone",
+        "Budd A Tucker",
+        "Robert F Mullins"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36775060/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "origin": "context",
+      "access": "PubMed abstract, PMC retrieval failed (502)",
+      "body_chars": null,
+      "license": "Reuse unverified. Consult original rights holder.",
+      "abstract_utf8_sha256": "afe0f3539e17eef33a31a5058544f8de23d067e45fbcb4362e5006f4719ef349",
+      "matches": []
+    },
+    {
+      "pmid": "30514708",
+      "pmcid": "PMC6366926",
+      "doi": "10.1534/genetics.118.301733",
+      "title": "Coupling of Human Rhodopsin to a Yeast Signaling Pathway Enables Characterization of Mutations Associated with Retinal Disease.",
+      "journal": "Genetics",
+      "publication_date": "2019 Feb",
+      "authors": [
+        "Benjamin M Scott",
+        "Steven K Chen",
+        "Nihar Bhattacharyya",
+        "Abdiwahab Y Moalim",
+        "Sergey V Plotnikov",
+        "Elise Heon",
+        "Sergio G Peisajovich",
+        "Belinda S W Chang"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30514708/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "origin": "context",
+      "access": "PubMed abstract, PMC retrieval failed (502)",
+      "body_chars": null,
+      "license": "Reuse unverified. Consult original rights holder.",
+      "abstract_utf8_sha256": "a0ce46960353bdd9ee10d4431e2a08612d404ec886d5ae838d1fa7be6766bece",
+      "matches": [
+        "data/publications.csv:6085",
+        "manifests/phase5_ext/pubmed.csv:17",
+        "manifests/discovery/cycle3/papers.json:85"
+      ]
+    },
+    {
+      "pmid": "42525778",
+      "pmcid": "PMC13418928",
+      "doi": "10.1126/sciadv.aef3518",
+      "title": "A comprehensive map of missense trafficking variants in rhodopsin and their response to pharmacologic correction.",
+      "journal": "Science advances",
+      "publication_date": "2026 Jul 31",
+      "authors": [
+        "Kannan V Manian",
+        "Connor H Ludwig",
+        "Yan Zhao",
+        "Nathan S Abell",
+        "Robert Warneford-Thomson",
+        "Henry Chan",
+        "Zachary O Casey",
+        "Xiaoping Yang",
+        "David E Root",
+        "Matthew L Albert",
+        "Jason Comander"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42525778/",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "origin": "context",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 76583,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_utf8_sha256": "76ddb2badf4b0b67cb90551cdad7a6dc3dde2f8a18c20de0ad9469d3c4be24b9",
+      "matches": [
+        "data/publications.csv:261",
+        "manifests/phase5_ext/pubmed.csv:3",
+        "manifests/discovery/cycle3/papers.json:92"
+      ]
+    },
+    {
+      "pmid": "36823167",
+      "pmcid": "PMC9997694",
+      "doi": "10.1523/ENEURO.0330-22.2023",
+      "title": "Investigating the Role of Rhodopsin F45L Mutation in Mouse Rod Photoreceptor Signaling and Survival.",
+      "journal": "eNeuro",
+      "publication_date": "2023 Mar",
+      "authors": [
+        "Deepak Poria",
+        "Alexander V Kolesnikov",
+        "Tae Jun Lee",
+        "David Salom",
+        "Krzysztof Palczewski",
+        "Vladimir J Kefalov"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36823167/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "origin": "context",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 29199,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_utf8_sha256": "99d2d59dc56be1df011ec7c92ce3063d6c9ad98f4cb7fd0a4297fc64074ed9fc",
+      "matches": []
+    },
+    {
+      "pmid": "34193554",
+      "pmcid": "PMC8336706",
+      "doi": "10.1523/JNEUROSCI.3102-20.2021",
+      "title": "Inhibition of Epigenetic Modifiers LSD1 and HDAC1 Blocks Rod Photoreceptor Death in Mouse Models of Retinitis Pigmentosa.",
+      "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+      "publication_date": "2021 Aug 04",
+      "authors": [
+        "Evgenya Y Popova",
+        "Yuka Imamura Kawasawa",
+        "Samuel Shao-Min Zhang",
+        "Colin J Barnstable"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34193554/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "origin": "context",
+      "access": "PubMed abstract, PMC retrieval failed (502)",
+      "body_chars": null,
+      "license": "Reuse unverified. Consult original rights holder.",
+      "abstract_utf8_sha256": "0e2e0dee88dd9af0373b75e00c4f984463b67992ffcc9e68143a71718ecf2ed9",
+      "matches": [
+        "data/publications.csv:4202",
+        "literature/index.csv:3597"
+      ]
+    },
+    {
+      "pmid": "42757827",
+      "pmcid": "PMC13587835",
+      "doi": "10.1111/jnc.70552",
+      "title": "Altered Retinal Dopamine Homeostasis in Murine Models of Retinitis Pigmentosa.",
+      "journal": "Journal of neurochemistry",
+      "publication_date": "2026 Sep",
+      "authors": [
+        "Katri Vainionpää",
+        "Eerik Lappalainen",
+        "Anna Nilsson",
+        "Ida Pavela",
+        "Tommi Torsti",
+        "Umair Seemab",
+        "Elina Mäkinen",
+        "Reza Shariatgorji",
+        "Per E Andrén",
+        "Aaro Jalkanen",
+        "Markus M Forsberg",
+        "Henri Leinonen"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42757827/",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "origin": "context",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 66545,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_utf8_sha256": "b408b0ee069a766650295832bec94b203b17d1270853348b7c2dba34da5f3344",
+      "matches": [
+        "data/publications.csv:165"
+      ]
+    },
+    {
+      "pmid": "39932789",
+      "pmcid": "PMC11957697",
+      "doi": "10.1172/JCI185796",
+      "title": "Ablating VHL in rod photoreceptors modulates RPE glycolysis and improves preclinical model of retinitis pigmentosa.",
+      "journal": "The Journal of clinical investigation",
+      "publication_date": "2025 Feb 12",
+      "authors": [
+        "Salvatore Marco Caruso",
+        "Xuan Cui",
+        "Brian M Robbings",
+        "Noah Heapes",
+        "Aykut Demirkol",
+        "Bruna Lopes Da Costa",
+        "Daniel T Hass",
+        "Peter Mj Quinn",
+        "Jianhai Du",
+        "James B Hurley",
+        "Stephen H Tsang"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39932789/",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "origin": "context",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 35112,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_utf8_sha256": "28dc8bb9e52ea725e69fa5c160415c78966e8efb2ac90599046b85610a23b937",
+      "matches": [
+        "data/publications.csv:1497"
+      ]
+    },
+    {
+      "pmid": "36736930",
+      "pmcid": "PMC10000309",
+      "doi": "10.1016/j.freeradbiomed.2023.01.021",
+      "title": "Reduced inspired oxygen decreases retinal superoxide radicals and promotes cone function and survival in a model of retinitis pigmentosa.",
+      "journal": "Free radical biology & medicine",
+      "publication_date": "2023 Mar",
+      "authors": [
+        "Yogita Kanan",
+        "Sean F Hackett",
+        "Henry T Hsueh",
+        "Mahmood Khan",
+        "Laura M Ensign",
+        "Peter A Campochiaro"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36736930/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "origin": "context",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 13565,
+      "license": "PMC text mining only assumed. Check publisher for reuse.",
+      "abstract_utf8_sha256": "145f265841f5aed28c85b5590d34d3f1bd30d37673355475b2e8b303a842d6b0",
+      "matches": [
+        "data/publications.csv:3004",
+        "manifests/discovery/cycle3/papers.json:29"
+      ]
+    },
+    {
+      "pmid": "38065067",
+      "pmcid": null,
+      "doi": "10.1016/j.stem.2023.11.004",
+      "title": "Safety and stable survival of stem-cell-derived retinal organoid for 2 years in patients with retinitis pigmentosa.",
+      "journal": "Cell stem cell",
+      "publication_date": "2023 Dec 07",
+      "authors": [
+        "Yasuhiko Hirami",
+        "Michiko Mandai",
+        "Sunao Sugita",
+        "Akiko Maeda",
+        "Tadao Maeda",
+        "Midori Yamamoto",
+        "Hirofumi Uyama",
+        "Satoshi Yokota",
+        "Masashi Fujihara",
+        "Masataka Igeta",
+        "Takashi Daimon",
+        "Kanako Fujita",
+        "Tomoko Ito",
+        "Naoki Shibatani",
+        "Chikako Morinaga",
+        "Tetsuya Hayama",
+        "Aya Nakamura",
+        "Kazuki Ueyama",
+        "Keiichi Ono",
+        "Hidetaka Ohara",
+        "Masayo Fujiwara",
+        "Suguru Yamasaki",
+        "Kenji Watari",
+        "Kiyoko Bando",
+        "Keigo Kawabe",
+        "Atsushi Ikeda",
+        "Toru Kimura",
+        "Atsushi Kuwahara",
+        "Masayo Takahashi",
+        "Yasuo Kurimoto"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38065067/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "origin": "context",
+      "access": "PubMed abstract, no linked PMCID",
+      "body_chars": null,
+      "license": "Reuse unverified. Consult original rights holder.",
+      "abstract_utf8_sha256": "dbd6c2d6a522ccdc1f0cd4b249cd4d639e05f458cfcdfcfc0c8a97836cebedfd",
+      "matches": [
+        "data/publications.csv:2376",
+        "manifests/phase5_ext/pubmed.csv:8"
+      ]
+    },
+    {
+      "pmid": "27050517",
+      "pmcid": "PMC4833509",
+      "doi": "10.1016/j.celrep.2016.03.022",
+      "title": "Two-Step Reactivation of Dormant Cones in Retinitis Pigmentosa.",
+      "journal": "Cell reports",
+      "publication_date": "2016 Apr 12",
+      "authors": [
+        "Wei Wang",
+        "Sang Joon Lee",
+        "Patrick A Scott",
+        "Xiaoqin Lu",
+        "Douglas Emery",
+        "Yongqin Liu",
+        "Toshihiko Ezashi",
+        "Michael R Roberts",
+        "Jason W Ross",
+        "Henry J Kaplan",
+        "Douglas C Dean"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27050517/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "origin": "context",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 48958,
+      "license": "PMC text mining only assumed. Check publisher for reuse.",
+      "abstract_utf8_sha256": "554e1d1401f03266fa97f085315aa9180f880b62e73210aa0c6f2eabfc3c3e43",
+      "matches": [
+        "data/publications.csv:7705",
+        "literature/index.csv:5806",
+        "manifests/discovery/cycle3/papers.json:36"
+      ]
+    },
+    {
+      "pmid": "41769936",
+      "pmcid": "PMC12967120",
+      "doi": "10.1167/iovs.67.3.2",
+      "title": "Combined Expression of hRdCVF and hRdCVFL Through AAV-Mediated Delivery for the Treatment of Retinitis Pigmentosa.",
+      "journal": "Investigative ophthalmology & visual science",
+      "publication_date": "2026 Mar 02",
+      "authors": [
+        "Emmanuelle Clérin",
+        "Ying Yang",
+        "Delphine Pagan",
+        "Seiki Achiedo",
+        "Frédéric Blond",
+        "Géraldine Millet-Puel",
+        "Najate Aït-Ali",
+        "Imen Harichane",
+        "Julie Dégardin",
+        "Quenol César",
+        "Manuel Simonutti",
+        "Jean Bennett",
+        "Christina Zeitz",
+        "Isabelle Audo",
+        "Thérèse Cronin",
+        "Thierry Léveillard",
+        "José-Alain Sahel"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41769936/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "origin": "context",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 39483,
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "abstract_utf8_sha256": "33dbd36a886b7059252adc0285afd7ac51a35925d01930eab4b55bf0f6987563",
+      "matches": [
+        "data/publications.csv:603",
+        "literature/index.csv:693"
+      ]
+    },
+    {
+      "pmid": "28065882",
+      "pmcid": "PMC5351934",
+      "doi": "10.1093/hmg/ddw387",
+      "title": "Rescue of mutant rhodopsin traffic by metformin-induced AMPK activation accelerates photoreceptor degeneration.",
+      "journal": "Human molecular genetics",
+      "publication_date": "2017 Jan 15",
+      "authors": [
+        "Dimitra Athanasiou",
+        "Monica Aguila",
+        "Chikwado A Opefi",
+        "Kieron South",
+        "James Bellingham",
+        "Dalila Bevilacqua",
+        "Peter M Munro",
+        "Naheed Kanuga",
+        "Francesca E Mackenzie",
+        "Adam M Dubis",
+        "Anastasios Georgiadis",
+        "Anna B Graca",
+        "Rachael A Pearson",
+        "Robin R Ali",
+        "Sanae Sakami",
+        "Krzysztof Palczewski",
+        "Michael Y Sherman",
+        "Philip J Reeves",
+        "Michael E Cheetham"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28065882/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "origin": "context",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 57810,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_utf8_sha256": "e00e517fe7283d0de601ff46c9a9554db96c95810c9483aec7c184a942dc8fbd",
+      "matches": [
+        "data/publications.csv:7271",
+        "literature/index.csv:5553",
+        "manifests/phase5_ext/pubmed.csv:5"
+      ]
+    },
+    {
+      "pmid": "31653841",
+      "pmcid": "PMC6814749",
+      "doi": "10.1038/s41467-019-12780-8",
+      "title": "Single-cell transcriptomic atlas of the human retina identifies cell types associated with age-related macular degeneration.",
+      "journal": "Nature communications",
+      "publication_date": "2019 Oct 25",
+      "authors": [
+        "Madhvi Menon",
+        "Shahin Mohammadi",
+        "Jose Davila-Velderrain",
+        "Brittany A Goods",
+        "Tanina D Cadwell",
+        "Yu Xing",
+        "Anat Stemmer-Rachamimov",
+        "Alex K Shalek",
+        "John Christopher Love",
+        "Manolis Kellis",
+        "Brian P Hafler"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31653841/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "origin": "context",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 40352,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_utf8_sha256": "9f28a5f9857ad473722ec056956503333a37f2015bc4004348d9ff2a4e23c3ad",
+      "matches": [
+        "literature/index.csv:4453"
+      ]
+    },
+    {
+      "pmid": "32555229",
+      "pmcid": "PMC7299956",
+      "doi": "10.1038/s41598-020-66092-9",
+      "title": "Cell Atlas of The Human Fovea and Peripheral Retina.",
+      "journal": "Scientific reports",
+      "publication_date": "2020 Jun 17",
+      "authors": [
+        "Wenjun Yan",
+        "Yi-Rong Peng",
+        "Tavé van Zyl",
+        "Aviv Regev",
+        "Karthik Shekhar",
+        "Dejan Juric",
+        "Joshua R Sanes"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32555229/",
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "origin": "context",
+      "access": "PMC body retrieved, targeted extraction",
+      "body_chars": 55886,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_utf8_sha256": "7d7466570e0ed0093ca089f802f302eb6ceabdb1e230715775f7b3d4496917f7",
+      "matches": [
+        "literature/index.csv:4145"
+      ]
+    },
+    {
+      "pmid": "36454759",
+      "pmcid": "PMC9894165",
+      "doi": "10.1073/pnas.2209884119",
+      "title": "Transcriptional control of cone photoreceptor diversity by a thyroid hormone receptor.",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "publication_date": "2022 Dec 06",
+      "authors": [
+        "Michihiko Aramaki",
+        "Xuefeng Wu",
+        "Hong Liu",
+        "Ye Liu",
+        "Young-Wook Cho",
+        "Mina Song",
+        "Yulong Fu",
+        "Lily Ng",
+        "Douglas Forrest"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36454759/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Intramural"
+      ],
+      "origin": "context",
+      "access": "PubMed abstract",
+      "body_chars": null,
+      "license": "Reuse unverified. Consult original rights holder.",
+      "abstract_utf8_sha256": "03b2b5cd9490315e547d0017aea4d9bdb1f5bd12e3ee6d7eee6d480e7d45016a",
+      "matches": [
+        "manifests/discovery/cycle3/papers.json:8"
+      ]
+    },
+    {
+      "pmid": "25798619",
+      "pmcid": "PMC4396488",
+      "doi": "10.1172/JCI79766",
+      "title": "Activated mTORC1 promotes long-term cone survival in retinitis pigmentosa mice.",
+      "journal": "The Journal of clinical investigation",
+      "publication_date": "2015 Apr",
+      "authors": [
+        "Aditya Venkatesh",
+        "Shan Ma",
+        "Yun Z Le",
+        "Michael N Hall",
+        "Markus A Rüegg",
+        "Claudio Punzo"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25798619/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "origin": "context",
+      "access": "PubMed abstract",
+      "body_chars": null,
+      "license": "Reuse unverified. Consult original rights holder.",
+      "abstract_utf8_sha256": "faadd001c38b39d5ababfc2cd25a3a0fa6da89003da5ff9c439bda52eec1e8b4",
+      "matches": [
+        "data/publications.csv:8323",
+        "literature/index.csv:6134"
+      ]
+    },
+    {
+      "pmid": "33491671",
+      "pmcid": "PMC7934854",
+      "doi": "10.1172/jci.insight.145029",
+      "title": "Nrf2 overexpression rescues the RPE in mouse models of retinitis pigmentosa.",
+      "journal": "JCI insight",
+      "publication_date": "2021 Jan 25",
+      "authors": [
+        "David M Wu",
+        "Xuke Ji",
+        "Maryna V Ivanchenko",
+        "Michelle Chung",
+        "Mary Piper",
+        "Parimal Rana",
+        "Sean K Wang",
+        "Yunlu Xue",
+        "Emma West",
+        "Sophia R Zhao",
+        "Hongbin Xu",
+        "Marcelo Cicconet",
+        "Wenjun Xiong",
+        "Constance L Cepko"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33491671/",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "origin": "context",
+      "access": "PubMed abstract",
+      "body_chars": null,
+      "license": "Reuse unverified. Consult original rights holder.",
+      "abstract_utf8_sha256": "aa5cbbe9698c1c41a17480e8b099a6314c7a59b6cfd7358ba0b56fe00aabf51e",
+      "matches": [
+        "data/publications.csv:4552",
+        "literature/index.csv:3830"
+      ]
+    },
+    {
+      "pmid": "33798654",
+      "pmcid": null,
+      "doi": "10.1016/j.ophtha.2021.03.031",
+      "title": "Durability of Voretigene Neparvovec for Biallelic RPE65-Mediated Inherited Retinal Disease: Phase 3 Results at 3 and 4 Years.",
+      "journal": "Ophthalmology",
+      "publication_date": "2021 Oct",
+      "authors": [
+        "Albert M Maguire",
+        "Stephen Russell",
+        "Daniel C Chung",
+        "Zi-Fan Yu",
+        "Amy Tillman",
+        "Arlene V Drack",
+        "Francesca Simonelli",
+        "Bart P Leroy",
+        "Kathleen Z Reape",
+        "Katherine A High",
+        "Jean Bennett"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33798654/",
+      "publication_types": [
+        "Clinical Trial, Phase III",
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "origin": "context",
+      "access": "PubMed abstract",
+      "body_chars": null,
+      "license": "Reuse unverified. Consult original rights holder.",
+      "abstract_utf8_sha256": "08f6e3da352c2e80de1c796c2f2001a2717d10008a099734bd1b57b7114f4a97",
+      "matches": [
+        "data/publications.csv:4396"
+      ]
+    }
+  ],
+  "registry": {
+    "nct_id": "NCT07408232",
+    "official_title": "A Phase 1/2, First-in-Human Study to Assess the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of OCT-980 in Healthy Volunteers and Participants With Autosomal Dominant Retinitis Pigmentosa",
+    "last_update_post_date": "2026-12-17",
+    "overall_status": "RECRUITING",
+    "enrollment_count": 18,
+    "enrollment_type": "ESTIMATED",
+    "phases": [
+      "PHASE1",
+      "PHASE2"
+    ],
+    "outcomes": [
+      {
+        "outcome_type": "primary",
+        "measure": "Safety and tolerability of multiple doses (Phase 1b/2) of OCT-980 in participants with a genetic diagnosis of RHO-adRP.",
+        "description": null,
+        "time_frame": "Time Frame: From Baseline to Week 60 (Ph 1b/2)"
+      }
+    ],
+    "has_posted_results": false,
+    "source_url": "https://clinicaltrials.gov/study/NCT07408232"
+  },
+  "summary": {
+    "shared": 18,
+    "papers": 38,
+    "bodies": 24,
+    "findings": 40,
+    "hypotheses": 5
+  }
+}

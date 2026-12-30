@@ -1,0 +1,410 @@
+[
+  {
+    "id": "H1",
+    "title": "Does mutant rhodopsin add injury beyond lost pigment?",
+    "question": "With one working RHO allele and comparable initial rod responses, does carrying P23H cause more subsequent injury than losing the second allele?",
+    "genes": [
+      "RHO",
+      "GNAT1"
+    ],
+    "cause": "One P23H and one wild-type RHO allele",
+    "mediator": "Misfolded or misplaced rhodopsin accumulates",
+    "molecular": "Persistent protein stress at matched active pigment",
+    "cellular": "Excess rod injury and loss",
+    "functional": "Faster decline in native rod output",
+    "confounders": [
+      "Genetic background",
+      "Maturation",
+      "Light history"
+    ],
+    "alternative": "Pigment shortage or abnormal dark signaling",
+    "support": "P23H rodent work separates better trafficking from survival. In a selected F2 comparison, 9 of 23 variants with trafficking ≥0.70 had a yeast light signal below 0.70.",
+    "counter": "P23H itself scored low in both assays, consistent with loss of function. F45L mice retained rod responses and recovery. Reporter behavior depends on the host.",
+    "identifiable": "Cross-assay discordance is measurable. It cannot assign a toxic gain, loss of function or interference with wild-type protein.",
+    "prediction": "At comparable initial pigment and current, P23H rods show earlier protein stress and later excess loss versus a one-allele control. Reducing mutant burden at fixed pigment narrows that gap.",
+    "experiment": "Compare matched rod models with P23H, a missing allele, wild type and F45L. Measure allele-specific localization, folding, active pigment, dark activity, coupling, current, recovery and survival independently.",
+    "refutation": "Precise equivalence of injury and survival despite confirmed excess mutant burden, or a persistent excess after verified burden relief at equal pigment, challenges this mechanism.",
+    "pmids": [
+      "28065882",
+      "30514708",
+      "42525778",
+      "36823167"
+    ],
+    "sources": [
+      "docs/discovery/cycle3/HYPOTHESES.md:74",
+      "docs/phase5/continuation/RHO.md:19",
+      "docs/phase5/continuation/NEGATIVE_RESULTS.md:9",
+      "results/phase5_ext/rho/pairs.csv:6",
+      "docs/phase5/continuation/RHO.md:33",
+      "docs/origins/SCIENTIFIC_REPORT.md:35"
+    ],
+    "edges": [
+      [
+        "cause",
+        "mediator"
+      ],
+      [
+        "mediator",
+        "molecular"
+      ],
+      [
+        "molecular",
+        "cellular"
+      ],
+      [
+        "cellular",
+        "functional"
+      ],
+      [
+        "cause",
+        "alternative"
+      ],
+      [
+        "alternative",
+        "cellular"
+      ],
+      [
+        "alternative",
+        "functional"
+      ],
+      [
+        "confounders",
+        "mediator"
+      ],
+      [
+        "confounders",
+        "functional"
+      ]
+    ]
+  },
+  {
+    "id": "H2",
+    "title": "Can a surviving cone remain light-insensitive?",
+    "question": "In rd10, does RdCVF-dependent carbon use limit later cone survival while reduced GNAT2 activity separately limits early light responses?",
+    "genes": [
+      "PDE6B",
+      "NXNL1",
+      "BSG",
+      "SLC2A1",
+      "GNAT2",
+      "CNGA3",
+      "PDE6C",
+      "TREM2",
+      "GSDMD"
+    ],
+    "cause": "Rod distress and loss in rd10",
+    "mediator": "Reduced RdCVF support through BSG1 and GLUT1",
+    "molecular": "Lower cone glucose uptake and carbon incorporation",
+    "cellular": "Impaired segment renewal and cone loss",
+    "functional": "Reduced native cone light response",
+    "confounders": [
+      "Age",
+      "Region and subtype",
+      "Baseline RPE supply"
+    ],
+    "alternative": "GNAT2 dysfunction, oxidative injury or inflammation",
+    "support": "The RdCVF binding study links uptake and protection in a model. In D03 the rod–cone RNA ranking reversed with labels, yet Gnat2 stayed lower relative to both comparators across eight overlapping selections.",
+    "counter": "The same four P21 mice supplied every selection. The dual NXNL1 isoform study leaves redox effects plausible. Oxygen and immune studies also implicate routes outside glucose uptake.",
+    "identifiable": "Relative RNA in captured populations cannot identify active GNAT2, flux, current or a mediated fraction of cone death. TREM2 single-cell reuse adds no independent animals to D03.",
+    "prediction": "If both deficits are verified, restoring uptake alone slows later cone loss while early current stays low. Restoring GNAT2 activity alone improves early current without the same survival benefit.",
+    "experiment": "In new, stage-matched animals compare independent changes in uptake and GNAT2 activity, jointly and separately, against controls. Track cone current, counts, oxygen, redox injury, immune activity and RPE transport.",
+    "refutation": "Normal uptake through cone loss, failure of either isolated change to improve its predicted endpoint, or recovery of both from one change challenges this separation if controls and precision suffice.",
+    "pmids": [
+      "35413909",
+      "25957687",
+      "41769936",
+      "39932789",
+      "36736930",
+      "26139610",
+      "42288845"
+    ],
+    "sources": [
+      "docs/discovery/CYCLE3.md:33",
+      "docs/discovery/CYCLE3.md:41",
+      "manifests/discovery/cycle3/subsets.json:11",
+      "docs/discovery/cycle3/SINGLECELL.md:135",
+      "docs/origins/CONES_TRANSITION.md:9",
+      "docs/origins/CONES_TRANSITION.md:13",
+      "docs/origins/CONES_TRANSITION.md:16",
+      "docs/origins/SCIENTIFIC_REPORT.md:53",
+      "literature/index.csv:469"
+    ],
+    "edges": [
+      [
+        "cause",
+        "mediator"
+      ],
+      [
+        "mediator",
+        "molecular"
+      ],
+      [
+        "molecular",
+        "cellular"
+      ],
+      [
+        "cellular",
+        "functional"
+      ],
+      [
+        "cause",
+        "alternative"
+      ],
+      [
+        "alternative",
+        "cellular"
+      ],
+      [
+        "alternative",
+        "functional"
+      ],
+      [
+        "confounders",
+        "mediator"
+      ],
+      [
+        "confounders",
+        "cellular"
+      ]
+    ]
+  },
+  {
+    "id": "H3",
+    "title": "Does capture change one cone ratio more than another?",
+    "question": "Can selective recovery of cone subtypes explain the Cnga3–Pde6c reversal while a Gnat2 deficit persists in intact tissue? What would that imply for D02?",
+    "genes": [
+      "PDE6B",
+      "GNAT1",
+      "CNGA1",
+      "PDE6A",
+      "GNAT2",
+      "CNGA3",
+      "PDE6C"
+    ],
+    "cause": "P21 rd10 retinal injury",
+    "mediator": "Subtype weights among recovered cells",
+    "molecular": "Measured RNA ratios in captured cones",
+    "cellular": "Altered survivor counts and states",
+    "functional": "Regional native response measured separately",
+    "confounders": [
+      "Region",
+      "Litter",
+      "Sampling and batch"
+    ],
+    "alternative": "Gene-specific capture bias or off-class RNA",
+    "support": "Across D03-E4, adding primary mixed calls flipped Cnga3 minus Pde6c from positive to negative in all four comparisons. Gnat2 stayed below both. Fixed control mixtures can span the comparator shifts alone.",
+    "counter": "Mixed calls have no validated identity. Fixed healthy regional mixtures span only a small range of the Gnat2 ratio. D01 bulk transfer failed and D02 lacks linked counts and bias calibration.",
+    "identifiable": "The sign pattern is exploratory F2. Counts identify the number contrast under the D02 model. A shared assay bias still obscures the per-cell component, and survivor means cannot track one cell.",
+    "prediction": "The comparator reversal recurs in verified cone singlets and independent subtype weights predict it. Common weights remove the split, yet Gnat2 stays lower relative to both genes and in absolute copies per cone.",
+    "experiment": "Pair masked regional rod and cone counts, absolute spatial RNA, bulk and captured RNA within new animals. Validate identities, recovery, blanks and doublets. Test predicted ratios against held-out measurements.",
+    "refutation": "With calibrated assays and overlapping strata, a reversal that survives reweighting defeats the proposed mixture mechanism. Precise absence of a spatial Gnat2 deficit defeats the second prediction.",
+    "pmids": [
+      "35413909",
+      "34193554",
+      "42757827",
+      "41578023"
+    ],
+    "sources": [
+      "manifests/discovery/cycle3/subsets.json:11",
+      "docs/discovery/cycle3/DISCORDANCE.md:98",
+      "docs/discovery/cycle3/REGIONAL.md:32",
+      "manifests/discovery/cycle3/regional.json:88",
+      "docs/discovery/RESULT.md:7",
+      "docs/discovery/COMPOSITION.md:34",
+      "docs/discovery/cycle3/D02.md:24",
+      "docs/discovery/cycle3/D02.md:43",
+      "docs/discovery/cycle3/D02.md:105",
+      "literature/index.csv:794"
+    ],
+    "edges": [
+      [
+        "cause",
+        "cellular"
+      ],
+      [
+        "cellular",
+        "mediator"
+      ],
+      [
+        "mediator",
+        "molecular"
+      ],
+      [
+        "cellular",
+        "molecular"
+      ],
+      [
+        "cellular",
+        "functional"
+      ],
+      [
+        "alternative",
+        "molecular"
+      ],
+      [
+        "confounders",
+        "mediator"
+      ],
+      [
+        "confounders",
+        "molecular"
+      ]
+    ]
+  },
+  {
+    "id": "H4",
+    "title": "Can rewiring mask a decline in native cone current?",
+    "question": "Does physical rod loss recruit a cone-to-rod-bipolar route that sustains downstream responses during a decline in the same viable cones?",
+    "genes": [
+      "RHO",
+      "GNAT1",
+      "ELFN1",
+      "GNAT2"
+    ],
+    "cause": "Structural loss of rods",
+    "mediator": "New contacts from cones to rod bipolar cells",
+    "molecular": "Light-modulated glutamate signaling at those contacts",
+    "cellular": "Rod bipolar cells respond to cone input",
+    "functional": "Local output persists as native cone current falls",
+    "confounders": [
+      "Age",
+      "Adaptation",
+      "Regional reserve"
+    ],
+    "alternative": "Residual cone pathways or assisted bypass",
+    "support": "Rod bipolar rewiring after rod loss and residual cone responses in degenerating mice motivate a direct test. Pig studies report local reactivation without continuous same-cell tracking.",
+    "counter": "Residual native cones can sustain output. In Origins, coincident marker peaks failed to establish the same cells were involved. A returning field signal does not locate its source.",
+    "identifiable": "Only co-registered observations can bracket dysfunction, recovery and loss. A single failed response, RNA measurement or age supplies no irreversible or clinical threshold.",
+    "prediction": "At matched nonzero cone input, the rod bipolar route contributes to late output. Its contribution rises after rod loss and that increase exceeds the change in each signaling control.",
+    "experiment": "Track viability, segments, native current and downstream output in the same fields. Compare rod-loss, silent-rod, transmission-deficient and wild-type models with the candidate route available and selectively interrupted, assistance off.",
+    "refutation": "An equally large increase with intact silent rods, or a precise absence of additional route dependence after verified rod loss, contradicts the loss-specific prediction.",
+    "pmids": [
+      "40570846",
+      "36977418",
+      "27050517",
+      "42842903"
+    ],
+    "sources": [
+      "data/publications.csv:1164",
+      "data/publications.csv:2896",
+      "docs/origins/SCIENTIFIC_REPORT.md:79",
+      "docs/origins/CONES_TRANSITION.md:26",
+      "docs/origins/CONES_TRANSITION.md:28",
+      "docs/discovery/cycle3/HYPOTHESES.md:118",
+      "docs/phase5/continuation/CLINICAL.md:20"
+    ],
+    "edges": [
+      [
+        "cause",
+        "mediator"
+      ],
+      [
+        "mediator",
+        "molecular"
+      ],
+      [
+        "molecular",
+        "cellular"
+      ],
+      [
+        "cellular",
+        "functional"
+      ],
+      [
+        "alternative",
+        "functional"
+      ],
+      [
+        "confounders",
+        "mediator"
+      ],
+      [
+        "confounders",
+        "functional"
+      ]
+    ]
+  },
+  {
+    "id": "H5",
+    "title": "Which cells carry a recovered signal?",
+    "question": "After reducing PROX1 transfer in a mouse model, does an initially host-driven gain later depend on new Müller-derived neurons in the same region?",
+    "genes": [
+      "PROX1",
+      "PDE6B",
+      "RPE65",
+      "RPGR"
+    ],
+    "cause": "Reduced PROX1 transfer to Müller glia in rd10",
+    "mediator": "Müller descendants adopt a neuronal fate",
+    "molecular": "Mature synaptic machinery in traced descendants",
+    "cellular": "Functional transmission to the host circuit",
+    "functional": "A late local response depends on new neurons",
+    "confounders": [
+      "Stage",
+      "Baseline host reserve",
+      "Glial health"
+    ],
+    "alternative": "Protection or reactivation of existing cells",
+    "support": "Mouse PROX1 studies report lineage and functional changes. A time-dependent contribution of new neurons could be tested independently of the initial gain.",
+    "counter": "The rd10 optomotor group difference shrank by P60. In a separate human series, graft persistence did not localize functional gain. Device-assisted sensitivity and native transmission are distinct outcomes.",
+    "identifiable": "A slower decline, recovery in surviving cells, integration of endogenous or donor cells, and assisted performance require distinct evidence. A clinical effect applies to the tested population and endpoint.",
+    "prediction": "Interrupting descendant output has negligible early impact and a positive late cost locally. Local dependence increases over time and the increase exceeds the distant change. Host current remains stable during interruption.",
+    "experiment": "Compare early and late, local and distant, with masked lineage, synaptic and output measurements, reversible interruption, sham controls, no assistance and repeated host survival and response slopes.",
+    "refutation": "A precise absence of late local dependence despite verified integration and selective interruption challenges the prediction. Loss of all benefit before maturity contradicts the proposed sustained gain in that window.",
+    "pmids": [
+      "40133314",
+      "38065067",
+      "42842903",
+      "28712537",
+      "38871269"
+    ],
+    "sources": [
+      "docs/discovery/cycle3/HYPOTHESES.md:129",
+      "docs/origins/CAUSAL_MAP.md:22",
+      "docs/phase5/CLINICAL.md:21",
+      "docs/phase5/GLIA_RNA.md:71",
+      "docs/phase5/CLINICAL.md:27",
+      "docs/phase5/CLINICAL.md:29",
+      "docs/phase5/continuation/CLINICAL.md:20",
+      "docs/phase5/continuation/CLINICAL.md:32",
+      "data/evidence.csv:2",
+      "data/evidence.csv:6",
+      "data/evidence.csv:5",
+      "data/evidence.csv:7"
+    ],
+    "edges": [
+      [
+        "cause",
+        "mediator"
+      ],
+      [
+        "mediator",
+        "molecular"
+      ],
+      [
+        "molecular",
+        "cellular"
+      ],
+      [
+        "cellular",
+        "functional"
+      ],
+      [
+        "cause",
+        "alternative"
+      ],
+      [
+        "alternative",
+        "functional"
+      ],
+      [
+        "confounders",
+        "mediator"
+      ],
+      [
+        "confounders",
+        "functional"
+      ]
+    ]
+  }
+]

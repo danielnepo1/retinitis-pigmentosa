@@ -1,0 +1,1623 @@
+[
+  {
+    "id": "HRCA",
+    "question": "Can a human reference resolve cell state?",
+    "refs": [
+      "41578023"
+    ],
+    "hypotheses": [
+      "H3",
+      "H2"
+    ],
+    "genes": [
+      "EGR1",
+      "CEBPD",
+      "TREM2"
+    ],
+    "anatomy": [
+      "retina",
+      "nucleus"
+    ],
+    "pathway": "Cell identity",
+    "species": "Human",
+    "genotype": "Reference atlas",
+    "stage": "Multiple ages",
+    "method": "Integrated RNA and chromatin profiling",
+    "independent_unit": "Donor",
+    "n": "125 donors overall, 122 in RNA analysis",
+    "controls": "Regions, age and ancestry modeled",
+    "result": "Around 3.9 million profiles and over 130 types span two modalities. RNA alone comprises 3,443,077 profiles.",
+    "measure": "Profiles and cell types",
+    "uncertainty": "Descriptive, no disease effect",
+    "limits": "Includes eight earlier studies. Check donor overlap before pooling. Candidate genes are search leads, no gene effect inferred.",
+    "location": "Results and Supplementary Tables 1–3",
+    "design": "Integrated reference",
+    "transforms": "Authors’ integration, no new normalization",
+    "links": [],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "RD10",
+    "question": "Do cones respond to a rod defect before widespread cone loss?",
+    "refs": [
+      "35413909"
+    ],
+    "hypotheses": [
+      "H2",
+      "H3"
+    ],
+    "genes": [
+      "PDE6B",
+      "EGR1",
+      "CEBPD",
+      "GNAT2"
+    ],
+    "anatomy": [
+      "B",
+      "C",
+      "nucleus"
+    ],
+    "pathway": "Stress response",
+    "species": "Mouse",
+    "genotype": "rd10",
+    "stage": "P21",
+    "method": "Droplet RNA, inferred trajectory and staining",
+    "independent_unit": "Mouse, both retinas pooled",
+    "n": "2 per arm for RNA",
+    "controls": "Age-matched WT",
+    "result": "Early Egr1 and later Cebpd distinguished inferred rod states. Egr1 rose in cones and the authors reported lower Gnat2.",
+    "measure": "RNA direction",
+    "uncertainty": "No mouse-level interval extracted",
+    "limits": "Pseudotime does not track a cell. D03 and the myeloid reanalysis share GSE183206.",
+    "location": "Results, cone phototransduction and supplementary differential expression",
+    "design": "Same cohort as D03",
+    "transforms": "Author analysis, distinct from D03 labels",
+    "links": [
+      "GSE183206"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "FUEL",
+    "question": "Does binding connect rod support to cone metabolism?",
+    "refs": [
+      "25957687"
+    ],
+    "hypotheses": [
+      "H2"
+    ],
+    "genes": [
+      "NXNL1",
+      "BSG",
+      "SLC2A1"
+    ],
+    "anatomy": [
+      "B",
+      "C",
+      "membrane"
+    ],
+    "pathway": "Glucose uptake",
+    "species": "Model systems",
+    "genotype": "Experimental RP",
+    "stage": "Secondary cone loss",
+    "method": "Binding, uptake and survival assays",
+    "independent_unit": "Biological preparation or animal by assay",
+    "n": "Unresolved in abstract",
+    "controls": "Binding-deficient RdCVF variant",
+    "result": "RdCVF bound BSG1, which associated with GLUT1. The variant lost binding, uptake stimulation and protection.",
+    "measure": "Binding, uptake and survival direction",
+    "uncertainty": "Effect sizes unavailable here",
+    "limits": "An experimental requirement for this response does not apportion natural cone death. BSG RNA lacks isoform resolution here.",
+    "location": "PubMed abstract and Origins synthesis",
+    "design": "Mechanistic perturbation",
+    "transforms": "Qualitative extraction",
+    "links": [
+      "docs/origins/CONES_TRANSITION.md:9"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "TREM-RNA",
+    "question": "Is the TREM2 expression evidence independent of D03?",
+    "refs": [
+      "42288845",
+      "35413909"
+    ],
+    "hypotheses": [
+      "H2",
+      "H3"
+    ],
+    "genes": [
+      "TREM2",
+      "APOE",
+      "PDE6B"
+    ],
+    "anatomy": [
+      "G",
+      "nucleus"
+    ],
+    "pathway": "Myeloid response",
+    "species": "Mouse",
+    "genotype": "rd10",
+    "stage": "P21",
+    "method": "Reanalysis of public single-cell RNA",
+    "independent_unit": "Mouse",
+    "n": "Same 2 per arm as D03",
+    "controls": "WT and Trem2-positive versus negative cells",
+    "result": "Trem2-positive microglia showed an Apoe-associated program. The paper explicitly reused GSE183206.",
+    "measure": "Transcriptional association",
+    "uncertainty": "No new independent animals",
+    "limits": "Predicted ligand interactions and shifts in cell fractions cannot establish signaling to rods.",
+    "location": "Results, TREM2 influences myeloid cell accumulation and localization during RD",
+    "design": "Shared cohort",
+    "transforms": "Author cell strata, no pooling across papers",
+    "links": [
+      "GSE183206"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "TREM-LOSS",
+    "question": "Does loss of TREM2 worsen retinal damage?",
+    "refs": [
+      "42288845"
+    ],
+    "hypotheses": [
+      "H2"
+    ],
+    "genes": [
+      "PDE6B",
+      "TREM2",
+      "GSDMD",
+      "CASP1",
+      "IL1B"
+    ],
+    "anatomy": [
+      "G",
+      "B",
+      "membrane"
+    ],
+    "pathway": "Inflammasome",
+    "species": "Mouse",
+    "genotype": "rd10 × Trem2 loss",
+    "stage": "P20–24 and follow-up",
+    "method": "Global deficiency, protein cleavage, histology and GSDMD inhibition",
+    "independent_unit": "Mouse, assay nesting to verify",
+    "n": "P21 ONL TUNEL panel reports n=12",
+    "controls": "rd10 with intact Trem2, downstream inhibition",
+    "result": "Deficiency increased damage and cleaved caspase-1 and gasdermin D signals. Inhibiting GSDMD mitigated loss in the deficient model.",
+    "measure": "Cell damage and cleavage direction",
+    "uncertainty": "n varies across endpoints",
+    "limits": "Separate perturbations, global deletion cannot isolate resident microglia or identify cone mediation.",
+    "location": "Results, ONL TUNEL panel F and GSDMD rescue",
+    "design": "Genetic perturbation",
+    "transforms": "Directional synthesis, no pooling with the RNA arm",
+    "links": [],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "RD1",
+    "question": "Is glycolytic transcription shared across photoreceptors?",
+    "refs": [
+      "36293024"
+    ],
+    "hypotheses": [
+      "H2",
+      "H3"
+    ],
+    "genes": [
+      "PDE6B",
+      "CNGA3",
+      "CNGB3",
+      "CREB1"
+    ],
+    "anatomy": [
+      "B",
+      "C",
+      "mitochondria"
+    ],
+    "pathway": "Calcium and MAPK",
+    "species": "Mouse",
+    "genotype": "rd1",
+    "stage": "P11 / P13 / P17",
+    "method": "Single-cell RNA and immunofluorescence",
+    "independent_unit": "Mouse, pooling unresolved",
+    "n": "Methods report 3 mice and 6 retinas per age entry, 43,979 cells in 20 clusters",
+    "controls": "Congenic WT at each age",
+    "result": "At P17 glycolytic transcripts tended to rise in rods and fall in cones. Cnga3 was lower at P11 and P17. CREB1 staining did not clearly track RNA.",
+    "measure": "Direction by class and age",
+    "uncertainty": "No verified animal-level dispersion",
+    "limits": "Developing rd1 cannot replicate P21 rd10. MAPK involvement is proposed. RNA cannot quantify flux.",
+    "location": "Methods, tissue dissociation and Results Fig. 6, Supplementary Fig. S4",
+    "design": "Developmental cross sections",
+    "transforms": "Author clustering and pathway comparisons",
+    "links": [],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "PIONEER",
+    "question": "Does a device-assisted signal imply native cone recovery?",
+    "refs": [
+      "42842903"
+    ],
+    "hypotheses": [
+      "H4",
+      "H5"
+    ],
+    "genes": [],
+    "anatomy": [
+      "ganglion",
+      "membrane"
+    ],
+    "pathway": "Assisted vision",
+    "species": "Human",
+    "genotype": "RP, mixed",
+    "stage": "Advanced",
+    "method": "Open-label safety study with stimulating goggles and FST",
+    "independent_unit": "Participant",
+    "n": "10",
+    "controls": "Test eye with fellow eye patched, no randomized arm",
+    "result": "7 improved sensitivity, 6 met a retrospective 0.6 log threshold. 34 ocular events in 9 participants included one severe transient arterial occlusion.",
+    "measure": "Participants and FST log units",
+    "uncertainty": "No randomized effect estimate",
+    "limits": "Safety primary. Task performance, device dependence and native vision differ. Earlier reports from the program may overlap.",
+    "location": "Abstract, PIONEER",
+    "design": "Open-label safety",
+    "transforms": "Published totals, no joint outcomes inferred",
+    "links": [
+      "NCT03326336",
+      "docs/phase5/continuation/CLINICAL.md:20"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "RPGR",
+    "question": "Is there a controlled signal after RPGR gene therapy?",
+    "refs": [
+      "38871269"
+    ],
+    "hypotheses": [
+      "H5"
+    ],
+    "genes": [
+      "RPGR"
+    ],
+    "anatomy": [
+      "B",
+      "C",
+      "cilium"
+    ],
+    "pathway": "Functional rescue",
+    "species": "Human",
+    "genotype": "X-linked RPGR",
+    "stage": "Age ≥5, trial eligible",
+    "method": "Phase 1/2, open-label escalation and randomized expansion",
+    "independent_unit": "Participant",
+    "n": "10 escalation, 3 confirmation, 36 expansion",
+    "controls": "Immediate versus deferred in expansion",
+    "result": "Sensitivity and functional vision favored immediate treatment at week 26. Two serious events in the immediate group included retinal detachment and uveitis.",
+    "measure": "Secondary outcome direction",
+    "uncertainty": "No numeric controlled interval extracted",
+    "limits": "Safety primary. Control follow-up ended at week 26. Durability and rate of loss remain distinct.",
+    "location": "Abstract, expansion",
+    "design": "Randomized expansion",
+    "transforms": "Report at common follow-up",
+    "links": [
+      "NCT03252847"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "NAC",
+    "question": "Did sensitivity follow acuity in all cohorts?",
+    "refs": [
+      "31805012"
+    ],
+    "hypotheses": [
+      "H2",
+      "H5"
+    ],
+    "genes": [
+      "NFE2L2"
+    ],
+    "anatomy": [
+      "C",
+      "mitochondria"
+    ],
+    "pathway": "Oxidative stress",
+    "species": "Human",
+    "genotype": "RP, mixed",
+    "stage": "Moderately advanced",
+    "method": "Phase I, repeated measures over 24 weeks",
+    "independent_unit": "Participant",
+    "n": "30, 10 per cohort",
+    "controls": "Baseline within cohort, no placebo",
+    "result": "Acuity improved on average. Sensitivity improved significantly only in cohort 3 at 0.15 dB/month. No significant EZ width change. Nine related gastrointestinal events.",
+    "measure": "dB/month",
+    "uncertainty": "Cohort 3 95% CI 0.04 to 0.26",
+    "limits": "Open-label multiple outcomes, no proof of stabilization. NRF2 is a pathway lead, untested here.",
+    "location": "Abstract, results",
+    "design": "Uncontrolled functional signal",
+    "transforms": "Authors’ linear mixed models",
+    "links": [
+      "NCT03063021"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "NAC-PLAN",
+    "question": "Which endpoint would test sustained preservation?",
+    "refs": [
+      "41282901"
+    ],
+    "hypotheses": [
+      "H2",
+      "H5"
+    ],
+    "genes": [
+      "NFE2L2"
+    ],
+    "anatomy": [
+      "C",
+      "outer"
+    ],
+    "pathway": "Preservation",
+    "species": "Human",
+    "genotype": "RP, mixed",
+    "stage": "Eligible adults",
+    "method": "NAC Attack phase 3 preprint protocol",
+    "independent_unit": "Participant",
+    "n": "About 483 planned",
+    "controls": "Masked placebo, planned 2 to 1 allocation",
+    "result": "Planned primary outcome is cumulative ellipsoid zone loss over 45 months. No efficacy estimate in this publication.",
+    "measure": "Area above EZ width curve",
+    "uncertainty": "No outcome interval",
+    "limits": "A preprint protocol cannot resolve the earlier open-label signal or test NRF2 specifically.",
+    "location": "medRxiv protocol, methods",
+    "design": "Protocol only",
+    "transforms": "No analysis of outcomes",
+    "links": [
+      "NCT05537220"
+    ],
+    "level": "Protocol",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "RPE65",
+    "question": "Which functional outcome has randomized evidence?",
+    "refs": [
+      "28712537"
+    ],
+    "hypotheses": [
+      "H5"
+    ],
+    "genes": [
+      "RPE65"
+    ],
+    "anatomy": [
+      "E",
+      "C",
+      "B"
+    ],
+    "pathway": "Clinical benefit",
+    "species": "Human",
+    "genotype": "Biallelic RPE65",
+    "stage": "Viable retina, trial eligible",
+    "method": "Open-label randomized phase 3, masked mobility graders",
+    "independent_unit": "Participant",
+    "n": "31 randomized, 20 and 9 in modified ITT",
+    "controls": "Concurrent controls",
+    "result": "At one year the bilateral mobility change was 1.8 versus 0.2 light levels, a difference of 1.6.",
+    "measure": "MLMT light levels",
+    "uncertainty": "95% CI 0.72 to 2.41",
+    "limits": "Genotype-specific functional benefit. No proof of permanent arrest, replacement or a cure for all RP.",
+    "location": "Primary endpoint and abstract",
+    "design": "Randomized clinical outcome",
+    "transforms": "Published group comparison",
+    "links": [
+      "NCT00999609"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade",
+    "visits": [
+      {
+        "arm": "Original",
+        "year": 1,
+        "change": 1.8,
+        "ref": "28712537"
+      },
+      {
+        "arm": "Untreated control",
+        "year": 1,
+        "change": 0.2,
+        "ref": "28712537"
+      }
+    ]
+  },
+  {
+    "id": "MRCA",
+    "question": "Can the healthy mouse atlas validate cell abundance?",
+    "refs": [
+      "38812536"
+    ],
+    "hypotheses": [
+      "H3"
+    ],
+    "genes": [
+      "PDE6B"
+    ],
+    "anatomy": [
+      "retina",
+      "nucleus"
+    ],
+    "pathway": "Cell identity",
+    "species": "Mouse",
+    "genotype": "WT reference",
+    "stage": "P14 to 12 months in new samples",
+    "method": "Integrated single-cell RNA with enrichment",
+    "independent_unit": "Mouse",
+    "n": "Over 330,000 profiles, animal n unresolved here",
+    "controls": "Enriched and unenriched preparations",
+    "result": "The reference distinguishes 12 classes and 138 types.",
+    "measure": "Cell types",
+    "uncertainty": "Descriptive reference",
+    "limits": "Enrichment and integration change cell frequencies. No disease contrast. PDE6B is a query link only.",
+    "location": "Results and STAR Methods, SCP2560",
+    "design": "Integrated reference",
+    "transforms": "Author integration",
+    "links": [
+      "GSE254587",
+      "https://doi.org/10.5281/zenodo.10815031"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "ORG",
+    "question": "How well do organoids represent native retinal cells?",
+    "refs": [
+      "32946783"
+    ],
+    "hypotheses": [
+      "H3",
+      "H5"
+    ],
+    "genes": [
+      "RPGR"
+    ],
+    "anatomy": [
+      "retina",
+      "C",
+      "synapse"
+    ],
+    "pathway": "Cell maturity",
+    "species": "Human",
+    "genotype": "Reference and organoids",
+    "stage": "Seven in vitro time points and adult tissue",
+    "method": "Single-cell RNA and histochemistry",
+    "independent_unit": "Donor or line, cultures nested",
+    "n": "285,441 profiles, independent n unresolved here",
+    "controls": "Adult fovea and periphery",
+    "result": "Developed organoid cell profiles converged toward peripheral retinal identities.",
+    "measure": "Cell-state similarity",
+    "uncertainty": "No RP contrast",
+    "limits": "Line maturation and anatomy constrain comparisons. No RPGR treatment effect tested.",
+    "location": "Abstract and data availability",
+    "design": "Reference comparison",
+    "transforms": "Published cell-type comparisons",
+    "links": [
+      "EGAS00001004561"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "POST",
+    "question": "Can handling mimic a degenerating rod profile?",
+    "refs": [
+      "31436334"
+    ],
+    "hypotheses": [
+      "H3"
+    ],
+    "genes": [
+      "MALAT1"
+    ],
+    "anatomy": [
+      "B",
+      "nucleus"
+    ],
+    "pathway": "Postmortem stress",
+    "species": "Human",
+    "genotype": "Adult reference",
+    "stage": "Postmortem",
+    "method": "Single-cell RNA",
+    "independent_unit": "Donor",
+    "n": "3 donors, 20,009 cells",
+    "controls": "Postmortem intervals",
+    "result": "18 populations identified. Longer postmortem time accompanied lower MALAT1.",
+    "measure": "RNA direction",
+    "uncertainty": "No disease-specific interval",
+    "limits": "Time and donor effects can coincide. Distinct study from GSE137537 despite similar cell totals.",
+    "location": "PubMed abstract",
+    "design": "Reference association",
+    "transforms": "Author clustering",
+    "links": [],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "SPACE",
+    "question": "Is there regional evidence under light stress?",
+    "refs": [
+      "40251274"
+    ],
+    "hypotheses": [
+      "H2",
+      "H3"
+    ],
+    "genes": [
+      "VEGFA"
+    ],
+    "anatomy": [
+      "retina",
+      "G"
+    ],
+    "pathway": "Regional inflammation",
+    "species": "Mouse",
+    "genotype": "Photo-oxidative injury",
+    "stage": "Adult, 1 / 3 / 5 days",
+    "method": "Visium spatial transcriptomics",
+    "independent_unit": "Mouse",
+    "n": "2 per time point",
+    "controls": "Dim-reared animals",
+    "result": "Localized inflammatory expression near 800 µm superior to the optic nerve head.",
+    "measure": "µm from optic nerve head",
+    "uncertainty": "Biological duplicates",
+    "limits": "Acquired injury. Spots mix cells. No coordinate transfer to inherited RP or dissociated cells. VEGF is a proposed pathway.",
+    "location": "Results and methods, tissue sampling",
+    "design": "Spatial comparator",
+    "transforms": "Authors’ regional contrasts",
+    "links": [],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "ENGULF",
+    "question": "Can removing microglia reduce loss while TREM2 deficiency worsens it?",
+    "refs": [
+      "26139610"
+    ],
+    "hypotheses": [
+      "H2"
+    ],
+    "genes": [
+      "PDE6B"
+    ],
+    "anatomy": [
+      "G",
+      "B"
+    ],
+    "pathway": "Phagocytosis",
+    "species": "Mouse",
+    "genotype": "rd10",
+    "stage": "Around P21–22",
+    "method": "Live imaging, histology and perturbations",
+    "independent_unit": "Mouse",
+    "n": "3 per time point in initial series",
+    "controls": "WT and perturbation controls",
+    "result": "Microglia engulfed apparently living rods. Blocking phagocytosis or ablation attenuated degeneration.",
+    "measure": "Rod loss and response direction",
+    "uncertainty": "Panel-specific animal counts",
+    "limits": "Viability criteria, debris clearance, timing and the perturbation differ from loss of TREM2. Neither comparison isolates late cone death.",
+    "location": "Initial histology, live imaging and functional assays",
+    "design": "Mechanistic perturbation",
+    "transforms": "No combination of assays",
+    "links": [
+      "docs/origins/CONES_TRANSITION.md:16"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "RESIDUAL",
+    "question": "Can severely altered cones still respond?",
+    "refs": [
+      "36977418"
+    ],
+    "hypotheses": [
+      "H4",
+      "H2"
+    ],
+    "genes": [
+      "PDE6B"
+    ],
+    "anatomy": [
+      "C",
+      "inner",
+      "outer",
+      "bipolar"
+    ],
+    "pathway": "Residual response",
+    "species": "Mouse",
+    "genotype": "rd10",
+    "stage": "Advanced, second-order recordings at 8–9 weeks",
+    "method": "Patch clamp, retinal slices and arrays",
+    "independent_unit": "Mouse, recordings nested",
+    "n": "42 rd10 and 22 WT cones in pooled capacitance comparison",
+    "controls": "WT cones",
+    "result": "Some degenerating cones retained light responses. Mean capacitance was 2 versus 6 pF. Downstream responses were less sensitive.",
+    "measure": "pF, distinct from photocurrent",
+    "uncertainty": "Reported dispersions ±1 and ±2 pF, mouse n unresolved",
+    "limits": "Selected recordable cones and difficult sensitivity calibration. No longitudinal recovery rate.",
+    "location": "Results, Figs. 1–3",
+    "design": "Native electrophysiology",
+    "transforms": "Pooled descriptive comparison over ages",
+    "links": [],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "REWIRE",
+    "question": "Is loss of rod signaling sufficient for rewiring?",
+    "refs": [
+      "40570846"
+    ],
+    "hypotheses": [
+      "H4",
+      "H1"
+    ],
+    "genes": [
+      "RHO",
+      "GNAT1",
+      "ELFN1"
+    ],
+    "anatomy": [
+      "B",
+      "bipolar",
+      "C",
+      "synapse"
+    ],
+    "pathway": "Circuit compensation",
+    "species": "Mouse",
+    "genotype": "Rho null versus Gnat1 or Elfn1 null",
+    "stage": "2–3 months",
+    "method": "Rod bipolar recordings and whole-retina ERG",
+    "independent_unit": "Mouse, cells nested",
+    "n": "Independent animal count unresolved here",
+    "controls": "Nonresponsive rods and disrupted synapses in comparator models",
+    "result": "Robust cone input to rod bipolar cells occurred in Rho-null retina. Comparator lines lacked comparable reorganization.",
+    "measure": "Response direction",
+    "uncertainty": "No pooled effect estimated",
+    "limits": "Degeneration and genotype co-vary. The molecular trigger and behavior remain open.",
+    "location": "Results, Figs. 2 and 4",
+    "design": "Cross-genotype comparison",
+    "transforms": "Separate genotype contrasts",
+    "links": [],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "REVIEW",
+    "question": "Does a review add a new cohort?",
+    "refs": [
+      "38276069"
+    ],
+    "hypotheses": [
+      "H5"
+    ],
+    "genes": [
+      "RPE65"
+    ],
+    "anatomy": [
+      "retina"
+    ],
+    "pathway": "Treatment classes",
+    "species": "Multiple",
+    "genotype": "RP, mixed",
+    "stage": "Multiple",
+    "method": "Narrative review",
+    "independent_unit": "Underlying study",
+    "n": "No new sample",
+    "controls": "No common control",
+    "result": "Surveys gene therapy, antioxidants, transplantation and other approaches.",
+    "measure": "No pooled unit",
+    "uncertainty": "No new estimate",
+    "limits": "Do not count cited trials twice or infer class-wide clinical efficacy.",
+    "location": "Review scope",
+    "design": "Secondary source",
+    "transforms": "Context only",
+    "links": [],
+    "level": "Review",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "RHO-PAIRS",
+    "question": "Does delivery to the surface guarantee signaling?",
+    "refs": [
+      "30514708",
+      "42525778"
+    ],
+    "hypotheses": [
+      "H1"
+    ],
+    "genes": [
+      "RHO"
+    ],
+    "anatomy": [
+      "B",
+      "er",
+      "membrane"
+    ],
+    "pathway": "Protein quality",
+    "species": "Human RHO assays",
+    "genotype": "Missense panel",
+    "stage": "Heterologous cells",
+    "method": "Matched trafficking and yeast light reporter",
+    "independent_unit": "Substitution, positions clustered",
+    "n": "34 substitutions at 33 positions",
+    "controls": "WT and reporter background",
+    "result": "9 of 23 substitutions at or above 0.70 trafficking fell below 0.70 light response. A164V gave 0.976 and 0.01 respectively.",
+    "measure": "Distinct WT-relative assay scores",
+    "uncertainty": "Five of nine persist under the historical marginal bounds. No population interval or multiplicity adjustment.",
+    "limits": "Selected substitutions and shared positions. No native rod toxicity measure. Chen S02 remains blocked.",
+    "location": "Scott Table S2 v1 and Manian trafficking matrix",
+    "design": "Exploratory assay comparison",
+    "transforms": "Match by substitution, group by position for prediction",
+    "links": [
+      "https://doi.org/10.25386/genetics.7414109.v1",
+      "docs/phase5/continuation/RHO.md:23",
+      "docs/origins/SCIENTIFIC_REPORT.md:27",
+      "results/phase5_ext/rho/pairs.csv:6",
+      "docs/phase5/continuation/RHO.md:29"
+    ],
+    "level": "F2",
+    "review": "Exploratory, no external validation"
+  },
+  {
+    "id": "P23H",
+    "question": "Can increased delivery accompany worse function?",
+    "refs": [
+      "28065882"
+    ],
+    "hypotheses": [
+      "H1"
+    ],
+    "genes": [
+      "RHO"
+    ],
+    "anatomy": [
+      "B",
+      "er",
+      "outer"
+    ],
+    "pathway": "Protein quality",
+    "species": "Rat",
+    "genotype": "P23H-1",
+    "stage": "P21–36",
+    "method": "AMPK perturbation, trafficking and scotopic ERG",
+    "independent_unit": "Animal",
+    "n": "Fig. 3 reports 16 versus 14 biological replicates for ERG",
+    "controls": "Vehicle",
+    "result": "Improved transport in the study coexisted with poorer photoreceptor function and increased cell death.",
+    "measure": "ERG and damage direction",
+    "uncertainty": "Assay-specific replicates",
+    "limits": "Proteostasis and energy signaling may both change. Distinct preparations preclude a quantitative mediation claim.",
+    "location": "Fig. 3 and trafficking results",
+    "design": "Perturbation counterexample",
+    "transforms": "No pooling of cell and animal assays",
+    "links": [],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "F45L",
+    "question": "Is a dimerization hypothesis sufficient to predict loss?",
+    "refs": [
+      "36823167"
+    ],
+    "hypotheses": [
+      "H1"
+    ],
+    "genes": [
+      "RHO"
+    ],
+    "anatomy": [
+      "B",
+      "outer"
+    ],
+    "pathway": "Phototransduction",
+    "species": "Mouse",
+    "genotype": "Rho F45L",
+    "stage": "3–9 months",
+    "method": "Morphology, rod signaling and dark adaptation",
+    "independent_unit": "Mouse",
+    "n": "Morphology at 3, 6, 9 months, 5/4/5 mutant and 4 WT per age",
+    "controls": "WT",
+    "result": "Rod responses and recovery were comparable to WT, without marked progressive loss through nine months.",
+    "measure": "Functional and structural direction",
+    "uncertainty": "No equivalence margin",
+    "limits": "Dimerization in vivo unmeasured. Early local differences cannot be projected to late progression.",
+    "location": "Figures 2–4 and recovery",
+    "design": "Variant counterexample",
+    "transforms": "Within-model comparisons only",
+    "links": [
+      "docs/origins/SCIENTIFIC_REPORT.md:35"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "OCT-980",
+    "question": "Is a functional OCT-980 effect established?",
+    "refs": [
+      "NCT07408232"
+    ],
+    "hypotheses": [
+      "H1",
+      "H5"
+    ],
+    "genes": [
+      "RHO"
+    ],
+    "anatomy": [
+      "B",
+      "er"
+    ],
+    "pathway": "Protein quality",
+    "species": "Human",
+    "genotype": "RHO-adRP",
+    "stage": "Phase 1b/2",
+    "method": "Nonrandomized open-label registry",
+    "independent_unit": "Participant",
+    "n": "18 estimated in record",
+    "controls": "Sequential groups, no randomized comparator",
+    "result": "Safety and tolerability are primary. No posted results in the checked version. The substitution-level matrix remains unavailable to the project.",
+    "measure": "No outcome estimate",
+    "uncertainty": "No posted interval",
+    "limits": "Recruitment and a trafficking map do not quantify benefit. This is unrelated to optical coherence tomography.",
+    "location": "ClinicalTrials.gov, 2026-12-17 update",
+    "design": "Registry only",
+    "transforms": "No estimates from colors",
+    "links": [
+      "docs/phase5/continuation/PENDING_ACCESS.md:11"
+    ],
+    "level": "Protocol",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "D01",
+    "question": "Can a bulk imbalance predict another genotype?",
+    "refs": [
+      "34193554",
+      "42757827"
+    ],
+    "hypotheses": [
+      "H3",
+      "H1"
+    ],
+    "genes": [
+      "RHO",
+      "PDE6B",
+      "GNAT1",
+      "GNAT2",
+      "CNGA1",
+      "CNGA3",
+      "PDE6A",
+      "PDE6C"
+    ],
+    "anatomy": [
+      "B",
+      "C",
+      "retina"
+    ],
+    "pathway": "Cross-model transfer",
+    "species": "Mouse",
+    "genotype": "rd10 → P23H",
+    "stage": "P24 → P18",
+    "method": "Bulk retina, direct transfer versus zero",
+    "independent_unit": "Library, no animal or litter key",
+    "n": "Training 3 vs 2, test 6 vs 5",
+    "controls": "WT within each study and zero forecast",
+    "result": "REFUTED. Predicted −2.2913, observed −0.2759. Absolute error 2.0154 versus 0.2759 for zero.",
+    "measure": "log₂ rod minus cone shift",
+    "uncertainty": "Observed nominal library bootstrap 95% interval −0.3564 to −0.1941",
+    "limits": "Age, model, processing and composition confounded. A sign match missed the magnitude.",
+    "location": "Discovery D01 held comparison",
+    "design": "Retrospective prediction",
+    "transforms": "Panel log balance, mutant minus age-matched WT",
+    "links": [
+      "GSE169527",
+      "GSE334684",
+      "docs/discovery/RESULT.md:3",
+      "manifests/discovery/result.json:1"
+    ],
+    "level": "F2",
+    "review": "Exploratory, no external validation"
+  },
+  {
+    "id": "D03",
+    "question": "Does the larger relative RNA shift stay in the same class?",
+    "refs": [
+      "35413909"
+    ],
+    "hypotheses": [
+      "H3",
+      "H2"
+    ],
+    "genes": [
+      "PDE6B",
+      "GNAT1",
+      "GNAT2",
+      "CNGA1",
+      "CNGA3",
+      "PDE6A",
+      "PDE6C"
+    ],
+    "anatomy": [
+      "B",
+      "C",
+      "outer"
+    ],
+    "pathway": "Phototransduction",
+    "species": "Mouse",
+    "genotype": "rd10",
+    "stage": "P21",
+    "method": "Dissociated photoreceptor RNA, marker-rule sensitivity",
+    "independent_unit": "Mouse with paired retinas pooled",
+    "n": "2 per arm, same four throughout",
+    "controls": "WT, alternative labels and agreement",
+    "result": "Rod minus cone shifted from −0.3463 to +0.2932 under alternate calls. Gnat2 selectivity remained negative in evaluable subsets.",
+    "measure": "log₂ relative RNA shift",
+    "uncertainty": "Strict and veto cone selections lack coverage, no population interval",
+    "limits": "No pre-aggregation empties or independent identities. Captures are not population counts. Same D03 material as the myeloid RNA arm.",
+    "location": "Cycle 3, D03-E1 to E4",
+    "design": "Selection sensitivity",
+    "transforms": "Pseudobulk by mouse and class, equal mouse weights",
+    "links": [
+      "GSE183206",
+      "docs/discovery/CYCLE3.md:33",
+      "manifests/discovery/cycle3/singlecell.json:1"
+    ],
+    "level": "F2",
+    "review": "Exploratory, no external validation"
+  },
+  {
+    "id": "OBS-D03-1",
+    "question": "Which ratio changes when primary mixed calls enter?",
+    "refs": [
+      "35413909"
+    ],
+    "hypotheses": [
+      "H3",
+      "H2"
+    ],
+    "genes": [
+      "GNAT2",
+      "CNGA3",
+      "PDE6C",
+      "PDE6B"
+    ],
+    "anatomy": [
+      "C",
+      "outer"
+    ],
+    "pathway": "Comparator sensitivity",
+    "species": "Mouse",
+    "genotype": "rd10",
+    "stage": "P21",
+    "method": "Factorial analysis of released E4 contrasts",
+    "independent_unit": "Mouse, overlapping calls",
+    "n": "2 per arm, eight overlapping selections",
+    "controls": "WT, paired additions with alternate rods fixed",
+    "result": "Adding mixed calls reverses Cnga3 versus Pde6c in each matched comparison. Gnat2 stays below both with every convex weighting of their log shifts.",
+    "measure": "log₂ difference of shifts",
+    "uncertainty": "Minimum Gnat2 gap 0.7683. A per-gene shift error of 0.05364 can erase a comparator sign.",
+    "limits": "Deterministic sensitivity, no calibrated bias or animal interval. Selection, ambient RNA or doublets can change the ratio.",
+    "location": "OBS-D03-1, aggregate rows and paired additions",
+    "design": "Post hoc arithmetic",
+    "transforms": "Subtract released shifts, enumerate all corners and extreme comparator weights",
+    "links": [
+      "GSE183206",
+      "manifests/discovery/cycle3/subsets.json:11",
+      "retina_discovery/observatory_analysis.py:1"
+    ],
+    "level": "F2",
+    "review": "Exploratory, no external validation"
+  },
+  {
+    "id": "OBS-D04-1",
+    "question": "Can fixed reference mixtures reproduce the comparator pattern?",
+    "refs": [
+      "36454759",
+      "35413909"
+    ],
+    "hypotheses": [
+      "H3",
+      "H2"
+    ],
+    "genes": [
+      "GNAT2",
+      "CNGA3",
+      "PDE6C"
+    ],
+    "anatomy": [
+      "C",
+      "outer"
+    ],
+    "pathway": "Subtype mixture",
+    "species": "Mouse",
+    "genotype": "Reporter control",
+    "stage": "P21",
+    "method": "SMART-Seq control cone profiles and E4 contrasts",
+    "independent_unit": "Mouse assignments unavailable in reference",
+    "n": "24 inferior and 24 superior cells",
+    "controls": "Two regional or four opsin strata",
+    "result": "Four-stratum Cnga3 to Pde6c span 0.6546 covers the 0.2674 required range. Gnat2 pairwise spans fall short of every E4 magnitude.",
+    "measure": "log₂ ratio span",
+    "uncertainty": "Leave-one-stratum checks, no animal-level interval",
+    "limits": "Each ratio is tested separately. No joint fit, registration, calibration, disease bound or independent replication.",
+    "location": "OBS-D04-1 fixed-profile geometry",
+    "design": "Exposed reference",
+    "transforms": "Mixtures in linear CPM before log ratios",
+    "links": [
+      "GSE203481",
+      "docs/discovery/cycle3/REGIONAL.md:3",
+      "manifests/discovery/cycle3/regional.json:1"
+    ],
+    "level": "F2",
+    "review": "Exploratory, no external validation"
+  },
+  {
+    "id": "OBS-D02-1",
+    "question": "Can two imperfect assays identify regulation?",
+    "refs": [
+      "34193554",
+      "42757827"
+    ],
+    "hypotheses": [
+      "H3"
+    ],
+    "genes": [
+      "GNAT1",
+      "GNAT2",
+      "PDE6B"
+    ],
+    "anatomy": [
+      "B",
+      "C",
+      "retina"
+    ],
+    "pathway": "Capture bias",
+    "species": "Synthetic",
+    "genotype": "None",
+    "stage": "No biological time",
+    "method": "Bounded shared-bias model",
+    "independent_unit": "None",
+    "n": "Zero animals",
+    "controls": "Null, pure bias, identical and inconsistent channels",
+    "result": "With bias loading at most 0.5 and zero offset, the class residual excludes zero but the within-stratum component can reach zero.",
+    "measure": "Synthetic log₂ contrast",
+    "uncertainty": "Simultaneous assumed errors ±1/16 on H and X and ±1/8 mixture",
+    "limits": "Parameters chosen for design only. D02 biology BLOCKED. Papers motivate the bulk question and supply no simulated values.",
+    "location": "OBS-D02-1 fixture",
+    "design": "Deterministic simulation",
+    "transforms": "Vary bias loading, offset and mixture with exact fractions",
+    "links": [
+      "docs/discovery/cycle3/D02.md:13",
+      "retina_discovery/observatory_analysis.py:1"
+    ],
+    "level": "F1",
+    "review": "Exploratory, no external validation"
+  },
+  {
+    "id": "HUMAN-RNA",
+    "question": "Does total NXNL1 RNA identify the source of secreted support?",
+    "refs": [
+      "31653841",
+      "32555229"
+    ],
+    "hypotheses": [
+      "H2",
+      "H3"
+    ],
+    "genes": [
+      "NXNL1",
+      "BSG",
+      "SLC2A1",
+      "RHO",
+      "TREM2",
+      "PDE6C",
+      "PDE6B",
+      "RPGR",
+      "PROX1",
+      "NFE2L2",
+      "MTOR",
+      "TXNIP",
+      "RPE65"
+    ],
+    "anatomy": [
+      "B",
+      "C",
+      "retina"
+    ],
+    "pathway": "Cell identity",
+    "species": "Human",
+    "genotype": "Healthy reference",
+    "stage": "Adult",
+    "method": "Dissociated single-cell RNA",
+    "independent_unit": "Donor per class",
+    "n": "A 3, B 7 rods and 6 cones",
+    "controls": "Separate atlas and class summaries",
+    "result": "NXNL1 median rod versus cone CPM was 209.37 versus 105.08 in A and 57.48 versus 120.58 in B. The order reverses.",
+    "measure": "Median donor CPM",
+    "uncertainty": "Interquartile ranges by class in expression map",
+    "limits": "No isoform or protein specificity. Regions, ambient RNA and class composition differ. Check atlas reuse before integration.",
+    "location": "GSE137537 A and GSE148077 B",
+    "design": "Reference comparison",
+    "transforms": "Class pseudobulk by donor then medians, combined regions",
+    "links": [
+      "GSE137537",
+      "GSE148077",
+      "gene-expression/README.md:7",
+      "gene-expression/expression.csv:1"
+    ],
+    "level": "F2",
+    "review": "Exploratory, no external validation"
+  },
+  {
+    "id": "VHL",
+    "question": "Does improved photopic ERG identify a carbon shuttle?",
+    "refs": [
+      "39932789"
+    ],
+    "hypotheses": [
+      "H2",
+      "H4"
+    ],
+    "genes": [
+      "VHL",
+      "PDE6B"
+    ],
+    "anatomy": [
+      "B",
+      "C",
+      "E",
+      "mitochondria"
+    ],
+    "pathway": "Carbon exchange",
+    "species": "Mouse",
+    "genotype": "Pde6b H620Q ± rod Vhl loss",
+    "stage": "4 / 6 / 8 weeks",
+    "method": "Photopic ERG and separate tracer preparations",
+    "independent_unit": "Mouse for ERG",
+    "n": "8 vs 8, 8 vs 8, 6 vs 8",
+    "controls": "Pde6b controls, ambiguous handling label",
+    "result": "Age-specific photopic differences were +40.8, +60.4 and +49.5 µV. Labeling of 3PG diverged across tissues, lactate did not consistently follow.",
+    "measure": "µV",
+    "uncertainty": "Only week 6 excludes zero after three-age Bonferroni correction, interval 11.83 to 108.91",
+    "limits": "No secure animal link across ages or tissues. Rod preservation, induction and downstream transmission can contribute.",
+    "location": "Figures 1 and 4 source data and Origins P3–4",
+    "design": "Retrospective aggregate comparison",
+    "transforms": "Equal mouse weights for ERG, age-specific Welch intervals",
+    "links": [
+      "https://www.jci.org/articles/view/185796/sd/3",
+      "docs/origins/SCIENTIFIC_REPORT.md:45"
+    ],
+    "level": "F2",
+    "review": "Exploratory, no external validation"
+  },
+  {
+    "id": "OXYGEN",
+    "question": "Could oxygen exposure explain part of late loss?",
+    "refs": [
+      "36736930"
+    ],
+    "hypotheses": [
+      "H2"
+    ],
+    "genes": [
+      "PDE6B"
+    ],
+    "anatomy": [
+      "C",
+      "mitochondria"
+    ],
+    "pathway": "Oxidative stress",
+    "species": "Mouse",
+    "genotype": "rd10",
+    "stage": "P35 to P50 / P65",
+    "method": "Systemic oxygen contrast, photopic ERG and oxidation markers",
+    "independent_unit": "Mouse",
+    "n": "20 vs 20 at P50, 17 vs 22 at P65",
+    "controls": "Ambient oxygen",
+    "result": "Larger photopic b-waves, more inferior S cones and lower oxidative signals were reported.",
+    "measure": "ERG direction",
+    "uncertainty": "Fig. 1 at intensity 1.00, nominal p=0.0143 and 0.0008",
+    "limits": "Systemic exposure and separate assays. No quantitative apportionment of the local pathway.",
+    "location": "Figures 1–3 and Origins review",
+    "design": "Preclinical perturbation",
+    "transforms": "Authors’ time-specific tests",
+    "links": [
+      "docs/origins/CONES_TRANSITION.md:13"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "DUAL",
+    "question": "Are short and long isoform effects separable?",
+    "refs": [
+      "41769936"
+    ],
+    "hypotheses": [
+      "H2",
+      "H5"
+    ],
+    "genes": [
+      "NXNL1",
+      "PDE6B"
+    ],
+    "anatomy": [
+      "C",
+      "outer"
+    ],
+    "pathway": "Fuel and redox",
+    "species": "Mouse",
+    "genotype": "rd10",
+    "stage": "P53/54",
+    "method": "Cone density, tracking and separate lipid measurements",
+    "independent_unit": "Mouse, reported counts by eye",
+    "n": "9 dual, 14 sham, 7 GFP eyes",
+    "controls": "Sham, GFP, short isoform in separate comparison",
+    "result": "Dual group mean 6,399 versus 5,504 sham and 4,799 GFP cones/mm². A short-only count contrast was nonsignificant.",
+    "measure": "Cones/mm²",
+    "uncertainty": "Fig. 4G plots SEM",
+    "limits": "Different pools and conditions for oxidation. A count difference cannot identify redox mediation or human benefit.",
+    "location": "Fig. 4D–G and S3C",
+    "design": "Preclinical comparison",
+    "transforms": "Group means retained separately",
+    "links": [
+      "docs/origins/CONES_TRANSITION.md:14"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "MTOR",
+    "question": "Can survival coexist with low function?",
+    "refs": [
+      "25798619"
+    ],
+    "hypotheses": [
+      "H2"
+    ],
+    "genes": [
+      "MTOR",
+      "TSC1",
+      "RPTOR",
+      "PDE6B"
+    ],
+    "anatomy": [
+      "C",
+      "mitochondria"
+    ],
+    "pathway": "Metabolic support",
+    "species": "Mouse",
+    "genotype": "rd1",
+    "stage": "P21 to 8 months",
+    "method": "Cone-specific perturbation with functional and survival assays",
+    "independent_unit": "Animal, pooling varies",
+    "n": "NADPH had 3 pools of 3 retinas, independent ERG n unresolved here",
+    "controls": "Raptor co-deletion and WT",
+    "result": "Extended survival coexisted with photopic ERG near 20% of WT at two months. Co-deletion removed protection.",
+    "measure": "Percent of WT",
+    "uncertainty": "Approximate functional level",
+    "limits": "Whole-retina pools do not identify cone-specific redox state.",
+    "location": "Figures 4–5 via Origins, abstract checked",
+    "design": "Mechanistic perturbation",
+    "transforms": "Reported relative function",
+    "links": [
+      "docs/origins/CONES_TRANSITION.md:10"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "NRF2",
+    "question": "Can redox protection originate outside cones?",
+    "refs": [
+      "33491671"
+    ],
+    "hypotheses": [
+      "H2"
+    ],
+    "genes": [
+      "NFE2L2"
+    ],
+    "anatomy": [
+      "E",
+      "C"
+    ],
+    "pathway": "Antioxidant defense",
+    "species": "Mouse",
+    "genotype": "Retinal degeneration models",
+    "stage": "Stage unresolved in abstract",
+    "method": "RPE-restricted expression, microscopy and transcriptome",
+    "independent_unit": "Mouse",
+    "n": "Unresolved in abstract",
+    "controls": "Degenerating controls",
+    "result": "RPE morphology and cone layer integrity were preserved with a slight acuity improvement.",
+    "measure": "Outcome direction",
+    "uncertainty": "No numerical interval extracted",
+    "limits": "Does not partition cell-autonomous cone effects or establish the pathway for NAC.",
+    "location": "PubMed abstract",
+    "design": "Preclinical perturbation",
+    "transforms": "Qualitative extraction",
+    "links": [],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "PIG",
+    "question": "Does structural loss preclude a native response?",
+    "refs": [
+      "27050517"
+    ],
+    "hypotheses": [
+      "H4",
+      "H2"
+    ],
+    "genes": [
+      "RHO",
+      "TXNIP"
+    ],
+    "anatomy": [
+      "C",
+      "inner",
+      "outer",
+      "E"
+    ],
+    "pathway": "Functional reactivation",
+    "species": "Pig",
+    "genotype": "RHO P23H",
+    "stage": "P45 versus P130",
+    "method": "Regional histology and multifocal ERG",
+    "independent_unit": "Pig, paired eyes",
+    "n": "Fig. 5B n=4, no paired trajectory",
+    "controls": "Contralateral vehicle",
+    "result": "At P45 outer segments reappeared with a local response. A later failure at P130 was reported without shown data.",
+    "measure": "Local response direction",
+    "uncertainty": "Histology SD shown, no same-cell interval",
+    "limits": "Changing the intervention changed the late result. No universal cutoff. Regional rescue is distinct from new cells.",
+    "location": "Figures 4–5 and text",
+    "design": "Stage comparison",
+    "transforms": "Separate stage summaries",
+    "links": [
+      "docs/origins/CONES_TRANSITION.md:26"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "PROX1",
+    "question": "Does an early acuity advantage identify new neurons?",
+    "refs": [
+      "40133314"
+    ],
+    "hypotheses": [
+      "H5",
+      "H4"
+    ],
+    "genes": [
+      "PROX1",
+      "PDE6B"
+    ],
+    "anatomy": [
+      "U",
+      "nucleus"
+    ],
+    "pathway": "Regeneration",
+    "species": "Mouse",
+    "genotype": "rd10",
+    "stage": "P25–60",
+    "method": "Protein transfer study, aggregated optomotor acuity",
+    "independent_unit": "Mouse, litter clustering and repeated rows unresolved",
+    "n": "Legend n=8 and 5 litters, 4–26 entries per arm and age",
+    "controls": "Control arm at each age",
+    "result": "Anti-Prox1 minus control fell from +0.1223 at P35 to +0.0017 at P60. Protein transfer and glial RNA differ.",
+    "measure": "Acuity threshold, spreadsheet scale",
+    "uncertainty": "No valid paired interval",
+    "limits": "Preservation, altered support and new functional neurons remain alternatives. Time points are group summaries.",
+    "location": "Lee Fig. 7i, supplied workbook",
+    "design": "Retrospective summary",
+    "transforms": "Subtract age-specific arm means without fitting a trajectory",
+    "links": [
+      "docs/phase5/GLIA_RNA.md:71",
+      "results/phase5/glia/prox1_acuity.csv:2"
+    ],
+    "level": "F2",
+    "review": "Exploratory, no external validation"
+  },
+  {
+    "id": "IDUA",
+    "question": "Is residual enzyme activity compatible with retinal disease?",
+    "refs": [
+      "42838055"
+    ],
+    "hypotheses": [
+      "H5",
+      "H1"
+    ],
+    "genes": [
+      "IDUA"
+    ],
+    "anatomy": [
+      "retina",
+      "lysosome"
+    ],
+    "pathway": "Lysosomal function",
+    "species": "Human",
+    "genotype": "Biallelic hypomorphic IDUA",
+    "stage": "Retinal-predominant presentation",
+    "method": "Family series, enzyme activity and splicing",
+    "independent_unit": "Family",
+    "n": "14 individuals in 12 families, 9 tested for leukocyte activity",
+    "controls": "Variant-specific reference assays",
+    "result": "Leukocyte activity was reduced but detectable. Arg100Gly had near-normal coding-construct activity yet only about 1–2% correctly spliced transcript in the reported assay.",
+    "measure": "Fraction of transcript",
+    "uncertainty": "Selected families, no population interval",
+    "limits": "No treatment response or retinal threshold. Leukocytes cannot localize retinal injury. The link to H1 is an assay analogy only.",
+    "location": "Lin et al., abstract and variant analysis",
+    "design": "Human association",
+    "transforms": "Aggregate extraction",
+    "links": [
+      "docs/phase5/continuation/LYSOSOMES.md:28"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "IDUA-RPE",
+    "question": "Is a regional IDUA gradient robust to the inclusion rule?",
+    "refs": [
+      "36775060"
+    ],
+    "hypotheses": [
+      "H3",
+      "H5"
+    ],
+    "genes": [
+      "IDUA",
+      "RPE65",
+      "RHO"
+    ],
+    "anatomy": [
+      "E",
+      "nucleus",
+      "lysosome"
+    ],
+    "pathway": "Regional sampling",
+    "species": "Human",
+    "genotype": "Healthy RPE",
+    "stage": "Adult reference",
+    "method": "Paired regional nuclear RNA",
+    "independent_unit": "Donor",
+    "n": "4 pairs at 20 nuclei, 3 at 50",
+    "controls": "Submacular versus temporal periphery and identity markers",
+    "result": "IDUA detected in both regions in 2 of 4 donors. Median contrast reversed from −2.585 to +0.824 with a higher nucleus floor.",
+    "measure": "log₂[(submacular CPM + 1)/(peripheral CPM + 1)]",
+    "uncertainty": "Two of four positive contrasts, two negative at first floor",
+    "limits": "Pair membership changes. Rare detection and possible retinal RNA carryover preclude a regional mechanism.",
+    "location": "GSE220155, phase 5 continuation",
+    "design": "Selection sensitivity",
+    "transforms": "Median of paired regional log ratios",
+    "links": [
+      "GSE220155",
+      "docs/phase5/continuation/LYSOSOMES.md:18",
+      "results/phase5_ext/lysosome/contrasts.csv:2"
+    ],
+    "level": "F2",
+    "review": "Exploratory, no external validation"
+  },
+  {
+    "id": "GRAFT",
+    "question": "Does graft survival prove functional integration?",
+    "refs": [
+      "38065067"
+    ],
+    "hypotheses": [
+      "H5"
+    ],
+    "genes": [],
+    "anatomy": [
+      "retina",
+      "C"
+    ],
+    "pathway": "Cell replacement",
+    "species": "Human",
+    "genotype": "Advanced RP",
+    "stage": "Two-year follow-up",
+    "method": "Organoid sheet transplantation",
+    "independent_unit": "Participant",
+    "n": "2",
+    "controls": "Untreated fellow eye, no randomized comparator",
+    "result": "Grafts survived two years and local thickness increased. No serious adverse events reported in this series.",
+    "measure": "Survival and anatomical direction",
+    "uncertainty": "No controlled functional interval",
+    "limits": "Graft persistence does not establish synaptic integration, native regeneration or clinical efficacy.",
+    "location": "Abstract, jRCTa050200027",
+    "design": "Early safety series",
+    "transforms": "Aggregate outcomes only",
+    "links": [
+      "docs/phase5/continuation/CLINICAL.md:11",
+      "https://doi.org/10.17632/963bbxfx9s.1",
+      "docs/phase5/CLINICAL.md:27"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade"
+  },
+  {
+    "id": "RPE65-FU",
+    "question": "Was functional benefit observed after the control period?",
+    "refs": [
+      "33798654",
+      "28712537"
+    ],
+    "hypotheses": [
+      "H5",
+      "H4"
+    ],
+    "genes": [
+      "RPE65"
+    ],
+    "anatomy": [
+      "E",
+      "B",
+      "C"
+    ],
+    "pathway": "Longitudinal follow-up",
+    "species": "Human",
+    "genotype": "Biallelic RPE65",
+    "stage": "3–4 years after intervention",
+    "method": "Same phase 3 cohort with delayed intervention",
+    "independent_unit": "Participant, repeated follow-up",
+    "n": "Original 31 randomized, visit-specific denominators unresolved here",
+    "controls": "Delayed arm treated after year 1",
+    "result": "Mean bilateral mobility change from injection baseline was +1.7 in the original group at year 4 and +2.4 in the delayed group at year 3.",
+    "measure": "MLMT light levels",
+    "uncertainty": "No interval extracted for later visits",
+    "limits": "No concurrent untreated comparator after year 1. Different durations and baselines. No estimated rate of arrest.",
+    "location": "Published 3–4 year follow-up abstract",
+    "design": "Longitudinal follow-up",
+    "transforms": "Published mean change by arm and time",
+    "links": [
+      "NCT00999609"
+    ],
+    "level": "Literature",
+    "review": "Source checked, no project grade",
+    "visits": [
+      {
+        "arm": "Original",
+        "year": 4,
+        "change": 1.7,
+        "ref": "33798654"
+      },
+      {
+        "arm": "Delayed",
+        "year": 3,
+        "change": 2.4,
+        "ref": "33798654"
+      }
+    ]
+  }
+]

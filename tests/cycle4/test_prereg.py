@@ -11,11 +11,13 @@ from retina_discovery.c4_common import G4, G6, LOCKS, locked
 
 class Receipt(TestCase):
     def test_overlay_preserves_cycle_three_and_only_covers_reviewed_paths(self):
-        previous, current = revision.cycle_three_edition(), revision.updates()
+        previous, current = revision.cycle_three_edition(), revision.cycle_four_edition()
         self.assertEqual(current.keys() - previous.keys(), revision.C4_ADD)
         self.assertEqual({name for name in previous if current[name] != previous[name]}, revision.C4_REPLACE)
+        active = revision.updates()
         for name in revision.C4_ADD | revision.C4_REPLACE:
-            self.assertEqual(sha256((revision.ROOT / name).read_bytes()).hexdigest(), current[name])
+            expected = active[name] if name in revision.OBS_REPLACE else current[name]
+            self.assertEqual(sha256((revision.ROOT / name).read_bytes()).hexdigest(), expected)
         lines = (revision.DATA / "cycle4.sha256").read_text().splitlines()
         for invalid in (lines[:-1], lines+lines[:1], ["x"+lines[0][1:], *lines[1:]]):
             with self.assertRaises(ValueError):

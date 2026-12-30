@@ -1,0 +1,610 @@
+{
+  "base": "5182aff38d3d1c1f57e6bda351d10bae39f06864",
+  "clinical_n": 0,
+  "command": "python -m retina_discovery.observatory_analysis",
+  "d02": {
+    "clinical_n": 0,
+    "controls": {
+      "null_R": [
+        -0.1875,
+        0.1875
+      ],
+      "pure_bias_R": [
+        -0.5625,
+        0.1875
+      ],
+      "shared_discordant": "incompatible",
+      "shared_equal": "unbounded"
+    },
+    "eligible": false,
+    "error": 0.0625,
+    "exact_witnesses": [
+      {
+        "B": -0.5,
+        "R": -0.5,
+        "loading": 0.25
+      },
+      {
+        "B": -1,
+        "R": 0,
+        "loading": 0.625
+      }
+    ],
+    "falsifier": "Under exact shared bias with no offset, a gap above twice the error bound contradicts the model. It cannot identify R.",
+    "h": -1.0,
+    "id": "OBS-D02-1",
+    "lambda_tie": 0.5294117647058824,
+    "lambda_tie_u": 0.4666666666666667,
+    "level": "F1",
+    "limits": "All bounds are hypothetical. No empirical calibration, margin or biological decision. In a future design, link counts and both assays within mouse and region.",
+    "mixture_radius": 0.125,
+    "model": "H = R + B + error. X = R + lambda * B + offset + error. R = U + mixture. Each bound is simultaneous, with 0 <= lambda <= lambda_max.",
+    "offset_tie": 0.03125,
+    "scenarios": [
+      {
+        "R": [
+          -0.6875,
+          -0.5625
+        ],
+        "U": [
+          -0.8125,
+          -0.4375
+        ],
+        "lambda_max": 0.0,
+        "offset": 0.0
+      },
+      {
+        "R": [
+          -0.6875,
+          -0.3958333333333333
+        ],
+        "U": [
+          -0.8125,
+          -0.2708333333333333
+        ],
+        "lambda_max": 0.25,
+        "offset": 0.0
+      },
+      {
+        "R": [
+          -0.6875,
+          -0.0625
+        ],
+        "U": [
+          -0.8125,
+          0.0625
+        ],
+        "lambda_max": 0.5,
+        "offset": 0.0
+      },
+      {
+        "R": [
+          -0.6875,
+          0.0
+        ],
+        "U": [
+          -0.8125,
+          0.125
+        ],
+        "lambda_max": 0.5294117647058824,
+        "offset": 0.0
+      },
+      {
+        "R": [
+          -0.6875,
+          0.9375
+        ],
+        "U": [
+          -0.8125,
+          1.0625
+        ],
+        "lambda_max": 0.75,
+        "offset": 0.0
+      },
+      {
+        "R": [
+          -0.71875,
+          0.0
+        ],
+        "U": [
+          -0.84375,
+          0.125
+        ],
+        "lambda_max": 0.5,
+        "offset": 0.03125
+      },
+      {
+        "R": [
+          -0.75,
+          0.0625
+        ],
+        "U": [
+          -0.875,
+          0.1875
+        ],
+        "lambda_max": 0.5,
+        "offset": 0.0625
+      }
+    ],
+    "status": "BLOCKED",
+    "unit": "Synthetic group log2 contrast. No animals.",
+    "x": -0.625
+  },
+  "d03": {
+    "assumption": "First possible tie under simultaneous absolute errors per gene shift. For D, include error in the shared rod panel. No sampling coverage.",
+    "attribution": [
+      {
+        "CP": -0.012063701900912735,
+        "D": 0.2549784716952015,
+        "GC": 0.03485317495867409,
+        "GP": 0.022789473057761356,
+        "S": 0.028821324008217724,
+        "category": "unassigned"
+      },
+      {
+        "CP": -0.25324382962400566,
+        "D": 0.1160820934798573,
+        "GC": 0.23471885554254643,
+        "GP": -0.018524974081459256,
+        "S": 0.10809694073054359,
+        "category": "mixed"
+      },
+      {
+        "CP": 0.0021781122534491417,
+        "D": 0.0797013225525645,
+        "GC": -0.000776621582995111,
+        "GP": 0.0014014906704540309,
+        "S": 0.0003124345437294599,
+        "category": "rod"
+      }
+    ],
+    "clinical_n": 0,
+    "eligible": false,
+    "factorial": [
+      {
+        "CP": -0.014698627440470347,
+        "D": 0.37293640594083755,
+        "GC": 0.04279484278905166,
+        "GP": 0.02809621534858131,
+        "S": 0.035445529068816484,
+        "added": [
+          "unassigned"
+        ]
+      },
+      {
+        "CP": -0.2555878898475994,
+        "D": 0.1895050129832958,
+        "GC": 0.2412589250014472,
+        "GP": -0.014328964846152203,
+        "S": 0.11346498007764749,
+        "added": [
+          "mixed"
+        ]
+      },
+      {
+        "CP": 0.0020847363144920195,
+        "D": 0.17182004959588382,
+        "GC": 0.0015651409436543418,
+        "GP": 0.003649877258146361,
+        "S": 0.0026075091009003515,
+        "added": [
+          "rod"
+        ]
+      },
+      {
+        "CP": 0.004958719112359233,
+        "D": -0.1243559770995416,
+        "GC": -0.012826355884467233,
+        "GP": -0.007867636772108,
+        "S": -0.010346996328287617,
+        "added": [
+          "unassigned",
+          "mixed"
+        ]
+      },
+      {
+        "CP": 0.0004573505430860436,
+        "D": -0.16174759217930323,
+        "GC": -0.0044297420199646,
+        "GP": -0.003972391476878556,
+        "S": -0.004201066748421578,
+        "added": [
+          "unassigned",
+          "rod"
+        ]
+      },
+      {
+        "CP": -0.00012438008884174678,
+        "D": -0.0726775626949081,
+        "GC": -0.0016265452770110045,
+        "GP": -0.0017509253658527513,
+        "S": -0.0016887353214318779,
+        "added": [
+          "mixed",
+          "rod"
+        ]
+      },
+      {
+        "CP": -0.00021932786449507802,
+        "D": 0.07528155118135904,
+        "GC": 0.002059143365515048,
+        "GP": 0.0018398155010199702,
+        "S": 0.0019494794332675092,
+        "added": [
+          "unassigned",
+          "mixed",
+          "rod"
+        ]
+      }
+    ],
+    "falsifier": "A nonnegative Gnat2 minus comparator shift at either endpoint defeats strict negativity for every weight. A common log offset cancels in these ratios.",
+    "fixed_rod": -0.6321673193987096,
+    "id": "OBS-D03-1",
+    "level": "F2",
+    "limits": "Eight selections on the same four mice. Litter independence unresolved. These shifts cannot determine class identity, absolute abundance, survival or function.",
+    "mice": {
+      "WT": 2,
+      "rd10": 2
+    },
+    "mixed_edges": [
+      {
+        "CP_after": -0.10923760414456218,
+        "CP_before": 0.1463502857030372,
+        "background": [],
+        "cnga3_weight_at_zero": 0.05606276907210355,
+        "delta_GC": 0.2412589250014472,
+        "delta_GP": -0.014328964846152203
+      },
+      {
+        "CP_after": -0.1189775124726733,
+        "CP_before": 0.13165165826256686,
+        "background": [
+          "unassigned"
+        ],
+        "cnga3_weight_at_zero": 0.08856352017263093,
+        "delta_GC": 0.22843256911697996,
+        "delta_GP": -0.022196601618260203
+      },
+      {
+        "CP_after": -0.10727724791891191,
+        "CP_before": 0.14843502201752923,
+        "background": [
+          "rod"
+        ],
+        "cnga3_weight_at_zero": 0.06288274792602526,
+        "delta_GC": 0.23963237972443618,
+        "delta_GP": -0.016079890212004955
+      },
+      {
+        "CP_after": -0.11677913356843206,
+        "CP_before": 0.13419374512014492,
+        "background": [
+          "unassigned",
+          "rod"
+        ],
+        "cnga3_weight_at_zero": 0.08808804998617253,
+        "delta_GC": 0.228865167205484,
+        "delta_GP": -0.022107711483092984
+      }
+    ],
+    "rows": [
+      {
+        "C": -0.07928644120552963,
+        "CP": 0.1463502857030372,
+        "D": -0.15760313457340258,
+        "G": -1.1187693863618247,
+        "GC": -1.039482945156295,
+        "GP": -0.8931326594532578,
+        "P": -0.22563672690856684,
+        "S": -0.9663078023047764,
+        "added": []
+      },
+      {
+        "C": -0.4713873372228745,
+        "CP": 0.13165165826256686,
+        "D": 0.21533327136743496,
+        "G": -1.4680754395901179,
+        "GC": -0.9966881023672434,
+        "GP": -0.8650364441046765,
+        "P": -0.6030389954854414,
+        "S": -0.9308622732359599,
+        "added": [
+          "unassigned"
+        ]
+      },
+      {
+        "C": -0.43440705913850763,
+        "CP": -0.10923760414456218,
+        "D": 0.031901878409893225,
+        "G": -1.2326310792933555,
+        "GC": -0.7982240201548478,
+        "GP": -0.90746162429941,
+        "P": -0.32516945499394545,
+        "S": -0.8528428222271289,
+        "added": [
+          "mixed"
+        ]
+      },
+      {
+        "C": -0.2509332923444676,
+        "CP": 0.14843502201752923,
+        "D": 0.014216915022481236,
+        "G": -1.2888510965571083,
+        "GC": -1.0379178042126407,
+        "GP": -0.8894827821951115,
+        "P": -0.3993683143619968,
+        "S": -0.9637002932038761,
+        "added": [
+          "rod"
+        ]
+      },
+      {
+        "C": -0.6962236197240355,
+        "CP": -0.1189775124726733,
+        "D": 0.28048230725118917,
+        "G": -1.4644791529742989,
+        "GC": -0.7682555332502634,
+        "GP": -0.8872330457229367,
+        "P": -0.5772461072513622,
+        "S": -0.8277442894866001,
+        "added": [
+          "unassigned",
+          "mixed"
+        ]
+      },
+      {
+        "C": -0.47965756532815895,
+        "CP": 0.13419374512014492,
+        "D": 0.22540572878401555,
+        "G": -1.4792102687717126,
+        "GC": -0.9995527034435536,
+        "GP": -0.8653589583234087,
+        "P": -0.6138513104483039,
+        "S": -0.9324558308834812,
+        "added": [
+          "unassigned",
+          "rod"
+        ]
+      },
+      {
+        "C": -0.5328756258531477,
+        "CP": -0.10727724791891191,
+        "D": 0.13104436531086894,
+        "G": -1.3311610503413522,
+        "GC": -0.7982854244882045,
+        "GP": -0.9055626724071164,
+        "P": -0.4255983779342358,
+        "S": -0.8519240484476605,
+        "added": [
+          "mixed",
+          "rod"
+        ]
+      },
+      {
+        "C": -0.7073566049963844,
+        "CP": -0.11677913356843206,
+        "D": 0.2931587531542207,
+        "G": -1.478044141234454,
+        "GC": -0.7706875362380696,
+        "GP": -0.8874666698065017,
+        "P": -0.5905774714279524,
+        "S": -0.8290771030222857,
+        "added": [
+          "unassigned",
+          "mixed",
+          "rod"
+        ]
+      }
+    ],
+    "scale": "rd10 minus WT log2 relative RNA, equal mouse weights",
+    "scope": "Exploratory, post hoc, uncorrected",
+    "series": "GSE183206",
+    "source": "D03-E4",
+    "swaps": [
+      {
+        "D": 0.18343139295754174,
+        "S": -0.07801945100883101,
+        "background": [],
+        "first": "unassigned",
+        "second": "mixed"
+      },
+      {
+        "D": 0.09436136347314661,
+        "S": -0.08053178243582071,
+        "background": [
+          "rod"
+        ],
+        "first": "unassigned",
+        "second": "mixed"
+      },
+      {
+        "D": 0.20111635634495373,
+        "S": 0.03283801996791613,
+        "background": [],
+        "first": "unassigned",
+        "second": "rod"
+      },
+      {
+        "D": 0.14943794194032023,
+        "S": 0.024179758961060394,
+        "background": [
+          "mixed"
+        ],
+        "first": "unassigned",
+        "second": "rod"
+      },
+      {
+        "D": 0.01768496338741199,
+        "S": 0.11085747097674714,
+        "background": [],
+        "first": "mixed",
+        "second": "rod"
+      },
+      {
+        "D": 0.05507657846717362,
+        "S": 0.1047115413968811,
+        "background": [
+          "unassigned"
+        ],
+        "first": "mixed",
+        "second": "rod"
+      }
+    ],
+    "tipping": {
+      "all_weights": 0.3841277666251317,
+      "comparator_sign": 0.053638623959455956,
+      "equal_weights": 0.41387214474330003,
+      "mixed_direction": 0.003582241211538051,
+      "ordering": 0.007108457511240618,
+      "swap_D": 0.008842481693705995,
+      "swap_S": 0.006044939740265098
+    },
+    "unit": "P21 mouse, pooled retinas"
+  },
+  "d04": {
+    "animal_n": null,
+    "assumption": "Fixed means mixed on the linear scale. Each ratio evaluated separately, with a common baseline and freely varying comparison weights.",
+    "cells": 48,
+    "clinical_n": 0,
+    "comparator_witness": {
+      "baseline": 0.44897812975655277,
+      "comparisons": [
+        {
+          "added": [],
+          "weight": 0.6816320979257231
+        },
+        {
+          "added": [
+            "unassigned"
+          ],
+          "weight": 0.6572973847062893
+        },
+        {
+          "added": [
+            "mixed"
+          ],
+          "weight": 0.2886900816502923
+        },
+        {
+          "added": [
+            "rod"
+          ],
+          "weight": 0.6851015223538838
+        },
+        {
+          "added": [
+            "unassigned",
+            "mixed"
+          ],
+          "weight": 0.27492635935195786
+        },
+        {
+          "added": [
+            "unassigned",
+            "rod"
+          ],
+          "weight": 0.661490164226612
+        },
+        {
+          "added": [
+            "mixed",
+            "rod"
+          ],
+          "weight": 0.29147055357564533
+        },
+        {
+          "added": [
+            "unassigned",
+            "mixed",
+            "rod"
+          ],
+          "weight": 0.2780255578716481
+        }
+      ],
+      "high": "inferior_high",
+      "low": "inferior_low"
+    },
+    "eligible": false,
+    "falsifier": "An absolute shift larger than the span is impossible under those fixed profiles.",
+    "id": "OBS-D04-1",
+    "level": "F2",
+    "limits": "Different controls, animals and technologies. No joint fit to nested selections, calibration, disease bound or independent test.",
+    "scope": "Post hoc comparison of scales",
+    "series": "GSE203481",
+    "spans": {
+      "CP": {
+        "common_baseline_span_needed": 0.2674125344902025,
+        "minimum_abs_shift": 0.10727724791891191,
+        "omit_one": {
+          "inferior_high": 0.40570886662527306,
+          "inferior_low": 0.32938451636278376,
+          "superior_high": 0.6545994391131211,
+          "superior_low": 0.6545994391131211
+        },
+        "regions": 0.0013682420632137315,
+        "strata": 0.6545994391131211
+      },
+      "GC": {
+        "common_baseline_span_needed": 1.039482945156295,
+        "minimum_abs_shift": 0.7682555332502634,
+        "omit_one": {
+          "inferior_high": 0.2533117747785347,
+          "inferior_low": 0.3945801576349579,
+          "superior_high": 0.4721243692361483,
+          "superior_low": 0.4721243692361483
+        },
+        "regions": 0.09817894543953631,
+        "strata": 0.4721243692361483
+      },
+      "GP": {
+        "common_baseline_span_needed": 0.90746162429941,
+        "minimum_abs_shift": 0.8650364441046765,
+        "omit_one": {
+          "inferior_high": 0.32816465502408176,
+          "inferior_low": 0.25626150705228,
+          "superior_high": 0.32816465502408176,
+          "superior_low": 0.18247506987697193
+        },
+        "regions": 0.09954718750275005,
+        "strata": 0.32816465502408176
+      }
+    },
+    "unit": "P21 reporter-control cone, SMART-Seq CPM"
+  },
+  "method": "Deterministic aggregate arithmetic, Python standard library",
+  "reference": "CPython 3.12.14",
+  "seed": null,
+  "sources": [
+    {
+      "lines": "2-209",
+      "path": "manifests/discovery/cycle3/subsets.json",
+      "sha256": "050fc3419dc7877a5ec0d4dc90fb0dcb1438f5ede4bf388a979beab3e4d4a31a"
+    },
+    {
+      "lines": "20-131",
+      "path": "manifests/discovery/cycle3/regional.json",
+      "sha256": "0742a570fc9f0f2bc432723bfa74effe525e0e53db135276b7a4eceee843c6d9"
+    },
+    {
+      "lines": "2-8",
+      "path": "manifests/discovery/cycle3/subsets_protocol.json",
+      "sha256": "e52b9824a2d8e7828e99d2eba945768e6bd9b73bfcaa143d299812dcac1a100f"
+    },
+    {
+      "lines": "7-25",
+      "path": "manifests/discovery/cycle3/singlecell_protocol.json",
+      "sha256": "a46cf822d5e2663dbf33ef1dbff3753d80459901bf23be9e870c2815212f9245"
+    },
+    {
+      "lines": "15-26",
+      "path": "manifests/discovery/questions.json",
+      "sha256": "ef1914b0104a4d6318fb0141b9fe0a89d728617cf271a57882c6d3436f77c094"
+    },
+    {
+      "lines": "13-56",
+      "path": "docs/discovery/cycle3/D02.md",
+      "sha256": "132d028cdb965cef77e9062357497affb8a1b6c1035128b79772ce6d2852940e"
+    }
+  ],
+  "version": 1
+}
