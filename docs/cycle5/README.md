@@ -24,21 +24,23 @@ on libraries whose truth is known. They say nothing new about a retina.
 | `manifests/cycle5/COHORT_ELIGIBILITY.csv`, `eligibility_summary.json` | Candidate matrix, 141 rows | Metadata |
 | `manifests/cycle5/sra_design_scan.json`, `geo_aliases.json`, `m1_register.json`, `leads.json` | Inputs of the matrix | Metadata |
 | `manifests/cycle5/stress/development/` | Two development runs of the battery | F1 |
-| `manifests/cycle5/cycle5.sha256` | Hash inventory of the code, tests and records of this cycle | Record |
-| `tests/cycle5/` | 178 tests | — |
+| `manifests/cycle5/cycle5.sha256` | Hash inventory of the code, tests and records of the first commit of this cycle | Record |
+| `retina_cycle5/measures.py` | Checks and renders the table of published cone measures | Method |
+| `manifests/cycle5/measures/`, `docs/cycle5/CONE_MEASURES.md` | 52 statements about cones from five open-access papers, with their own hash inventory | Published statements |
+| `tests/cycle5/` | 210 tests | — |
 
 ## Gates
 
 | Gate | Status | Evidence | Missing |
 |---|---|---|---|
-| RC5-0 Inventory reconciled | INDETERMINATE | Section 5 below | No separate inventory document. The baseline replay predates the last two commits of `main`. |
+| RC5-0 Inventory reconciled | INDETERMINATE | Section 6 below | No separate inventory document. The baseline replay predates the last two commits of `main`. |
 | RC5-1 P23H receipt audited, or the block documented | BLOCKED | Section 2. No execution receipt of the P23H analysis exists in any ref of this repository. Private inputs were not accessed. | Receipt checks, input hashes in the authorized environment, the recount in the eligible subset |
 | RC5-2 PR #21 method under separate adversarial tests | INDETERMINATE | Section 4 and `STRESS_DEVELOPMENT.md`: two development seeds, 16 scenarios, 5 replicates each | The sealed run. Prediction HB3 failed on both development seeds. |
 | RC5-3 Cohorts by metadata, reserve not spent | PASS, with limits | Section 3. 141 rows, 0 eligible, 0 outcomes opened, one project held for the owner | The registered search of PR #21 was not run. Four leads are unread. |
-| RC5-4 RNA, structure, abundance and function kept apart | INDETERMINATE | Five open-access papers were read and their quotes checked against the PMC text | The evidence table and the linkage graph. One paper was not obtained. |
+| RC5-4 RNA, structure, abundance and function kept apart | INDETERMINATE | Section 5 and `CONE_MEASURES.md`: 52 rows from five open-access papers, each quote checked on its line of the PMC text | The linkage graph. Sources beyond these five. One paper is blocked. |
 | RC5-5 Reversibility hypotheses with falsifiers | FAIL, not delivered | — | The whole document |
 | RC5-6 Visualization validated, if implemented | Not applicable | Not implemented | — |
-| RC5-7 Existing tests, new tests and hashes | INDETERMINATE | 178 new tests pass. `manifests/cycle5/cycle5.sha256` verifies. On this tree, `python3 -m retina_english verify` returns PASS and `.claude/tools/retina_claims.py` matches 59 of 59 claims. | Replay of the other existing suites, and of all of them in the reference container |
+| RC5-7 Existing tests, new tests and hashes | INDETERMINATE | 210 new tests pass. `manifests/cycle5/cycle5.sha256` verifies. On this tree, `python3 -m retina_english verify` returns PASS and `.claude/tools/retina_claims.py` matches 59 of 59 claims. | Replay of the other existing suites, and of all of them in the reference container |
 | RC5-8 Independent audit and final report | FAIL, not delivered | — | Independent reimplementation, reviewers, final report |
 
 ## 1. The mandatory control: a mixture that looks like a selective deficit
@@ -157,7 +159,25 @@ most cones missing. Two earlier designs were abandoned during development: a ran
 unstable under the simulator's cell-to-cell noise, and a ratio of cumulative distributions that
 overstated the cost. The instrument must not be applied to real data in this state.
 
-## 5. Inventory at close
+## 5. Published cone measures (Campaign D)
+
+[`CONE_MEASURES.md`](CONE_MEASURES.md) holds 52 statements about cones from five open-access
+papers, by axis: RNA 8, structure 5, soma counts 5, function 6 and design 28. Each row carries
+its PMID, its PMCID, the figure or section, the line of the PMC text and an explicit gap. The 44
+quotes were checked on their lines and the 8 absences on the whole texts. These are statements
+of the authors. Nothing was reanalysed and no evidence grade changes.
+
+Read together, and as a reading of five papers only:
+
+- No source measures cone transcripts and cone soma counts in the same animals, and neither
+  mouse source measures cone function.
+- The rd10 contrast in cones rests on 2 mice per genotype.
+- In one study, the share of photoreceptor classes by single-cell RNA-seq and the counts by
+  staining disagree.
+
+Sakami et al. 2011 (PMID 21224384) is recorded as blocked: it is not in the open-access store.
+
+## 6. Inventory at close
 
 - Branch `claude/admiring-davinci-cptgct`, on `main` at `730716b9b718291b3ce838ece1e13016a5fb07c9`.
   The work was developed on `ef3f024914a1be2d05f178d29aae2537ac903b08` and fast-forwarded at
@@ -171,21 +191,22 @@ overstated the cost. The instrument must not be applied to real data in this sta
   that predate this change (`tests/consultation` and `scripts/verify_phase2.py`, the second
   addressed since by #23).
 
-## 6. Not done
+## 7. Not done
 
 - The sealed run of the battery, and any use of its instruments on real data.
-- The evidence table across RNA, structure, abundance and function, and its linkage graph.
+- The linkage graph of the published measures, and any source beyond the five papers of
+  `CONE_MEASURES.md`.
 - The reversibility hypotheses, the next-experiment proposal and the Cone State Explorer.
 - The independent reimplementation and the reviewers' audit.
 - The replay of the existing suites in the reference container after this change.
 - A command-line entry point for `retina_cycle5`.
 - The full text of Sakami et al. 2011 (PMID 21224384) was not obtained.
 
-## 7. Reproduce
+## 8. Reproduce
 
 ```sh
 export PYTHONDONTWRITEBYTECODE=1
-sha256sum -c manifests/cycle5/cycle5.sha256
+sha256sum -c manifests/cycle5/cycle5.sha256 manifests/cycle5/measures/measures.sha256
 python3 -m unittest discover -s tests/cycle5
 python3 -c "from retina_cycle5 import controls; print(controls.mixture_control())"
 python3 -c "from retina_cycle5 import eligibility; print(eligibility.build()[1]['counts'])"
@@ -214,6 +235,8 @@ bateria mostra, em simulação, que um índice agregado aprova uma simples mudan
 de estados de cone e pode deixar de ver um déficit real quando as células afetadas perdem seus
 marcadores. Isso é uma propriedade dos métodos, não um achado sobre a retina. O instrumento por
 célula não foi validado: sua previsão falhou nas duas sementes de desenvolvimento e a semente
-selada não foi usada. A auditoria P23H está bloqueada por acesso. Não foram entregues a tabela
-multimodal, as hipóteses de reversibilidade, o explorador e a auditoria independente. G4, G6 e
-D02 seguem bloqueados e D03 segue F2.
+selada não foi usada. A auditoria P23H está bloqueada por acesso. Depois do fechamento entrou a
+tabela de medidas publicadas de cone: 52 linhas de cinco artigos abertos, cada citação conferida
+na linha do texto do PMC. Ela mostra o que ainda não foi medido no mesmo animal e não é um
+achado novo. Não foram entregues o grafo de ligação, as hipóteses de reversibilidade, o
+explorador e a auditoria independente. G4, G6 e D02 seguem bloqueados e D03 segue F2.

@@ -1,0 +1,109 @@
+# Published cone measures by axis
+
+`C5-MEASURES/1`. Statements of the authors of open-access papers, read and not reanalysed.
+A row is not a result of this repository and changes no evidence grade here. An absence row
+says only that the listed patterns do not occur in the text.
+
+To cite a row, give its PMID, its PMCID, the figure or section and the line of the PMC text.
+The quotes and the search patterns are in `manifests/cycle5/measures/CONE_MEASURES.csv`.
+Line numbers refer to the PMC open-access text whose sha256 is listed under Sources. The page of the publisher PDF was not resolved for any quote; the page range or article number is in each citation.
+
+## Rows
+
+| Row | Axis | Model, stage, target | Measure and direction as stated | n as stated | Where | Explicit gap |
+|---|---|---|---|---|---|---|
+| TOM-01 | DESIGN | P23H heterozygous mouse vs wild-type littermates; PW7; single-cell sample | animals per group for single-cell RNA-seq: not applicable | 4 per group (mice) | PMC8639781, Fig. 3 legend, panel a, line 150 | Sex is not stated anywhere in the text (TOM-10). Libraries per animal are not stated. |
+| TOM-02 | DESIGN | P23H heterozygous mouse vs wild-type littermates; PW7; single-cell sample | retinas pooled per animal: not applicable | 2 retinas per mouse (mouse) | PMC8639781, Methods, line 100 | None recorded. |
+| TOM-03 | STRUCTURE | P23H heterozygous mouse vs wild-type littermates; PW4; photoreceptor layers, rods and cones together | ONL thickness and IS/OS layer thickness: lower | 11 eyes WT, 27 eyes P23H (TOM-04) (eyes) | PMC8639781, Fig. 1b, line 138 | Layer thickness mixes rods and cones and is not a cone count. The unit is the eye; eyes per animal are not stated. |
+| TOM-04 | DESIGN | P23H heterozygous mouse vs wild-type littermates; PW4; OCT sample | eyes per group and test for the OCT thickness: not applicable | 11 eyes WT, 27 eyes P23H (eyes) | PMC8639781, Fig. 1 legend, line 140 | Eyes of one animal are not independent, and the number of animals is not stated. |
+| TOM-05 | STRUCTURE | P23H heterozygous mouse vs wild-type littermates; PW4 and PW7; cone | length of cone inner and outer segments: lower | not stated (not stated) | PMC8639781, Fig. 2, line 142 | No n, no length measurement and no test are given. Segment morphology is not survival of the cone soma. |
+| TOM-06 | RNA | P23H heterozygous mouse vs wild-type littermates; PW7; cone cluster | genes of phototransduction, inner and outer segment, cilium and photoreceptor development: lower | 4 mice per group (TOM-01) (not stated for the test) | PMC8639781, Abstract; the result is shown in Fig. 5a, b, line 66 | A cluster-level contrast cannot separate a change inside cones from a change in which cones are captured or called. No cone count accompanies it (TOM-09). |
+| TOM-07 | RNA | P23H heterozygous mouse vs wild-type littermates; PW7; cone cluster | Pkm transcript: lower | 4 mice per group (TOM-01) (not stated for the test) | PMC8639781, Fig. 5a, b, line 152 | A transcript level is not a metabolic flux. |
+| TOM-08 | FUNCTION | P23H heterozygous mouse vs wild-type littermates; all; rod and cone | electroretinogram: none in the text: not reported | not applicable (not applicable) | PMC8639781, whole text | This source has no measure of retinal function. |
+| TOM-09 | SOMA_COUNT | P23H heterozygous mouse vs wild-type littermates; all; cone | count of cone somas: none in the text: not reported | not applicable (not applicable) | PMC8639781, whole text | No count of cone somas. A count worded otherwise than the patterns would be missed. |
+| TOM-10 | DESIGN | P23H heterozygous mouse vs wild-type littermates; all; animals | sex of the animals: not stated in the text: not reported | not applicable (not applicable) | PMC8639781, whole text | Sex cannot be taken from the article text. |
+| KAR-01 | DESIGN | rd10 mouse vs wild type; P21; single-cell sample | animals per genotype for single-cell RNA-seq: not applicable | 2 per genotype, one male and one female (mice) | PMC9006580, Results, first section, line 80 | Two animals per genotype allow no inference at the level of the animal. |
+| KAR-02 | DESIGN | rd10 mouse vs wild type; P21; single-cell sample | retinas pooled per animal: not applicable | 2 retinas per mouse (mouse) | PMC9006580, Methods, line 212 | None recorded. |
+| KAR-03 | DESIGN | rd10 mouse vs wild type; P21; single-cell sample | one library per animal: not applicable | 10,000 cells loaded per mouse (mouse) | PMC9006580, Methods, line 224 | None recorded. |
+| KAR-04 | STRUCTURE | rd10 mouse vs wild type; not stated on this line; outer retina | reflectivity of the outer retina: higher | not stated (not stated) | PMC9006580, Additional file 1, line 80 | Structure and RNA come from different animals, by design. Reflectivity is not a cone measure. |
+| KAR-05 | DESIGN | rd10 mouse vs wild type; P21; cone cluster | captured cone cells analysed: not applicable | 1190, both genotypes together (captured cells) | PMC9006580, Fig. 1A, B, line 122 | Captured cells in one cluster, not cones per retina. The split by genotype and by animal is not on this line. |
+| KAR-06 | RNA | rd10 mouse vs wild type; P21; cone | phototransduction transcripts Gnat2, Opn1sw, Opn1mw, Guca1b, Pde6g and Pdc: lower | 1190 cone cells from 4 mice (KAR-01, KAR-05) (not stated) | PMC9006580, Fig. 3C, line 126 | The timing 'prior to the onset of their degeneration' is not supported by a cone count in this paper (KAR-12). The unit of the test is not stated (KAR-07); our reading, not the authors', is that a rank sum test in Seurat compares cells, and there are 2 mice per genotype. |
+| KAR-07 | DESIGN | rd10 mouse vs wild type; P21; differential expression | test used for differential expression: not applicable | not stated (not stated) | PMC9006580, Methods, line 230 | The unit of the test is not stated. |
+| KAR-08 | SOMA_COUNT | rd10 mouse vs wild type; P59; cone | rows of cone nuclei left in the ONL: not reported as a number | not stated (not stated) | PMC9006580, Results, text beside Fig. 4O, P, line 148 | Qualitative and at P59 only. There is no cone count at P21, the age of the single-cell data. |
+| KAR-09 | STRUCTURE | rd10 mouse vs wild type; P59; cone | cones without outer segments: not reported as a number | not stated (not stated) | PMC9006580, Fig. 4, line 148 | Qualitative. No count and no n. |
+| KAR-10 | RNA | rd10 mouse vs wild type; 2 weeks to 6 months, eight time points; whole retina | selected transcripts in whole retina: not extracted | not stated on this line (not stated on this line) | PMC9006580, Additional file 12: Fig. S4, line 132 | Whole-retina levels change with cell composition as rods die. They are not cone-specific. |
+| KAR-11 | FUNCTION | rd10 mouse vs wild type; all; rod and cone | electroretinogram: none in the text: not reported | not applicable (not applicable) | PMC9006580, whole text | This source has no measure of retinal function. The only match is the title of a cited paper. |
+| KAR-12 | SOMA_COUNT | rd10 mouse vs wild type; all; cone | count of cone somas: none in the text: not reported | not applicable (not applicable) | PMC9006580, whole text | No count of cone somas at any age. The only soma-level statement is KAR-08. |
+| KAR-13 | DESIGN | rd10 mouse vs wild type; all; deposited data | unfiltered matrices or empty droplets: not named in the text: not reported | not applicable (not applicable) | PMC9006580, whole text | A method that estimates ambient RNA from empty droplets cannot take its inputs from what this text describes. |
+| KAR-14 | DESIGN | rd10 mouse vs wild type; all; deposited data | where the single-cell data are deposited: not applicable | not applicable (not applicable) | PMC9006580, Availability of data and materials, line 310 | The statement does not say which matrices are deposited. |
+| BEL-01 | DESIGN | human retinal organoids, PRPF31 patient line vs unrelated control line; all; cell lines | lines compared: not applicable | 1 patient line, 1 control line (cell lines) | PMC12837672, Methods, line 70 | Genotype is confounded with donor (BEL-02). |
+| BEL-02 | DESIGN | human retinal organoids, PRPF31 patient line vs unrelated control line; all; cell lines | limit stated by the authors: no isogenic control: not applicable | not applicable (not applicable) | PMC12837672, Discussion, limitations, line 196 | Stated by the authors. |
+| BEL-03 | DESIGN | human retinal organoids, PRPF31 patient line vs unrelated control line; D85 and D285; single-cell sample | organoids pooled per library: not applicable | 6 organoids pooled (pooled library) | PMC12837672, Methods, line 106 | One pooled library per condition and time. Variation between organoids or lines cannot be estimated. |
+| BEL-04 | RNA | human retinal organoids, PRPF31 patient line vs unrelated control line; D85; cone class | share of captured cells classed as cones: higher | 1 pooled library per condition (BEL-03) (captured cells) | PMC12837672, Figure 5C, line 142 | A share of captured cells in one library per condition. It is not a count in tissue and has no replicate. |
+| BEL-05 | RNA | human retinal organoids, PRPF31 patient line vs unrelated control line; D285; cone class | share of captured cells classed as cones: lower | 1 pooled library per condition (BEL-03) (captured cells) | PMC12837672, Figure 5C, line 142 | Opposite in sign to BEL-04 in the same design. Without replicates the two cannot be told from sampling variation. |
+| BEL-06 | RNA | human retinal organoids, PRPF31 patient line vs unrelated control line; D85; photoreceptor classes | phototransduction pathways: no difference stated | 1 pooled library per condition (BEL-03) (captured cells) | PMC12837672, Figure 7C, line 158 | 'Appeared intact' is not a test of equivalence. |
+| BEL-07 | FUNCTION | human retinal organoids, PRPF31 patient line vs unrelated control line; D60; organoid network | spontaneous extracellular electrical activity: not extracted | 10 independent organoid trials per condition (organoid trials) | PMC12837672, Methods 2.9, line 102 | Spontaneous activity of the network. It is not a light response of cones. |
+| BEL-08 | FUNCTION | human retinal organoids, PRPF31 patient line vs unrelated control line; all; photoreceptors | limit stated by the authors: photoreceptor activity not evaluated: not measured | not applicable (not applicable) | PMC12837672, Discussion, limitations, line 196 | Stated by the authors. |
+| BEL-09 | DESIGN | human retinal organoids, PRPF31 patient line vs unrelated control line; all; deposited data | availability statement in the methods: not applicable | not applicable (not applicable) | PMC12837672, Methods, line 118 | A second statement in the same article says the data are available on request (BEL-10). |
+| BEL-10 | DESIGN | human retinal organoids, PRPF31 patient line vs unrelated control line; all; deposited data | availability statement at the end of the article: not applicable | not applicable (not applicable) | PMC12837672, Data Availability Statement, line 224 | It differs from BEL-09. |
+| BEL-11 | DESIGN | human retinal organoids, PRPF31 patient line vs unrelated control line; early time points; organoid sample | organoids per condition for the data of one figure: not applicable | 5 organoids per condition (organoids) | PMC12837672, Figure 2 legend, line 271 | The five belong to the legend of Figure 2 and the six of BEL-03 to the sequencing pool. On these two lines they are different measures, not a contradiction. |
+| CEL-01 | DESIGN | human retinal organoids without a disease genotype, flickering light vs dark; all; cell lines | lines used: not applicable | 1 hiPSC line, 1 hESC line (cell lines) | PMC13470456, Methods, line 179 | No disease genotype (CEL-02). |
+| CEL-02 | DESIGN | human retinal organoids without a disease genotype, flickering light vs dark; all; disease model | retinitis pigmentosa or patients: not in the text: not reported | not applicable (not applicable) | PMC13470456, whole text | Nothing in this source is an effect on a degenerating retina. |
+| CEL-03 | RNA | human retinal organoids without a disease genotype, flickering light vs dark; after photostimulation; rod and cone classes | share of cells classed as rod and cone photoreceptors: higher | 30 organoids per condition processed (CEL-04) (captured cells) | PMC13470456, Results, single-cell section, line 99 | A share of transcriptomic classes. Counts by staining in the same study show no difference (CEL-05, CEL-06). |
+| CEL-04 | DESIGN | human retinal organoids without a disease genotype, flickering light vs dark; all; single-cell sample | organoids per condition for single-cell RNA-seq: not applicable | 30 organoids per condition (organoids processed together) | PMC13470456, Methods, line 187 | Whether the 30 form one library or several is not on this line. |
+| CEL-05 | SOMA_COUNT | human retinal organoids without a disease genotype, flickering light vs dark; after photostimulation; rod and cone | share of ONL nuclei that are rods and cones: no difference stated | not stated on this line (not stated on this line) | PMC13470456, Fig. S4a, line 87 | 'No differences' is the authors' wording, not a test of equivalence. |
+| CEL-06 | SOMA_COUNT | human retinal organoids without a disease genotype, flickering light vs dark; after photostimulation; cone, rod, ganglion and bipolar cells | marker-positive cells normalised to DAPI nuclei: no difference stated | not stated on this line (not stated on this line) | PMC13470456, Fig. S10, line 107 | 'No significant differences' is not evidence of equal numbers. |
+| CEL-07 | STRUCTURE | human retinal organoids without a disease genotype, flickering light vs dark; after photostimulation and dark recovery; presumptive outer segments | length of outer-segment-like structures: higher | three biological replicates (CEL-08) (biological replicates) | PMC13470456, Results, line 111 | Presumptive outer segments in organoids without disease. |
+| CEL-08 | DESIGN | human retinal organoids without a disease genotype, flickering light vs dark; all; outer-segment sample | markers and replicates for the outer-segment length: not applicable | three biological replicates (biological replicates) | PMC13470456, Fig. 1 legend, panel e, line 81 | What a biological replicate is, an organoid or a differentiation, is not on this line. |
+| CEL-09 | FUNCTION | human retinal organoids without a disease genotype, flickering light vs dark; after photostimulation; retinal ganglion cells | spiking during dark and light periods: not extracted | not stated on this line (not stated on this line) | PMC13470456, Fig. 4 legend, panel e, line 129 | The readout is ganglion-cell spiking, not a response of cones. |
+| CEL-10 | DESIGN | human retinal organoids without a disease genotype, flickering light vs dark; all; disease model | limit stated by the authors: disease models not tested: not measured | not applicable (not applicable) | PMC13470456, Discussion, line 171 | Stated by the authors. |
+| ELI-01 | DESIGN | human PRPF31 (RP11) patient-derived RPE and retinal organoids, AAV PRPF31 augmentation; all; cell lines | lines used for organoids: not applicable | 1 patient line, 2 control lines (cell lines) | PMC13627695, Methods, line 206 | One patient line in organoids. |
+| ELI-02 | DESIGN | human PRPF31 (RP11) patient-derived RPE and retinal organoids, AAV PRPF31 augmentation; all; transcriptomic sample | replicates for the transcriptomic analyses: not applicable | triplicates of one line (culture replicates) | PMC13627695, Fig. 6 legend, line 138 | Triplicates of one line are culture replicates, not independent patients. |
+| ELI-03 | DESIGN | human PRPF31 (RP11) patient-derived RPE and retinal organoids, AAV PRPF31 augmentation; day 180; organoids | day of vector delivery to organoids: not applicable | not stated on this line (not stated on this line) | PMC13627695, Results, line 100 | The line does not say whether photoreceptors had been lost by day 180, so reversal and prevention cannot be told apart from it. |
+| ELI-04 | DESIGN | human PRPF31 (RP11) patient-derived RPE and retinal organoids, AAV PRPF31 augmentation; not stated on this line; photoreceptors | share of CD73+ photoreceptors transduced: not applicable | 17.5% (CD73+ photoreceptors) | PMC13627695, Results; Fig. S2, line 88 | Rods and cones are not separated. Most photoreceptors do not carry the vector. |
+| ELI-05 | FUNCTION | human PRPF31 (RP11) patient-derived RPE and retinal organoids, AAV PRPF31 augmentation; not stated on this line; retinal ganglion cells | spiking during pulsed light: not extracted | 25 representative cells shown (cells) | PMC13627695, Fig. 5 legend, panels B and C, line 122 | Ganglion-cell spiking in representative cells. No cone response. |
+| ELI-06 | DESIGN | human PRPF31 (RP11) patient-derived RPE and retinal organoids, AAV PRPF31 augmentation; late stage; photoreceptors | limit stated by the authors: lost cells are not recovered: not applicable | not applicable (not applicable) | PMC13627695, Discussion, line 194 | Stated by the authors, with a citation. |
+| ELI-07 | DESIGN | human PRPF31 (RP11) patient-derived RPE and retinal organoids, AAV PRPF31 augmentation; all; cone | cone-specific result: none; the word occurs only in the introduction and the references: not reported | not applicable (not applicable) | PMC13627695, whole text | No measure in this source is specific to cones. |
+
+## What the community still does not have aggregated
+
+No source read here supplies the following. Row ids point to the lines that show it.
+- **G1 · MISSING_BRIDGE.** Cone transcripts and cone soma counts are never measured in the same animals. The P23H source has no cone count. The rd10 source has one qualitative soma statement at P59 and its RNA at P21. (TOM-06, TOM-09, KAR-06, KAR-08, KAR-12)
+- **G2 · NOT_MEASURED.** Cone function is absent from both mouse sources. The organoid sources record spiking of the network or of ganglion cells. (TOM-08, KAR-11, BEL-07, BEL-08, CEL-09, ELI-05)
+- **G3 · NOT_REPLICATED.** The rd10 contrast in cones rests on 2 mice per genotype and on a test whose unit is not stated. (KAR-01, KAR-06, KAR-07)
+- **G4 · MISSING_BRIDGE.** Structure and RNA come from different animals in the rd10 source, by design. Their link is not stated in the P23H source. (KAR-04, TOM-01, TOM-03, TOM-05)
+- **G5 · CONFLICT.** Within one study of organoids without disease, the share of rod and cone classes rises by single-cell RNA-seq while the counts by staining show no difference. A class share is not an abundance. (CEL-03, CEL-05, CEL-06)
+- **G6 · NOT_REPLICATED.** In PRPF31 organoids the cone share is higher at D85 and lower at D285, in one pooled library per condition and against a control that is not isogenic. (BEL-02, BEL-03, BEL-04, BEL-05)
+- **G7 · MISSING_BRIDGE.** In the PRPF31 augmentation source, rescue after onset cannot be told from prevention on the lines read: one delivery day, 17.5% of CD73+ photoreceptors transduced and no cone-specific result. Its authors state that late loss is not recovered. (ELI-03, ELI-04, ELI-06, ELI-07)
+- **G8 · NOT_MEASURED.** Sex is not stated in the P23H text, and the rd10 text names no unfiltered matrix or empty droplets. (TOM-10, KAR-13)
+- **G9 · BLOCKED.** The structural reference for the P23H knock-in, PMID 21224384, is not in the open-access store and was not read.
+Still missing: for one model and one stage, cone RNA, segment structure, soma counts and cone function taken from the same animals.
+
+## Blocked
+
+- **PMID 21224384** (PMC3060508) · BLOCKED. Sakami et al. 2011 is not in the PMC open-access store, so it is outside the rule of this table. Evidence: GET https://pmc-oa-opendata.s3.amazonaws.com/PMC3060508.1/PMC3060508.1.txt returned HTTP 404 NoSuchKey; listing the store with prefix PMC3060508 returned 0 keys, against 13 keys for PMC8639781.1; pmc.ncbi.nlm.nih.gov is refused by the network policy of the session (HTTP 403 from the proxy).
+
+## Not extracted in this pass
+
+- PMC12837672, line 82: marker-positive cells were counted by hand. Which cell types and the counts were not extracted.
+- PMC8639781: the shares of cells by cluster in the single-cell data.
+- PMC13470456: the measured outer-segment lengths and their test.
+- PMC13627695: the readouts in pigment epithelium.
+- PMC9006580: the per-gene statistics of Additional file 11.
+- The page of the publisher PDF for each quote.
+
+## Sources
+
+| PMCID | PMID | DOI | Citation | Licence | sha256 of the PMC text |
+|---|---|---|---|---|---|
+| PMC8639781 | 34799683 | 10.1038/s12276-021-00693-w | Exp Mol Med. 2021 Nov 19;53(11):1748–58. doi: 10.1038/s12276-021-00693-w | CC BY | `1ab514bd2c493dbb79f577a8bf798af1048d43e5b78fc4468ee215f13c0a0bb1` |
+| PMC9006580 | 35413909 | 10.1186/s12915-022-01280-9 | BMC Biol. 2022 Apr 12;20:86. doi: 10.1186/s12915-022-01280-9 | CC BY | `9bfdd9ff863ac926254253343d44e3d36359d5c064e05ab5164dcba892b41099` |
+| PMC12837672 | 41595581 | 10.3390/biomedicines14010045 | Biomedicines. 2025 Dec 24;14(1):45. doi: 10.3390/biomedicines14010045 | CC BY | `1f40e2200973d734e962ea661e28ef2b1547e81b5e783fb4589f1047894c7ad1` |
+| PMC13470456 | 42586989 | 10.1038/s41467-026-76112-3 | Nat Commun. 2026 Aug 12;17:8088. doi: 10.1038/s41467-026-76112-3 | CC BY-NC-ND | `d365d12192dfaf7b885be4d376c134712241e67c0dc7654accb6670904f8d5ab` |
+| PMC13627695 | 42816512 | 10.1038/s41467-026-78065-z | Nat Commun. 2026 Sep 30;17:10365. doi: 10.1038/s41467-026-78065-z | CC BY | `2eb56aa68729e5a6c22da91e93a53dc30a9d7d1ba9f511d2d9bcee8bbf7c469d` |
+
+## How to check
+
+`python3 -m unittest tests/cycle5/test_measures.py` fails when a row lacks its PMID, its PMCID,
+its locator or its explicit gap. With `RETINA_C5_TEXTS` set to a directory that holds the PMC
+texts as `<PMCID>/<PMCID>.txt`, it also checks every quote on its line and every absence.
