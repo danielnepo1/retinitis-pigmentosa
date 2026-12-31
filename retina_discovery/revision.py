@@ -245,5 +245,35 @@ def observatory(previous, lines):
     return previous | entries
 
 
-def updates():
+def observatory_edition():
     return observatory(cycle_four_edition(), (DATA / "observatory.sha256").read_text().splitlines())
+
+
+# Issue 19 repairs the Phase 2 link checker. Only that script, this overlay
+# loader and the Observatory receipt test may change. No document, protocol,
+# result or earlier receipt is replaceable through this layer.
+I19_REPLACE = {
+    "scripts/verify_phase2.py", "retina_discovery/revision.py",
+    "tests/observatory/test_atlas.py",
+}
+
+
+def issue19(previous, lines):
+    # scripts/verify_phase2.py is pinned by the English edition inventory, which
+    # the English audit checks before applying these overlays.
+    if not I19_REPLACE - {"scripts/verify_phase2.py"} <= previous.keys():
+        raise ValueError("Unexpected pre-issue-19 inventory")
+    entries = {}
+    for line in lines:
+        checksum, name = line.split("  ", 1)
+        if (not re.fullmatch("[0-9a-f]{64}", checksum) or name in entries
+                or name not in I19_REPLACE):
+            raise ValueError(f"Invalid issue 19 entry for {name}")
+        entries[name] = checksum
+    if entries.keys() != I19_REPLACE:
+        raise ValueError("Incomplete issue 19 receipt")
+    return previous | entries
+
+
+def updates():
+    return issue19(observatory_edition(), (DATA / "issue19.sha256").read_text().splitlines())

@@ -113,11 +113,22 @@ class Observatory(TestCase):
 
     def test_no_untracked_edition(self):
         past = revision.cycle_four_edition()
-        latest = revision.updates()
+        latest = revision.observatory_edition()
         self.assertEqual(latest.keys() - past.keys(), revision.OBS_ADD)
         self.assertEqual({k for k in past if latest[k] != past[k]}, revision.OBS_REPLACE)
+        active = revision.updates()
         for name in revision.OBS_ADD | revision.OBS_REPLACE:
-            self.assertEqual(sha256((obs.ROOT/name).read_bytes()).hexdigest(), latest[name])
+            self.assertEqual(sha256((obs.ROOT/name).read_bytes()).hexdigest(), active[name])
+        # The issue 19 layer replaces only its closed list and adds no path.
+        self.assertEqual(active.keys() - latest.keys(), {"scripts/verify_phase2.py"} - latest.keys())
+        self.assertEqual(latest.keys() - active.keys(), set())
+        self.assertEqual({k for k in active if active[k] != latest.get(k)}, revision.I19_REPLACE)
+        issue_lines = (obs.DATA/"issue19.sha256").read_text().splitlines()
+        for bad in [issue_lines[:-1], issue_lines+issue_lines[:1],
+                    issue_lines+["0"*64+"  docs/discovery/observatory/CAUSAL.md"],
+                    issue_lines+["0"*64+"  ../other"]]:
+            with self.assertRaises(ValueError):
+                revision.issue19(latest, bad)
         lines = (obs.DATA/"observatory.sha256").read_text().splitlines()
         for bad in [lines[:-1], lines+lines[:1], lines+["0"*64+"  manifests/discovery/result.json"],
                     lines+["0"*64+"  ../other"], ["x"+lines[0][1:], *lines[1:]]]:
