@@ -1,0 +1,625 @@
+{
+ "id": "C5-ARTIFACT/1",
+ "study": "Does a fall of cone phototransduction transcripts in bulk retina outlast the fall of cone markers?",
+ "date": "2026-12-31",
+ "grade": "F2, exploratory",
+ "status": "Pre-registration. Written and committed before any expression value of a bulk table was read.",
+ "question": "In public whole-retina bulk data of mouse models of retinitis pigmentosa, at stages where cone transcripts are reported lower, does the fall of cone phototransduction transcripts remain after each animal's value is divided by its cone marker signal?",
+ "why": [
+  "docs/cycle5/STRESS_DEVELOPMENT.md:32 (grade F1, development runs of C5-STRESS/1): in scenario S02_latent_mixture, where the truth is a change of composition, the G6 evaluator returned its pass token in 8 of 10 runs and M1 in 10 of 10.",
+  "That scenario changes the mix of states inside the cone population of simulated single-cell libraries. This reading is a bulk analogue: a change of the cone share of a whole retina. It is an analogy and not the same test."
+ ],
+ "relation_to_gates": "D02 asks whether cell composition accounts for a bulk RNA contrast and needs independent regional counts, bulk RNA and cell-resolved RNA from the same animals. No dataset here supplies that. This reading satisfies no requirement of D02, G4 or G6 and changes no state: D02 stays BLOCKED and D03 stays F2.",
+ "screen": {
+  "path": "manifests/cycle5/artifact/screen.json",
+  "sha256": "040c1ea06863c70d0ea3b1a01982f2bf8503e96f55700445cb7ac3fc16633a33"
+ },
+ "opened_before": {
+  "bulk_tables": "Bytes were downloaded and hashed. Column names, sheet names, row identifiers, probe-set identifiers and the kind (number or text) of the cells of the sample columns were read. No expression value was parsed, kept or printed.",
+  "held_table": "GSE281959: bytes hashed, header and gene identifiers read. No value read.",
+  "single_cell": "GSE183206 was opened by D03 and by C5-WITHIN/1. For this plan only its two wild-type animals were read.",
+  "literature": "The stage sources of the screen. For GSE3249 the abstract of its publication (PMID 17012256) reports the decrease and attributes it to an early loss of cones. The datasets were chosen because cone transcripts are reported lower, so the reading is not blind to the expected direction."
+ },
+ "genes": {
+  "cone_markers": [
+   "Arr3",
+   "Rxrg",
+   "Gnat2",
+   "Pde6h"
+  ],
+  "identity_markers": [
+   "Arr3",
+   "Rxrg"
+  ],
+  "cone_outcome_candidates": [
+   "Opn1sw",
+   "Opn1mw",
+   "Pde6c",
+   "Cnga3",
+   "Cngb3",
+   "Gngt2",
+   "Gnb3",
+   "Slc24a2"
+  ],
+  "cone_outcome": [
+   "Opn1sw",
+   "Opn1mw",
+   "Pde6c",
+   "Cnga3",
+   "Cngb3",
+   "Gngt2",
+   "Slc24a2"
+  ],
+  "rod_markers": [
+   "Nrl",
+   "Nr2e3"
+  ],
+  "rod_outcome": [
+   "Gnat1",
+   "Cnga1",
+   "Cngb1",
+   "Pde6a",
+   "Gngt1",
+   "Slc24a1"
+  ],
+  "other_signature_candidates": [
+   "Vsx2",
+   "Trpm1",
+   "Grm6",
+   "Glul",
+   "Rlbp1",
+   "Slc1a3",
+   "Gad1",
+   "Slc6a9",
+   "Tfap2b",
+   "Rbpms"
+  ],
+  "other_signature": [
+   "Vsx2",
+   "Trpm1",
+   "Grm6",
+   "Slc1a3",
+   "Gad1",
+   "Tfap2b",
+   "Rbpms"
+  ],
+  "why_these": {
+   "cone_markers": "The four genes named by the owner.",
+   "identity_markers": "The two owner markers kept for the identity-only reading.",
+   "cone_outcome": "Genes of the cone light response that are not owner markers, kept when cone cells hold at least half of their wild-type counts in the reference.",
+   "rod_markers": "Transcription factors of rod identity.",
+   "rod_outcome": "Genes of the rod light response.",
+   "other_signature": "Genes of bipolar, Mueller, amacrine and ganglion cells, kept when cells that are neither rods nor cones hold at least half of their wild-type counts in the reference.",
+   "in_no_set": "Rho, Pde6b and Rpe65: the genes changed in these models."
+  }
+ },
+ "reference": {
+  "path": "manifests/cycle5/artifact/reference.json",
+  "sha256": "4eb42b978b1b31e4cdeca257bc05ca7c8f8aca23edfe287b75f704eeb6100884",
+  "series": "GSE183206",
+  "pins": "retina_discovery.single_cell.sources()",
+  "animals": "The two wild-type animals (3 and 4), sampled at P21.",
+  "classes": "retina_discovery.single_cell.classify, primary rule. Rod: at least two of Nrl, Nr2e3 and Gngt1 detected. Cone: at least two of Arr3, Rxrg and an opsin detected. Cells called both are left out. Every other cell is 'other'.",
+  "filters": {
+   "cone": 0.5,
+   "other": 0.5
+  },
+  "filter_rule": "A candidate outcome gene is kept when cone cells hold at least half of its wild-type counts. A candidate gene of the other-cell signature is kept when other cells hold at least half.",
+  "fixed_before": "The candidate lists and both thresholds were fixed before the reference was computed.",
+  "not_a_retry": "Only wild-type cells are read. No rd10 cell enters and no genotypes are compared: this is not C5-WITHIN/1, which is closed as INFEASIBLE.",
+  "limits": [
+   "Two animals, one age (P21), one laboratory. The bulk samples are older (P28 to 6 months).",
+   "The classifier uses Arr3, Rxrg, the opsins, Nrl, Nr2e3 and Gngt1, so the shares of these genes are circular.",
+   "Ambient RNA puts counts of abundant genes into rod droplets. Glul and Rlbp1, genes of Mueller glia, have 0.54 and 0.53 of their counts in cells called rods and are dropped from the other-cell signature by the rule.",
+   "Capture differs by cell class: 301 cone cells, 15681 rod cells, 1241 other cells and 250 cells called both. The cone share of RNA (0.028) is a property of these libraries more than of a retina.",
+   "Rxrg has 85 counts and Rbpms 24 in the three classes. Their shares are imprecise.",
+   "Slc24a2 is kept with a cone share of 0.54, close to the threshold."
+  ]
+ },
+ "normalisation": {
+  "count_like": "Tables of read counts, expected counts or FPKM: each sample column is divided by its sum over all rows that the loader keeps and multiplied by one million. Rows with the same gene symbol are added. Rows whose identifier begins with a listed prefix (counter rows of HTSeq) are dropped.",
+  "array": "GEO series matrix of probe sets: if the largest value of the requested columns is at most 32 the values are read as log2 and raised as powers of two, otherwise they are read as linear. This rule on the format was fixed without seeing a value. A gene is the arithmetic mean, on the linear scale, of the probe sets of that gene. There is no rescaling by a column total.",
+  "floor": "In a count-like table a gene is used when its control mean is at least 1 per million of the column total. In an array a gene is used when its control mean is above zero.",
+  "missing": "A gene that is absent, not numeric or below the floor is left out of its set and named in the result. No value is imputed and no pseudo-count is added."
+ },
+ "indices": {
+  "ratio": "r(g, s): value of gene g in sample s divided by the mean of g over the control samples of the contrast.",
+  "set": "R(G, s): arithmetic mean of r(g, s) over the usable genes of set G. An index needs at least 2 usable genes.",
+  "P": "log2 R(cone_outcome, s): the cone phototransduction index.",
+  "C": "log2 R(cone_markers, s): the cone marker index. 2^C is the cone marker signal of the sample relative to the control mean, the estimate of its relative cone fraction.",
+  "A": "P - C: the per-animal ratio of cone phototransduction to cone markers. The size of the library cancels in A.",
+  "delta": "Mean over model samples minus mean over control samples, for P, C and A."
+ },
+ "test": {
+  "unit": "The animal, or the sample where the record pools retinas. One value per sample.",
+  "statistic": "Difference of group means.",
+  "p": "Exact two-sided permutation p over every relabeling of the samples of the contrast (retina_cycle5.within_cone.exact).",
+  "separated": "p at or below the larger of 1/20 and the smallest p that the design can give. With 3 against 3 the smallest p is 1/10, so only groups without overlap separate. With 4 against 4 and with 4 against 3 it is 1/35, so the threshold is 1/20.",
+  "multiplicity": "No correction across contrasts. Each verdict stands for its own contrast. The three ages of GSE3249 share a laboratory and a platform."
+ },
+ "rule": {
+  "alpha": "1/20",
+  "fraction": "1/2",
+  "minimum_genes": 2,
+  "floor": 1.0,
+  "steps": [
+   "Down: delta P is below zero and P is separated. If not: INDETERMINATE, basis not_down. The adjusted values are still reported.",
+   "Fraction remaining: f = delta A / delta P.",
+   "SURVIVES, basis residual: delta A is below zero, A is separated and f is at least 1/2.",
+   "ARTIFACT, basis explained: A is not separated below the controls and f is below 1/2. A delta A at or above zero falls here.",
+   "INDETERMINATE, basis partial: A is separated below the controls and f is below 1/2.",
+   "INDETERMINATE, basis unresolved: A is not separated below the controls and f is at least 1/2.",
+   "INDETERMINATE, basis infeasible: fewer than 2 usable genes among the cone markers or the cone outcome genes, or an index that is zero in a sample."
+  ],
+  "dataset": "A dataset takes the verdict that all its contrasts share. If they differ it is INDETERMINATE, basis contrasts_disagree, and each contrast keeps its own verdict."
+ },
+ "verdicts": [
+  "ARTIFACT",
+  "SURVIVES",
+  "INDETERMINATE"
+ ],
+ "verdict_meaning": [
+  "ARTIFACT: the fall of the cone phototransduction index is matched by the fall of the cone markers. Less than half of it remains after the division and what remains is not separated from the controls. It does not show that a surviving cone expresses these genes normally: a cone that lowers markers and phototransduction genes together gives the same bulk result.",
+  "SURVIVES: at least half of the fall remains after the division and it is separated from the controls. It is a fall beyond the cone markers in bulk tissue. It does not show a fall inside each cone: the loss of one cone subtype, or a marker that rises per cone, can give the same result.",
+  "INDETERMINATE: the rule could not decide. The basis says why: not_down, partial, unresolved, infeasible or contrasts_disagree."
+ ],
+ "sensitivity": {
+  "in_verdict": false,
+  "identity_markers": "The reading is repeated with Arr3 and Rxrg as the only markers; Gnat2 and Pde6h join the outcome genes. Three of the four owner markers (Arr3, Gnat2, Pde6h) take part in the cone light response, so a fall of the whole cascade inside cones would be read as explained by the main reading.",
+  "leave_one_marker_out": "The reading is repeated without each marker in turn. 'stable' says whether the four repeats give the verdict of the main reading."
+ },
+ "rod_control": {
+  "in_verdict": false,
+  "readings": "Rod markers, rod phototransduction, rod phototransduction over rod markers, rod phototransduction over cone markers and cone markers over rod markers, each with delta, exact p and separation.",
+  "purpose": "They show how much of the rod signal is gone at the sampled age and whether the division is specific to a cell type: a fall of rod genes should not be explained by cone markers."
+ },
+ "deconvolution": {
+  "in_verdict": false,
+  "model": "Each signature gene (cone markers, rod markers, other signature) of a sample is the share-weighted sum of three abundances relative to the control mean (cone, rod, other), with shares from the reference and no negative abundance (least squares over every set of free columns, checked against scipy.optimize.nnls).",
+  "residual": "log2 of observed over expected for the mean ratio of the cone outcome genes, per sample, compared between groups with the same exact test.",
+  "cone_share": "Estimated cone share of the RNA of a sample: reference share of cone RNA times the relative cone abundance, over the same product summed for the three classes.",
+  "agrees": "True when the sign and the separation of the residual match those of A."
+ },
+ "reporting": "Every sample, every gene, every contrast and every negative or indeterminate verdict is written to manifests/cycle5/artifact/result.json and to docs/cycle5/ARTIFACT.md.",
+ "deviations": "A change to a rule after the first value is read is a deviation and is written in the result with its reason. A loader fault that stops the run may be repaired without changing a rule; the repair is named.",
+ "limits": [
+  "Bulk tissue cannot tell fewer cones from cones that each hold less of every cone transcript. ARTIFACT means that no fall beyond the fall of the cone markers was found, and nothing more.",
+  "Three of the four markers named by the owner (Arr3, Gnat2, Pde6h) take part in the cone light response. In the identity-only reading Arr3 is still cone arrestin; only Rxrg is outside the cascade.",
+  "A marker can change per cell in disease. A marker that falls per cone hides a fall inside cones. A marker that rises per cone creates one.",
+  "Three or four samples per group. With 3 against 3 only complete separation counts. ARTIFACT is not proof of absence: a residual under half of the fall cannot be told from none at this size.",
+  "Scaling by the column total raises every surviving gene when rods die. P is read against that total, so the step 'down' is conservative. A is free of it.",
+  "Arrays compress ratios near the background, which pulls P, C and A toward zero (GSE3249).",
+  "The tier LATER rests on a source from another study and assumes that the decrease persists at the sampled age.",
+  "Sex, batch, strain background and time of day are not modelled.",
+  "A verdict describes one table of one study in the mouse. It says nothing about human retinas, about a diagnosis or about a treatment."
+ ],
+ "datasets": [
+  {
+   "id": "GSE3249",
+   "held": false,
+   "publication": "PMID 17012256",
+   "unit": "replicate; animals per replicate not stated in the record",
+   "table": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE3nnn/GSE3249/matrix/GSE3249_series_matrix.txt.gz",
+    "name": "GSE3249_series_matrix.txt.gz",
+    "bytes": 3420957,
+    "sha256": "71ea56f280917461729ea185c8ba00c6a060e0ca2f40674889d911d2c26703ce"
+   },
+   "values": "RMA",
+   "format": {
+    "kind": "series_matrix",
+    "probesets": {
+     "Arr3": [
+      "1425232_x_at",
+      "1441144_at",
+      "1450329_a_at"
+     ],
+     "Rxrg": [
+      "1418782_at"
+     ],
+     "Gnat2": [
+      "1422907_at"
+     ],
+     "Pde6h": [
+      "1450765_a_at",
+      "1450766_at"
+     ],
+     "Opn1sw": [
+      "1418552_at",
+      "1449132_at"
+     ],
+     "Opn1mw": [
+      "1419723_at"
+     ],
+     "Pde6c": [
+      "1450830_a_at"
+     ],
+     "Cnga3": [],
+     "Cngb3": [
+      "1450492_at"
+     ],
+     "Gngt2": [
+      "1428733_at"
+     ],
+     "Slc24a2": [
+      "1429225_at",
+      "1453885_at"
+     ],
+     "Nrl": [
+      "1450946_at"
+     ],
+     "Nr2e3": [
+      "1423631_at"
+     ],
+     "Gnat1": [
+      "1460212_at"
+     ],
+     "Cnga1": [
+      "1451763_at"
+     ],
+     "Cngb1": [
+      "1451549_at"
+     ],
+     "Pde6a": [
+      "1450415_at"
+     ],
+     "Gngt1": [
+      "1425167_a_at",
+      "1425168_at",
+      "1425219_x_at",
+      "1451633_a_at"
+     ],
+     "Slc24a1": [
+      "1451647_at"
+     ],
+     "Vsx2": [
+      "1419628_at"
+     ],
+     "Trpm1": [
+      "1418935_at",
+      "1437445_at",
+      "1437531_at",
+      "1440241_at"
+     ],
+     "Grm6": [],
+     "Slc1a3": [
+      "1426340_at",
+      "1426341_at",
+      "1439072_at",
+      "1440491_at",
+      "1443749_x_at",
+      "1452031_at"
+     ],
+     "Gad1": [
+      "1416561_at",
+      "1416562_at"
+     ],
+     "Tfap2b": [
+      "1423340_at",
+      "1435670_at"
+     ],
+     "Rbpms": [
+      "1425652_s_at",
+      "1429359_s_at",
+      "1437161_x_at",
+      "1455936_a_at"
+     ]
+    }
+   },
+   "read": "The eighteen sample columns of the probe sets listed under format.probesets. The largest value of the eighteen columns decides between log2 and linear.",
+   "contrasts": [
+    {
+     "name": "Rpe65-/- vs wild type at 2 months",
+     "age": "2 months",
+     "case": [
+      "GSM70899",
+      "GSM70900",
+      "GSM70901"
+     ],
+     "control": [
+      "GSM70908",
+      "GSM70909",
+      "GSM70910"
+     ],
+     "tier": "REPORTED",
+     "stage_source": "PMID:17012256"
+    },
+    {
+     "name": "Rpe65-/- vs wild type at 4 months",
+     "age": "4 months",
+     "case": [
+      "GSM70902",
+      "GSM70903",
+      "GSM70904"
+     ],
+     "control": [
+      "GSM70911",
+      "GSM70912",
+      "GSM70913"
+     ],
+     "tier": "REPORTED",
+     "stage_source": "PMID:17012256"
+    },
+    {
+     "name": "Rpe65-/- vs wild type at 6 months",
+     "age": "6 months",
+     "case": [
+      "GSM70905",
+      "GSM70906",
+      "GSM70907"
+     ],
+     "control": [
+      "GSM70914",
+      "GSM70915",
+      "GSM70916"
+     ],
+     "tier": "REPORTED",
+     "stage_source": "PMID:17012256"
+    }
+   ],
+   "limits": [
+    "Array values are RMA values. Background compresses the range of weakly expressed genes."
+   ],
+   "annotation": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL1nnn/GPL1261/annot/GPL1261.annot.gz",
+    "name": "GPL1261.annot.gz",
+    "bytes": 8389179,
+    "sha256": "394c103cf4ca99500d06369e4fb2b9b9bffc2c10fd3cbeb0b0d64c51c3fc95f8"
+   },
+   "identifiers": {
+    "rule": "A probe set belongs to a gene when the platform annotation gives it that single gene symbol.",
+    "without_probe_set": [
+     "Cnga3",
+     "Grm6"
+    ]
+   }
+  },
+  {
+   "id": "GSE94534",
+   "held": false,
+   "publication": "PMID 28384715",
+   "unit": "sample of two retinas",
+   "table": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE94nnn/GSE94534/suppl/GSE94534_HTSeq-WT-Rd10_Counts-Retina.txt.gz",
+    "name": "GSE94534_HTSeq-WT-Rd10_Counts-Retina.txt.gz",
+    "bytes": 247185,
+    "sha256": "4237d876bceeb577ab2c439a10e1dfe6394e5a4bfbb5eaef31d04799c5a58cad"
+   },
+   "values": "HTSeq read counts",
+   "format": {
+    "kind": "delimited",
+    "separator": "\t",
+    "key": "Genes",
+    "drop_prefix": [
+     "__"
+    ]
+   },
+   "read": "The six count columns and the column Genes.",
+   "contrasts": [
+    {
+     "name": "rd10 vs wild type at P30",
+     "age": "P30",
+     "case": [
+      "Rd10-3_Counts",
+      "Rd10-4_Counts",
+      "Rd10-5_Counts"
+     ],
+     "control": [
+      "WT-1_Counts",
+      "WT-4_Counts",
+      "WT-23_Counts"
+     ],
+     "tier": "LATER",
+     "stage_source": "KAR-06"
+    }
+   ],
+   "limits": [
+    "The record does not map its replicate numbers to the column names of the table. Group membership is read from the column names."
+   ],
+   "identifiers": {
+    "rule": "Rows are matched by gene symbol. Rows with the same symbol are added.",
+    "not_exactly_once": []
+   }
+  },
+  {
+   "id": "GSE156533",
+   "held": false,
+   "publication": "PMID 32960171",
+   "unit": "whole retina of one mouse, as the record lists sex per sample",
+   "table": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE156nnn/GSE156533/suppl/GSE156533_All_genes_FPKMS_organized_by_expression_level.xlsx",
+    "name": "GSE156533_All_genes_FPKMS_organized_by_expression_level.xlsx",
+    "bytes": 8182362,
+    "sha256": "5a7a878095bc47cdc30fcbcd4468843a600bfbcbb9db0b29c35ba30d64f16ea7"
+   },
+   "values": "FPKM",
+   "format": {
+    "kind": "xlsx",
+    "sheet": "xl/worksheets/sheet1.xml",
+    "sheet_name": "All genes fpkms - table organiz",
+    "key": "gene_name"
+   },
+   "read": "The seven FPKM columns and the column gene_name.",
+   "contrasts": [
+    {
+     "name": "Rho P23H/WT vs wild-type littermates at P90",
+     "age": "P90",
+     "case": [
+      "P23H_6",
+      "P23H_8",
+      "P23H_11",
+      "P23H_13"
+     ],
+     "control": [
+      "WT_7",
+      "WT_9",
+      "WT_12"
+     ],
+     "tier": "LATER",
+     "stage_source": "TOM-06"
+    }
+   ],
+   "limits": [],
+   "identifiers": {
+    "rule": "Rows are matched by gene symbol. Rows with the same symbol are added.",
+    "not_exactly_once": []
+   }
+  },
+  {
+   "id": "GSE200621",
+   "held": false,
+   "publication": "none in the record",
+   "unit": "sample; the record does not say what a sample holds",
+   "table": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200621/suppl/GSE200621_all.genes.expression.annot.xls.gz",
+    "name": "GSE200621_all.genes.expression.annot.xls.gz",
+    "bytes": 2250754,
+    "sha256": "e74db870ead9dfc7884a7e9da2d0998401ae6efea3f8fe894cfcae40c06d11bc"
+   },
+   "values": "read counts (the _count columns)",
+   "format": {
+    "kind": "delimited",
+    "separator": "\t",
+    "key": "Symbol",
+    "drop_prefix": []
+   },
+   "read": "The six columns WT1_count to NS3_count and the column Symbol. The _fpkm columns and the Exo columns are not read.",
+   "contrasts": [
+    {
+     "name": "rd10 with saline vs wild type at P28",
+     "age": "P28",
+     "case": [
+      "NS1_count",
+      "NS2_count",
+      "NS3_count"
+     ],
+     "control": [
+      "WT1_count",
+      "WT2_count",
+      "WT3_count"
+     ],
+     "tier": "LATER",
+     "stage_source": "KAR-06"
+    }
+   ],
+   "limits": [
+    "The model group was injected with saline and the control group was not injected."
+   ],
+   "identifiers": {
+    "rule": "Rows are matched by gene symbol. Rows with the same symbol are added.",
+    "not_exactly_once": []
+   }
+  },
+  {
+   "id": "GSE238216",
+   "held": false,
+   "publication": "PMID 39009597",
+   "unit": "one retina of one mouse",
+   "table": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE238nnn/GSE238216/suppl/GSE238216_RPE65-KO_All_nuclear_plus_TOP5000expression_readcounttables.xlsx",
+    "name": "GSE238216_RPE65-KO_All_nuclear_plus_TOP5000expression_readcounttables.xlsx",
+    "bytes": 8260255,
+    "sha256": "1ec513e1d55fa870ee84fd69f09a2c9b41d2dfaae68b269ab4b46bd5fa8a6df8"
+   },
+   "values": "read counts per sample (raw or DESeq2-normalised: not stated for this file)",
+   "format": {
+    "kind": "xlsx",
+    "sheet": "xl/worksheets/sheet1.xml",
+    "sheet_name": "chr-merged_WT-withDRandCT",
+    "key": "Gene"
+   },
+   "read": "The sheet joins two tables of the authors. The columns ending in _y and the four RPE_Ct columns belong to the table with the base-diet Rpe65-/- animals and are the ones read, with the column Gene. The authors' columns baseMean, log2FoldChange, lfcSE, pvalue and padj and the columns of the other table are never read.",
+   "contrasts": [
+    {
+     "name": "Rpe65-/- vs wild type at P64, base diet",
+     "age": "P64",
+     "case": [
+      "chip.RPE_CtF1",
+      "chip.RPE_CtF2",
+      "chip.RPE_CtM4",
+      "chip.RPE_CtM5"
+     ],
+     "control": [
+      "chip.WT_M1_y",
+      "chip.WT_M2_y",
+      "chip.WT_F3_y",
+      "chip.WT_F4_y"
+     ],
+     "tier": "LATER",
+     "stage_source": "PMID:17012256"
+    }
+   ],
+   "limits": [
+    "The sheet that holds the counts also holds the authors' fold changes and p values. Those columns are not read.",
+    "RPE65 is a gene of recessive retinitis pigmentosa and of Leber congenital amaurosis; the record labels the mice as a model of the latter."
+   ],
+   "identifiers": {
+    "rule": "Rows are matched by gene symbol. Rows with the same symbol are added.",
+    "not_exactly_once": []
+   }
+  },
+  {
+   "id": "GSE281959",
+   "held": true,
+   "publication": "PMID 38340947, PMID 40764481",
+   "unit": "sample; one animal per sample by the record",
+   "table": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE281nnn/GSE281959/suppl/GSE281959_rsem_count.txt.gz",
+    "name": "GSE281959_rsem_count.txt.gz",
+    "bytes": 836416,
+    "sha256": "8815d502f7c9079f47c483773ccaa464c3c933e1352fe7dddde8e549441a398d"
+   },
+   "values": "RSEM expected counts",
+   "format": {
+    "kind": "delimited",
+    "separator": "\t",
+    "key": "gene_id",
+    "drop_prefix": []
+   },
+   "read": "Nothing while it is held.",
+   "contrasts": [
+    {
+     "name": "Rho P23H/+ vs wild type at 3 months",
+     "age": "3 months",
+     "case": [
+      "P23H-3m-1",
+      "P23H-3m-2",
+      "P23H-3m-3"
+     ],
+     "control": [
+      "WT-3m-1",
+      "WT-3m-2",
+      "WT-3m-3"
+     ],
+     "tier": "LATER",
+     "stage_source": "TOM-06"
+    },
+    {
+     "name": "Rho P23H/+ vs wild type at 6 months",
+     "age": "6 months",
+     "case": [
+      "P23H-6m-1",
+      "P23H-6m-2",
+      "P23H-6m-3"
+     ],
+     "control": [
+      "WT-6m-1",
+      "WT-6m-2",
+      "WT-6m-3"
+     ],
+     "tier": "LATER",
+     "stage_source": "TOM-06"
+    }
+   ],
+   "limits": [
+    "The contrast at 1 month is before postnatal week 7 of the stage source: STAGE_NOT_DOCUMENTED."
+   ],
+   "held_why": "Cycle 3 kept the outcomes of this series closed (docs/discovery/cycle3/HANDOFF.md:25; docs/discovery/COMPOSITION.md:21). The owner decides. It is read only if a file manifests/cycle5/artifact/release.json names it; this plan is not edited.",
+   "identifiers": {
+    "rule": "Header and gene identifiers were read. The candidate genes were not counted."
+   }
+  }
+ ],
+ "run": "python3 -m retina_cycle5.artifact <folder that holds <dataset id>/<file name> of each pinned table>",
+ "outcomes_opened": 0
+}
