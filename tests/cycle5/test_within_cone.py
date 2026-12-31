@@ -116,6 +116,14 @@ class Analyze(unittest.TestCase):
         result = within_cone.analyze(names, matrix, tags, dict(plan, min_cells=7))
         self.assertEqual(result["verdict"], "INFEASIBLE")
 
+    def test_the_page_names_what_was_not_estimated_and_gives_no_flag_then(self):
+        names, matrix, tags, plan = library(fall=3, shift=False)
+        plan = dict(plan, min_cells=7)
+        result = dict(within_cone.analyze(names, matrix, tags, plan), plan_sha256="p", matrix_sha256="m")
+        page = within_cone.markdown(plan, result)
+        self.assertIn("Ambient flag: not estimated.", page)
+        self.assertIn("retained in animal 1 (6 cells)", page)
+
     def test_every_gene_and_every_animal_is_reported(self):
         names, matrix, tags, plan = library(fall=3, shift=False)
         result = within_cone.analyze(names, matrix, tags, plan)

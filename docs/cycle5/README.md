@@ -27,7 +27,8 @@ on libraries whose truth is known. They say nothing new about a retina.
 | `manifests/cycle5/cycle5.sha256` | Hash inventory of the code, tests and records of the first commit of this cycle | Record |
 | `retina_cycle5/measures.py` | Checks and renders the table of published cone measures | Method |
 | `manifests/cycle5/measures/`, `docs/cycle5/CONE_MEASURES.md` | 87 statements about cones from seven open-access papers, with their own hash inventory | Published statements |
-| `tests/cycle5/` | 213 tests | — |
+| `retina_cycle5/within_cone.py`, `manifests/cycle5/within_cone/`, `docs/cycle5/WITHIN_CONE.md` | One fixed reading of the public matrix GSE183206: plan, result and page | F2, exploratory |
+| `tests/cycle5/` | 231 tests | — |
 
 ## Gates
 
@@ -40,7 +41,7 @@ on libraries whose truth is known. They say nothing new about a retina.
 | RC5-4 RNA, structure, abundance and function kept apart | INDETERMINATE | Section 5 and `CONE_MEASURES.md`: 87 rows from seven open-access papers, each quote checked on its line of the PMC text | The linkage graph. Sources beyond these seven. One paper is blocked. Gap G1 narrowed by one cross-study step and stays open: no animal has both measures. |
 | RC5-5 Reversibility hypotheses with falsifiers | FAIL, not delivered | — | The whole document |
 | RC5-6 Visualization validated, if implemented | Not applicable | Not implemented | — |
-| RC5-7 Existing tests, new tests and hashes | INDETERMINATE | 213 new tests pass. `manifests/cycle5/cycle5.sha256` verifies. On this tree, `python3 -m retina_english verify` returns PASS and `.claude/tools/retina_claims.py` matches 59 of 59 claims. | Replay of the other existing suites, and of all of them in the reference container |
+| RC5-7 Existing tests, new tests and hashes | INDETERMINATE | 231 new tests pass. `manifests/cycle5/cycle5.sha256` verifies. On this tree, `python3 -m retina_english verify` returns PASS and `.claude/tools/retina_claims.py` matches 59 of 59 claims. | Replay of the other existing suites, and of all of them in the reference container |
 | RC5-8 Independent audit and final report | FAIL, not delivered | — | Independent reimplementation, reviewers, final report |
 
 ## 1. The mandatory control: a mixture that looks like a selective deficit
@@ -207,6 +208,51 @@ is a cross-study bridge, not a same-animal one, and three limits apply.
   lower. They do not say that cones are unchanged at P21, and they do not order the fall of
   transcripts and the change of structure in time.
 
+### One reading of the public matrix (`C5-WITHIN/1`, exploratory F2)
+
+After the table, one small analysis was run on real data: the public matrix GSE183206, which
+D03 pins. The downloaded matrix has the pinned size and sha256 (67,524,013 bytes,
+`daa8700921db912300a378596ad7e452913243ea55e62c693debdeae3d927e51`). The plan
+([`plan.json`](../../manifests/cycle5/within_cone/plan.json)) was committed in `fb2fffe`, before
+the matrix was opened for this analysis. The numbers are in [`WITHIN_CONE.md`](WITHIN_CONE.md).
+
+The question was whether the six phototransduction transcripts that the authors report lower in
+rd10 cones are lower within cones that keep their identity markers, or only because the mix of
+cone states changed. Cells were chosen by Arr3 and Rxrg and by the rod labels of D03, never by
+an outcome gene.
+
+**The verdict by the fixed rule is INFEASIBLE.** The stratum with both identity markers holds 83
+and 32 cells in the two rd10 animals and 35 and 8 cells in the two wild-type animals. Eight is
+below the minimum of 20 set in the plan, so that stratum has no animal-level comparison and the
+contrast was not split into a part within strata and a part due to their mix. The hypothesis is
+neither supported nor contradicted. No second rule was tried.
+
+What the fixed analysis did estimate, outside the verdict:
+
+- In the stratum with Arr3 alone, the score of the six genes is 4.07 and 4.14 in the rd10
+  animals and 5.59 and 5.16 in the wild-type animals. Both rd10 animals are below both wild-type
+  animals, also for the three cone-specific genes and for the three genes that rods share. The
+  exact two-sided p is 1/3, the smallest that four animals allow.
+- In that stratum the rod transcripts used as a control for ambient RNA do not separate the
+  genotypes: 1.19 and 0.76 against 0.94 and 0.99.
+- In the stratum with both markers, three animals are estimated: 5.27 and 5.18 in rd10 against
+  5.78 in one wild-type animal. Opn1sw goes the other way there: 3.01 and 2.85 against 2.16.
+
+A limit that the plan did not foresee: candidates are 5.6% and 4.0% of the cells that pass QC
+in the rd10 animals and 1.3% and 0.7% in the wild-type animals. A candidate needs only Arr3 and
+fewer than two rod labels. In rd10 the stratum with Arr3 alone may therefore hold cells that are
+not cones, which would lower its means with no change within cones. So its lower means cannot be
+read as a fall within cones either. Any other rule would need a new identifier, and it would no
+longer be blind to these numbers.
+
+Novelty: unknown. Two PubMed queries on 2026-12-31 returned 4 and 6 records, 9 distinct:
+`rd10 AND cone AND (single-cell OR scRNA-seq) AND (phototransduction OR opsin)` and
+`(retinitis pigmentosa OR rod degeneration) AND cone AND single-cell AND mouse AND phototransduction`.
+None of the seven abstracts read reports a split of the rd10 cone contrast into a part within
+identity strata and a part due to their mix. The other two records are a paper already in the
+table of measures (PMID 34799683) and one that was not read (PMID 11095744). Two queries cannot
+show that nobody did it, and this analysis produced no such split either.
+
 ## 6. Inventory at close
 
 - Branch `claude/admiring-davinci-cptgct`, on `main` at `730716b9b718291b3ce838ece1e13016a5fb07c9`.
@@ -275,6 +321,10 @@ a P21, densidade de cones PNA-positivos dita comparável ao tipo selvagem (n = 6
 largura do segmento interno aumentada. Isso é uma ponte entre estudos, em animais diferentes dos
 do RNA de P21, não uma medida no mesmo animal: G1 estreita nesse passo e segue aberta. A contagem
 é de células com o marcador de segmento, não de corpos celulares, e o mesmo artigo descreve o
-alargamento visto em P21 como fase inicial da degeneração dos cones. Não foram entregues o grafo
+alargamento visto em P21 como fase inicial da degeneração dos cones. Uma análise fixa
+foi rodada na matriz pública GSE183206 (F2 exploratória, plano gravado antes): o veredito pela
+regra fixa é INVIÁVEL, porque o estrato com os dois marcadores de identidade tem só 8 células em
+um animal selvagem. A separação entre mudança dentro dos cones e mudança de composição não foi
+estimada, e a hipótese não foi apoiada nem contrariada. Não foram entregues o grafo
 de ligação, as hipóteses de reversibilidade, o explorador e a auditoria independente. G4, G6 e
 D02 seguem bloqueados e D03 segue F2.

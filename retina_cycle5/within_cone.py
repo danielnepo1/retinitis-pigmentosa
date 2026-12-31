@@ -182,12 +182,15 @@ def _cell(value):
 
 
 def markdown(plan, result):
+    flag = {True: "raised", False: "not raised", None: "not estimated"}[result["ambient_flag"]]
+    short = [f"{s} in animal {a} ({result['cells'][a][s]} cells)"
+             for s in STRATA for a in ANIMALS if result["cells"][a][s] < plan["min_cells"]]
     out = [f"# Within-cone reading of GSE183206 (`{result['id']}`)", "",
            f"Grade: {plan['grade']}", "",
            "Animals 1 and 2 are rd10, 3 and 4 are wild type, all at postnatal day 21. With four animals",
            "the smallest possible two-sided p is 1/3. Nothing on this page is statistically significant.", "",
-           f"**Verdict by the rule fixed in the plan: {result['verdict']}.** "
-           f"Ambient flag: {'raised' if result['ambient_flag'] else 'not raised'}.", "",
+           f"**Verdict by the rule fixed in the plan: {result['verdict']}.** Ambient flag: {flag}.",
+           *([f"Not estimated, for fewer than {plan['min_cells']} cells: {'; '.join(short)}."] if short else []), "",
            "## Hypothesis", "", plan["hypothesis"], "",
            "## Rules, fixed before the matrix was opened", "",
            *[f"- {k.capitalize()}: {v}." for k, v in plan["selection"].items()],
