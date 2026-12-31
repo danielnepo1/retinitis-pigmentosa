@@ -14,7 +14,7 @@ from pathlib import Path
 
 from . import DATA, DOCS
 
-ID = "C5-MEASURES/1"
+ID = "C5-MEASURES/2"
 RECORD = DATA / "measures/measures.json"
 TABLE = DATA / "measures/CONE_MEASURES.csv"
 PAGE = DOCS / "CONE_MEASURES.md"
@@ -96,6 +96,9 @@ def problems(record):
     for item in record.get("blocked", []):
         out += [f"blocked entry: no {field}" for field in ("pmid", "status", "why", "evidence")
                 if not _filled(item.get(field))]
+    if "supersedes" in record:
+        out += [f"supersedes: no {field}" for field in ("id", "commit", "change")
+                if not _filled(record["supersedes"].get(field))]
     return out
 
 
@@ -172,11 +175,14 @@ def markdown(record):
         missing.append(record["missing_table"])
     if len(missing) > LINES_MAX:
         raise ValueError(f"the section on what is missing has {len(missing)} lines, over {LINES_MAX}")
+    older = record.get("supersedes")
+    changed = [f"Supersedes `{older['id']}` of commit `{older['commit']}`. {older['change']}", ""] if older else []
     out = [
         "# Published cone measures by axis", "",
         f"`{record['id']}`. Statements of the authors of open-access papers, read and not reanalysed.",
         "A row is not a result of this repository and changes no evidence grade here. An absence row",
         "says only that the listed patterns do not occur in the text.", "",
+        *changed,
         "To cite a row, give its PMID, its PMCID, the figure or section and the line of the PMC text.",
         "The quotes and the search patterns are in `manifests/cycle5/measures/CONE_MEASURES.csv`.",
         record.get("locator", ""), "",

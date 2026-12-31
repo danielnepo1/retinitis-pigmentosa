@@ -90,6 +90,11 @@ class Schema(unittest.TestCase):
     def test_a_blocked_entry_without_a_pmid_is_a_problem(self):
         self.assertIn("blocked", broken(lambda r: r["blocked"][0].pop("pmid")))
 
+    def test_a_superseded_record_named_without_its_commit_is_a_problem(self):
+        self.assertIn("supersedes", broken(lambda r: r.update(supersedes={"id": "T/0", "change": "More."})))
+        whole = {"id": "T/0", "commit": "abc1234", "change": "More."}
+        self.assertEqual(broken(lambda r: r.update(supersedes=whole)), "")
+
 
 class Verify(unittest.TestCase):
     def check(self, change=lambda r: None, text=TEXT):
@@ -149,6 +154,13 @@ class Outputs(unittest.TestCase):
         lines = measures.section(measures.markdown(toy()), measures.SECTION)
         self.assertTrue(0 < len(lines) <= measures.LINES_MAX)
 
+    def test_the_page_names_the_record_it_supersedes_and_what_changed(self):
+        record = toy()
+        record["supersedes"] = {"id": "T/0", "commit": "abc1234", "change": "Adds one source."}
+        page = measures.markdown(record)
+        self.assertIn("Supersedes `T/0` of commit `abc1234`. Adds one source.", page)
+        self.assertNotIn("Supersedes", measures.markdown(toy()))
+
 
 class Committed(unittest.TestCase):
     @classmethod
@@ -157,6 +169,9 @@ class Committed(unittest.TestCase):
 
     def test_the_record_has_no_problems(self):
         self.assertEqual(measures.problems(self.record), [])
+
+    def test_the_record_carries_the_identifier_of_the_module(self):
+        self.assertEqual(self.record["id"], measures.ID)
 
     def test_every_line_of_the_table_carries_pmid_pmcid_and_locator(self):
         rows = list(csv.DictReader(io.StringIO(Path(measures.TABLE).read_text(encoding="utf-8"))))
