@@ -2,6 +2,7 @@
 from collections import defaultdict, Counter
 from math import comb, isclose
 from zipfile import ZipFile
+import json
 import re
 from expand import BASE, DEST, rows, ler
 from network import CROSS, tables
@@ -100,6 +101,28 @@ def links(active, ncts, retracted):
         erg_pmids = set(pubmed.findall(archive.read('docs/matrix/ERG.md').decode('utf-8')))
     assert len(erg_pmids) == 3 and len(erg_pmids - active) == 2
     assert erg_pmids <= set(pubmed.findall(erg.read_text()))
+    # Later documentation cites PubMed IDs outside the frozen Phase 2 index.
+    # Register them per directory, as already done for Origins and the Phase 5
+    # continuation: from the later source manifests, plus the citations that
+    # those manifests do not list. Each added ID was checked against PubMed.
+    # Any other unknown ID still fails.
+    consultation = BASE / 'docs/consultation'
+    discovery = BASE / 'docs/discovery'
+    consultation_pmids = {'25741868'}  # ACMG/AMP variant interpretation, cited by the guides.
+    discovery_pmids = {r['pmid'] for r in json.loads((BASE / 'manifests/discovery/cycle3/papers.json').read_text())['records']}
+    discovery_pmids |= {r['pmid'] for r in json.loads((BASE / 'manifests/discovery/observatory/sources.json').read_text())['papers']}
+    cohorts = json.loads((BASE / 'manifests/discovery/cycle3/cohorts.json').read_text())
+    pending = [cohorts]
+    while pending:
+        item = pending.pop()
+        if isinstance(item, dict):
+            discovery_pmids |= set(item.get('pmids', []))
+            pending.extend(item.values())
+        elif isinstance(item, list):
+            pending.extend(item)
+    # Cited in discovery documents but absent from those manifests:
+    # Gngt1/Gngt2 gamma subunits, SoupX ambient RNA, Pde6h, cone CNG channel, Muller promoters.
+    discovery_pmids |= {'35939447', '33367645', '25739440', '18665891', '18437242'}
     for file in [*BASE.rglob('*.md'),BASE/'reports/cross-study-analysis.html']:
         s=file.read_text()
         extra = set()
@@ -109,6 +132,10 @@ def links(active, ncts, retracted):
             extra = continuation_pmids
         elif file == erg:
             extra = erg_pmids
+        elif file.is_relative_to(consultation):
+            extra = consultation_pmids
+        elif file.is_relative_to(discovery):
+            extra = discovery_pmids
         invalid = set(pubmed.findall(s)) - (active | (extra - retracted))
         assert not invalid, (file, invalid)
         assert set(re.findall(r'clinicaltrials\.gov/study/(NCT\d+)',s))<=ncts,file
@@ -118,8 +145,15 @@ def links(active, ncts, retracted):
             target=(file.parent/path).resolve() if path else file
             assert target.is_relative_to(BASE) and target.exists(),(file,link)
             if frag:
-                heads=re.findall(r'^#+ (.+)$',target.read_text(),flags=re.M)
-                assert frag in {h.lower().replace(' ','-') for h in heads},(file,link)
+                text=target.read_text()
+                if line := re.fullmatch(r'L(\d+)(?:-L(\d+))?', frag):
+                    # A GitHub line anchor must name existing lines of the target.
+                    start, end = int(line[1]), int(line[2] or line[1])
+                    assert 1 <= start <= end <= len(text.splitlines()), (file, link)
+                    continue
+                heads=re.findall(r'^#+ (.+)$',text,flags=re.M)
+                anchors=set(re.findall(r'<a\s+(?:id|name)="([^"]+)"',text))
+                assert frag in {h.lower().replace(' ','-') for h in heads} | anchors,(file,link)
 
 
 def main():
