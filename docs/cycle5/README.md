@@ -1,0 +1,219 @@
+# Retina Convergence · Cycle 5 — interim close-out
+
+The owner closed this cycle on 2026-12-31 before its campaigns were finished. This page records
+what exists, what was run and what was not done. It does not replace the deliverables it lists
+as missing.
+
+**Grade.** Everything computed by `retina_cycle5` is F1: exact arithmetic or seeded simulation,
+`clinical_n = 0`. The cohort table reads public metadata only. No count, matrix or outcome of any
+cohort was opened in this cycle. G4, G6 and D02 stay blocked and D03 stays F2.
+
+**Not a discovery.** Nothing on this page is a biological finding. It gives no evidence for or
+against a reversible state of cone dysfunction. The simulated results describe how methods behave
+on libraries whose truth is known. They say nothing new about a retina.
+
+## What is in the tree
+
+| Path | What it is | Grade |
+|---|---|---|
+| `retina_cycle5/controls.py` | Exact arithmetic for mixtures of cone states and for the cost of selection | F1 |
+| `retina_cycle5/permutation.py` | Exact permutation tests, plain and stratified, with the table of attainable p-values | Method |
+| `retina_cycle5/cohorts.py`, `eligibility.py`, `acquire.py` | Metadata-only screens for G6 and for the method of PR #21 | Metadata |
+| `retina_cycle5/simulate.py`, `methods.py`, `states.py`, `battery.py` | Simulator, estimators and the battery `C5-STRESS/1` | F1 |
+| `manifests/cycle5/reserve_protection.json` | Conflict record `C5-RESERVE-1`, written before any cohort search | Record |
+| `manifests/cycle5/COHORT_ELIGIBILITY.csv`, `eligibility_summary.json` | Candidate matrix, 141 rows | Metadata |
+| `manifests/cycle5/sra_design_scan.json`, `geo_aliases.json`, `m1_register.json`, `leads.json` | Inputs of the matrix | Metadata |
+| `manifests/cycle5/stress/development/` | Two development runs of the battery | F1 |
+| `manifests/cycle5/cycle5.sha256` | Hash inventory of the code, tests and records of this cycle | Record |
+| `tests/cycle5/` | 178 tests | — |
+
+## Gates
+
+| Gate | Status | Evidence | Missing |
+|---|---|---|---|
+| RC5-0 Inventory reconciled | INDETERMINATE | Section 5 below | No separate inventory document. The baseline replay predates the last two commits of `main`. |
+| RC5-1 P23H receipt audited, or the block documented | BLOCKED | Section 2. No execution receipt of the P23H analysis exists in any ref of this repository. Private inputs were not accessed. | Receipt checks, input hashes in the authorized environment, the recount in the eligible subset |
+| RC5-2 PR #21 method under separate adversarial tests | INDETERMINATE | Section 4 and `STRESS_DEVELOPMENT.md`: two development seeds, 16 scenarios, 5 replicates each | The sealed run. Prediction HB3 failed on both development seeds. |
+| RC5-3 Cohorts by metadata, reserve not spent | PASS, with limits | Section 3. 141 rows, 0 eligible, 0 outcomes opened, one project held for the owner | The registered search of PR #21 was not run. Four leads are unread. |
+| RC5-4 RNA, structure, abundance and function kept apart | INDETERMINATE | Five open-access papers were read and their quotes checked against the PMC text | The evidence table and the linkage graph. One paper was not obtained. |
+| RC5-5 Reversibility hypotheses with falsifiers | FAIL, not delivered | — | The whole document |
+| RC5-6 Visualization validated, if implemented | Not applicable | Not implemented | — |
+| RC5-7 Existing tests, new tests and hashes | INDETERMINATE | 178 new tests pass. `manifests/cycle5/cycle5.sha256` verifies. On this tree, `python3 -m retina_english verify` returns PASS and `.claude/tools/retina_claims.py` matches 59 of 59 claims. | Replay of the other existing suites, and of all of them in the reference container |
+| RC5-8 Independent audit and final report | FAIL, not delivered | — | Independent reimplementation, reviewers, final report |
+
+## 1. The mandatory control: a mixture that looks like a selective deficit
+
+`retina_cycle5.controls.mixture_control()` computes it with exact fractions.
+
+Two cone states carry Gnat2 at 4 and at 1. Cnga3 and Pde6c are 1 in both. The share of the high
+state is 4/5 in the wild type and 1/5 in the diseased retina. No cell changes.
+
+| Quantity | Wild type | Diseased | Shift |
+|---|---:|---:|---:|
+| Mean Gnat2 over cones | 17/5 | 8/5 | −1.0875 log2 |
+| Cnga3 and Pde6c | 1 | 1 | 0 |
+| Pooled S = log2 of Gnat2/√(Cnga3·Pde6c) | | | −1.0875 |
+| Shift inside each state | | | 0 |
+| S after standardising to the wild-type shares | | | 0 |
+
+The whole shift is composition (−9/5 of −9/5 in the decomposition, 0 within). A pooled index
+therefore reports a selective deficit of more than twofold when no cone has changed. Three
+explanations give the same pooled number: fewer high-state cones because they died, because they
+were captured or called less often, or because living cones moved to the low state. Only the last
+one is a change of state, and the pooled index cannot tell them apart.
+
+The registered G6 rival does not cover this case. It tests one composition axis, the share of
+Opn1mw-only cones, and returns `False` when that share moves by less than its limit
+(`retina_discovery/c4_common.py:119-125`). A mixture of states inside one opsin class leaves that
+share unchanged.
+
+## 2. Exact tests the P23H design allows (Campaign A)
+
+The litters are public in `docs/muller_repurposing/PROTOCOL-v1.0.md:29-37`. The two-sided p-value
+is `min(1, 2 × min(p_upper, p_lower))`, the convention locked there at lines 88-91 and returned
+by `retina_cycle5.permutation.exact_test` as `p_two_sided_doubling`. The observed assignment
+counts in both tails.
+
+`retina_cycle5.permutation.design_table` gives, for this design:
+
+| Design | Assignments | Smallest two-sided p | p < 0.05 attainable | Finite 95% interval attainable |
+|---|---:|---:|---|---|
+| Unstratified, all eight animals | 70 | 1/35 | yes | yes |
+| Unstratified, without `Het_5` | 35 | 2/35 | no | no |
+| By litter, all eight animals | 30 | 1/15 | no | no |
+| By litter, without `Het_5` | 18 | 1/9 | no | no |
+
+A litter-stratified sensitivity is post hoc and can only be descriptive. Its interval is
+unbounded at the 95% level, so it must be reported as such and not as a finite interval. A
+p-value that cannot fall below 0.05 is not evidence of no difference.
+
+**Block.** The audit itself is `BLOCKED_BY_ACCESS`. No execution receipt of the P23H analysis was
+found in any ref of this repository, and the private objects were not accessed or transferred.
+The classification, the coverage floors, the two-object sensitivity and the recount of
+assignments in the eligible subset were not checked. No aggregate of that analysis is in this
+change.
+
+## 3. Cohorts by metadata (Campaign C)
+
+`manifests/cycle5/reserve_protection.json` (`C5-RESERVE-1`) records the conflict between G6 and
+the first-eligible selection of PR #21. It was written before any search. Its first verifiable
+timestamp is the commit that adds it.
+
+`manifests/cycle5/COHORT_ELIGIBILITY.csv` has 141 rows (`eligibility_summary.json`):
+
+| Class | Rows |
+|---|---:|
+| ELIGIBLE | 0 |
+| BLOCKED_BY_DATA | 8 |
+| DEVELOPMENT_ONLY | 10 |
+| INELIGIBLE | 123 |
+
+- No cohort eligible for G6 was identified in the documented searches. This is a search result,
+  not proof that none exists.
+- The screen cannot return ELIGIBLE. Eligibility for G6 needs attestations that public metadata
+  does not carry. Its strongest reading is `CANDIDATE_FOR_CUSTODIAN_REVIEW`, and no row has it.
+- `PRJNA1565336` is held for the owner (`RESERVED_PENDING_OWNER_DECISION`). Its public run
+  fields show 57 rd10 and 61 unlabelled samples, no age and no declared single-cell assay.
+  Nothing beyond those fields was read.
+- Five projects are left unopened for the selection of PR #21 and four leads are left unread.
+- The scan read 46,115,196 SRA metadata rows and kept 1,297 mouse retina projects. Its recall is
+  measured on the 16 cohorts this repository already held: the tissue filter kept 15, a
+  degeneration label was read in 8, and 7 were both kept and labelled. Absence from the scan is
+  therefore weak evidence.
+- G6 still needs what `manifests/discovery/cycle4/g6_protocol.json` states: untreated rd10 and
+  wild-type mice at P21, whole retina, at least 6 animals per group, one animal per litter,
+  same-sex pairs in the same batch, and the attestations of its custodian.
+
+## 4. Stress battery (Campaign B)
+
+`C5-STRESS/1` simulates 16 scenarios in which the truth is known and asks five method families
+for a reading. It is separate from the benchmark of PR #21, which was not relabelled or
+modified. The method of PR #21 runs from its own code at `ecb75d876bb203de792184f12d3e5ede2722ebdc`.
+
+Only development runs exist, on seeds 11 and 12. **The sealed seed was not run.** The full
+tables are in [`STRESS_DEVELOPMENT.md`](STRESS_DEVELOPMENT.md). Over 10 replicates per cell:
+
+| Scenario | Truth | G6 evaluator | PR #21 method |
+|---|---|---|---|
+| `S02_latent_mixture`, the control of section 1 | No cell changes | pass 8, indeterminate 2 | pass 10 |
+| `S05_hidden_deficit`, the low state also loses its identity markers | Real deficit | indeterminate 10 | no deficit 10 |
+| `S11_global_suppression`, the three cone genes halved together | Real loss, ratio unchanged | no deficit 8, indeterminate 2 | no deficit 10 |
+| `S04_marker_repression`, identity markers repressed, outcomes unchanged | No deficit | abstains 10 | indeterminate 10 |
+
+Read as statements about design:
+
+- A passing token from a pooled index does not separate a change of composition from a change
+  inside cells. The G6 evaluator saw clean counts here, which is its best case.
+- A deficit can leave the analysis when the affected cells lose the markers used to call them.
+- A coordinated loss of the three genes is invisible to the ratio by construction.
+- The rod-marker veto abstained in every scenario.
+
+**The selection bound is not validated.** `retina_cycle5/states.py` estimates the smallest share
+of control-like cones that must be missing for selection alone to reproduce the diseased arm.
+Its prediction HB3 failed on both development seeds. On seed 11 it read the uniform deficit as
+needing most cones missing in 3 of 5 replicates, where 4 were required. On seed 12, with marker
+votes, one replicate of the pure mixture exceeded the true cost of 0.75 and was read as needing
+most cones missing. Two earlier designs were abandoned during development: a range test that was
+unstable under the simulator's cell-to-cell noise, and a ratio of cumulative distributions that
+overstated the cost. The instrument must not be applied to real data in this state.
+
+## 5. Inventory at close
+
+- Branch `claude/admiring-davinci-cptgct`, on `main` at `730716b9b718291b3ce838ece1e13016a5fb07c9`.
+  The work was developed on `ef3f024914a1be2d05f178d29aae2537ac903b08` and fast-forwarded at
+  close. The two commits in between change four files that this package does not import.
+- Pull requests read from the GitHub API on 2026-12-31: #14, #15, #20, #22 and #23 merged.
+  #16, #17 (head `af86e3fbf2859adb67833fe53552e8fbb0a326e8`) and #21 (head
+  `ecb75d876bb203de792184f12d3e5ede2722ebdc`) open as drafts.
+- Recorded earlier in the session and not repeated at close: the four hashes of
+  `prereg/PRJNA707351/PRJNA707351-P23H.sha256` verified in a checkout of #17, and the existing
+  verifications and suites passed on `ef3f024` in the reference container, with two failures
+  that predate this change (`tests/consultation` and `scripts/verify_phase2.py`, the second
+  addressed since by #23).
+
+## 6. Not done
+
+- The sealed run of the battery, and any use of its instruments on real data.
+- The evidence table across RNA, structure, abundance and function, and its linkage graph.
+- The reversibility hypotheses, the next-experiment proposal and the Cone State Explorer.
+- The independent reimplementation and the reviewers' audit.
+- The replay of the existing suites in the reference container after this change.
+- A command-line entry point for `retina_cycle5`.
+- The full text of Sakami et al. 2011 (PMID 21224384) was not obtained.
+
+## 7. Reproduce
+
+```sh
+export PYTHONDONTWRITEBYTECODE=1
+sha256sum -c manifests/cycle5/cycle5.sha256
+python3 -m unittest discover -s tests/cycle5
+python3 -c "from retina_cycle5 import controls; print(controls.mixture_control())"
+python3 -c "from retina_cycle5 import eligibility; print(eligibility.build()[1]['counts'])"
+```
+
+The tests that run the method of PR #21 need `RETINA_M1_ROOT` set to a checkout of that pull
+request at the commit above. A development run of the battery takes about six minutes on four
+cores:
+
+```sh
+python3 -c "
+from pathlib import Path
+from retina_cycle5 import battery
+out = Path('/tmp/c5-dev-11')
+battery.write_specification(out, 11)
+battery.run(out, m1_root='PATH/TO/PR21', workers=4)"
+```
+
+## Resumo em português (pt-BR)
+
+O ciclo foi encerrado pelo dono antes do fim das campanhas. O que existe: testes de permutação
+exatos com a tabela de valores de p atingíveis (por ninhada, p < 0,05 é impossível no desenho
+P23H), a triagem de coortes só por metadados (141 linhas, nenhuma elegível, nenhum desfecho
+aberto, um projeto retido para decisão do dono) e uma bateria adversarial sintética (F1). A
+bateria mostra, em simulação, que um índice agregado aprova uma simples mudança de composição
+de estados de cone e pode deixar de ver um déficit real quando as células afetadas perdem seus
+marcadores. Isso é uma propriedade dos métodos, não um achado sobre a retina. O instrumento por
+célula não foi validado: sua previsão falhou nas duas sementes de desenvolvimento e a semente
+selada não foi usada. A auditoria P23H está bloqueada por acesso. Não foram entregues a tabela
+multimodal, as hipóteses de reversibilidade, o explorador e a auditoria independente. G4, G6 e
+D02 seguem bloqueados e D03 segue F2.

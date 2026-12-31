@@ -1,0 +1,117 @@
+{
+ "id": "C5-M1-REGISTER-SNAPSHOT/1",
+ "what": "Accession lists copied from the cone method register of pull request 21, so that the Cycle 5 screen can honour its exclusions on a tree that does not hold that pull request. Design metadata only.",
+ "source": {
+  "repository": "danielnepo1/retinitis-pigmentosa",
+  "pull_request": 21,
+  "commit": "ecb75d876bb203de792184f12d3e5ede2722ebdc",
+  "path": "manifests/cone_m1/cohorts.json",
+  "sha256": "0c5fc4934d30ee41a75553175feef7df79eb84b25664ac57e5a5e844c4d496a4"
+ },
+ "excluded": [
+  "GSE35386",
+  "GSE112507",
+  "GSE121081",
+  "GSE126783",
+  "GSE132229",
+  "GSE136880",
+  "GSE137537",
+  "GSE141531",
+  "GSE147191",
+  "GSE148077",
+  "GSE148300",
+  "GSE169527",
+  "GSE183206",
+  "GSE184902",
+  "GSE195891",
+  "GSE197847",
+  "GSE203481",
+  "GSE206529",
+  "GSE211702",
+  "GSE212183",
+  "GSE220155",
+  "GSE234435",
+  "GSE234797",
+  "GSE238218",
+  "GSE239347",
+  "GSE240312",
+  "GSE244595",
+  "GSE246169",
+  "GSE254587",
+  "GSE255851",
+  "GSE261060",
+  "GSE266377",
+  "GSE271751",
+  "GSE276468",
+  "GSE277399",
+  "GSE277403",
+  "GSE277406",
+  "GSE279113",
+  "GSE280177",
+  "GSE281959",
+  "GSE283720",
+  "GSE284125",
+  "GSE286529",
+  "GSE290239",
+  "GSE290344",
+  "GSE290470",
+  "GSE291654",
+  "GSE291775",
+  "GSE291972",
+  "GSE296646",
+  "GSE301933",
+  "GSE301934",
+  "GSE302157",
+  "GSE303947",
+  "GSE307031",
+  "GSE307613",
+  "GSE307923",
+  "GSE322628",
+  "GSE324526",
+  "GSE324535",
+  "GSE327431",
+  "GSE334684",
+  "GSE337805",
+  "GSE337998"
+ ],
+ "screened": [
+  {
+   "accession": "GSE161622",
+   "decision": "NOT_ELIGIBLE",
+   "reasons": [
+    "SORTED_NOT_DROPLET",
+    "NO_WT_ARM_IN_INDEXED_DESIGN"
+   ]
+  },
+  {
+   "accession": "GSE97534",
+   "decision": "NOT_ELIGIBLE",
+   "reasons": [
+    "SORTED_NOT_DROPLET",
+    "NO_DEGENERATION_ARM"
+   ]
+  },
+  {
+   "accession": "GSE254669",
+   "decision": "NOT_ELIGIBLE",
+   "reasons": [
+    "TISSUE_OR_CONE_RNA_SEQ",
+    "NOT_A_DEGENERATION_MODEL"
+   ]
+  },
+  {
+   "accession": "GSE186612",
+   "decision": "NOT_ELIGIBLE",
+   "reasons": [
+    "SORTED_NOT_DROPLET"
+   ]
+  }
+ ],
+ "eligible": [],
+ "search": {
+  "database": "NCBI GEO DataSets",
+  "query": "(\"retinitis pigmentosa\"[All Fields] OR \"retinal degeneration\"[All Fields] OR \"photoreceptor degeneration\"[All Fields]) AND \"Mus musculus\"[Organism] AND \"expression profiling by high throughput sequencing\"[DataSet Type] AND gse[Entry Type]",
+  "order": "public release date ascending, then accession number ascending",
+  "released_until": "2026-12-30"
+ }
+}

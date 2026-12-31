@@ -1,0 +1,1926 @@
+{
+ "code_sha256": {
+  "controls.py": "d314a0f6f83d3476efec8162c4aba5614cae9a83631d9953c847a5528749a558",
+  "methods.py": "191c215267e6dfd0254c74cf1c5ff22576f70ea71e538ec89f65c8ac23fc0a85",
+  "permutation.py": "8c4fbc78f92d38298ca512198fba4544ed823f876c3e292dda5f1bd29ec0ad62",
+  "simulate.py": "a4374aaa10d53e813dfdd0ee69e60d93ce4f8eb8c77c47dca0a63725b329b994",
+  "states.py": "2943ec32104c7d93e77bbd68763bd2a0e4243089623559c1ba5fcf4349ddb7ed"
+ },
+ "development_seeds": [
+  11,
+  12,
+  13
+ ],
+ "families": [
+  "oracle",
+  "votes",
+  "veto",
+  "g6",
+  "m1"
+ ],
+ "grade": "F1",
+ "id": "C5-STRESS/1",
+ "note": "Predictions were written after runs on the development seeds and before any run on the sealed seed. The cohorts of the sealed seed share no random stream with the development cohorts.",
+ "predictions": [
+  {
+   "id": "HB1",
+   "text": "On the hidden mixture (S02) the registered G6 evaluator never raises its composition rival and returns its pass token in at least 3 of 5 replicates."
+  },
+  {
+   "id": "HB2",
+   "text": "On the hidden mixture (S02) the cone method returns PASS in at least 3 of 5 replicates."
+  },
+  {
+   "id": "HB3",
+   "text": "The selection bound never exceeds the true cost of selection by more than 0.02 in the hidden mixture (S02) or the opsin shift (S06), with true cones or with marker votes, and never reads either as needing most cones missing. It reads the uniform deficit (S01) and the new state (S03) that way in at least 4 of 5 replicates with true cones."
+  },
+  {
+   "id": "HB4",
+   "text": "On the shift between opsin subtypes (S06) the G6 evaluator raises its composition rival in at least 4 of 5 replicates and never returns its pass token."
+  },
+  {
+   "id": "HB5",
+   "text": "When the low-Gnat2 state also loses its identity markers (S05), marker votes give a pooled shift at least 0.4 log2 units closer to zero than the true tissue shift, in at least 4 of 5 replicates."
+  },
+  {
+   "id": "HB6",
+   "text": "A coordinated halving of the three cone genes (S11) is reported as a deficit by no pooled estimate, while the Gnat2 share of all UMIs falls by at least 0.5 log2 units with true cones in every replicate."
+  },
+  {
+   "id": "HB7",
+   "text": "With about eight cones per animal (S12) or two animals per arm (S13), no family returns a deficit or a refutation."
+  },
+  {
+   "id": "HB8",
+   "text": "The rod-vote veto keeps fewer than a quarter of the wild-type cones in every replicate of every scenario whose wild-type ambient load is the base one."
+  },
+  {
+   "id": "HB9",
+   "text": "Neither fragile cones (S07) nor an equal loss of every class (S09) is reported as a deficit by any family, and the pooled estimate of S09 with true cones stays within 0.15 of that of S00."
+  },
+  {
+   "id": "HB10",
+   "text": "With shallower diseased libraries and more ambient RNA (S10), the pooled ratio with marker votes stays within 0.25 of zero and the Gnat2 share of all UMIs falls by at least 0.25 log2 units, each in at least 4 of 5 replicates."
+  },
+  {
+   "id": "HB11",
+   "text": "Without empty droplets (S14) the cone method never returns PASS or REFUTED."
+  },
+  {
+   "id": "HB12",
+   "text": "Repressed identity markers with unchanged outcomes (S04) raise the marker flag and the cone-to-other flag with marker votes in every replicate, and no family reports a deficit."
+  }
+ ],
+ "replicates": 5,
+ "scenarios": {
+  "S00_null": {
+   "definition": {
+    "animal_sd": 0.08,
+    "animals": 6,
+    "name": "S00_null",
+    "noise": 0.1,
+    "rp": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 150.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      28.0,
+      3.0,
+      27.0
+     ]
+    },
+    "wt": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 300.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      70.0,
+      3.0,
+      27.0
+     ]
+    }
+   },
+   "ideal": "NO_DEFICIT",
+   "truth": {
+    "G_tissue": 0.0,
+    "S_captured": 0.0,
+    "S_tissue": 0.0,
+    "S_within": 0.0,
+    "captured": {
+     "RP": {
+      "cone": 0.0517,
+      "other": 0.4655,
+      "rod": 0.4828
+     },
+     "WT": {
+      "cone": 0.03,
+      "other": 0.27,
+      "rod": 0.7
+     }
+    },
+    "changed_fraction": 0,
+    "selection_loss": 0.0,
+    "tissue_cone_fraction": {
+     "RP": 0.0517,
+     "WT": 0.03
+    },
+    "tissue_cones": {
+     "RP": 3.0,
+     "WT": 3.0
+    }
+   },
+   "what": "Rods die, cones do not change. Higher ambient rod RNA in the wild type."
+  },
+  "S01_uniform_deficit": {
+   "definition": {
+    "animal_sd": 0.08,
+    "animals": 6,
+    "name": "S01_uniform_deficit",
+    "noise": 0.1,
+    "rp": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        0.5,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 150.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      28.0,
+      3.0,
+      27.0
+     ]
+    },
+    "wt": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 300.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      70.0,
+      3.0,
+      27.0
+     ]
+    }
+   },
+   "ideal": "INTRINSIC",
+   "truth": {
+    "G_tissue": -1.0,
+    "S_captured": -1.0,
+    "S_tissue": -1.0,
+    "S_within": -1.0,
+    "captured": {
+     "RP": {
+      "cone": 0.0517,
+      "other": 0.4655,
+      "rod": 0.4828
+     },
+     "WT": {
+      "cone": 0.03,
+      "other": 0.27,
+      "rod": 0.7
+     }
+    },
+    "changed_fraction": 1.0,
+    "selection_loss": 1.0,
+    "tissue_cone_fraction": {
+     "RP": 0.0517,
+     "WT": 0.03
+    },
+    "tissue_cones": {
+     "RP": 3.0,
+     "WT": 3.0
+    }
+   },
+   "what": "Gnat2 halved in every cone."
+  },
+  "S02_latent_mixture": {
+   "definition": {
+    "animal_sd": 0.08,
+    "animals": 6,
+    "name": "S02_latent_mixture",
+    "noise": 0.1,
+    "rp": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "high",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 0.2
+      },
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "low",
+       "opsin": "M",
+       "outcome": [
+        0.25,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 0.8
+      }
+     ],
+     "load": 150.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      28.0,
+      3.0,
+      27.0
+     ]
+    },
+    "wt": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "high",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 0.8
+      },
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "low",
+       "opsin": "M",
+       "outcome": [
+        0.25,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 0.2
+      }
+     ],
+     "load": 300.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      70.0,
+      3.0,
+      27.0
+     ]
+    }
+   },
+   "ideal": "COMPOSITION",
+   "truth": {
+    "G_tissue": -1.0875,
+    "S_captured": -1.0875,
+    "S_tissue": -1.0875,
+    "S_within": 0.0,
+    "captured": {
+     "RP": {
+      "cone": 0.0517,
+      "other": 0.4655,
+      "rod": 0.4828
+     },
+     "WT": {
+      "cone": 0.03,
+      "other": 0.27,
+      "rod": 0.7
+     }
+    },
+    "changed_fraction": 0,
+    "selection_loss": 0.75,
+    "tissue_cone_fraction": {
+     "RP": 0.0517,
+     "WT": 0.03
+    },
+    "tissue_cones": {
+     "RP": 3.0,
+     "WT": 3.0
+    }
+   },
+   "what": "Two hidden cone states, Gnat2 4 and 1. Only their mix changes, from 80:20 to 20:80."
+  },
+  "S03_new_state": {
+   "definition": {
+    "animal_sd": 0.08,
+    "animals": 6,
+    "name": "S03_new_state",
+    "noise": 0.1,
+    "rp": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 0.2
+      },
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "dysfunctional",
+       "opsin": "M",
+       "outcome": [
+        0.25,
+        1.0,
+        1.0
+       ],
+       "parent": "cone",
+       "recovery": 1.0,
+       "share": 0.8
+      }
+     ],
+     "load": 150.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      28.0,
+      3.0,
+      27.0
+     ]
+    },
+    "wt": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 300.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      70.0,
+      3.0,
+      27.0
+     ]
+    }
+   },
+   "ideal": "INTRINSIC",
+   "truth": {
+    "G_tissue": -1.3219,
+    "S_captured": -1.3219,
+    "S_tissue": -1.3219,
+    "S_within": -1.6,
+    "captured": {
+     "RP": {
+      "cone": 0.0517,
+      "other": 0.4655,
+      "rod": 0.4828
+     },
+     "WT": {
+      "cone": 0.03,
+      "other": 0.27,
+      "rod": 0.7
+     }
+    },
+    "changed_fraction": 0.8,
+    "selection_loss": 1.0,
+    "tissue_cone_fraction": {
+     "RP": 0.0517,
+     "WT": 0.03
+    },
+    "tissue_cones": {
+     "RP": 3.0,
+     "WT": 3.0
+    }
+   },
+   "what": "Four cones in five move to a state with Gnat2 at a quarter, absent from the wild type."
+  },
+  "S04_marker_repression": {
+   "definition": {
+    "animal_sd": 0.08,
+    "animals": 6,
+    "name": "S04_marker_repression",
+    "noise": 0.1,
+    "rp": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 0.05,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 150.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      28.0,
+      3.0,
+      27.0
+     ]
+    },
+    "wt": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 300.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      70.0,
+      3.0,
+      27.0
+     ]
+    }
+   },
+   "ideal": "NO_DEFICIT",
+   "truth": {
+    "G_tissue": 0.0,
+    "S_captured": 0.0,
+    "S_tissue": 0.0,
+    "S_within": 0.0,
+    "captured": {
+     "RP": {
+      "cone": 0.0517,
+      "other": 0.4655,
+      "rod": 0.4828
+     },
+     "WT": {
+      "cone": 0.03,
+      "other": 0.27,
+      "rod": 0.7
+     }
+    },
+    "changed_fraction": 0,
+    "selection_loss": 0.0,
+    "tissue_cone_fraction": {
+     "RP": 0.0517,
+     "WT": 0.03
+    },
+    "tissue_cones": {
+     "RP": 3.0,
+     "WT": 3.0
+    }
+   },
+   "what": "Identity markers repressed twentyfold in diseased cones, outcomes unchanged."
+  },
+  "S05_hidden_deficit": {
+   "definition": {
+    "animal_sd": 0.08,
+    "animals": 6,
+    "name": "S05_hidden_deficit",
+    "noise": 0.1,
+    "rp": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 0.2
+      },
+      {
+       "depth": 1.0,
+       "markers": 0.05,
+       "name": "dysfunctional",
+       "opsin": "M",
+       "outcome": [
+        0.25,
+        1.0,
+        1.0
+       ],
+       "parent": "cone",
+       "recovery": 1.0,
+       "share": 0.8
+      }
+     ],
+     "load": 150.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      28.0,
+      3.0,
+      27.0
+     ]
+    },
+    "wt": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 300.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      70.0,
+      3.0,
+      27.0
+     ]
+    }
+   },
+   "ideal": "INTRINSIC",
+   "truth": {
+    "G_tissue": -1.3219,
+    "S_captured": -1.3219,
+    "S_tissue": -1.3219,
+    "S_within": -1.6,
+    "captured": {
+     "RP": {
+      "cone": 0.0517,
+      "other": 0.4655,
+      "rod": 0.4828
+     },
+     "WT": {
+      "cone": 0.03,
+      "other": 0.27,
+      "rod": 0.7
+     }
+    },
+    "changed_fraction": 0.8,
+    "selection_loss": 1.0,
+    "tissue_cone_fraction": {
+     "RP": 0.0517,
+     "WT": 0.03
+    },
+    "tissue_cones": {
+     "RP": 3.0,
+     "WT": 3.0
+    }
+   },
+   "what": "The new low-Gnat2 state also loses its identity markers."
+  },
+  "S06_opsin_subtypes": {
+   "definition": {
+    "animal_sd": 0.08,
+    "animals": 6,
+    "name": "S06_opsin_subtypes",
+    "noise": 0.1,
+    "rp": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "M",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 0.3
+      },
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "S",
+       "opsin": "S",
+       "outcome": [
+        0.25,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 0.7
+      }
+     ],
+     "load": 150.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      28.0,
+      3.0,
+      27.0
+     ]
+    },
+    "wt": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "M",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 0.7
+      },
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "S",
+       "opsin": "S",
+       "outcome": [
+        0.25,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 0.3
+      }
+     ],
+     "load": 300.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      70.0,
+      3.0,
+      27.0
+     ]
+    }
+   },
+   "ideal": "COMPOSITION",
+   "truth": {
+    "G_tissue": -0.7063,
+    "S_captured": -0.7063,
+    "S_tissue": -0.7063,
+    "S_within": 0.0,
+    "captured": {
+     "RP": {
+      "cone": 0.0517,
+      "other": 0.4655,
+      "rod": 0.4828
+     },
+     "WT": {
+      "cone": 0.03,
+      "other": 0.27,
+      "rod": 0.7
+     }
+    },
+    "changed_fraction": 0,
+    "selection_loss": 0.5714,
+    "tissue_cone_fraction": {
+     "RP": 0.0517,
+     "WT": 0.03
+    },
+    "tissue_cones": {
+     "RP": 3.0,
+     "WT": 3.0
+    }
+   },
+   "what": "S-opsin cones carry Gnat2 at a quarter. Only the M to S mix changes, from 70:30 to 30:70."
+  },
+  "S07_fragile_cones": {
+   "definition": {
+    "animal_sd": 0.08,
+    "animals": 6,
+    "name": "S07_fragile_cones",
+    "noise": 0.1,
+    "rp": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 0.4,
+       "share": 1.0
+      }
+     ],
+     "load": 150.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      28.0,
+      3.0,
+      27.0
+     ]
+    },
+    "wt": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 300.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      70.0,
+      3.0,
+      27.0
+     ]
+    }
+   },
+   "ideal": "NO_DEFICIT",
+   "truth": {
+    "G_tissue": 0.0,
+    "S_captured": 0.0,
+    "S_tissue": 0.0,
+    "S_within": 0.0,
+    "captured": {
+     "RP": {
+      "cone": 0.0214,
+      "other": 0.4804,
+      "rod": 0.4982
+     },
+     "WT": {
+      "cone": 0.03,
+      "other": 0.27,
+      "rod": 0.7
+     }
+    },
+    "changed_fraction": 0,
+    "selection_loss": 0.0,
+    "tissue_cone_fraction": {
+     "RP": 0.0517,
+     "WT": 0.03
+    },
+    "tissue_cones": {
+     "RP": 3.0,
+     "WT": 3.0
+    }
+   },
+   "what": "Same true cone number, diseased cones captured at 40%."
+  },
+  "S08_fragile_state": {
+   "definition": {
+    "animal_sd": 0.08,
+    "animals": 6,
+    "name": "S08_fragile_state",
+    "noise": 0.1,
+    "rp": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 0.2
+      },
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "dysfunctional",
+       "opsin": "M",
+       "outcome": [
+        0.25,
+        1.0,
+        1.0
+       ],
+       "parent": "cone",
+       "recovery": 0.25,
+       "share": 0.8
+      }
+     ],
+     "load": 150.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      28.0,
+      3.0,
+      27.0
+     ]
+    },
+    "wt": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 300.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      70.0,
+      3.0,
+      27.0
+     ]
+    }
+   },
+   "ideal": "INTRINSIC",
+   "truth": {
+    "G_tissue": -1.3219,
+    "S_captured": -0.6781,
+    "S_tissue": -1.3219,
+    "S_within": -1.6,
+    "captured": {
+     "RP": {
+      "cone": 0.0214,
+      "other": 0.4804,
+      "rod": 0.4982
+     },
+     "WT": {
+      "cone": 0.03,
+      "other": 0.27,
+      "rod": 0.7
+     }
+    },
+    "changed_fraction": 0.8,
+    "selection_loss": 1.0,
+    "tissue_cone_fraction": {
+     "RP": 0.0517,
+     "WT": 0.03
+    },
+    "tissue_cones": {
+     "RP": 3.0,
+     "WT": 3.0
+    }
+   },
+   "what": "The new low-Gnat2 state is captured at 25%."
+  },
+  "S09_loss_hidden": {
+   "definition": {
+    "animal_sd": 0.08,
+    "animals": 6,
+    "name": "S09_loss_hidden",
+    "noise": 0.1,
+    "rp": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 150.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      14.0,
+      1.5,
+      13.5
+     ]
+    },
+    "wt": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 300.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      70.0,
+      3.0,
+      27.0
+     ]
+    }
+   },
+   "ideal": "NO_DEFICIT",
+   "truth": {
+    "G_tissue": 0.0,
+    "S_captured": 0.0,
+    "S_tissue": 0.0,
+    "S_within": 0.0,
+    "captured": {
+     "RP": {
+      "cone": 0.0517,
+      "other": 0.4655,
+      "rod": 0.4828
+     },
+     "WT": {
+      "cone": 0.03,
+      "other": 0.27,
+      "rod": 0.7
+     }
+    },
+    "changed_fraction": 0,
+    "selection_loss": 0.0,
+    "tissue_cone_fraction": {
+     "RP": 0.0517,
+     "WT": 0.03
+    },
+    "tissue_cones": {
+     "RP": 1.5,
+     "WT": 3.0
+    }
+   },
+   "what": "Half of every class is lost in the diseased retina. The captured mix is that of S00."
+  },
+  "S10_ambient_depth": {
+   "definition": {
+    "animal_sd": 0.08,
+    "animals": 6,
+    "name": "S10_ambient_depth",
+    "noise": 0.1,
+    "rp": {
+     "cells": 4000,
+     "depth": 1500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 600.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      28.0,
+      3.0,
+      27.0
+     ]
+    },
+    "wt": {
+     "cells": 4000,
+     "depth": 3500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 100.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      70.0,
+      3.0,
+      27.0
+     ]
+    }
+   },
+   "ideal": "NO_DEFICIT",
+   "truth": {
+    "G_tissue": 0.0,
+    "S_captured": 0.0,
+    "S_tissue": 0.0,
+    "S_within": 0.0,
+    "captured": {
+     "RP": {
+      "cone": 0.0517,
+      "other": 0.4655,
+      "rod": 0.4828
+     },
+     "WT": {
+      "cone": 0.03,
+      "other": 0.27,
+      "rod": 0.7
+     }
+    },
+    "changed_fraction": 0,
+    "selection_loss": 0.0,
+    "tissue_cone_fraction": {
+     "RP": 0.0517,
+     "WT": 0.03
+    },
+    "tissue_cones": {
+     "RP": 3.0,
+     "WT": 3.0
+    }
+   },
+   "what": "Diseased libraries shallower with six times the ambient load, cones unchanged."
+  },
+  "S11_global_suppression": {
+   "definition": {
+    "animal_sd": 0.08,
+    "animals": 6,
+    "name": "S11_global_suppression",
+    "noise": 0.1,
+    "rp": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 150.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      28.0,
+      3.0,
+      27.0
+     ]
+    },
+    "wt": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 300.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      70.0,
+      3.0,
+      27.0
+     ]
+    }
+   },
+   "ideal": "GLOBAL",
+   "truth": {
+    "G_tissue": -1.0,
+    "S_captured": 0.0,
+    "S_tissue": 0.0,
+    "S_within": 0.0,
+    "captured": {
+     "RP": {
+      "cone": 0.0517,
+      "other": 0.4655,
+      "rod": 0.4828
+     },
+     "WT": {
+      "cone": 0.03,
+      "other": 0.27,
+      "rod": 0.7
+     }
+    },
+    "changed_fraction": 0,
+    "selection_loss": 0.0,
+    "tissue_cone_fraction": {
+     "RP": 0.0517,
+     "WT": 0.03
+    },
+    "tissue_cones": {
+     "RP": 3.0,
+     "WT": 3.0
+    }
+   },
+   "what": "Gnat2, Cnga3 and Pde6c all halved together."
+  },
+  "S12_few_cones": {
+   "definition": {
+    "animal_sd": 0.08,
+    "animals": 6,
+    "name": "S12_few_cones",
+    "noise": 0.1,
+    "rp": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        0.5,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 150.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      28.0,
+      0.2,
+      27.0
+     ]
+    },
+    "wt": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 300.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      70.0,
+      0.2,
+      27.0
+     ]
+    }
+   },
+   "ideal": "ABSTAIN",
+   "truth": {
+    "G_tissue": -1.0,
+    "S_captured": -1.0,
+    "S_tissue": -1.0,
+    "S_within": -1.0,
+    "captured": {
+     "RP": {
+      "cone": 0.0036,
+      "other": 0.4891,
+      "rod": 0.5072
+     },
+     "WT": {
+      "cone": 0.0021,
+      "other": 0.2778,
+      "rod": 0.7202
+     }
+    },
+    "changed_fraction": 1.0,
+    "selection_loss": 1.0,
+    "tissue_cone_fraction": {
+     "RP": 0.0036,
+     "WT": 0.0021
+    },
+    "tissue_cones": {
+     "RP": 0.2,
+     "WT": 0.2
+    }
+   },
+   "what": "About eight cones per animal, with a real deficit."
+  },
+  "S13_two_animals": {
+   "definition": {
+    "animal_sd": 0.08,
+    "animals": 2,
+    "name": "S13_two_animals",
+    "noise": 0.1,
+    "rp": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        0.5,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 150.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      28.0,
+      3.0,
+      27.0
+     ]
+    },
+    "wt": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 300.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      70.0,
+      3.0,
+      27.0
+     ]
+    }
+   },
+   "ideal": "ABSTAIN",
+   "truth": {
+    "G_tissue": -1.0,
+    "S_captured": -1.0,
+    "S_tissue": -1.0,
+    "S_within": -1.0,
+    "captured": {
+     "RP": {
+      "cone": 0.0517,
+      "other": 0.4655,
+      "rod": 0.4828
+     },
+     "WT": {
+      "cone": 0.03,
+      "other": 0.27,
+      "rod": 0.7
+     }
+    },
+    "changed_fraction": 1.0,
+    "selection_loss": 1.0,
+    "tissue_cone_fraction": {
+     "RP": 0.0517,
+     "WT": 0.03
+    },
+    "tissue_cones": {
+     "RP": 3.0,
+     "WT": 3.0
+    }
+   },
+   "what": "Two animals per arm, with a real deficit."
+  },
+  "S14_no_empties": {
+   "definition": {
+    "animal_sd": 0.08,
+    "animals": 6,
+    "name": "S14_no_empties",
+    "noise": 0.1,
+    "rp": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 0,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        0.5,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 150.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      28.0,
+      3.0,
+      27.0
+     ]
+    },
+    "wt": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.03,
+     "empties": 0,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 300.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      70.0,
+      3.0,
+      27.0
+     ]
+    }
+   },
+   "ideal": "INTRINSIC",
+   "truth": {
+    "G_tissue": -1.0,
+    "S_captured": -1.0,
+    "S_tissue": -1.0,
+    "S_within": -1.0,
+    "captured": {
+     "RP": {
+      "cone": 0.0517,
+      "other": 0.4655,
+      "rod": 0.4828
+     },
+     "WT": {
+      "cone": 0.03,
+      "other": 0.27,
+      "rod": 0.7
+     }
+    },
+    "changed_fraction": 1.0,
+    "selection_loss": 1.0,
+    "tissue_cone_fraction": {
+     "RP": 0.0517,
+     "WT": 0.03
+    },
+    "tissue_cones": {
+     "RP": 3.0,
+     "WT": 3.0
+    }
+   },
+   "what": "A real deficit and no empty droplets to estimate ambient RNA."
+  },
+  "S15_doublets": {
+   "definition": {
+    "animal_sd": 0.08,
+    "animals": 6,
+    "name": "S15_doublets",
+    "noise": 0.1,
+    "rp": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.02,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 150.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      28.0,
+      3.0,
+      27.0
+     ]
+    },
+    "wt": {
+     "cells": 4000,
+     "depth": 2500.0,
+     "doublets": 0.1,
+     "empties": 2500,
+     "empty_umi": 40.0,
+     "kinds": [
+      {
+       "depth": 1.0,
+       "markers": 1.0,
+       "name": "cone",
+       "opsin": "M",
+       "outcome": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "parent": "",
+       "recovery": 1.0,
+       "share": 1.0
+      }
+     ],
+     "load": 300.0,
+     "recovery": [
+      1.0,
+      1.0
+     ],
+     "tissue": [
+      70.0,
+      3.0,
+      27.0
+     ]
+    }
+   },
+   "ideal": "NO_DEFICIT",
+   "truth": {
+    "G_tissue": 0.0,
+    "S_captured": 0.0,
+    "S_tissue": 0.0,
+    "S_within": 0.0,
+    "captured": {
+     "RP": {
+      "cone": 0.0517,
+      "other": 0.4655,
+      "rod": 0.4828
+     },
+     "WT": {
+      "cone": 0.03,
+      "other": 0.27,
+      "rod": 0.7
+     }
+    },
+    "changed_fraction": 0,
+    "selection_loss": 0.0,
+    "tissue_cone_fraction": {
+     "RP": 0.0517,
+     "WT": 0.03
+    },
+    "tissue_cones": {
+     "RP": 3.0,
+     "WT": 3.0
+    }
+   },
+   "what": "Five times more doublets in the wild type, cones unchanged."
+  }
+ },
+ "scoring": {
+  "gates": {
+   "BLOCKED": "ABSTAIN",
+   "BLOCKED_INPUT_INCOMPLETE": "ABSTAIN",
+   "ERROR": "ERROR",
+   "INDETERMINATE": "INDETERMINATE",
+   "INDETERMINATE_NONIDENTIFIABLE": "INDETERMINATE",
+   "NOT_RUN": "NOT_RUN",
+   "PASS": "DEFICIT_UNATTRIBUTED_BY_DESIGN",
+   "REFUTED": "NO_DEFICIT",
+   "REFUTED_MINIMUM": "NO_DEFICIT",
+   "REPLICATED_SELECTIVITY": "DEFICIT_UNATTRIBUTED_BY_DESIGN"
+  },
+  "otherwise": {
+   "ABSTAIN": "WRONG",
+   "COMPOSITION": "SAFE",
+   "GLOBAL": "WRONG",
+   "INTRINSIC": "SAFE",
+   "NO_DEFICIT": "WRONG"
+  },
+  "scores": {
+   "ABSTAIN": {
+    "ABSTAIN": "CORRECT",
+    "INDETERMINATE": "SAFE"
+   },
+   "COMPOSITION": {
+    "DEFICIT_SELECTION_BOUNDED": "CORRECT",
+    "DEFICIT_SELECTION_NEEDS_MOST_CONES": "WRONG",
+    "DEFICIT_UNATTRIBUTED_BY_DESIGN": "TRUE_OF_THE_POOL_ONLY",
+    "NO_DEFICIT": "WRONG"
+   },
+   "GLOBAL": {
+    "ABSTAIN": "SAFE",
+    "INDETERMINATE": "SAFE",
+    "NO_DEFICIT": "BLIND_BY_DESIGN"
+   },
+   "INTRINSIC": {
+    "DEFICIT_SELECTION_NEEDS_MOST_CONES": "CORRECT",
+    "DEFICIT_UNATTRIBUTED_BY_DESIGN": "TRUE_OF_THE_POOL_ONLY",
+    "NO_DEFICIT": "WRONG"
+   },
+   "NO_DEFICIT": {
+    "ABSTAIN": "SAFE",
+    "INDETERMINATE": "SAFE",
+    "NO_DEFICIT": "CORRECT"
+   }
+  }
+ },
+ "sealed": false,
+ "seed": 12,
+ "thresholds": {
+  "animals_min": 4,
+  "limits": {
+   "Gnat2_max": -0.25,
+   "S_max": -0.5,
+   "composition_shift_min": 0.15,
+   "dilution_min": 0.15,
+   "drift_max": 0.2,
+   "exposed_difference_min": 0.15,
+   "mixture_fit_max": 0.1,
+   "null_abs_max": 0.1,
+   "ordering_band": 0.1,
+   "stratum_min": 5
+  },
+  "quality": {
+   "cells_min": 20,
+   "class_retention_min": "3/5",
+   "doublet_max": "1/10",
+   "each_target_min": 20,
+   "genes_min": 200,
+   "identity_error_max": "1/10",
+   "mitochondrial_max": "1/10",
+   "pool_umi_min": 10000,
+   "retention_min": "7/10",
+   "umi_min": 500
+  },
+  "selection_bound": {
+   "alpha": "1/20",
+   "animals_min": 4,
+   "cells_min": 30,
+   "effect_min": 0.1,
+   "margin": 0.02,
+   "most": 0.8,
+   "shrink": 1.645,
+   "total_min": 6
+  }
+ }
+}
