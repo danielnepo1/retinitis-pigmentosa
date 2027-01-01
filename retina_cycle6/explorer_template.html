@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cone State Explorer (Cycle 6, local)</title>
+<style>
+:root { --bg:#fbfaf7; --panel:#ffffff; --ink:#1c2226; --soft:#55616a; --line:#d5d9dc; --accent:#0b5c7a; --accent-ink:#ffffff; --warn:#8a4b00; --warn-bg:#fff4e0; --f1:#5b2a86; --f1-bg:#f3ecfa; --neg:#9a3324; --pos:#1f6b3a; }
+@media (prefers-color-scheme: dark) { :root { --bg:#14181b; --panel:#1c2226; --ink:#e8ecef; --soft:#a9b4bc; --line:#38434b; --accent:#7cc7e6; --accent-ink:#0e1316; --warn:#ffcf8a; --warn-bg:#3a2a10; --f1:#d5b5f2; --f1-bg:#2b2036; --neg:#f0a093; --pos:#9bd6ae; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header, main { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+header { padding-top: 18px; }
+h1 { font-size: 1.45rem; margin: 0 0 4px; } h2 { font-size: 1.2rem; margin: 26px 0 8px; } h3 { font-size: 1.02rem; margin: 18px 0 6px; }
+p { margin: 6px 0 10px; } .soft { color: var(--soft); } .small { font-size: .88rem; }
+.ribbon { background: var(--warn-bg); color: var(--warn); border:1px solid var(--warn); border-radius:6px; padding:8px 10px; margin:10px 0; font-size:.92rem; }
+nav[role=tablist] { display:flex; flex-wrap:wrap; gap:6px; margin:14px 0 4px; }
+nav button { font:inherit; padding:8px 12px; border:1px solid var(--line); border-radius:6px; background:var(--panel); color:var(--ink); cursor:pointer; }
+nav button[aria-selected=true] { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); font-weight:600; }
+button:focus-visible, select:focus-visible, input:focus-visible, [tabindex]:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+section[role=tabpanel] { padding-bottom: 40px; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:12px 14px; margin:10px 0; }
+.grid { display:grid; gap:10px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.scroll { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--panel); }
+table { border-collapse:collapse; width:100%; font-size:.88rem; }
+th, td { text-align:left; vertical-align:top; padding:6px 8px; border-bottom:1px solid var(--line); }
+th { position:sticky; top:0; background:var(--panel); white-space:nowrap; }
+td { min-width: 90px; max-width: 420px; overflow-wrap:anywhere; }
+.badge { display:inline-block; border:1px solid currentColor; border-radius:4px; padding:0 6px; font-size:.8rem; font-weight:600; white-space:nowrap; }
+.filters { display:grid; gap:8px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin:8px 0; }
+label { display:block; font-size:.85rem; color:var(--soft); } select, input[type=number] { width:100%; font:inherit; padding:6px; border:1px solid var(--line); border-radius:6px; background:var(--panel); color:var(--ink); }
+.btn { font:inherit; padding:6px 10px; border:1px solid var(--accent); border-radius:6px; background:var(--panel); color:var(--accent); cursor:pointer; margin:2px 4px 2px 0; }
+.btn[aria-pressed=true] { background:var(--accent); color:var(--accent-ink); }
+.f1 { border:2px dashed var(--f1); background:var(--f1-bg); border-radius:10px; padding:12px 14px; }
+.f1 > .tag { color:var(--f1); font-weight:700; letter-spacing:.02em; }
+.track { position:relative; height:18px; background:repeating-linear-gradient(90deg, transparent 0 9px, var(--line) 9px 10px); border-radius:3px; margin:2px 0; }
+.seg { position:absolute; top:3px; height:12px; border-radius:2px; background:var(--accent); }
+.seg.open { background:repeating-linear-gradient(90deg, var(--accent) 0 5px, transparent 5px 9px); border:1px solid var(--accent); }
+.bar { position:absolute; top:2px; height:14px; } .bar.neg { background:var(--neg); } .bar.pos { background:var(--pos); }
+.axis { position:absolute; left:50%; top:0; bottom:0; width:1px; background:var(--ink); }
+.row { display:grid; grid-template-columns: minmax(96px, 150px) 1fr; gap:8px; align-items:center; margin:6px 0; }
+ol.steps li { margin:2px 0; } code { font-size:.88em; overflow-wrap:anywhere; }
+dl { display:grid; grid-template-columns:minmax(110px, 190px) 1fr; gap:2px 10px; margin:6px 0; } dt { color:var(--soft); } dd { margin:0; overflow-wrap:anywhere; }
+@media (max-width: 480px) { dl { grid-template-columns: 1fr; } dt { margin-top:6px; } .row { grid-template-columns: 1fr; } nav button { padding:8px 9px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Cone State Explorer</h1>
+  <p class="soft small" id="meta"></p>
+  <div class="ribbon" role="note">Research use only. No diagnosis, prognosis or treatment advice. Evidence here is F1 (synthetic) or F2 (retrospective reading of data collected by others); clinical n = 0. This page reads a copy of verified tables and writes nothing.</div>
+  <nav role="tablist" aria-label="Views" id="tabs"></nav>
+</header>
+<main id="main"></main>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+const $ = (tag, attrs, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs || {})) { if (k === "text") e.textContent = v; else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v); } for (const k of kids.flat(Infinity)) if (k != null) e.append(k); return e; };
+const words = s => String(s).replace(/_/g, " ").toLowerCase();
+const uniq = (rows, key) => [...new Set(rows.map(r => r[key]))].sort();
+function table(rows, cols, opts = {}) {
+  const head = cols.map(c => Array.isArray(c) ? c : [c, words(c)]);
+  const t = $("table", {}, $("caption", { class: "soft small", style: "text-align:left;padding:6px 8px", text: opts.caption || "" }),
+    $("thead", {}, $("tr", {}, head.map(([, label]) => $("th", { scope: "col", text: label })), opts.action ? $("th", { scope: "col", text: opts.action[0] }) : null)),
+    $("tbody", {}, rows.map(r => $("tr", {}, head.map(([key]) => $("td", { text: r[key] == null || r[key] === "" ? "not recorded" : typeof r[key] === "object" ? JSON.stringify(r[key]) : r[key] })),
+      opts.action ? $("td", {}, $("button", { class: "btn", onclick: () => opts.action[1](r), text: opts.action[0] })) : null))));
+  return $("div", { class: "scroll", tabindex: "0", role: "region", "aria-label": opts.caption || "table" }, t);
+}
+const badge = text => $("span", { class: "badge", text });
+const card = (...kids) => $("div", { class: "card" }, ...kids);
+
+const VIEWS = {
+  "Start": () => [
+    $("h2", { text: "Four questions, plain answers" }),
+    $("div", { class: "grid" }, D.home.map(h => card($("h3", { text: h.q }), $("p", { text: h.a })))),
+    $("h2", { text: "Keeping cones alive is not the same as keeping their light response" }),
+    $("p", { text: "In the toy frame below (F1, arbitrary units) a tissue that lost half of its cones and a tissue whose cones respond at half strength give the same summed signal. The data read in this cycle hold no cone count and cone response from the same animal, so the two cannot be told apart there." }),
+    table(D.frame.conditions, [["condition", "condition"], ["cohort_count", "cones remaining"], ["response_per_remaining_cone", "response per remaining cone"], ["summed_current", "summed signal"], ["quadrant", "quadrant"]], { caption: "F1, arbitrary units: survival and function are separate axes" }),
+    $("h2", { text: "Limits" }), $("ul", {}, D.limits.map(l => $("li", { text: l }))),
+  ],
+  "Ten deliverables": () => {
+    const detail = $("div", { "aria-live": "polite" });
+    const buttons = D.products.map(p => $("button", { class: "btn", "aria-pressed": "false", text: p.id, onclick: e => show(p, e.currentTarget) }));
+    function show(p, button) {
+      buttons.forEach(b => b.setAttribute("aria-pressed", String(b === button)));
+      detail.replaceChildren(card($("h3", {}, p.id + ": " + p.question + " ", badge(p.state)),
+        $("div", { class: "grid" }, card($("h3", { text: "Observed" }), $("p", { text: p.observed })), card($("h3", { text: "Inferred" }), $("p", { text: p.inferred })), card($("h3", { text: "Not measured" }), $("p", { text: p.missing }))),
+        $("dl", {}, ...[["Verdict", p.verdict], ["Evidence class", p.evidence], ["Rows observed", p.rows_observed], ["Rows simulated (F1)", p.rows_simulated], ["Limitation", p.limitation], ["Next action", p.next], ["Command", p.command], ["Test", p.test], ["Files", p.files.join("; ")]]
+          .flatMap(([k, v]) => [$("dt", { text: k }), $("dd", { text: String(v) })])),
+        $("h3", { text: "Components and their states" }), $("ul", {}, Object.entries(p.components).map(([k, v]) => $("li", { text: k + ": " + v })))));
+    }
+    setTimeout(() => show(D.products[0], buttons[0]));
+    return [$("h2", { text: "The ten deliverables" }), $("p", { class: "soft", text: "Choose one. Each shows what was observed, what was inferred and what was not measured." }), $("div", { role: "group", "aria-label": "Deliverable" }, buttons), detail];
+  },
+  "Atlas": () => {
+    const keys = [["species", "Species"], ["model_key", "Genotype or model"], ["stage", "Stage"], ["study", "Study"], ["origin", "Class"], ["state_axis", "Measurement"]];
+    const chosen = {}, holder = $("div"), count = $("p", { class: "soft small", "aria-live": "polite" }), inspect = $("div", { "aria-live": "polite" });
+    const selects = keys.map(([key, label]) => { const s = $("select", { id: "f-" + key, onchange: () => { chosen[key] = s.value; draw(); } }, $("option", { value: "", text: "all" }), uniq(D.observations, key).map(v => $("option", { value: v, text: v }))); return $("div", {}, $("label", { for: "f-" + key, text: label }), s); });
+    function source(r) {
+      inspect.replaceChildren(card($("h3", { text: "Source of " + r.id }), $("dl", {}, ...Object.entries(r).flatMap(([k, v]) => [$("dt", { text: words(k) }), $("dd", { text: v === "" ? "not recorded" : v })]))));
+      inspect.scrollIntoView({ block: "nearest" });
+    }
+    function draw() {
+      const rows = D.observations.filter(r => keys.every(([k]) => !chosen[k] || r[k] === chosen[k]));
+      count.textContent = rows.length + " of " + D.observations.length + " lines shown. Design lines (no state) are left out.";
+      holder.replaceChildren(rows.length ? table(rows, [["id", "id"], ["model_key", "model"], ["stage", "stage"], ["state_axis", "measurement"], ["value_kind", "kind of value"], ["estimate", "reported result"], ["n_biological", "biological n"], ["sampling_unit", "sampling unit (cells are not animals)"], ["origin", "class"], ["R", "R"]],
+        { caption: "Observations", action: ["Source", source] }) : card($("p", { text: "No line matches these filters. This is an empty selection, not a measured zero." })));
+    }
+    draw();
+    return [$("h2", { text: "Atlas of observations" }), $("p", { class: "soft", text: "Author statements and project recalculations are separate lines. A measured zero, not measured, unknown and not applicable are different values." }),
+      $("div", { class: "filters" }, selects), $("button", { class: "btn", text: "Restore filters", onclick: () => { for (const k of Object.keys(chosen)) delete chosen[k]; selects.forEach(s => s.querySelector("select").value = ""); draw(); } }), count, holder, inspect,
+      $("h2", { text: "State matrix" }), table(D.matrix, ["model", "stage", "state_axis", "scale", "lines", "observed", "not_measured", "unknown", "ids", "R"], { caption: "Cells by state, model, stage and scale" }),
+      $("h2", { text: "Measured together?" }),
+      $("p", { text: "Of " + D.together_summary.pairs + " pairs of cone axes by model, " + D.together_summary.closest_link.NEVER_MEASURED + " were never both measured. Pairs measured in the same animal or cell: " + D.together_summary.pairs_in_the_same_animal_or_cell + ". The pairs with any link:" }),
+      table(D.together, ["model", "axis_a", "axis_b", "closest_link", "basis", "same_animal_or_cell"], { caption: "Closest documented link between two axes" }),
+      card($("h3", { text: "Spatial information" }), $("p", { text: "None of these sources gives coordinates that this project extracted. No retina is drawn and nothing is interpolated." }))];
+  },
+  "Cone profiles": () => {
+    const names = Object.keys(D.profiles), holder = $("div", { "aria-live": "polite" });
+    const select = $("select", { id: "sheet", onchange: () => draw() }, names.map(n => $("option", { value: n, text: n })));
+    function draw() {
+      const p = D.profiles[select.value];
+      holder.replaceChildren(p.lines_from_different_experiments ? $("div", { class: "ribbon", role: "note", text: "Composite sheet: " + p.warning }) : card($("p", { text: "All lines of this sheet come from one source. " + (p.warning || "") })),
+        table(p.lines, ["field", "value", "line", "source"], { caption: "Profile sheet: " + select.value + " (" + p.experiments + " experiment(s))" }),
+        $("p", { class: "soft", text: "Missing: " + (p.missing.join(", ") || "nothing listed") }));
+    }
+    draw();
+    return [$("h2", { text: "Cone profile sheets" }), $("p", { class: "soft", text: "A sheet gathers what is known for one model and stage. It is not the observed trajectory of one cell." }), $("label", { for: "sheet", text: "Sheet" }), select, holder];
+  },
+  "Order and recovery": () => {
+    const seen = D.events.filter(e => e.censoring !== "NOT_MEASURED"), models = uniq(seen, "model");
+    const lanes = models.map(m => { const rows = seen.filter(e => e.model === m), max = Math.max(...rows.map(e => +e.first_age_with_change)) * 1.1;
+      return card($("h3", { text: m + " (days of this model's own clock, 0 to " + Math.round(max) + ")" }), rows.map(e => { const a = e.last_age_without_change === "" ? 0 : +e.last_age_without_change, b = +e.first_age_with_change;
+        return $("div", { class: "row" }, $("div", { text: words(e.event) }), $("div", {}, $("div", { class: "track", "aria-hidden": "true" }, $("div", { class: "seg" + (e.censoring === "LEFT_CENSORED" ? " open" : ""), style: "left:" + (100 * a / max) + "%;width:" + Math.max(1, 100 * (b - a) / max) + "%" })),
+          $("div", { class: "small soft", text: e.censoring === "LEFT_CENSORED" ? "left-censored: already present at day " + b + ", the earliest age examined (" + e.sources + ")" : "interval: absent at day " + a + ", present at day " + b + " (" + e.sources + ")" }))); })); });
+    return [$("h2", { text: "Order of first detections" }), $("p", { text: "Each bar is the interval in which a change was first detected, in different animals at different ages. A dashed bar is left-censored: the change was already there at the earliest age examined. No curve is drawn between ages, and no unit was followed over time." }), lanes,
+      table(seen, ["model", "event", "last_age_without_change", "first_age_with_change", "censoring", "sources", "basis"], { caption: "Table of the same intervals" }),
+      $("h3", { text: "Pairs with a readable order" }), table(D.edges.filter(e => e.order === "BEFORE"), ["model", "first", "second", "level", "first_sources", "second_sources", "same_unit", "causal"], { caption: "All between different animals; none inside one cone, retina or animal" }),
+      $("p", { class: "soft", text: D.edges.filter(e => e.order !== "BEFORE").length + " other pairs have an indeterminate order." }),
+      $("h2", { text: "Recovery windows" }), table(D.windows, ["model", "ages_with_a_cone_observation", "last_observation_of_viability", "function", "recovery_observed", "window", "missing_link", "absence_is"], { caption: "No window is estimable" })];
+  },
+  "Panels and genes": () => {
+    const max = Math.max(...D.genes.map(g => Math.abs(g.difference)));
+    return [$("h2", { text: "Whole retina: three readings of the same contrast" }), $("p", { class: "soft", text: "A uses the registered reference, B a reference of two identity genes, C the wider outcome panel. The reference step is A to B, the panel step B to C. n is animals per group." }),
+      table(D.panels, ["dataset", "contrast", "n_case", "n_control", "status", "delta_A", "delta_B", "delta_C", "reference_step", "panel_step", "token", "reading_A", "reading_B", "reading_C"], { caption: "Log2 differences; a blocked or not computed contrast says so in the status column" }),
+      $("h2", { text: "Sorted cones: difference by gene" }), $("p", { class: "soft", text: D.genes_note }),
+      card(D.genes.map(g => $("div", { class: "row" }, $("div", { text: g.gene + " (" + (g.difference > 0 ? "higher" : "lower") + ")" }), $("div", {}, $("div", { class: "track", "aria-hidden": "true" }, $("div", { class: "axis" }),
+        $("div", { class: "bar " + (g.difference < 0 ? "neg" : "pos"), style: (g.difference < 0 ? "right:50%;" : "left:50%;") + "width:" + (50 * Math.abs(g.difference) / max) + "%" })), $("div", { class: "small soft", text: "log2 difference " + g.difference + "; " + g.n }))))),
+      table(D.genes, [["gene", "gene"], ["difference", "log2 difference"], ["n", "biological n"], ["p", "exact p"], ["p_holm", "p after correction"]], { caption: "Table of the same values" }),
+      $("h3", { text: "Leaving retinas out" }), table(D.removal, ["panel", "removal", "removals", "low", "high", "at_or_above_zero"], { caption: "Range of the panel difference when retinas are removed" })];
+  },
+  "Reuse map": () => [$("h2", { text: "Datasets used more than once" }), $("p", { text: "A second reading of the same animals is not a replication. None of these counts as independent evidence." }),
+    table(D.reuse, ["dataset", "exposure_class", "earlier_uses", "cycle6_uses", "uses", "independent_evidence"], { caption: "Reuse of samples across analyses" })],
+  "Hypotheses": () => {
+    const holder = $("div"), select = $("select", { id: "ctx", onchange: () => draw() }, $("option", { value: "", text: "all contexts" }), uniq(D.hypotheses, "context_label").map(v => $("option", { value: v, text: v })));
+    const draw = () => holder.replaceChildren(table(D.hypotheses.filter(h => !select.value || h.context_label === select.value), ["context_label", "hypothesis", "state", "origins", "favourable", "contrary", "main_doubt", "observation_that_would_invert", "ranks_above", "incomparable_or_tied_with"], { caption: "Rival hypotheses by context; INSUFFICIENT_DATA is not a low rank" }));
+    draw();
+    return [$("h2", { text: "Rival hypotheses" }), $("p", { class: "soft", text: "Ranks hold inside one context only. A position is not a probability." }), $("label", { for: "ctx", text: "Context" }), select, holder,
+      $("h2", { text: "Measurements that would separate them" }), table(D.measures, ["id", "measurement", "pairs_separated", "pairs", "access", "relative_cost", "on_the_frontier", "position_equal", "position_access_and_cost_doubled", "position_separation_doubled", "queue", "count_note"], { caption: "The first position changes with the weights" })];
+  },
+  "F1 bench": () => {
+    const ref = { n: [80, 20], level: [100, 20] }, base = { n: [20, 80], level: [100, 20], rec: [1, 1] }, s = JSON.parse(JSON.stringify(base)), out = $("div", { "aria-live": "polite" });
+    const frac = v => typeof v === "string" && v.includes("/") ? v.split("/")[0] / v.split("/")[1] : +v, fmt = v => Number.isFinite(v) ? String(+v.toFixed(4)) : "not defined";
+    const field = (group, i, label, attrs) => { const id = group + i, input = $("input", Object.assign({ type: "number", id, value: s[group][i] }, attrs, { oninput: () => { s[group][i] = +input.value; draw(); } })); return $("div", {}, $("label", { for: id, text: label }), input); };
+    const groups = [["Cell quantity (tissue)", "n", "cells of subtype ", { min: 0, step: 1 }], ["Recovered proportion (capture)", "rec", "share recovered, subtype ", { min: 0, max: 1, step: 0.0625 }], ["Intensity per cell", "level", "level per cell, subtype ", { min: 0, step: 1 }]];
+    const controls = groups.map(([title, key, label, attrs]) => $("fieldset", { class: "card" }, $("legend", { text: title }), field(key, 0, label + "A", attrs), field(key, 1, label + "B", attrs)));
+    function set(v) { s.n = v.n.slice(); s.level = v.level.slice(); s.rec = v.rec.map(frac); for (const k of ["n", "level", "rec"]) [0, 1].forEach(i => document.getElementById(k + i).value = s[k][i]); draw(); }
+    function draw() {
+      const refMean = (ref.n[0] * ref.level[0] + ref.n[1] * ref.level[1]) / (ref.n[0] + ref.n[1]), cap = [s.n[0] * s.rec[0], s.n[1] * s.rec[1]];
+      const tissue = (s.n[0] * s.level[0] + s.n[1] * s.level[1]) / (s.n[0] + s.n[1]), seen = (cap[0] * s.level[0] + cap[1] * s.level[1]) / (cap[0] + cap[1]), diff = seen - refMean;
+      const changed = [["cell quantity", s.n[0] !== ref.n[0] || s.n[1] !== ref.n[1]], ["intensity per cell", s.level[0] !== ref.level[0] || s.level[1] !== ref.level[1]], ["recovered proportion", s.rec[0] !== 1 || s.rec[1] !== 1]];
+      out.replaceChildren($("ol", { class: "steps" },
+        $("li", { text: "Reference sample: (" + ref.n[0] + " x " + ref.level[0] + " + " + ref.n[1] + " x " + ref.level[1] + ") / " + (ref.n[0] + ref.n[1]) + " = " + fmt(refMean) }),
+        $("li", { text: "Cells captured: A " + s.n[0] + " x " + fmt(s.rec[0]) + " = " + fmt(cap[0]) + "; B " + s.n[1] + " x " + fmt(s.rec[1]) + " = " + fmt(cap[1]) }),
+        $("li", { text: "Mean in the tissue: (" + s.n[0] + " x " + s.level[0] + " + " + s.n[1] + " x " + s.level[1] + ") / " + (s.n[0] + s.n[1]) + " = " + fmt(tissue) }),
+        $("li", { text: "Mean observed: (" + fmt(cap[0]) + " x " + s.level[0] + " + " + fmt(cap[1]) + " x " + s.level[1] + ") / " + fmt(cap[0] + cap[1]) + " = " + fmt(seen) }),
+        $("li", { text: "Difference from the reference: " + fmt(seen) + " - " + fmt(refMean) + " = " + fmt(diff) }),
+        $("li", { text: "Relative change: " + fmt(diff) + " / " + fmt(refMean) + " = " + fmt(100 * diff / refMean) + " per cent" })),
+        $("p", {}, "Changed against the reference: ", changed.map(([k, v]) => [badge(k + ": " + (v ? "yes" : "no")), " "])),
+        $("p", { id: "verdict", text: changed[1][1] ? "The level of at least one subtype changed." : "No cell changed its level: the mean moved only because of which cells were counted." }));
+    }
+    const presets = D.mixture.explanations_of_a_mean_of_36.map(x => $("button", { class: "btn", text: x.name, onclick: () => set({ n: x.counts, level: x.levels, rec: x.recovered }) }));
+    setTimeout(draw);
+    return [$("div", { class: "f1" }, $("p", { class: "tag", text: "F1 SYNTHETIC BENCH. Arbitrary units. Nothing on this panel is an observation, and nothing here changes a stored record." }),
+      $("h2", { text: "How a mean can change with no cell changing" }), $("p", { text: D.mixture.units }),
+      $("div", { class: "grid" }, controls), $("p", {}, $("button", { class: "btn", id: "restore", text: "Restore example", onclick: () => set(base) }), presets), $("h3", { text: "Arithmetic, step by step" }), out,
+      $("h3", { text: "Stored example" }), $("ul", {}, D.mixture.steps.map(t => $("li", { text: t }))),
+      $("h3", { text: "What each kind of observation separates" }), table(D.mixture.observation, ["observed", "separates", "why"], { caption: "F1: the four explanations of the same mean" }),
+      $("h3", { text: "Survival and function frame" }), $("p", { class: "soft", text: D.frame.units + " Assumptions: " + D.frame.assumptions.join("; ") + "." }),
+      table(D.frame.conditions, ["condition", "cohort_count", "response_per_remaining_cone", "summed_current", "output_linear", "output_saturating", "quadrant"], { caption: "F1: four conditions" }),
+      table(D.frame.counterexamples, ["name", "setup", "shows"], { caption: "F1: counterexamples" }))];
+  },
+  "Gates": () => [$("h2", { text: "Gates of the cycle" }), $("p", { class: "soft", text: "PASS means the technical requirement was met. A scientific question can stay open after a PASS." }), table(D.gates, ["gate", "name", "status", "reason", "page"], { caption: "Gates" })],
+};
+const names = Object.keys(VIEWS), tabs = document.getElementById("tabs"), main = document.getElementById("main");
+document.getElementById("meta").textContent = D.meta.id + ". " + D.meta.grades + ". " + D.meta.source + ".";
+function open(name, focus) {
+  [...tabs.children].forEach(b => { const on = b.textContent === name; b.setAttribute("aria-selected", String(on)); b.tabIndex = on ? 0 : -1; if (on && focus) b.focus(); });
+  main.replaceChildren($("section", { role: "tabpanel", "aria-label": name, tabindex: "0" }, VIEWS[name]()));
+  history.replaceState(null, "", "#" + encodeURIComponent(name));
+}
+names.forEach((name, i) => tabs.append($("button", { role: "tab", text: name, onclick: () => open(name), onkeydown: e => { const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (step) { e.preventDefault(); open(names[(i + step + names.length) % names.length], true); } if (e.key === "Home") open(names[0], true); if (e.key === "End") open(names[names.length - 1], true); } })));
+open(names.includes(decodeURIComponent(location.hash.slice(1))) ? decodeURIComponent(location.hash.slice(1)) : names[0]);
+</script>
+</body>
+</html>
