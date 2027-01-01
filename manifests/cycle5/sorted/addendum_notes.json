@@ -1,0 +1,222 @@
+{
+ "id": "C5-SORTED/1-A1",
+ "written": "2027-01-01",
+ "deviations": [],
+ "after_the_run": [
+  {
+   "about": "What this addendum is",
+   "text": "The notes of the run record three searches as blocked: GEO DataSets, PMC full text and Europe PMC full text. The proxy of the session had refused their two hosts at 04:58 UTC. The owner allowed the hosts later the same day, and the searches were run at 05:57 UTC and 05:58 UTC by `retina_cycle5/addendum_search.py`. Nothing of the study is changed: the plan, the code, the result, the notes of the run and its page are as their inventory lists them. The verdict token, the numbers and the label 'strain-confounded F2' stand as written."
+  },
+  {
+   "about": "What the searches returned",
+   "text": "Eleven queries. GEO DataSets returned 22 distinct records for four queries. PMC and Europe PMC returned 1023 distinct articles for seven queries. 857 of them have an open text in the PMC open-access store, and each was read by pattern up to its list of references. 222 have a sentence on sorted, purified or isolated cones. In 50 an RP model is named within one sentence of it, and in 10 wild type is named there too. The kept sentences of all 50 were read. None reports a transcriptome of sorted or purified cones that compares an RP model with wild type. They are transplants of purified cones, other cell types, single-cell clusters, reviews, and the source paper of the two series. The 166 articles outside the store were judged by title. None of those titles describes such a comparison, and 34 of them are collections of meeting abstracts or journal matter, whose titles say nothing of what is inside. No series with a reserve mark and no series held for the owner was among the hits, and no paper with a reserve mark."
+  },
+  {
+   "about": "A record that the notes of the run did not list",
+   "text": "Hassall et al. 2020 (PMID 32842706) is the closest published design found here. The notes of the run do not list it among their closest records, although this repository already cites it for `C5-ARTIFACT/1` (`docs/cycle5/ARTIFACT.md`). Three of the full-text queries return it. It asks the same question in Rho-/- mice by another route: it keeps the whole retina and divides by the transcript of a cone reporter, where this study sorts the cones. It reports lower cone opsin transcripts, 16-fold for Opn1sw by postnatal week 17, and a decline of Opn1mw that was not significant between genotypes. The descriptive contrast of this study, also in Rho-/- mice, has the same direction for Opn1sw: a difference of -3.083 on the log2 scale between four Rho-/- retinas at P90 and three C57BL/6J retinas at P35, with p = 2/35, the smallest value that seven retinas allow. That contrast carries no verdict. The two reports cannot be compared beyond direction: the ages, the methods and the controls differ."
+  },
+  {
+   "about": "Published comparisons in cones do not all point one way",
+   "text": "Simon et al. 2025 (PMID 40171489) compares the transcripts of the cone cascade between rd10 cones at P126 and wild-type cones in single-cell data and reports no significant change, with a decreasing trend. Karademir et al. 2022 (PMID 35413909) reports lower transcripts in rd10 cones at P21. Montaser et al. 2024 (PMID 39389360) reports lower cone cascade proteins in the retinal proteome of rd10 mice and not of P23H mice. A reader of the `LOWER` token of this study should know that the published record is mixed, by model, by age and by method."
+  },
+  {
+   "about": "A wild type of the same strain",
+   "text": "The fourth GEO query asked for sorted cones of wild-type FVB or BALB/c mice. It returned no series of sorted cones of wild-type FVB mice and none of rd1 on a BALB/c background. Strain and genotype stay unseparated in this study. One query of one archive cannot show that no such series exists."
+  },
+  {
+   "about": "How often the services were asked",
+   "text": "The stored record is the third run of the module on 2027-01-01. The first run counted the titles of cited papers as sentences, because many open texts carry their list of references without a heading. A test was written for that and the reader was corrected. A second change keeps the title of an article that is outside the store. The counts of the eleven queries were the same in the three runs. Before the module existed, an exploratory script had sent nine of these queries at 05:32 UTC and had received the same counts. An earlier attempt of that script had stopped at Europe PMC, which refused a sort parameter. A slower route to the open texts, through Europe PMC, was tried first and dropped."
+  }
+ ],
+ "novelty": {
+  "labels": [
+   {
+    "label": "reported before",
+    "claim": "Lower phototransduction transcripts in the cone clusters of RP models in single-cell data, with Gnat2, Opn1sw, Opn1mw and Guca1b named for rd10 at P21 (PMID 35413909, PMID 34799683, PMID 42990930)."
+   },
+   {
+    "label": "reported before",
+    "claim": "Decline of cone opsin mRNA in rd1 whole retina relative to wild type, by quantitative PCR from P14 to P90 (PMID 31481030)."
+   },
+   {
+    "label": "reported before",
+    "claim": "Lower cone opsin transcripts in Rho-/- retina after division by the transcript of a cone reporter, without sorting (PMID 32842706)."
+   },
+   {
+    "label": "reported before",
+    "claim": "A comparison of cone phototransduction transcripts between rd10 cones at P126 and wild-type cones in single-cell data, with no significant change (PMID 40171489)."
+   },
+   {
+    "label": "reported before",
+    "claim": "Lower cone phototransduction proteins in the retinal proteome of rd10 mice, and not of P23H mice (PMID 39389360)."
+   },
+   {
+    "label": "unknown",
+    "claim": "A retina-level contrast of physically sorted cones, rd1 against wild type, on a cone phototransduction score."
+   },
+   {
+    "label": "unknown",
+    "claim": "Higher Pde6c in sorted cones of rd1 on FVB than of BALB/c at P21, and a Pde6c level that differs between the two wild-type groups."
+   }
+  ],
+  "why": "The label of the sorted-cone contrast stays `unknown`. The three searches found no report of a transcriptome of sorted or purified cones that compares an RP model with wild type, other than the two series read by the study. That is an absence in what was searched, and it proves nothing more. 166 of the 1023 articles are outside the open store and were judged by title. The open texts were read by pattern, not in full, and a text that words the matter differently is missed: PMID 33159184 sorts rd1 cones, and the pattern does not count it as naming a model, because it writes the model as rd1TN-XL. Figures, tables and supplements were not read. Preprints and archives other than GEO were not searched. What the searches add lies on the other side: three more published comparisons of cone cascade transcripts or proteins between an RP model and wild type, made by other methods, which do not all point one way. The four labels of the notes of the run are repeated here word for word, and three are added. No query here asked about Pde6c.",
+  "searches": [
+   {
+    "source": "GEO DataSets, NCBI E-utilities (esearch, db=gds)",
+    "query": "sorted cones retinitis pigmentosa transcriptome",
+    "date": "2027-01-01",
+    "status": "run",
+    "matched": 2,
+    "returned": 2,
+    "note": "The query that the notes of the run record as blocked. Two records: GSE168503, one of the two series read by the study, and GPL81, the record of an array platform."
+   },
+   {
+    "source": "GEO DataSets, NCBI E-utilities (esearch, db=gds)",
+    "query": "(cone OR cones) AND (sorted OR FACS OR \"flow cytometry\" OR purified) AND (rd1 OR rd10 OR \"retinitis pigmentosa\" OR \"retinal degeneration\" OR P23H) AND \"Mus musculus\"[Organism] AND gse[Entry Type]",
+    "date": "2027-01-01",
+    "status": "run",
+    "matched": 8,
+    "returned": 8,
+    "note": "Eight series. Two are the series read by the study. GSE141601 (PMID 33159184) and GSE186612 hold sorted cones with no wild-type arm beside an RP arm, as the notes of the run say of their papers. GSE62020 holds arrays of whole retina of C3H wild type and rd1. GSE256407, GSE347438 and GSE59201 are other designs: photoreceptors after a knockout of Nr2e3, microglia, and developing rods."
+   },
+   {
+    "source": "GEO DataSets, NCBI E-utilities (esearch, db=gds)",
+    "query": "(\"cone photoreceptors\" OR cones) AND (rd1 OR rd10 OR \"retinitis pigmentosa\") AND \"Mus musculus\"[Organism] AND gse[Entry Type]",
+    "date": "2027-01-01",
+    "status": "run",
+    "matched": 12,
+    "returned": 12,
+    "note": "Twelve series that name cones and an RP term, whatever the tissue. Beside the two read by the study, none is described as sorted or purified cones of an RP model and of wild type. GSE183206 is the single-cell series of PMID 35413909. GSE286529 holds five samples of rd1 and rd10 retina for PMID 40171489, and its sample titles name no wild type."
+   },
+   {
+    "source": "GEO DataSets, NCBI E-utilities (esearch, db=gds)",
+    "query": "(cone OR cones) AND (sorted OR FACS OR \"flow cytometry\" OR purified) AND (FVB OR \"BALB/c\") AND \"Mus musculus\"[Organism] AND gse[Entry Type]",
+    "date": "2027-01-01",
+    "status": "run",
+    "matched": 7,
+    "returned": 7,
+    "note": "Asked for a wild type of the same strain. Seven records: the two series read by the study, two collections of SAGE libraries (GSE14, GSE15311), one series of sorted ganglion cell nuclei (GSE228627), and two array series of an atlas of adult retinal cell types (GSE33076, GSE33085, PMID 22267162). No series of sorted cones of wild-type FVB mice, or of rd1 on a BALB/c background, was returned."
+   },
+   {
+    "source": "PMC full text, NCBI E-utilities (esearch, db=pmc)",
+    "query": "sorted cones retinitis pigmentosa transcriptome",
+    "date": "2027-01-01",
+    "status": "run",
+    "matched": 990,
+    "returned": 990,
+    "note": "The query that the notes of the run record as blocked. PMC reads it as words anywhere in the text, with synonyms, so most of the 990 records are about other things. All 990 were returned and went to the reading of open texts."
+   },
+   {
+    "source": "PMC full text, NCBI E-utilities (esearch, db=pmc)",
+    "query": "(\"sorted cones\" OR \"sorted cone photoreceptors\" OR \"FACS-sorted cones\" OR \"flow-sorted cones\" OR \"purified cones\" OR \"purified cone photoreceptors\" OR \"isolated cones\") AND (rd1 OR rd10 OR \"retinitis pigmentosa\") AND (\"RNA-seq\" OR \"RNA sequencing\" OR microarray OR transcriptome OR transcriptomic)",
+    "date": "2027-01-01",
+    "status": "run",
+    "matched": 20,
+    "returned": 20,
+    "note": "Phrases for sorted or purified cones, with an RP term and a sequencing term. It returns the source paper (PMID 33847261) and PMID 33159184, whose sorted cones are all rd1. The other 18 are other species, reviews or other designs, by title."
+   },
+   {
+    "source": "PMC full text, NCBI E-utilities (esearch, db=pmc)",
+    "query": "(\"cone transcriptome\" OR \"cone transcriptomes\" OR \"transcriptome of cones\" OR \"cones were sorted\" OR \"cones were isolated\" OR \"cones were purified\" OR \"cone photoreceptors were sorted\" OR \"cone photoreceptors were isolated\" OR \"FACS-purified cones\" OR \"FACS-isolated cones\" OR \"RNA-seq of cones\" OR \"isolated cone photoreceptors\") AND (rd1 OR rd10 OR P23H OR \"retinitis pigmentosa\") AND (mouse OR mice)",
+    "date": "2027-01-01",
+    "status": "run",
+    "matched": 33,
+    "returned": 33,
+    "note": "Phrases for a cone transcriptome or for cones that were sorted or isolated, in mouse, with an RP term. It returns the source paper and PMID 32842706, which did not sort cones. By title and by the kept sentences, no record among the 33 compares sorted cones of an RP model with wild type."
+   },
+   {
+    "source": "Europe PMC full text (REST search)",
+    "query": "sorted cones retinitis pigmentosa transcriptome",
+    "date": "2027-01-01",
+    "status": "run",
+    "matched": 104,
+    "returned": 104,
+    "note": "The query that the notes of the run record as blocked. All 104 records have a PMC identifier and went to the reading of open texts."
+   },
+   {
+    "source": "Europe PMC full text (REST search)",
+    "query": "(\"sorted cones\" OR \"sorted cone photoreceptors\" OR \"FACS-sorted cones\" OR \"flow-sorted cones\" OR \"purified cones\" OR \"purified cone photoreceptors\" OR \"isolated cones\") AND (rd1 OR rd10 OR \"retinitis pigmentosa\") AND (\"RNA-seq\" OR \"RNA sequencing\" OR microarray OR transcriptome OR transcriptomic)",
+    "date": "2027-01-01",
+    "status": "run",
+    "matched": 10,
+    "returned": 10,
+    "note": "The phrases of the second PMC query. Ten records, all of them also returned by PMC."
+   },
+   {
+    "source": "Europe PMC full text (REST search)",
+    "query": "(\"sorted cones\" OR \"sorted cone photoreceptors\" OR \"FACS-sorted cones\" OR \"flow-sorted cones\" OR \"purified cones\" OR \"purified cone photoreceptors\" OR \"isolated cones\") AND (rd1 OR rd10) AND (\"wild-type\" OR \"wild type\") AND (\"RNA-seq\" OR \"RNA sequencing\" OR microarray)",
+    "date": "2027-01-01",
+    "status": "run",
+    "matched": 3,
+    "returned": 3,
+    "note": "The same phrases with rd1 or rd10, wild type and a sequencing term: PMID 33159184, PMID 36130212 and the source paper. None compares sorted cones of an RP model with wild-type cones."
+   },
+   {
+    "source": "Europe PMC full text (REST search)",
+    "query": "(\"cone transcriptome\" OR \"cone transcriptomes\" OR \"transcriptome of cones\" OR \"cones were sorted\" OR \"cones were isolated\" OR \"cones were purified\" OR \"cone photoreceptors were sorted\" OR \"cone photoreceptors were isolated\" OR \"FACS-purified cones\" OR \"FACS-isolated cones\" OR \"RNA-seq of cones\" OR \"isolated cone photoreceptors\") AND (rd1 OR rd10 OR P23H OR \"retinitis pigmentosa\") AND (mouse OR mice)",
+    "date": "2027-01-01",
+    "status": "run",
+    "matched": 25,
+    "returned": 25,
+    "note": "The phrases of the third PMC query. 25 records, 24 of them also returned by PMC."
+   }
+  ],
+  "records_read": "22 GEO records by title, summary and sample titles. 857 open texts by pattern (version 1 of each text in the PMC open-access store). The kept sentences of the 50 texts that name sorted or purified cones beside an RP model, and the titles of the 50 articles returned by the five queries of phrases, 8 of them outside the store. The titles of the 166 articles outside the store. Passages of five open texts (PMID 32842706, PMID 40171489, PMID 39389360, PMID 37656622 and PMID 33159184). Three abstracts: PMID 40405464 at Europe PMC, and PMID 31036641 and PMID 32352930 through the PubMed connector, which returned no full text for them. The quotes below were checked against these files of the open store: PMC11602984.1.txt, 100281 bytes, sha256 43fb2b6abc1f7f6cca8100440fcbf359a189b5547b25990cd47bdbdd5b27320f; PMC11960651.1.txt, 72063 bytes, sha256 3e236549b5e801d242f581576fb42b3fad87804b21e4afa9c6ff670abcdfb5d9; PMC7503557.1.txt, 52498 bytes, sha256 9496068ecd63820ee82377e766045b3af29dff8bec089dae9e8823e82668bc03; PMC8026998.1.txt, 78123 bytes, sha256 7e9362f7445d2bdc5fb128baa20c1c0b4dc9b4bbf7158dbd01d7adf568faa206; PMC8081528.1.txt, 182040 bytes, sha256 d8f8305d0e6e9a7275511a0f80fd5121d89010082da044ec9112fd80c032f6a4.",
+  "closest": [
+   {
+    "citation": "Hassall MM, et al. Int J Mol Sci 2020;21(17):6055.",
+    "pmid": "32842706",
+    "doi": "10.3390/ijms21176055",
+    "says": "Rho-/- mice that carry a cone reporter. PCR of whole retina: 'To account for gene expression changes attributed to loss of cone photoreceptor cells, we normalized PCR in the remaining number of cones to a cone cell reporter (OPN1-GFP).' It reports: 'The Opn1sw gene was the most downregulated of the two cone opsins, demonstrating a significant 16-fold reduction in expression by PNW 17 whereas Opn1mw declined five-fold by PNW 17 (not significant between genotypes).' Cones were not sorted: with cone-specific genes 'there is no need to remove other cells using FACS'."
+   },
+   {
+    "citation": "Simon CJ, et al. iScience 2025;28(4):112106.",
+    "pmid": "40171489",
+    "doi": "10.1016/j.isci.2025.112106",
+    "says": "rd10 at P126 against wild type at P70 to P112, single cells: 'scRNAseq revealed that there are no significant changes in Opn1sw, Gnat2, Gnb3, Pde6h, Gngt2, Rcvrn, and Arr3 transcript levels in the rd10 retinas compared to the similarly aged wild-type retinas; a decreasing trend can be observed in rd10 retinas (Figure 1).' Its series GSE286529 lists five samples of rd1 and rd10 retina, and its sample titles name no wild type."
+   },
+   {
+    "citation": "Montaser AB, et al. Mol Cell Proteomics 2024;23(11):100855.",
+    "pmid": "39389360",
+    "doi": "10.1016/j.mcpro.2024.100855",
+    "says": "Protein, retina of three models: 'Analysis of cone-enriched markers OPN1MW, OPN1SW, PDE6C, GNAT2, and GNGT2 showed downregulation collectively only in the rd10 mice, but not in P23H mice (Fig. 2B).'"
+   },
+   {
+    "citation": "Xue Y, et al. eLife 2021;10:e66240.",
+    "pmid": "33847261",
+    "doi": "10.7554/eLife.66240",
+    "says": "The source of the two series, returned by seven of the eleven queries. It names them: 'accession number GSE161622 for RP cones and GSE168503 for WT cones'. The sentences kept from its open text compare Txnip with control within a strain. None compares RP cones with wild-type cones. Its figures and supplements were not read."
+   },
+   {
+    "citation": "Samardzija M, et al. Cell Death Differ 2021;28(4):1317-1332.",
+    "pmid": "33159184",
+    "doi": "10.1038/s41418-020-00653-3",
+    "says": "Already among the closest records of the run. Its open text confirms the design: 'We performed whole transcriptome analysis of flow-sorted rd1TN-XL cones from retinal explants after seven days in culture (PN19-26).' Treated against untreated, all rd1. No wild-type cones."
+   },
+   {
+    "citation": "Garcia-Cruz C, et al. Hum Mol Genet 2023.",
+    "pmid": "36130212",
+    "doi": "10.1093/hmg/ddac236",
+    "says": "A meta-analysis of public transcriptomes. Its sorted photoreceptors are rods of wild type and cones of the cone-only Nrl-/- retina. No RP model is among the sorted cones."
+   },
+   {
+    "citation": "Sudharsan R, et al. Mol Ther 2025;33(9):4320-4337.",
+    "pmid": "40405464",
+    "doi": "10.1016/j.ymthe.2025.05.020",
+    "says": "Outside the open store; abstract read at Europe PMC. Two canine models, laser capture of retinal sections and PCR. It reports 'six promising genes with sustained or upregulated expression in photoreceptors in late-stage disease' and builds promoters from GNGT2, IMPG2 and PDE6H. Dogs, the photoreceptor layer, no sorted cones."
+   }
+  ]
+ },
+ "not_checked": [
+  "The full text of the 166 articles outside the open store. They were judged by title, and 34 of those titles are collections of meeting abstracts or journal matter.",
+  "BLOCK, PMID 31036641 (PMC6525490, doi:10.1073/pnas.1901787116) and PMID 32352930 (PMC7410072, doi:10.1172/JCI136160): two papers of the laboratory that deposited the two series, outside the open store. The PubMed connector returned their abstracts and no full text. The abstracts name RNA sequencing of microglia (the first) and no transcriptome of sorted cones. Their methods and figures were not read.",
+  "The open texts in full. They were read by pattern, and only version 1 of each text was asked for.",
+  "Figures, tables, source data and supplements of every article, the source paper included.",
+  "Preprint servers. ArrayExpress, BioStudies and archives other than GEO.",
+  "Whether the 13 closest records of the notes of the run need a change. Only PMID 33159184 and PMID 37656622 were opened again.",
+  "Strain differences in cone gene expression, Pde6c among them. No query here asks about them, beyond the fourth GEO query.",
+  "A second reader. One reader judged the sentences and the titles.",
+  "GSE281959, PRJNA1565336 with GSE355465, and every row of the cohort table with a reserve mark: closed, and none was among the hits.",
+  "Everything that the notes of the run list as not checked, apart from the three searches, still stands."
+ ]
+}
