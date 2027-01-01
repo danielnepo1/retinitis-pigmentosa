@@ -1,0 +1,2518 @@
+{
+ "any_step_below_1_20_after_holm": false,
+ "array_scale_sensitivity": [
+  {
+   "contrast": "Rpe65-/- vs wild type at 2 months",
+   "dataset": "GSE3249",
+   "delta": {
+    "A": -0.018761,
+    "B": -0.212823,
+    "C": -0.263856
+   },
+   "panel_step": -0.051034,
+   "reference_step": -0.194062,
+   "status": "COMPUTED",
+   "token": "REFERENCE_DOMINANT",
+   "total": -0.245096
+  },
+  {
+   "contrast": "Rpe65-/- vs wild type at 4 months",
+   "dataset": "GSE3249",
+   "delta": {
+    "A": -0.0755,
+    "B": -0.325668,
+    "C": -0.38326
+   },
+   "panel_step": -0.057592,
+   "reference_step": -0.250168,
+   "status": "COMPUTED",
+   "token": "REFERENCE_DOMINANT",
+   "total": -0.30776
+  },
+  {
+   "contrast": "Rpe65-/- vs wild type at 6 months",
+   "dataset": "GSE3249",
+   "delta": {
+    "A": -0.005179,
+    "B": -0.244362,
+    "C": -0.309624
+   },
+   "panel_step": -0.065263,
+   "reference_step": -0.239182,
+   "status": "COMPUTED",
+   "token": "REFERENCE_DOMINANT",
+   "total": -0.304445
+  }
+ ],
+ "clinical_n": 0,
+ "contrasts": [
+  {
+   "assignments": 20,
+   "assignments_not_computable": 0,
+   "contrast": "Rpe65-/- vs wild type at 2 months",
+   "dataset": "GSE3249",
+   "delta": {
+    "A": 0.021469,
+    "B": -0.232409,
+    "C": -0.314718
+   },
+   "denominators": {
+    "Arr3": 1.621166,
+    "Cngb3": 1.491441,
+    "Gnat2": 1.683142,
+    "Gngt2": 1.160228,
+    "Opn1mw": 1.465068,
+    "Opn1sw": 3.088485,
+    "Pde6c": 1.711951,
+    "Pde6h": 1.606285,
+    "Rxrg": 1.43415,
+    "Slc24a2": 0.992326
+   },
+   "gene_states": {
+    "Arr3": "used",
+    "Cnga3": "missing",
+    "Cngb3": "used",
+    "Gnat2": "used",
+    "Gngt2": "used",
+    "Opn1mw": "used",
+    "Opn1sw": "used",
+    "Pde6c": "used",
+    "Pde6h": "used",
+    "Rxrg": "used",
+    "Slc24a2": "used"
+   },
+   "genes_not_usable": {
+    "Cnga3": "missing"
+   },
+   "genes_used": {
+    "markers_A": [
+     "Arr3",
+     "Rxrg",
+     "Gnat2",
+     "Pde6h"
+    ],
+    "markers_B": [
+     "Arr3",
+     "Rxrg"
+    ],
+    "markers_C": [
+     "Arr3",
+     "Rxrg"
+    ],
+    "outcome_A": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2"
+    ],
+    "outcome_B": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2"
+    ],
+    "outcome_C": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2",
+     "Gnat2",
+     "Pde6h"
+    ]
+   },
+   "kind": "array",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "panel_step": {
+    "interval_1_20": {
+     "attainable": false,
+     "high": null,
+     "low": null
+    },
+    "p_recorded_procedure": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "p_refit": {
+     "exact": "1/20",
+     "value": 0.05
+    },
+    "p_refit_holm_of_family": {
+     "exact": "11/20",
+     "value": 0.55
+    },
+    "per_sample": {
+     "GSM70899": -0.100225,
+     "GSM70900": -0.045133,
+     "GSM70901": -0.102436,
+     "GSM70908": -0.007313,
+     "GSM70909": 0.001984,
+     "GSM70910": 0.004461
+    },
+    "sign_by_sample_group": {
+     "case": [
+      -1,
+      -1,
+      -1
+     ],
+     "control": [
+      -1,
+      1,
+      1
+     ]
+    },
+    "value": -0.082309
+   },
+   "readings": {
+    "A": {
+     "R0_recorded": {
+      "basis": "explained",
+      "delta": {
+       "A": 0.021469,
+       "C": -1.112262,
+       "P": -1.090794
+      },
+      "p": {
+       "A": {
+        "exact": "4/5",
+        "value": 0.8
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R1_refit": {
+      "basis": "explained",
+      "delta": {
+       "A": 0.021469,
+       "C": -1.112262,
+       "P": -1.090794
+      },
+      "p": {
+       "A": {
+        "exact": "17/20",
+        "value": 0.85
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     }
+    },
+    "B": {
+     "R0_recorded": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.232409,
+       "C": -0.858385,
+       "P": -1.090794
+      },
+      "p": {
+       "A": {
+        "exact": "2/5",
+        "value": 0.4
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R1_refit": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.232409,
+       "C": -0.858385,
+       "P": -1.090794
+      },
+      "p": {
+       "A": {
+        "exact": "2/5",
+        "value": 0.4
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     }
+    },
+    "C": {
+     "R0_recorded": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.314718,
+       "C": -0.858385,
+       "P": -1.173103
+      },
+      "p": {
+       "A": {
+        "exact": "2/5",
+        "value": 0.4
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R1_refit": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.314718,
+       "C": -0.858385,
+       "P": -1.173103
+      },
+      "p": {
+       "A": {
+        "exact": "3/10",
+        "value": 0.3
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     }
+    }
+   },
+   "reference_step": {
+    "interval_1_20": {
+     "attainable": false,
+     "high": null,
+     "low": null
+    },
+    "p_recorded_procedure": {
+     "exact": "3/10",
+     "value": 0.3
+    },
+    "p_refit": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "p_refit_holm_of_family": {
+     "exact": "3/5",
+     "value": 0.6
+    },
+    "per_sample": {
+     "GSM70899": -0.332599,
+     "GSM70900": -0.004861,
+     "GSM70901": -0.423877,
+     "GSM70908": -0.054499,
+     "GSM70909": -0.021059,
+     "GSM70910": 0.075854
+    },
+    "sign_by_sample_group": {
+     "case": [
+      -1,
+      -1,
+      -1
+     ],
+     "control": [
+      -1,
+      -1,
+      1
+     ]
+    },
+    "value": -0.253878
+   },
+   "samples": [
+    "GSM70908",
+    "GSM70909",
+    "GSM70910",
+    "GSM70899",
+    "GSM70900",
+    "GSM70901"
+   ],
+   "smallest_p_recorded_procedure": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "smallest_p_refit": {
+    "exact": "1/20",
+    "value": 0.05
+   },
+   "status": "COMPUTED",
+   "sum_check": 0.0,
+   "token": "REFERENCE_DOMINANT",
+   "total": -0.336187
+  },
+  {
+   "assignments": 20,
+   "assignments_not_computable": 0,
+   "contrast": "Rpe65-/- vs wild type at 4 months",
+   "dataset": "GSE3249",
+   "delta": {
+    "A": 0.071585,
+    "B": -0.317424,
+    "C": -0.447667
+   },
+   "denominators": {
+    "Arr3": 1.637954,
+    "Cngb3": 1.411989,
+    "Gnat2": 1.602925,
+    "Gngt2": 1.195197,
+    "Opn1mw": 1.654744,
+    "Opn1sw": 2.488922,
+    "Pde6c": 1.921895,
+    "Pde6h": 1.574809,
+    "Rxrg": 0.996363,
+    "Slc24a2": 0.627658
+   },
+   "gene_states": {
+    "Arr3": "used",
+    "Cnga3": "missing",
+    "Cngb3": "used",
+    "Gnat2": "used",
+    "Gngt2": "used",
+    "Opn1mw": "used",
+    "Opn1sw": "used",
+    "Pde6c": "used",
+    "Pde6h": "used",
+    "Rxrg": "used",
+    "Slc24a2": "used"
+   },
+   "genes_not_usable": {
+    "Cnga3": "missing"
+   },
+   "genes_used": {
+    "markers_A": [
+     "Arr3",
+     "Rxrg",
+     "Gnat2",
+     "Pde6h"
+    ],
+    "markers_B": [
+     "Arr3",
+     "Rxrg"
+    ],
+    "markers_C": [
+     "Arr3",
+     "Rxrg"
+    ],
+    "outcome_A": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2"
+    ],
+    "outcome_B": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2"
+    ],
+    "outcome_C": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2",
+     "Gnat2",
+     "Pde6h"
+    ]
+   },
+   "kind": "array",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "panel_step": {
+    "interval_1_20": {
+     "attainable": false,
+     "high": null,
+     "low": null
+    },
+    "p_recorded_procedure": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "p_refit": {
+     "exact": "1/20",
+     "value": 0.05
+    },
+    "p_refit_holm_of_family": {
+     "exact": "11/20",
+     "value": 0.55
+    },
+    "per_sample": {
+     "GSM70902": -0.150629,
+     "GSM70903": -0.124556,
+     "GSM70904": -0.119199,
+     "GSM70911": 0.012409,
+     "GSM70912": -0.053761,
+     "GSM70913": 0.037695
+    },
+    "sign_by_sample_group": {
+     "case": [
+      -1,
+      -1,
+      -1
+     ],
+     "control": [
+      1,
+      -1,
+      1
+     ]
+    },
+    "value": -0.130243
+   },
+   "readings": {
+    "A": {
+     "R0_recorded": {
+      "basis": "explained",
+      "delta": {
+       "A": 0.071585,
+       "C": -1.053599,
+       "P": -0.982014
+      },
+      "p": {
+       "A": {
+        "exact": "9/10",
+        "value": 0.9
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R1_refit": {
+      "basis": "explained",
+      "delta": {
+       "A": 0.071585,
+       "C": -1.053599,
+       "P": -0.982014
+      },
+      "p": {
+       "A": {
+        "exact": "4/5",
+        "value": 0.8
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     }
+    },
+    "B": {
+     "R0_recorded": {
+      "basis": "partial",
+      "delta": {
+       "A": -0.317424,
+       "C": -0.66459,
+       "P": -0.982014
+      },
+      "p": {
+       "A": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "INDETERMINATE"
+     },
+     "R1_refit": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.317424,
+       "C": -0.66459,
+       "P": -0.982014
+      },
+      "p": {
+       "A": {
+        "exact": "3/10",
+        "value": 0.3
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     }
+    },
+    "C": {
+     "R0_recorded": {
+      "basis": "partial",
+      "delta": {
+       "A": -0.447667,
+       "C": -0.66459,
+       "P": -1.112257
+      },
+      "p": {
+       "A": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "INDETERMINATE"
+     },
+     "R1_refit": {
+      "basis": "partial",
+      "delta": {
+       "A": -0.447667,
+       "C": -0.66459,
+       "P": -1.112257
+      },
+      "p": {
+       "A": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "INDETERMINATE"
+     }
+    }
+   },
+   "reference_step": {
+    "interval_1_20": {
+     "attainable": false,
+     "high": null,
+     "low": null
+    },
+    "p_recorded_procedure": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "p_refit": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "p_refit_holm_of_family": {
+     "exact": "3/5",
+     "value": 0.6
+    },
+    "per_sample": {
+     "GSM70902": -0.375927,
+     "GSM70903": -0.344456,
+     "GSM70904": -0.446926,
+     "GSM70911": -0.044491,
+     "GSM70912": -0.013367,
+     "GSM70913": 0.057576
+    },
+    "sign_by_sample_group": {
+     "case": [
+      -1,
+      -1,
+      -1
+     ],
+     "control": [
+      -1,
+      -1,
+      1
+     ]
+    },
+    "value": -0.389009
+   },
+   "samples": [
+    "GSM70911",
+    "GSM70912",
+    "GSM70913",
+    "GSM70902",
+    "GSM70903",
+    "GSM70904"
+   ],
+   "smallest_p_recorded_procedure": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "smallest_p_refit": {
+    "exact": "1/20",
+    "value": 0.05
+   },
+   "status": "COMPUTED",
+   "sum_check": 0.0,
+   "token": "REFERENCE_DOMINANT",
+   "total": -0.519252
+  },
+  {
+   "assignments": 20,
+   "assignments_not_computable": 0,
+   "contrast": "Rpe65-/- vs wild type at 6 months",
+   "dataset": "GSE3249",
+   "delta": {
+    "A": 0.173193,
+    "B": -0.276688,
+    "C": -0.442786
+   },
+   "denominators": {
+    "Arr3": 1.43597,
+    "Cngb3": 0.985967,
+    "Gnat2": 1.420522,
+    "Gngt2": 1.016285,
+    "Opn1mw": 1.436845,
+    "Opn1sw": 3.095462,
+    "Pde6c": 1.821619,
+    "Pde6h": 1.38876,
+    "Rxrg": 1.072074,
+    "Slc24a2": 0.634543
+   },
+   "gene_states": {
+    "Arr3": "used",
+    "Cnga3": "missing",
+    "Cngb3": "used",
+    "Gnat2": "used",
+    "Gngt2": "used",
+    "Opn1mw": "used",
+    "Opn1sw": "used",
+    "Pde6c": "used",
+    "Pde6h": "used",
+    "Rxrg": "used",
+    "Slc24a2": "used"
+   },
+   "genes_not_usable": {
+    "Cnga3": "missing"
+   },
+   "genes_used": {
+    "markers_A": [
+     "Arr3",
+     "Rxrg",
+     "Gnat2",
+     "Pde6h"
+    ],
+    "markers_B": [
+     "Arr3",
+     "Rxrg"
+    ],
+    "markers_C": [
+     "Arr3",
+     "Rxrg"
+    ],
+    "outcome_A": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2"
+    ],
+    "outcome_B": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2"
+    ],
+    "outcome_C": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2",
+     "Gnat2",
+     "Pde6h"
+    ]
+   },
+   "kind": "array",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "panel_step": {
+    "interval_1_20": {
+     "attainable": false,
+     "high": null,
+     "low": null
+    },
+    "p_recorded_procedure": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "p_refit": {
+     "exact": "1/20",
+     "value": 0.05
+    },
+    "p_refit_holm_of_family": {
+     "exact": "11/20",
+     "value": 0.55
+    },
+    "per_sample": {
+     "GSM70905": -0.161085,
+     "GSM70906": -0.190908,
+     "GSM70907": -0.148859,
+     "GSM70914": 0.021542,
+     "GSM70915": 0.005599,
+     "GSM70916": -0.0297
+    },
+    "sign_by_sample_group": {
+     "case": [
+      -1,
+      -1,
+      -1
+     ],
+     "control": [
+      1,
+      1,
+      -1
+     ]
+    },
+    "value": -0.166098
+   },
+   "readings": {
+    "A": {
+     "R0_recorded": {
+      "basis": "explained",
+      "delta": {
+       "A": 0.173193,
+       "C": -1.146168,
+       "P": -0.972975
+      },
+      "p": {
+       "A": {
+        "exact": "3/10",
+        "value": 0.3
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R1_refit": {
+      "basis": "explained",
+      "delta": {
+       "A": 0.173193,
+       "C": -1.146168,
+       "P": -0.972975
+      },
+      "p": {
+       "A": {
+        "exact": "3/10",
+        "value": 0.3
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     }
+    },
+    "B": {
+     "R0_recorded": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.276688,
+       "C": -0.696286,
+       "P": -0.972975
+      },
+      "p": {
+       "A": {
+        "exact": "1/5",
+        "value": 0.2
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R1_refit": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.276688,
+       "C": -0.696286,
+       "P": -0.972975
+      },
+      "p": {
+       "A": {
+        "exact": "1/4",
+        "value": 0.25
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     }
+    },
+    "C": {
+     "R0_recorded": {
+      "basis": "partial",
+      "delta": {
+       "A": -0.442786,
+       "C": -0.696286,
+       "P": -1.139072
+      },
+      "p": {
+       "A": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "INDETERMINATE"
+     },
+     "R1_refit": {
+      "basis": "partial",
+      "delta": {
+       "A": -0.442786,
+       "C": -0.696286,
+       "P": -1.139072
+      },
+      "p": {
+       "A": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "INDETERMINATE"
+     }
+    }
+   },
+   "reference_step": {
+    "interval_1_20": {
+     "attainable": false,
+     "high": null,
+     "low": null
+    },
+    "p_recorded_procedure": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "p_refit": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "p_refit_holm_of_family": {
+     "exact": "3/5",
+     "value": 0.6
+    },
+    "per_sample": {
+     "GSM70905": -0.421679,
+     "GSM70906": -0.419327,
+     "GSM70907": -0.496374,
+     "GSM70914": -0.03069,
+     "GSM70915": 0.068734,
+     "GSM70916": -0.025781
+    },
+    "sign_by_sample_group": {
+     "case": [
+      -1,
+      -1,
+      -1
+     ],
+     "control": [
+      -1,
+      1,
+      -1
+     ]
+    },
+    "value": -0.449881
+   },
+   "samples": [
+    "GSM70914",
+    "GSM70915",
+    "GSM70916",
+    "GSM70905",
+    "GSM70906",
+    "GSM70907"
+   ],
+   "smallest_p_recorded_procedure": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "smallest_p_refit": {
+    "exact": "1/20",
+    "value": 0.05
+   },
+   "status": "COMPUTED",
+   "sum_check": 0.0,
+   "token": "REFERENCE_DOMINANT",
+   "total": -0.615979
+  },
+  {
+   "assignments": 20,
+   "assignments_not_computable": 0,
+   "contrast": "rd10 vs wild type at P30",
+   "dataset": "GSE94534",
+   "delta": {
+    "A": -0.248465,
+    "B": -0.56571,
+    "C": -0.599665
+   },
+   "denominators": {
+    "Arr3": 70.780686,
+    "Cnga3": 24.520886,
+    "Cngb3": 39.172452,
+    "Gnat2": 277.969244,
+    "Gngt2": 105.421967,
+    "Opn1mw": 285.097105,
+    "Opn1sw": 678.758754,
+    "Pde6c": 121.64648,
+    "Pde6h": 170.628572,
+    "Rxrg": 8.888286,
+    "Slc24a2": 147.474713
+   },
+   "gene_states": {
+    "Arr3": "used",
+    "Cnga3": "used",
+    "Cngb3": "used",
+    "Gnat2": "used",
+    "Gngt2": "used",
+    "Opn1mw": "used",
+    "Opn1sw": "used",
+    "Pde6c": "used",
+    "Pde6h": "used",
+    "Rxrg": "used",
+    "Slc24a2": "used"
+   },
+   "genes_not_usable": {},
+   "genes_used": {
+    "markers_A": [
+     "Arr3",
+     "Rxrg",
+     "Gnat2",
+     "Pde6h"
+    ],
+    "markers_B": [
+     "Arr3",
+     "Rxrg"
+    ],
+    "markers_C": [
+     "Arr3",
+     "Rxrg"
+    ],
+    "outcome_A": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cnga3",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2"
+    ],
+    "outcome_B": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cnga3",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2"
+    ],
+    "outcome_C": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cnga3",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2",
+     "Gnat2",
+     "Pde6h"
+    ]
+   },
+   "kind": "count_like",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "panel_step": {
+    "interval_1_20": {
+     "attainable": false,
+     "high": null,
+     "low": null
+    },
+    "p_recorded_procedure": {
+     "exact": "1/2",
+     "value": 0.5
+    },
+    "p_refit": {
+     "exact": "9/20",
+     "value": 0.45
+    },
+    "p_refit_holm_of_family": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "per_sample": {
+     "Rd10-3_Counts": -0.06106,
+     "Rd10-4_Counts": 0.01815,
+     "Rd10-5_Counts": -0.05653,
+     "WT-1_Counts": 0.061771,
+     "WT-23_Counts": -0.056071,
+     "WT-4_Counts": -0.003275
+    },
+    "sign_by_sample_group": {
+     "case": [
+      -1,
+      1,
+      -1
+     ],
+     "control": [
+      1,
+      -1,
+      -1
+     ]
+    },
+    "value": -0.033955
+   },
+   "readings": {
+    "A": {
+     "R0_recorded": {
+      "basis": "not_down",
+      "delta": {
+       "A": -0.248465,
+       "C": 0.805829,
+       "P": 0.557364
+      },
+      "p": {
+       "A": {
+        "exact": "3/10",
+        "value": 0.3
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "INDETERMINATE"
+     },
+     "R1_refit": {
+      "basis": "not_down",
+      "delta": {
+       "A": -0.248465,
+       "C": 0.805829,
+       "P": 0.557364
+      },
+      "p": {
+       "A": {
+        "exact": "1/4",
+        "value": 0.25
+       },
+       "C": {
+        "exact": "1/20",
+        "value": 0.05
+       },
+       "P": {
+        "exact": "1/20",
+        "value": 0.05
+       }
+      },
+      "verdict": "INDETERMINATE"
+     }
+    },
+    "B": {
+     "R0_recorded": {
+      "basis": "not_down",
+      "delta": {
+       "A": -0.56571,
+       "C": 1.123074,
+       "P": 0.557364
+      },
+      "p": {
+       "A": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "INDETERMINATE"
+     },
+     "R1_refit": {
+      "basis": "not_down",
+      "delta": {
+       "A": -0.56571,
+       "C": 1.123074,
+       "P": 0.557364
+      },
+      "p": {
+       "A": {
+        "exact": "1/20",
+        "value": 0.05
+       },
+       "C": {
+        "exact": "1/20",
+        "value": 0.05
+       },
+       "P": {
+        "exact": "1/20",
+        "value": 0.05
+       }
+      },
+      "verdict": "INDETERMINATE"
+     }
+    },
+    "C": {
+     "R0_recorded": {
+      "basis": "not_down",
+      "delta": {
+       "A": -0.599665,
+       "C": 1.123074,
+       "P": 0.523408
+      },
+      "p": {
+       "A": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "INDETERMINATE"
+     },
+     "R1_refit": {
+      "basis": "not_down",
+      "delta": {
+       "A": -0.599665,
+       "C": 1.123074,
+       "P": 0.523408
+      },
+      "p": {
+       "A": {
+        "exact": "1/20",
+        "value": 0.05
+       },
+       "C": {
+        "exact": "1/20",
+        "value": 0.05
+       },
+       "P": {
+        "exact": "1/20",
+        "value": 0.05
+       }
+      },
+      "verdict": "INDETERMINATE"
+     }
+    }
+   },
+   "reference_step": {
+    "interval_1_20": {
+     "attainable": false,
+     "high": null,
+     "low": null
+    },
+    "p_recorded_procedure": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "p_refit": {
+     "exact": "1/20",
+     "value": 0.05
+    },
+    "p_refit_holm_of_family": {
+     "exact": "11/20",
+     "value": 0.55
+    },
+    "per_sample": {
+     "Rd10-3_Counts": -0.352274,
+     "Rd10-4_Counts": -0.269672,
+     "Rd10-5_Counts": -0.318565,
+     "WT-1_Counts": 0.087432,
+     "WT-23_Counts": 0.003102,
+     "WT-4_Counts": -0.079309
+    },
+    "sign_by_sample_group": {
+     "case": [
+      -1,
+      -1,
+      -1
+     ],
+     "control": [
+      1,
+      -1,
+      1
+     ]
+    },
+    "value": -0.317245
+   },
+   "samples": [
+    "WT-1_Counts",
+    "WT-4_Counts",
+    "WT-23_Counts",
+    "Rd10-3_Counts",
+    "Rd10-4_Counts",
+    "Rd10-5_Counts"
+   ],
+   "smallest_p_recorded_procedure": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "smallest_p_refit": {
+    "exact": "1/20",
+    "value": 0.05
+   },
+   "status": "COMPUTED",
+   "sum_check": 0.0,
+   "token": "REFERENCE_DOMINANT",
+   "total": -0.3512
+  },
+  {
+   "assignments": 35,
+   "assignments_not_computable": 0,
+   "contrast": "Rho P23H/WT vs wild-type littermates at P90",
+   "dataset": "GSE156533",
+   "delta": {
+    "A": -0.020856,
+    "B": -0.159588,
+    "C": -0.186468
+   },
+   "denominators": {
+    "Arr3": 399.070047,
+    "Cnga3": 10.030369,
+    "Cngb3": 8.197207,
+    "Gnat2": 222.259538,
+    "Gngt2": 97.279788,
+    "Opn1mw": 214.397478,
+    "Opn1sw": 541.128553,
+    "Pde6c": 76.318225,
+    "Pde6h": 100.548216,
+    "Rxrg": 7.878191,
+    "Slc24a2": 54.84979
+   },
+   "gene_states": {
+    "Arr3": "used",
+    "Cnga3": "used",
+    "Cngb3": "used",
+    "Gnat2": "used",
+    "Gngt2": "used",
+    "Opn1mw": "used",
+    "Opn1sw": "used",
+    "Pde6c": "used",
+    "Pde6h": "used",
+    "Rxrg": "used",
+    "Slc24a2": "used"
+   },
+   "genes_not_usable": {},
+   "genes_used": {
+    "markers_A": [
+     "Arr3",
+     "Rxrg",
+     "Gnat2",
+     "Pde6h"
+    ],
+    "markers_B": [
+     "Arr3",
+     "Rxrg"
+    ],
+    "markers_C": [
+     "Arr3",
+     "Rxrg"
+    ],
+    "outcome_A": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cnga3",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2"
+    ],
+    "outcome_B": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cnga3",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2"
+    ],
+    "outcome_C": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cnga3",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2",
+     "Gnat2",
+     "Pde6h"
+    ]
+   },
+   "kind": "count_like",
+   "n": {
+    "case": 4,
+    "control": 3
+   },
+   "panel_step": {
+    "interval_1_20": {
+     "attainable": false,
+     "high": null,
+     "low": null
+    },
+    "p_recorded_procedure": {
+     "exact": "12/35",
+     "value": 0.342857
+    },
+    "p_refit": {
+     "exact": "12/35",
+     "value": 0.342857
+    },
+    "p_refit_holm_of_family": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "per_sample": {
+     "P23H_11": -0.068993,
+     "P23H_13": -0.002697,
+     "P23H_6": 0.00405,
+     "P23H_8": -0.043635,
+     "WT_12": 0.027386,
+     "WT_7": 0.004607,
+     "WT_9": -0.034808
+    },
+    "sign_by_sample_group": {
+     "case": [
+      1,
+      -1,
+      -1,
+      -1
+     ],
+     "control": [
+      1,
+      -1,
+      1
+     ]
+    },
+    "value": -0.02688
+   },
+   "readings": {
+    "A": {
+     "R0_recorded": {
+      "basis": "not_down",
+      "delta": {
+       "A": -0.020856,
+       "C": 0.396903,
+       "P": 0.376047
+      },
+      "p": {
+       "A": {
+        "exact": "6/7",
+        "value": 0.857143
+       },
+       "C": {
+        "exact": "6/35",
+        "value": 0.171429
+       },
+       "P": {
+        "exact": "3/35",
+        "value": 0.085714
+       }
+      },
+      "verdict": "INDETERMINATE"
+     },
+     "R1_refit": {
+      "basis": "not_down",
+      "delta": {
+       "A": -0.020856,
+       "C": 0.396903,
+       "P": 0.376047
+      },
+      "p": {
+       "A": {
+        "exact": "32/35",
+        "value": 0.914286
+       },
+       "C": {
+        "exact": "1/7",
+        "value": 0.142857
+       },
+       "P": {
+        "exact": "3/35",
+        "value": 0.085714
+       }
+      },
+      "verdict": "INDETERMINATE"
+     }
+    },
+    "B": {
+     "R0_recorded": {
+      "basis": "not_down",
+      "delta": {
+       "A": -0.159588,
+       "C": 0.535635,
+       "P": 0.376047
+      },
+      "p": {
+       "A": {
+        "exact": "9/35",
+        "value": 0.257143
+       },
+       "C": {
+        "exact": "3/35",
+        "value": 0.085714
+       },
+       "P": {
+        "exact": "3/35",
+        "value": 0.085714
+       }
+      },
+      "verdict": "INDETERMINATE"
+     },
+     "R1_refit": {
+      "basis": "not_down",
+      "delta": {
+       "A": -0.159588,
+       "C": 0.535635,
+       "P": 0.376047
+      },
+      "p": {
+       "A": {
+        "exact": "1/5",
+        "value": 0.2
+       },
+       "C": {
+        "exact": "3/35",
+        "value": 0.085714
+       },
+       "P": {
+        "exact": "3/35",
+        "value": 0.085714
+       }
+      },
+      "verdict": "INDETERMINATE"
+     }
+    },
+    "C": {
+     "R0_recorded": {
+      "basis": "not_down",
+      "delta": {
+       "A": -0.186468,
+       "C": 0.535635,
+       "P": 0.349167
+      },
+      "p": {
+       "A": {
+        "exact": "1/7",
+        "value": 0.142857
+       },
+       "C": {
+        "exact": "3/35",
+        "value": 0.085714
+       },
+       "P": {
+        "exact": "3/35",
+        "value": 0.085714
+       }
+      },
+      "verdict": "INDETERMINATE"
+     },
+     "R1_refit": {
+      "basis": "not_down",
+      "delta": {
+       "A": -0.186468,
+       "C": 0.535635,
+       "P": 0.349167
+      },
+      "p": {
+       "A": {
+        "exact": "1/7",
+        "value": 0.142857
+       },
+       "C": {
+        "exact": "3/35",
+        "value": 0.085714
+       },
+       "P": {
+        "exact": "3/35",
+        "value": 0.085714
+       }
+      },
+      "verdict": "INDETERMINATE"
+     }
+    }
+   },
+   "reference_step": {
+    "interval_1_20": {
+     "attainable": false,
+     "high": null,
+     "low": null
+    },
+    "p_recorded_procedure": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "p_refit": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "p_refit_holm_of_family": {
+     "exact": "13/35",
+     "value": 0.371429
+    },
+    "per_sample": {
+     "P23H_11": -0.15486,
+     "P23H_13": -0.124543,
+     "P23H_6": -0.148252,
+     "P23H_8": -0.131794,
+     "WT_12": 0.123499,
+     "WT_7": -0.085653,
+     "WT_9": -0.041236
+    },
+    "sign_by_sample_group": {
+     "case": [
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "control": [
+      -1,
+      -1,
+      1
+     ]
+    },
+    "value": -0.138732
+   },
+   "samples": [
+    "WT_7",
+    "WT_9",
+    "WT_12",
+    "P23H_6",
+    "P23H_8",
+    "P23H_11",
+    "P23H_13"
+   ],
+   "smallest_p_recorded_procedure": {
+    "exact": "1/35",
+    "value": 0.028571
+   },
+   "smallest_p_refit": {
+    "exact": "1/35",
+    "value": 0.028571
+   },
+   "status": "COMPUTED",
+   "sum_check": 0.0,
+   "token": "REFERENCE_DOMINANT",
+   "total": -0.165613
+  },
+  {
+   "assignments": 20,
+   "assignments_not_computable": 0,
+   "contrast": "rd10 with saline vs wild type at P28",
+   "dataset": "GSE200621",
+   "delta": {
+    "A": 0.248724,
+    "B": 0.242103,
+    "C": 0.187715
+   },
+   "denominators": {
+    "Arr3": 92.946433,
+    "Cnga3": 16.877994,
+    "Cngb3": 20.021741,
+    "Gnat2": 198.939355,
+    "Gngt2": 31.168806,
+    "Opn1mw": 202.354418,
+    "Opn1sw": 574.882703,
+    "Pde6c": 101.715287,
+    "Pde6h": 141.85211,
+    "Rxrg": 7.970803,
+    "Slc24a2": 107.997938
+   },
+   "gene_states": {
+    "Arr3": "used",
+    "Cnga3": "used",
+    "Cngb3": "used",
+    "Gnat2": "used",
+    "Gngt2": "used",
+    "Opn1mw": "used",
+    "Opn1sw": "used",
+    "Pde6c": "used",
+    "Pde6h": "used",
+    "Rxrg": "used",
+    "Slc24a2": "used"
+   },
+   "genes_not_usable": {},
+   "genes_used": {
+    "markers_A": [
+     "Arr3",
+     "Rxrg",
+     "Gnat2",
+     "Pde6h"
+    ],
+    "markers_B": [
+     "Arr3",
+     "Rxrg"
+    ],
+    "markers_C": [
+     "Arr3",
+     "Rxrg"
+    ],
+    "outcome_A": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cnga3",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2"
+    ],
+    "outcome_B": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cnga3",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2"
+    ],
+    "outcome_C": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cnga3",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2",
+     "Gnat2",
+     "Pde6h"
+    ]
+   },
+   "kind": "count_like",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "panel_step": {
+    "interval_1_20": {
+     "attainable": false,
+     "high": null,
+     "low": null
+    },
+    "p_recorded_procedure": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "p_refit": {
+     "exact": "1/20",
+     "value": 0.05
+    },
+    "p_refit_holm_of_family": {
+     "exact": "11/20",
+     "value": 0.55
+    },
+    "per_sample": {
+     "NS1_count": -0.081201,
+     "NS2_count": -0.031878,
+     "NS3_count": -0.051565,
+     "WT1_count": -0.001604,
+     "WT2_count": -0.01649,
+     "WT3_count": 0.016613
+    },
+    "sign_by_sample_group": {
+     "case": [
+      -1,
+      -1,
+      -1
+     ],
+     "control": [
+      -1,
+      -1,
+      1
+     ]
+    },
+    "value": -0.054387
+   },
+   "readings": {
+    "A": {
+     "R0_recorded": {
+      "basis": "not_down",
+      "delta": {
+       "A": 0.248724,
+       "C": 0.033423,
+       "P": 0.282147
+      },
+      "p": {
+       "A": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "C": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "INDETERMINATE"
+     },
+     "R1_refit": {
+      "basis": "not_down",
+      "delta": {
+       "A": 0.248724,
+       "C": 0.033423,
+       "P": 0.282147
+      },
+      "p": {
+       "A": {
+        "exact": "1/20",
+        "value": 0.05
+       },
+       "C": {
+        "exact": "19/20",
+        "value": 0.95
+       },
+       "P": {
+        "exact": "1/20",
+        "value": 0.05
+       }
+      },
+      "verdict": "INDETERMINATE"
+     }
+    },
+    "B": {
+     "R0_recorded": {
+      "basis": "not_down",
+      "delta": {
+       "A": 0.242103,
+       "C": 0.040044,
+       "P": 0.282147
+      },
+      "p": {
+       "A": {
+        "exact": "1/5",
+        "value": 0.2
+       },
+       "C": {
+        "exact": "4/5",
+        "value": 0.8
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "INDETERMINATE"
+     },
+     "R1_refit": {
+      "basis": "not_down",
+      "delta": {
+       "A": 0.242103,
+       "C": 0.040044,
+       "P": 0.282147
+      },
+      "p": {
+       "A": {
+        "exact": "1/5",
+        "value": 0.2
+       },
+       "C": {
+        "exact": "17/20",
+        "value": 0.85
+       },
+       "P": {
+        "exact": "1/20",
+        "value": 0.05
+       }
+      },
+      "verdict": "INDETERMINATE"
+     }
+    },
+    "C": {
+     "R0_recorded": {
+      "basis": "not_down",
+      "delta": {
+       "A": 0.187715,
+       "C": 0.040044,
+       "P": 0.227759
+      },
+      "p": {
+       "A": {
+        "exact": "1/5",
+        "value": 0.2
+       },
+       "C": {
+        "exact": "4/5",
+        "value": 0.8
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "INDETERMINATE"
+     },
+     "R1_refit": {
+      "basis": "not_down",
+      "delta": {
+       "A": 0.187715,
+       "C": 0.040044,
+       "P": 0.227759
+      },
+      "p": {
+       "A": {
+        "exact": "3/10",
+        "value": 0.3
+       },
+       "C": {
+        "exact": "17/20",
+        "value": 0.85
+       },
+       "P": {
+        "exact": "1/20",
+        "value": 0.05
+       }
+      },
+      "verdict": "INDETERMINATE"
+     }
+    }
+   },
+   "reference_step": {
+    "interval_1_20": {
+     "attainable": false,
+     "high": null,
+     "low": null
+    },
+    "p_recorded_procedure": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "p_refit": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "p_refit_holm_of_family": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "per_sample": {
+     "NS1_count": -0.08613,
+     "NS2_count": 0.166744,
+     "NS3_count": -0.101401,
+     "WT1_count": -0.027487,
+     "WT2_count": 0.011528,
+     "WT3_count": 0.015036
+    },
+    "sign_by_sample_group": {
+     "case": [
+      -1,
+      1,
+      -1
+     ],
+     "control": [
+      -1,
+      1,
+      1
+     ]
+    },
+    "value": -0.006621
+   },
+   "samples": [
+    "WT1_count",
+    "WT2_count",
+    "WT3_count",
+    "NS1_count",
+    "NS2_count",
+    "NS3_count"
+   ],
+   "smallest_p_recorded_procedure": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "smallest_p_refit": {
+    "exact": "1/20",
+    "value": 0.05
+   },
+   "status": "COMPUTED",
+   "sum_check": 0.0,
+   "token": "PANEL_DOMINANT",
+   "total": -0.061008
+  },
+  {
+   "assignments": 70,
+   "assignments_not_computable": 0,
+   "contrast": "Rpe65-/- vs wild type at P64, base diet",
+   "dataset": "GSE238216",
+   "delta": {
+    "A": -0.16017,
+    "B": -0.819095,
+    "C": -1.000758
+   },
+   "denominators": {
+    "Arr3": 269.217946,
+    "Cnga3": 13.48416,
+    "Cngb3": 31.408521,
+    "Gnat2": 180.000074,
+    "Gngt2": 23.312384,
+    "Opn1mw": 144.547218,
+    "Opn1sw": 358.71569,
+    "Pde6c": 142.506243,
+    "Pde6h": 153.436404,
+    "Rxrg": 7.966171,
+    "Slc24a2": 169.973633
+   },
+   "gene_states": {
+    "Arr3": "used",
+    "Cnga3": "used",
+    "Cngb3": "used",
+    "Gnat2": "used",
+    "Gngt2": "used",
+    "Opn1mw": "used",
+    "Opn1sw": "used",
+    "Pde6c": "used",
+    "Pde6h": "used",
+    "Rxrg": "used",
+    "Slc24a2": "used"
+   },
+   "genes_not_usable": {},
+   "genes_used": {
+    "markers_A": [
+     "Arr3",
+     "Rxrg",
+     "Gnat2",
+     "Pde6h"
+    ],
+    "markers_B": [
+     "Arr3",
+     "Rxrg"
+    ],
+    "markers_C": [
+     "Arr3",
+     "Rxrg"
+    ],
+    "outcome_A": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cnga3",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2"
+    ],
+    "outcome_B": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cnga3",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2"
+    ],
+    "outcome_C": [
+     "Opn1sw",
+     "Opn1mw",
+     "Pde6c",
+     "Cnga3",
+     "Cngb3",
+     "Gngt2",
+     "Slc24a2",
+     "Gnat2",
+     "Pde6h"
+    ]
+   },
+   "kind": "count_like",
+   "n": {
+    "case": 4,
+    "control": 4
+   },
+   "panel_step": {
+    "interval_1_20": {
+     "attainable": true,
+     "high": {
+      "exact": "-2450357516334171/18014398509481984",
+      "value": -0.136022
+     },
+     "low": {
+      "exact": "-35327263044304139/144115188075855872",
+      "value": -0.245132
+     }
+    },
+    "p_recorded_procedure": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "p_refit": {
+     "exact": "1/70",
+     "value": 0.014286
+    },
+    "p_refit_holm_of_family": {
+     "exact": "1/5",
+     "value": 0.2
+    },
+    "per_sample": {
+     "chip.RPE_CtF1": -0.18588,
+     "chip.RPE_CtF2": -0.161754,
+     "chip.RPE_CtM4": -0.20276,
+     "chip.RPE_CtM5": -0.17353,
+     "chip.WT_F3_y": -0.020727,
+     "chip.WT_F4_y": -0.025732,
+     "chip.WT_M1_y": 0.006817,
+     "chip.WT_M2_y": 0.042372
+    },
+    "sign_by_sample_group": {
+     "case": [
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "control": [
+      1,
+      1,
+      -1,
+      -1
+     ]
+    },
+    "value": -0.181664
+   },
+   "readings": {
+    "A": {
+     "R0_recorded": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.16017,
+       "C": -1.701485,
+       "P": -1.861655
+      },
+      "p": {
+       "A": {
+        "exact": "6/35",
+        "value": 0.171429
+       },
+       "C": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "P": {
+        "exact": "1/35",
+        "value": 0.028571
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R1_refit": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.16017,
+       "C": -1.701485,
+       "P": -1.861655
+      },
+      "p": {
+       "A": {
+        "exact": "1/7",
+        "value": 0.142857
+       },
+       "C": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "P": {
+        "exact": "1/35",
+        "value": 0.028571
+       }
+      },
+      "verdict": "ARTIFACT"
+     }
+    },
+    "B": {
+     "R0_recorded": {
+      "basis": "partial",
+      "delta": {
+       "A": -0.819095,
+       "C": -1.042561,
+       "P": -1.861655
+      },
+      "p": {
+       "A": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "C": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "P": {
+        "exact": "1/35",
+        "value": 0.028571
+       }
+      },
+      "verdict": "INDETERMINATE"
+     },
+     "R1_refit": {
+      "basis": "partial",
+      "delta": {
+       "A": -0.819095,
+       "C": -1.042561,
+       "P": -1.861655
+      },
+      "p": {
+       "A": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "C": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "P": {
+        "exact": "1/35",
+        "value": 0.028571
+       }
+      },
+      "verdict": "INDETERMINATE"
+     }
+    },
+    "C": {
+     "R0_recorded": {
+      "basis": "partial",
+      "delta": {
+       "A": -1.000758,
+       "C": -1.042561,
+       "P": -2.043319
+      },
+      "p": {
+       "A": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "C": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "P": {
+        "exact": "1/35",
+        "value": 0.028571
+       }
+      },
+      "verdict": "INDETERMINATE"
+     },
+     "R1_refit": {
+      "basis": "partial",
+      "delta": {
+       "A": -1.000758,
+       "C": -1.042561,
+       "P": -2.043319
+      },
+      "p": {
+       "A": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "C": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "P": {
+        "exact": "1/35",
+        "value": 0.028571
+       }
+      },
+      "verdict": "INDETERMINATE"
+     }
+    }
+   },
+   "reference_step": {
+    "interval_1_20": {
+     "attainable": true,
+     "high": {
+      "exact": "-3935157902503137/9007199254740992",
+      "value": -0.43689
+     },
+     "low": {
+      "exact": "-62366492119564201/72057594037927936",
+      "value": -0.865509
+     }
+    },
+    "p_recorded_procedure": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "p_refit": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "p_refit_holm_of_family": {
+     "exact": "13/35",
+     "value": 0.371429
+    },
+    "per_sample": {
+     "chip.RPE_CtF1": -0.662882,
+     "chip.RPE_CtF2": -0.599388,
+     "chip.RPE_CtM4": -0.762068,
+     "chip.RPE_CtM5": -0.5832,
+     "chip.WT_F3_y": 0.015773,
+     "chip.WT_F4_y": -0.14631,
+     "chip.WT_M1_y": 0.103441,
+     "chip.WT_M2_y": 0.055258
+    },
+    "sign_by_sample_group": {
+     "case": [
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "control": [
+      1,
+      1,
+      1,
+      -1
+     ]
+    },
+    "value": -0.658925
+   },
+   "samples": [
+    "chip.WT_M1_y",
+    "chip.WT_M2_y",
+    "chip.WT_F3_y",
+    "chip.WT_F4_y",
+    "chip.RPE_CtF1",
+    "chip.RPE_CtF2",
+    "chip.RPE_CtM4",
+    "chip.RPE_CtM5"
+   ],
+   "smallest_p_recorded_procedure": {
+    "exact": "1/35",
+    "value": 0.028571
+   },
+   "smallest_p_refit": {
+    "exact": "1/70",
+    "value": 0.014286
+   },
+   "status": "COMPUTED",
+   "sum_check": 0.0,
+   "token": "REFERENCE_DOMINANT",
+   "total": -0.840589
+  }
+ ],
+ "contrasts_blocked": [],
+ "contrasts_computed": 7,
+ "family_size": 14,
+ "grade": "F2",
+ "held": [
+  "GSE281959"
+ ],
+ "id": "C6-PANEL/1",
+ "path": "reference first (A to B), outcome panel second (B to C); the other path is not a valid reading and is not computed",
+ "reading": "Sizes and signs are the result. With three against three no adjusted p of this family can be below 1/20: no step is called significant and none is called absent. An arithmetic decomposition along one path is not a causal one.",
+ "reading_counts": {
+  "A": {
+   "R0_recorded": {
+    "ARTIFACT": 4,
+    "INDETERMINATE": 3,
+    "SURVIVES": 0
+   },
+   "R1_refit": {
+    "ARTIFACT": 4,
+    "INDETERMINATE": 3,
+    "SURVIVES": 0
+   }
+  },
+  "B": {
+   "R0_recorded": {
+    "ARTIFACT": 2,
+    "INDETERMINATE": 5,
+    "SURVIVES": 0
+   },
+   "R1_refit": {
+    "ARTIFACT": 3,
+    "INDETERMINATE": 4,
+    "SURVIVES": 0
+   }
+  },
+  "C": {
+   "R0_recorded": {
+    "ARTIFACT": 1,
+    "INDETERMINATE": 6,
+    "SURVIVES": 0
+   },
+   "R1_refit": {
+    "ARTIFACT": 1,
+    "INDETERMINATE": 6,
+    "SURVIVES": 0
+   }
+  }
+ },
+ "readings": {
+  "A": {
+   "markers": [
+    "Arr3",
+    "Rxrg",
+    "Gnat2",
+    "Pde6h"
+   ],
+   "outcome": [
+    "Opn1sw",
+    "Opn1mw",
+    "Pde6c",
+    "Cnga3",
+    "Cngb3",
+    "Gngt2",
+    "Slc24a2"
+   ]
+  },
+  "B": {
+   "markers": [
+    "Arr3",
+    "Rxrg"
+   ],
+   "outcome": [
+    "Opn1sw",
+    "Opn1mw",
+    "Pde6c",
+    "Cnga3",
+    "Cngb3",
+    "Gngt2",
+    "Slc24a2"
+   ]
+  },
+  "C": {
+   "markers": [
+    "Arr3",
+    "Rxrg"
+   ],
+   "outcome": [
+    "Opn1sw",
+    "Opn1mw",
+    "Pde6c",
+    "Cnga3",
+    "Cngb3",
+    "Gngt2",
+    "Slc24a2",
+    "Gnat2",
+    "Pde6h"
+   ]
+  }
+ },
+ "smallest_holm_p": {
+  "exact": "1/5",
+  "value": 0.2
+ },
+ "status": "exploratory, post hoc",
+ "tokens": {
+  "PANEL_DOMINANT": 1,
+  "REFERENCE_DOMINANT": 6
+ },
+ "verdict": "none: the verdicts of C5-ARTIFACT/1 stay as recorded"
+}

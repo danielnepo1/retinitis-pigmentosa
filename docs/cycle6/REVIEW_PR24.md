@@ -34,7 +34,7 @@ Evidence: `manifests/cycle6/results/C6-REFIT-1A.json`
 
 The wild-type references and the bounds are fitted again for every assignment, on the development seeds 11 and 12 (F1).
 
-Found: Status PARTIAL: 121 of 160 cohorts. Recorded rows reproduced exactly: 484 of 484. Of 217 tests, p changes in 98 and the verdict of the test in 0. Readings of the battery that change: 0.
+Found: Status VERIFIED: 160 of 160 cohorts. Recorded rows reproduced exactly: 640 of 640. Of 275 tests, p changes in 137 and the verdict of the test in 0. Readings of the battery that change: 0.
 
 Evidence: `manifests/cycle6/results/C6-REFIT-1B.json`
 

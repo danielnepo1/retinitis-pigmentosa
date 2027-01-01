@@ -18,7 +18,8 @@ class Plans(unittest.TestCase):
             self.assertIn(f"manifests/cycle6/plans/{path.name}", listed)
             self.assertTrue(plan["id"].startswith("C6-"))
             self.assertIn("grade", plan)
-            self.assertNotIn("pre-registration", plan.get("grade", "").lower())
+            grade = plan["grade"].lower()   # a plan of this cycle may name pre-registration only to deny it
+            self.assertTrue("pre-registration" not in grade or "not an independent pre-registration" in grade)
         self.assertGreaterEqual(len(list(PLANS.glob("*.json"))), 3)
 
     def test_inventory(self):

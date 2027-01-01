@@ -1,0 +1,41 @@
+{
+ "clinical_n": 0,
+ "grade": "F1",
+ "id": "C6-SIGNALS/1 synthetic example",
+ "informative": {
+  "mean_error_with_minus_without": -0.289491,
+  "per_held_out_study": [
+   -0.403209,
+   -0.487246,
+   0.022301,
+   -0.120779,
+   -0.18611,
+   -0.561905
+  ],
+  "seed": 601,
+  "sign_test_p": "14/64",
+  "studies": 6,
+  "studies_where_the_panel_helps": 5,
+  "true_slope": 0.8,
+  "units_per_study": 8
+ },
+ "says_nothing_about": "biology. The numbers are simulated. It shows the evaluation that real data would need: at least two independent studies with one outcome measured outside RNA.",
+ "uninformative": {
+  "mean_error_with_minus_without": 0.013382,
+  "per_held_out_study": [
+   -0.001696,
+   -0.006508,
+   0.025828,
+   -0.00043,
+   0.027161,
+   0.03594
+  ],
+  "seed": 602,
+  "sign_test_p": "64/64",
+  "studies": 6,
+  "studies_where_the_panel_helps": 3,
+  "true_slope": 0.0,
+  "units_per_study": 8
+ },
+ "what": "Leave-one-study-out error with and without a panel. The model is fitted on the other studies only; the unit of uncertainty is the study."
+}

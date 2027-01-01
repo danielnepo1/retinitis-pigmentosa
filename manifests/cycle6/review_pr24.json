@@ -16,7 +16,7 @@
    "comment": 5114912099,
    "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
    "evidence": "manifests/cycle6/results/C6-REFIT-1B.json",
-   "found": "Status PARTIAL: 121 of 160 cohorts. Recorded rows reproduced exactly: 484 of 484. Of 217 tests, p changes in 98 and the verdict of the test in 0. Readings of the battery that change: 0.",
+   "found": "Status VERIFIED: 160 of 160 cohorts. Recorded rows reproduced exactly: 640 of 640. Of 275 tests, p changes in 137 and the verdict of the test in 0. Readings of the battery that change: 0.",
    "identifier": "C6-REFIT/1 part B",
    "merged_verdict_changes": false,
    "what": "The wild-type references and the bounds are fitted again for every assignment, on the development seeds 11 and 12 (F1).",

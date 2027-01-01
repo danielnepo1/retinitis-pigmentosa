@@ -248,6 +248,13 @@ pairing gives p = {fx(both['p_min'])}; none is below 1/20. {both['reading']}
 
 In this model Pde6c is lower, not higher. The two models do not share a direction for Pde6c.
 
+## What pull request 24 had already published, and what is new here
+
+Already in the record of C5-SORTED/1: the difference of each gene, the six leave-one-gene-out readings, the leave-one-retina-out
+readings, and the pairing of one group at a time. New in this plan: the contribution and share of each gene, all 63 gene
+subsets, the five declared panels with Holm, the removal of two retinas, ranks, the opsin balance, the two identity genes
+taken apart, the rod score, the wild-type yardstick, the rank of the design, and the pairing of both groups at once.
+
 ## Summary tokens of the plan
 
 {table(["Token", "Value"], [[k, json.dumps(v)] for k, v in f["summary_tokens"].items()])}
@@ -371,4 +378,213 @@ def write():
     sorted_page()
     review_page()
     exposure_page()
+    if (RESULTS / "C6-PANEL-1.json").is_file():
+        panel_page()
+    if (RESULTS / "C6-SIGNALS-1.json").is_file():
+        signals_page()
     return sorted(p.name for p in DOCS.glob("*.md"))
+
+
+def panel_page():
+    p = _load("C6-PANEL-1.json")
+    done = [r for r in p["contrasts"] if r["status"] == "COMPUTED"]
+    differ = [r for r in done if any(r["readings"][n]["R0_recorded"]["verdict"] != r["readings"][n]["R1_refit"]["verdict"] for n in "ABC")]
+    signs = lambda r, step: "".join("+" if v > 0 else "-" if v < 0 else "0" for v in r[step]["sign_by_sample_group"]["control"]) + " / " + \
+        "".join("+" if v > 0 else "-" if v < 0 else "0" for v in r[step]["sign_by_sample_group"]["case"])
+    page = f"""# C6-PANEL/1: two sources of the change between the main and the identity-only reading
+
+Grade F2, exploratory and post hoc: an extension on tables that were already read, not an independent pre-registration.
+{p['verdict'].capitalize()}. Plan: `manifests/cycle6/plans/C6-PANEL-1.json`, written before reading B was computed.
+Result: `manifests/cycle6/results/C6-PANEL-1.json`; one row per contrast in `manifests/cycle6/results/panel_sensitivity.csv`.
+
+## The three readings
+
+| Reading | Reference genes | Outcome genes |
+|---|---|---|
+| A (main reading of C5-ARTIFACT/1) | {', '.join(p['readings']['A']['markers'])} | {', '.join(p['readings']['A']['outcome'])} |
+| B (new) | {', '.join(p['readings']['B']['markers'])} | unchanged |
+| C (identity-only reading of C5-ARTIFACT/1) | {', '.join(p['readings']['C']['markers'])} | the same plus Gnat2 and Pde6h |
+
+Path: {p['path']}. The decomposition depends on that path. It is arithmetic and does not measure causal mediation.
+
+B could be computed exactly: the tables hold a value for every sample, and each file was checked against its pinned digest.
+Contrasts computed: {p['contrasts_computed']} of 7. Blocked: {len(p['contrasts_blocked'])}. Held series not read: {', '.join(p['held'])}.
+
+## Result
+
+Adjusted contrast = change of the outcome index minus change of the reference index (log2, cases minus controls).
+
+{table(["Series", "Contrast", "n", "A", "B", "C", "Reference step (B - A)", "Panel step (C - B)", "Whole change (C - A)", "Token"],
+       [[r["dataset"], r["contrast"], f"{r['n']['case']} v {r['n']['control']}", fx(r["delta"]["A"]), fx(r["delta"]["B"]), fx(r["delta"]["C"]),
+         fx(r["reference_step"]["value"]), fx(r["panel_step"]["value"]), fx(r["total"]), r["token"]] for r in done])}
+
+In every contrast the two steps add up to the whole change (largest deviation {max(r['sum_check'] for r in done):.1e}). Both steps are
+negative in all seven contrasts. The reference step is the larger one in {p['tokens'].get('REFERENCE_DOMINANT', 0)} of 7: most of the
+difference between the two recorded readings comes from dropping Gnat2 and Pde6h from the reference, not from adding them to
+the outcome.
+
+## Readings by the registered rule
+
+Counts are ARTIFACT / SURVIVES / INDETERMINATE over the seven contrasts.
+
+{table(["Reading", "Recorded procedure", "Statistic computed again for every assignment"],
+       [[n, _counts(p["reading_counts"][n]["R0_recorded"]), _counts(p["reading_counts"][n]["R1_refit"])] for n in "ABC"])}
+
+{table(["Series", "Contrast", "A", "B", "C"], [[r["dataset"], r["contrast"]] +
+       [f"{r['readings'][n]['R1_refit']['verdict']} ({r['readings'][n]['R1_refit']['basis']})" for n in "ABC"] for r in done])}
+
+"""
+    if differ:
+        page += "For reading B the two procedures disagree in: " + "; ".join(
+            f"{r['dataset']}, {r['contrast']} ({', '.join(n + ': ' + r['readings'][n]['R0_recorded']['verdict'] + ' to ' + r['readings'][n]['R1_refit']['verdict'] for n in 'ABC' if r['readings'][n]['R0_recorded']['verdict'] != r['readings'][n]['R1_refit']['verdict'])})"
+            for r in differ) + ". This concerns a reading of this exploratory plan, not a recorded verdict: for A and C the two procedures agree in all seven contrasts.\n\n"
+    page += f"""## Per sample, and what the design can show
+
+{table(["Series", "Contrast", "Signs of the reference step (controls / cases)", "Signs of the panel step", "p reference (raw, Holm)", "p panel (raw, Holm)", "Interval of the reference step at 1/20", "Interval of the panel step at 1/20"],
+       [[r["dataset"], r["contrast"], signs(r, "reference_step"), signs(r, "panel_step"),
+         f"{fx(r['reference_step']['p_refit'])}, {fx(r['reference_step']['p_refit_holm_of_family'])}",
+         f"{fx(r['panel_step']['p_refit'])}, {fx(r['panel_step']['p_refit_holm_of_family'])}"] +
+        [f"{fx(r[s]['interval_1_20']['low'])} to {fx(r[s]['interval_1_20']['high'])}" if r[s]["interval_1_20"]["attainable"] else "not attainable" for s in STEPS_]
+        for r in done])}
+
+Family: {p['family_size']} tests (two steps in seven contrasts), Holm within the family. Smallest adjusted p: {fx(p['smallest_holm_p'])}.
+Any step below 1/20 after adjustment: {fx(p['any_step_below_1_20_after_holm'])}. {p['reading']}
+
+Values for each sample, the control means used as denominators and the genes used in each set are in the result file.
+
+## Genes that were not available
+
+"""
+    missing = [(r["dataset"], r["contrast"], r["genes_not_usable"]) for r in done if r["genes_not_usable"]]
+    page += "\n".join(f"- {d}, {c}: " + ", ".join(f"{g} is {s}" for g, s in m.items()) for d, c, m in missing) or "None."
+    page += f"""
+
+A gene that is absent is left out of its set in all three readings alike, so it does not enter either step. It does change
+the effective outcome panel of that series against the others.
+
+## Scale of the array (sensitivity)
+
+GSE3249 read as log2 instead of linear:
+
+{table(["Contrast", "Reference step", "Panel step", "Token"], [[r["contrast"], fx(r.get("reference_step")), fx(r.get("panel_step")), r.get("token", r["status"])] for r in p["array_scale_sensitivity"]])}
+
+## What this does and does not show
+
+It shows where the arithmetic difference between two recorded readings comes from. It does not show that either set of
+reference genes is the right one. Arr3 and Rxrg themselves change by different amounts in most of these contrasts
+(`SIGNALS.md`), so the two-gene reference is not a neutral yardstick either. In whole retina a fall of an index can be a loss
+of cones. Nothing here concerns function.
+"""
+    (DOCS / "PANEL_SENSITIVITY.md").write_text(page, encoding="utf-8")
+
+
+STEPS_ = ("reference_step", "panel_step")
+
+
+def signals_page():
+    s, example = _load("C6-SIGNALS-1.json"), _load("synthetic_example_F1.json", DATA / "products" / "O01")
+    stab, refs = s["direction_stability"], s["reference_genes"]
+    discordant = sum(v["token"] == "REFERENCE_DISCORDANT" for v in refs.values())
+    computable = sum(v["token"] != "NOT_COMPUTABLE" for v in refs.values())
+    pg = s["pde6c_gnat2"]
+    page = f"""# C6-SIGNALS/1: candidate molecular patterns (O01) and discordant genes (O02)
+
+Grade F2, exploratory, post hoc and descriptive. Verdict: {s['verdict']}. Plan: `manifests/cycle6/plans/C6-SIGNALS-1.json`.
+Tables: `manifests/cycle6/products/O01/signature_candidates.csv`, `manifests/cycle6/products/O02/compensation_evidence.csv`,
+`manifests/cycle6/products/O02/rival_explanations.csv`. Machine record: `manifests/cycle6/results/C6-SIGNALS-1.json`.
+
+Wording used throughout: {s['wording']}.
+
+## O01. Validity sheet
+
+| Question | Answer |
+|---|---|
+| Outcome that would be recognised outside RNA | Reduced native light response of cones whose viability is documented |
+| What would count | A response measured on cones together with a count of living cones in the same unit |
+| Pairing unit | The finest unit at which expression, viability and response were all measured |
+| Functional level | `{s['functional_level']}`: no open contrast used here has a light response in the same unit as the RNA |
+| Error outside the sample, with and without the panel | `{s['out_of_sample_error']}` |
+| Classifier | None trained. The four animals of GSE183206 are not used to train anything |
+
+Contexts, each with its own unit and its own confound:
+
+{table(["Context", "Unit", "n (cases v controls)", "How cones were identified", "Viability evidence", "Confound"],
+       [[c["label"], c["unit"], f"{c['n']['case']} v {c['n']['control']}", c["cone_identification"], c["viability"], c["confound"]] for c in s["contexts"]])}
+
+### Are Arr3 and Rxrg a stable reference?
+
+{table(["Context", "Arr3 (log2)", "Rxrg (log2)", "Gap", "Token"], [[v["label"], fx(v["Arr3"]), fx(v["Rxrg"]), fx(v["gap"]), v["token"]] for v in refs.values()])}
+
+Rule fixed in the plan: discordant when the two changes have opposite signs or differ by more than log2(1.5). The two
+reference genes are discordant in {discordant} of the {computable} contexts where both can be computed. A value "relative to the
+identity genes" therefore depends on which of the two is trusted, and is shown beside the raw value, never instead of it.
+
+### Direction of each candidate across the {len(s['contexts'])} contexts
+
+{table(["Candidate", "Lower", "Higher", "Not computable", "Lower relative to identity", "Higher relative to identity", "Not computable"],
+       [[k, v["LOWER"], v["HIGHER"], v["NOT_COMPUTABLE"], v["relative_LOWER"], v["relative_HIGHER"], v["relative_NOT_COMPUTABLE"]] for k, v in stab.items()])}
+
+A context counts once. The contexts differ in model, age, tissue and scale, so the counts are not pooled into a test. Gnat2
+was a reference gene of the main bulk reading; the table marks those rows as circular in their source. In whole retina a
+lower level can be a loss of cones.
+
+What the table supports: Gnat2 and Opn1sw are lower in most contexts, raw and relative. What it does not support: that any
+of these is a sign of reduced function, since function was measured in none of them.
+
+### What would be needed
+
+{chr(10).join('- ' + m for m in s['minimal_data_needed'])}
+
+### Synthetic example (F1, separate file)
+
+`manifests/cycle6/products/O01/synthetic_example_F1.json`. {example['what']} With a true slope of {example['informative']['true_slope']}
+the error falls by {-example['informative']['mean_error_with_minus_without']:.3f} on average and the panel helps in
+{example['informative']['studies_where_the_panel_helps']} of {example['informative']['studies']} held-out studies (sign test p {example['informative']['sign_test_p']}).
+With a true slope of zero the change is {example['uninformative']['mean_error_with_minus_without']:+.3f} and it helps in
+{example['uninformative']['studies_where_the_panel_helps']} of {example['uninformative']['studies']} (p {example['uninformative']['sign_test_p']}). It says nothing about {example['says_nothing_about']}
+
+## O02. Why genes of one cascade move in opposite directions
+
+Start: Pde6c against Gnat2.
+
+{table(["Context", "Pde6c (log2)", "Gnat2 (log2)"],
+       [["Sorted cones, rd1 (FVB) minus BALB/c", fx(pg["sorted_rd1"]["Pde6c"]), fx(pg["sorted_rd1"]["Gnat2"])],
+        ["Sorted cones, Rho-/- minus C57BL/6J", fx(pg["sorted_RhoKO"]["Pde6c"]), fx(pg["sorted_RhoKO"]["Gnat2"])],
+        ["Single-cell rd10 (D03), shared cone calls", fx(pg["single_cell_rd10"]["Pde6c"]), fx(pg["single_cell_rd10"]["Gnat2"])]] +
+       [[b["context"], fx(b["Pde6c"]), fx(b["Gnat2"])] for b in pg["bulk"]])}
+
+The large rise of Pde6c appears in one contrast only, the one where the two groups are different strains. In the second
+sorted model and in the single-cell rd10 data Pde6c is lower. In whole retina it is higher where the retina still holds its
+cones at about one month (rd10, P23H) and lower in the Rpe65 models, where both genes fall together.
+
+### Rival explanations, for the sorted rd1 contrast
+
+{table(["Gene"] + list(dict.fromkeys(m["rival"] for m in s["rival_matrix"])),
+       [[g["gene"]] + [g["statuses"][r] for r in dict.fromkeys(m["rival"] for m in s["rival_matrix"])] for g in s["gene_sheets"]])}
+
+Tokens: `SUFFICIENT_ALONE` (the data show that this factor alone gives a change of that sign and at least half that size),
+`ALIASED` (changes together with genotype in this design), `NOT_EXCLUDED`, `EVIDENCE_AGAINST`, `NOT_TESTABLE_HERE`.
+The evidence behind each cell is in `rival_explanations.csv`. Strain, series and genotype are one column of the design and
+are not separated artificially.
+
+"""
+    for g in s["gene_sheets"]:
+        page += f"""### {g['gene']}
+
+- Observed: {g['observed']} Share of the absolute sum of the six gene differences: {100 * g['share_of_absolute_sum']:.0f}%.
+- Favoured explanation: {g['favoured']}
+- Strongest rival: {g['strongest_rival']}
+- Contrary result: {g['contrary_result']}
+"""
+        if g["within_group"]:
+            page += f"- Inside each group: {g['within_group']}\n"
+        page += f"- What would change the conclusion: {g['would_change']}\n- Limit: {g['limit']}\n\n"
+    page += """## What can be said about compensation
+
+A rise of Pde6c was observed in sorted rd1 cones against BALB/c cones. That is all the data allow. The rise is not described
+here as a compensatory response: two wild-type groups of different strain and age differ by a similar amount in the same
+direction, the second sorted model and the single-cell rd10 data show a fall, and no measurement links the level of Pde6c to
+a better light response or to survival. A correlation across the two groups pooled is not reported, because it can come
+entirely from the difference between the group means.
+"""
+    (DOCS / "SIGNALS.md").write_text(page, encoding="utf-8")

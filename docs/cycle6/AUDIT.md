@@ -96,8 +96,8 @@ The result files are reproduced byte for byte by the recorded code. A page that 
 ## C5-STRESS/1, development seeds (F1)
 
 The sealed seed was not run. On the development seeds 11 and 12 the battery of main gives the recorded rows again:
-484 of 484 compared so far (121 of 160 cohorts, status
-`PARTIAL`). The twelve predictions, evaluated again on the recorded summaries, give the recorded outcomes:
+640 of 640 compared so far (160 of 160 cohorts, status
+`VERIFIED`). The twelve predictions, evaluated again on the recorded summaries, give the recorded outcomes:
 yes. Failed predictions: seed 11: HB3; seed 12: HB3.
 The failure of HB3 stays a failure.
 

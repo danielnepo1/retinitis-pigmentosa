@@ -27,12 +27,20 @@ Written so that the work can continue if a session ends. Updated at every block.
 | Influence analysis of the sorted-cone result | `SORTED_CONES_REVIEW.md` |
 | Eleven review comments of pull request 24 | `REVIEW_PR24.md`, `manifests/cycle6/review_pr24.json` |
 
+## Done (block 2, front 6B)
+
+| Item | Evidence |
+|---|---|
+| C6-PANEL/1 | `PANEL_SENSITIVITY.md`, `manifests/cycle6/results/C6-PANEL-1.json`, `panel_sensitivity.csv` |
+| O01 signature candidates and validity sheet | `SIGNALS.md`, `manifests/cycle6/products/O01/` |
+| O02 compensation evidence and rival explanations | `SIGNALS.md`, `manifests/cycle6/products/O02/` |
+| C6-REFIT/1 part B, all 160 development cohorts | `manifests/cycle6/results/C6-REFIT-1B.json` |
+
 ## Open
 
 In the owner's order of priority:
 
-1. Front 6B: C6-PANEL/1 (readings A, B, C of the bulk panel), O01 `signature_candidates.csv`, O02 `compensation_evidence.csv`.
-   Note for O02: the rise of Pde6c in sorted rd1 cones lies within the difference between two wild-type groups.
+1. (done)
 2. O10: novelty matrix from recorded searches (NCBI E-utilities, Europe PMC), five article sheets.
 3. Front 6D and 6E: O04 bias benchmark, O06 mechanism profiles, O07 identifiability, O08 public reference coverage,
    O09 priorities, ten strategic paths, access gaps.
@@ -45,7 +53,7 @@ In the owner's order of priority:
 - CPython 3.12.3 was used; the reference is 3.12.14.
 - `retina_origins verify` fails on main in this environment (`ValueError: Diverging Replay`); not investigated, not masked.
 - Three failed runs of the audit code, each kept in the `attempts` field of its result.
-- C6-REFIT/1 part B is long (about 45 seconds per cohort, 160 cohorts). Its result file says how many cohorts are in.
+- C6-REFIT/1 part B is long (about 45 seconds per cohort, 160 cohorts). It is complete; a rerun reuses finished cohorts.
 
 ## How to resume
 

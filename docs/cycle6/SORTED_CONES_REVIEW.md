@@ -139,6 +139,13 @@ Rho-/- P90 (4) minus C57BL/6J P35 (3). Age and genotype differ together. Descrip
 
 In this model Pde6c is lower, not higher. The two models do not share a direction for Pde6c.
 
+## What pull request 24 had already published, and what is new here
+
+Already in the record of C5-SORTED/1: the difference of each gene, the six leave-one-gene-out readings, the leave-one-retina-out
+readings, and the pairing of one group at a time. New in this plan: the contribution and share of each gene, all 63 gene
+subsets, the five declared panels with Holm, the removal of two retinas, ranks, the opsin balance, the two identity genes
+taken apart, the rod score, the wild-type yardstick, the rank of the design, and the pairing of both groups at once.
+
 ## Summary tokens of the plan
 
 | Token | Value |

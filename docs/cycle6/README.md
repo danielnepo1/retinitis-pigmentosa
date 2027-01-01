@@ -1,7 +1,7 @@
 # Cycle 6 (RC6/1): audit, robustness and identifiability
 
-Status of this page: checkpoint after block 1 (front 6A). The cycle is not complete. Fronts 6B to 6E, the products O01 to
-O10, the command line, the local explorer and the draft manuscript are not delivered yet; `HANDOFF.md` lists them.
+Status of this page: checkpoint after block 2 (fronts 6A and 6B). The cycle is not complete. Fronts 6C to 6E, the products
+O03 to O10, the command line, the local explorer and the draft manuscript are not delivered yet; `HANDOFF.md` lists them.
 
 Evidence produced here is F1 (synthetic) or F2 (retrospective reanalysis of data collected by others). There is no F3 and
 no F4. `clinical_n = 0`. Nothing here is clinical guidance.
@@ -14,7 +14,9 @@ no F4. `clinical_n = 0`. Nothing here is clinical guidance.
 4. `AUDIT.md`: the recorded results computed again by separate code.
 5. `SORTED_CONES_REVIEW.md`: what the sorted-cone result depends on.
 6. `REVIEW_PR24.md`: the eleven review comments of pull request 24, one by one.
-7. `HANDOFF.md`: where the work stands and what comes next.
+7. `PANEL_SENSITIVITY.md`: the change between the two bulk readings, one step at a time (C6-PANEL/1).
+8. `SIGNALS.md`: candidate molecular patterns (O01) and discordant genes (O02).
+9. `HANDOFF.md`: where the work stands and what comes next.
 
 ## What block 1 found
 
@@ -30,6 +32,18 @@ no F4. `clinical_n = 0`. Nothing here is clinical guidance.
   changes no verdict.
 - A plain replay of `retina_cycle5.artifact` would have replaced `docs/cycle5/ARTIFACT.md` with a shorter generated page.
   The guarded replay of Cycle 6 refuses instead.
+
+## What block 2 found
+
+- C6-PANEL/1: the two recorded bulk readings differ mostly because Gnat2 and Pde6h leave the reference, and less because
+  they join the outcome. The reference step is the larger one in 6 of 7 contrasts, and both steps are negative in all 7.
+  With three samples against three nothing in this family can be called significant, and nothing is.
+- The two identity genes are not a stable reference: Arr3 and Rxrg change by different amounts, or in opposite
+  directions, in 7 of the 9 contexts where both can be computed.
+- O01: Gnat2 and Opn1sw are lower in most of the ten open contexts. That is a molecular pattern associated with the group.
+  No context has a light response in the same unit as the RNA, so the functional level is `BLOCKED_NO_PAIRED_FUNCTION`.
+- O02: the large rise of Pde6c appears only in the contrast whose two groups are different strains. In the second sorted
+  model and in the single-cell rd10 data Pde6c is lower. It is not described as compensation.
 
 None of these is a statement about patients, about function or about treatment.
 
@@ -49,7 +63,10 @@ Three separate fields: the operational state, the evidence class, and the scient
 | CONE-M1/1, sealed seed of C5-STRESS/1 | BLOCKED (`BLOCKED_BY_CUSTODY`) | none | not run, not opened |
 | C6-INFLUENCE/1 | VERIFIED | F2 exploratory, post hoc | no verdict by plan |
 | C6-REFIT/1 part A | VERIFIED | F2 exploratory, post hoc | no verdict changes |
-| C6-REFIT/1 part B | see `REVIEW_PR24.md` (PARTIAL until all 160 cohorts are in) | F1 | no reading changes so far |
+| C6-REFIT/1 part B | VERIFIED (160 of 160 cohorts) | F1 | 640 of 640 recorded rows reproduced; p changes in 137 of 275 tests; no reading changes; HB3 stays FAILED |
+| C6-PANEL/1 | VERIFIED | F2 exploratory, post hoc | no verdict by plan |
+| C6-SIGNALS/1 (O01, O02), descriptive level | VERIFIED | F2 exploratory, descriptive | no verdict by plan |
+| C6-SIGNALS/1, functional level | BLOCKED (`BLOCKED_NO_PAIRED_FUNCTION`) | none | not run |
 | C6-DEPTH/1 | VERIFIED | F1 | 0 of 480 flags change |
 | D02, G4, G6, Chen S02, OCT-980 | unchanged | as recorded | historical states preserved; not touched |
 
@@ -61,15 +78,16 @@ A gate records whether a technical requirement was met. A PASS leaves the scient
 |---|---|---|
 | C6-0 Base and scope | PASS, with two recorded deviations | Base is main `e32ead1`. Rules read. `BASELINE.md`. Protected folders unchanged (`python -m retina_cycle6 verify`). Deviations: CPython 3.12.3 in place of 3.12.14; `retina_origins verify` already fails on main in this environment |
 | C6-1 Custody | PASS | `manifests/cycle6/exposure_register.json` written before the first fetch; 13 reserved identifiers and aliases; `tests/cycle6/test_custody.py` |
-| C6-2 Contracts | PASS for the four plans of block 1; NOT_RUN for later blocks | `PROTOCOLS.md`; digests in `manifests/cycle6/cycle6.sha256` |
+| C6-2 Contracts | PASS for the six plans of blocks 1 and 2; NOT_RUN for later blocks | `PROTOCOLS.md`; digests in `manifests/cycle6/cycle6.sha256` |
 | C6-3 Audit | PASS, with three targets BLOCKED | `AUDIT.md`. Blocked: P23H execution and Mueller (access), CONE-M1/1 and the sealed seed (custody) |
-| C6-4 Robustness | NOT_RUN for C6-PANEL/1 and the products O01, O02; the sorted-cone part is done | `SORTED_CONES_REVIEW.md` |
+| C6-4 Robustness, code on synthetic tables (F1) | PASS | `tests/cycle6/test_panels.py`: steps of known size, a blocked contrast, no gene in both sets of a reading |
+| C6-4 Robustness, execution on the open data (F2) | PASS, with one level BLOCKED | `PANEL_SENSITIVITY.md`, `SIGNALS.md`, `SORTED_CONES_REVIEW.md`. Historical results kept; reading B computed from values by sample; the functional level of O01 is blocked for lack of a paired light response |
 | C6-5 Atlas | NOT_RUN | block 5 |
 | C6-6 Models | NOT_RUN | block 4 |
 | C6-7 Strategy | NOT_RUN | block 4 |
 | C6-8 Product | NOT_RUN | block 6; only `verify`, `inventory`, `fetch` and `audit` exist in the command line |
 | C6-9 Final review | NOT_RUN | an independent audit has not happened and is pending |
-| C6-10 Coverage of the deliverables | NOT_RUN | none of O01 to O10 is delivered yet |
+| C6-10 Coverage of the deliverables | NOT_RUN | O01 and O02 are delivered at the descriptive level; O03 to O10 are not |
 | C6-11 Scientific communication | NOT_RUN | no novelty claim is made; the novelty matrix (O10) is block 3 |
 
 ## How to run
