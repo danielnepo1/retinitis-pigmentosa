@@ -1,0 +1,84 @@
+{
+ "counts": {
+  "c5_class": {
+   "BLOCKED_BY_DATA": 8,
+   "DEVELOPMENT_ONLY": 10,
+   "INELIGIBLE": 123
+  },
+  "g6_status": {
+   "BLOCKED_BY_DATA": 1,
+   "EXCLUDED_BY_G6_RULE": 20,
+   "INELIGIBLE": 116,
+   "NOT_SCREENED": 4
+  },
+  "m1_status": {
+   "EXCLUDED_BY_M1_RULE": 66,
+   "NOT_ELIGIBLE_UNDER_M1": 4,
+   "NOT_SCREENED": 71
+  },
+  "read": {
+   "geo_series_design_fields": 55,
+   "identifier_only": 4,
+   "register_only": 2,
+   "sra_run_fields": 80
+  },
+  "reserve": {
+   "": 131,
+   "LEAVE_UNOPENED_FOR_M1_SELECTION": 5,
+   "LEAVE_UNOPENED_UNTIL_SCREENED": 4,
+   "RESERVED_PENDING_OWNER_DECISION": 1
+  }
+ },
+ "eligible": 0,
+ "held_for_a_decision": [
+  "PRJNA1565336"
+ ],
+ "id": "C5-ELIGIBILITY/1",
+ "outcomes_opened": 0,
+ "rows": 141,
+ "scan": {
+  "filter": "organism matches '^Mus( musculus.*)?$' and the run attributes, library name or sample name match 'retin|photoreceptor|(^|[^a-z])eye'. Only the design keys of retina_cycle5.cohorts.DESIGN_KEYS are kept. A project is stored when a degeneration model label is read in those fields, whatever its declared assay.",
+  "recall_on_held_cohorts": {
+   "declared_or_hinted_single_cell": 11,
+   "held": 16,
+   "kept_and_labelled": 7,
+   "kept_by_the_tissue_filter": 15,
+   "with_a_degeneration_label": 8
+  },
+  "totals": {
+   "mouse_rows": 4470901,
+   "projects_with_a_degeneration_label": 80,
+   "retina_projects": 1297,
+   "retina_runs": 41671,
+   "rows": 46115196,
+   "single_cell_projects": 234,
+   "single_cell_with_a_degeneration_label": 18
+  }
+ },
+ "sources": {
+  "aliases": {
+   "path": "manifests/cycle5/geo_aliases.json",
+   "sha256": "2508d6e7e878262868e5f95814282d977365443dd370aff0aa2bce9798748235"
+  },
+  "cycle3": {
+   "path": "manifests/discovery/cycle3/cohorts.json",
+   "sha256": "141aa0b4918f879093cc07959a78a1adb6d39d5eec5c18c163790a6f0069e083"
+  },
+  "g6": {
+   "path": "manifests/discovery/cycle4/g6_protocol.json",
+   "sha256": "da7e268102866bdba4eda8b8e628f040e3076793b33cc002b3df41c35d556c33"
+  },
+  "leads": {
+   "path": "manifests/cycle5/leads.json",
+   "sha256": "bf3f099262b63dbba4268fa64fe6ff965fec3c374cf67c09b97fe8ce3478ca28"
+  },
+  "m1": {
+   "path": "manifests/cycle5/m1_register.json",
+   "sha256": "af99b0b3f77486881b4dcf0057a2c84d8c7dee15e76e98b3c673a978c0f35661"
+  },
+  "scan": {
+   "path": "manifests/cycle5/sra_design_scan.json",
+   "sha256": "96544ba1ac0988d676cf99782eafba02808c26bf4499cf53045aa61695069b15"
+  }
+ }
+}

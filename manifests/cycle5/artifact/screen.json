@@ -1,0 +1,3761 @@
+{
+ "blocks": [
+  {
+   "consequence": "Series were found through the BioProject catalogue and the repository's own tables. A series whose project text names neither the retina nor a model is not in this screen.",
+   "evidence": "curl to eutils.ncbi.nlm.nih.gov was refused by the session proxy with HTTP 403 on 2026-12-31 at 18:06 UTC. The web-fetch agent failed on the same five queries with 'getaddrinfo ENOTFOUND eutils.ncbi.nlm.nih.gov'.",
+   "queries_not_run": {
+    "Q1_rd10": "(rd10[All Fields] OR Pde6brd10[All Fields] OR \"Pde6b rd10\"[All Fields]) AND (retina[All Fields] OR retinal[All Fields] OR photoreceptor[All Fields]) AND \"Mus musculus\"[Organism] AND gse[Entry Type]",
+    "Q2_rd1": "(rd1[All Fields] OR Pde6brd1[All Fields] OR \"Pde6b rd1\"[All Fields]) AND (retina[All Fields] OR retinal[All Fields] OR photoreceptor[All Fields]) AND \"Mus musculus\"[Organism] AND gse[Entry Type]",
+    "Q3_P23H": "(P23H[All Fields]) AND (retina[All Fields] OR retinal[All Fields] OR photoreceptor[All Fields]) AND \"Mus musculus\"[Organism] AND gse[Entry Type]",
+    "Q4_RhoKO": "(\"rhodopsin knockout\"[All Fields] OR \"Rho knockout\"[All Fields] OR \"Rho-/-\"[All Fields] OR \"Rho KO\"[All Fields] OR \"Rho null\"[All Fields] OR \"rhodopsin null\"[All Fields] OR \"rhodopsin deficient\"[All Fields]) AND (retina[All Fields] OR retinal[All Fields] OR photoreceptor[All Fields]) AND \"Mus musculus\"[Organism] AND gse[Entry Type]",
+    "Q5_other": "(\"retinitis pigmentosa\"[All Fields] OR \"retinal degeneration\"[All Fields] OR \"photoreceptor degeneration\"[All Fields]) AND (\"expression profiling by array\"[DataSet Type] OR \"expression profiling by high throughput sequencing\"[DataSet Type]) AND (retina[All Fields] OR retinal[All Fields] OR photoreceptor[All Fields]) AND \"Mus musculus\"[Organism] AND gse[Entry Type]"
+   },
+   "what": "GEO search through E-utilities (db=gds)"
+  },
+  {
+   "consequence": "Design fields come from the series matrix headers on the file server, not from the web record.",
+   "evidence": "HTTP 403 from the session proxy on 2026-12-31 at 18:06 UTC.",
+   "what": "GEO and BioProject web pages (www.ncbi.nlm.nih.gov)"
+  },
+  {
+   "consequence": "No ArrayExpress dataset was searched, screened or opened. Mouse series that ArrayExpress mirrors from GEO are covered through GEO.",
+   "evidence": "HTTP 403 from the session proxy on both hosts on 2026-12-31 at 18:06 UTC.",
+   "what": "ArrayExpress and BioStudies (www.ebi.ac.uk, ftp.ebi.ac.uk)"
+  }
+ ],
+ "counts": {
+  "blocked": 1,
+  "by_decider": {
+   "reserve mark": 10,
+   "review": 67,
+   "rule": 136
+  },
+  "by_reason": {
+   "CONTROL_AGE_NOT_STATED": 1,
+   "FEWER_THAN_3_PER_GROUP": 17,
+   "HELD_FOR_OWNER": 1,
+   "MODEL_IS_NOT_RP": 7,
+   "NOT_EXPRESSION": 16,
+   "NOT_IN_GEO": 14,
+   "NOT_MOUSE": 3,
+   "NOT_WHOLE_RETINA": 27,
+   "NO_CONTROL_AT_SAME_AGE": 8,
+   "NO_PROCESSED_TABLE": 1,
+   "NO_RP_MODEL_ARM": 60,
+   "PLATFORM_NOT_GENOME_WIDE": 1,
+   "RESERVED": 10,
+   "SINGLE_CELL": 35,
+   "STAGE_NOT_DOCUMENTED": 7
+  },
+  "contrasts_eligible": 7,
+  "contrasts_held": 2,
+  "eligible": 5,
+  "excluded": 207,
+  "screened": 213
+ },
+ "criteria": [
+  "Mouse, expression profiling by array or by sequencing, bulk. Single-cell and single-nucleus series are excluded unopened.",
+  "Whole retina. Sorted cells, layers, pigment epithelium, whole eye, explants, cultures and organoids are excluded.",
+  "A genetic model of retinitis pigmentosa, by the labels of retina_cycle5/cohorts.py or by the record naming the disease.",
+  "A model group and a non-degenerating control group of 3 or more samples each, at one age, with the age of both groups stated.",
+  "A vehicle or sham group counts as untreated. A group that exists only under an active treatment does not count.",
+  "A processed table of all genes on ftp.ncbi.nlm.nih.gov. Raw reads and access requests are out of scope.",
+  "The stage rule below."
+ ],
+ "date": "2026-12-31",
+ "format_peek": "Of each pinned table the column names and the row identifiers were read to write the loaders. The types of the cells of the first three rows were classified without printing or keeping a value. Hashes were computed over the bytes.",
+ "id": "C5-ARTIFACT-SCREEN/1",
+ "limits": [
+  "The screen is not a systematic search. Recall depends on the text of each BioProject record and on GEO links in the catalogue.",
+  "A GEO series submitted under a project created by the submitter carries no GEO link in the catalogue (GSE281959 is one). Only a GEO search would find the others.",
+  "One reader made the review decisions. There was no second adjudication.",
+  "Three sources fix the stage rule. Models without such a source are excluded, which says nothing about their cone transcripts.",
+  "A sample is what the record calls a sample. Pooling of retinas or of animals is not always stated.",
+  "Rat models are outside the screen: the organism filter is the mouse."
+ ],
+ "outcomes_opened": 0,
+ "question": "Which public whole-retina bulk expression datasets of mouse models of retinitis pigmentosa have three or more samples per group at a stage where cone transcripts are reported lower, with a processed table that opens without a request?",
+ "relation_to_D02": "D02 asks whether cell composition accounts for a bulk RNA contrast and needs independent counts, bulk RNA and cell-resolved RNA from the same animals. This screen does not supply that and changes no gate. D02 stays BLOCKED.",
+ "reserve": {
+  "earlier_cycles": [
+   "GSE169527 and GSE334684 were opened by D01 and are excluded here by the criteria.",
+   "GSE281959 was kept closed by Cycle 3 and is held for the owner here.",
+   "A search of the repository for the accessions, projects and PubMed numbers of the five eligible series found literature and design-field mentions only."
+  ],
+  "handling": "Every accession with a reserve mark is excluded as RESERVED and was neither fetched nor opened. Single-cell series are excluded by rule and their tables were not opened.",
+  "marks_from": "manifests/cycle5/COHORT_ELIGIBILITY.csv, column reserve",
+  "rule_3_of_C5_RESERVE_1": "manifests/cycle5/reserve_protection.json says that no count matrix or processed table of a cohort not yet named in the repository is opened in Cycle 5. The record protects single-cell cohorts for G6 and M1. It is a conflict record and a proposal, not a decision.",
+  "why_bulk_tables_are_opened_in_step_3": "The owner's message of 2026-12-31 asks for this study on public bulk tables after a committed pre-registration. A whole-retina bulk cohort cannot serve G6 or M1, which need single-cell libraries. The reserve record is not edited."
+ },
+ "reserved": [
+  "E-MTAB-12183",
+  "E-MTAB-16122",
+  "PMID:37440060",
+  "PMID:41324324",
+  "PRJNA1192307",
+  "PRJNA1565336",
+  "PRJNA294311",
+  "PRJNA605144",
+  "PRJNA605145",
+  "PRJNA639510"
+ ],
+ "route": {
+  "catalogue": {
+   "bytes": 4245864292,
+   "filter": "retina_cycle5.artifact_screen.wanted: the project text names the retina or a photoreceptor, and a genetic model label or a degeneration phrase",
+   "last_modified": "Thu, 31 Dec 2026 17:27:26 GMT",
+   "mouse_with_retina_or_photoreceptor_text": 2597,
+   "packages": 1157255,
+   "sha256": "1d1f83f8d6b4dbb68aaf2aa8cadfb1e5430b688a8780f85523a2d0e3d6861a7c",
+   "url": "https://ftp.ncbi.nlm.nih.gov/bioproject/bioproject.xml",
+   "wanted": 200,
+   "wanted_with_a_geo_series": 185
+  },
+  "first_pass": {
+   "FEWER_THAN_3_PER_GROUP": 14,
+   "NOT_EXPRESSION": 16,
+   "NOT_MOUSE": 3,
+   "NO_RP_MODEL_ARM": 54,
+   "SINGLE_CELL": 35,
+   "to review": 67
+  },
+  "headers": {
+   "bytes_per_series": 262144,
+   "fetched": 189,
+   "how": "The first 262144 bytes of each series matrix, decompressed block by block up to the line that opens the table. All 189 headers were complete within that range."
+  },
+  "repository_tables": {
+   "series": [
+    "GSE38500",
+    "GSE234435",
+    "GSE238218",
+    "GSE261060",
+    "GSE281959",
+    "GSE307923",
+    "GSE337805"
+   ],
+   "why": "Series named in the repository's own cohort tables whose project carries no GEO link in the catalogue."
+  },
+  "review": {
+   "read": "GEO design fields of each series, and for the candidates the listed publications",
+   "reader": "one reader, the coordinator of this session",
+   "series": 67
+  }
+ },
+ "rows": [
+  {
+   "assay": "array",
+   "contrasts": [
+    {
+     "age": "2 months",
+     "case": [
+      "GSM70899",
+      "GSM70900",
+      "GSM70901"
+     ],
+     "case_columns": [
+      "GSM70899",
+      "GSM70900",
+      "GSM70901"
+     ],
+     "control": [
+      "GSM70908",
+      "GSM70909",
+      "GSM70910"
+     ],
+     "control_columns": [
+      "GSM70908",
+      "GSM70909",
+      "GSM70910"
+     ],
+     "name": "Rpe65-/- vs wild type at 2 months",
+     "stage": {
+      "basis": "The publication of this series states the decrease for these ages.",
+      "source": "PMID:17012256",
+      "tier": "REPORTED"
+     }
+    },
+    {
+     "age": "4 months",
+     "case": [
+      "GSM70902",
+      "GSM70903",
+      "GSM70904"
+     ],
+     "case_columns": [
+      "GSM70902",
+      "GSM70903",
+      "GSM70904"
+     ],
+     "control": [
+      "GSM70911",
+      "GSM70912",
+      "GSM70913"
+     ],
+     "control_columns": [
+      "GSM70911",
+      "GSM70912",
+      "GSM70913"
+     ],
+     "name": "Rpe65-/- vs wild type at 4 months",
+     "stage": {
+      "basis": "The publication of this series states the decrease for these ages.",
+      "source": "PMID:17012256",
+      "tier": "REPORTED"
+     }
+    },
+    {
+     "age": "6 months",
+     "case": [
+      "GSM70905",
+      "GSM70906",
+      "GSM70907"
+     ],
+     "case_columns": [
+      "GSM70905",
+      "GSM70906",
+      "GSM70907"
+     ],
+     "control": [
+      "GSM70914",
+      "GSM70915",
+      "GSM70916"
+     ],
+     "control_columns": [
+      "GSM70914",
+      "GSM70915",
+      "GSM70916"
+     ],
+     "name": "Rpe65-/- vs wild type at 6 months",
+     "stage": {
+      "basis": "The publication of this series states the decrease for these ages.",
+      "source": "PMID:17012256",
+      "tier": "REPORTED"
+     }
+    }
+   ],
+   "decided_by": "review",
+   "id": "GSE3249",
+   "limits": [
+    "Array values are RMA values. Background compresses the range of weakly expressed genes."
+   ],
+   "models": [
+    "Rpe65"
+   ],
+   "note": "Rpe65-/- and C57BL/6 at 2, 4 and 6 months, three replicates per group and age, Affymetrix Mouse Genome 430 2.0 (GPL1261). The record does not say how many animals a replicate holds.",
+   "origin": "catalogue",
+   "project": "PRJNA92895",
+   "publication": "PMID 17012256",
+   "reasons": [],
+   "samples": 18,
+   "status": "ELIGIBLE",
+   "table": {
+    "annotation": {
+     "bytes": 8389179,
+     "kind": "GEO platform annotation, probe set to gene symbol",
+     "name": "GPL1261.annot.gz",
+     "sha256": "394c103cf4ca99500d06369e4fb2b9b9bffc2c10fd3cbeb0b0d64c51c3fc95f8",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL1nnn/GPL1261/annot/GPL1261.annot.gz"
+    },
+    "bytes": 3420957,
+    "kind": "GEO series matrix, probe sets",
+    "name": "GSE3249_series_matrix.txt.gz",
+    "sha256": "71ea56f280917461729ea185c8ba00c6a060e0ca2f40674889d911d2c26703ce",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE3nnn/GSE3249/matrix/GSE3249_series_matrix.txt.gz",
+    "values": "RMA"
+   },
+   "unit": "replicate; animals per replicate not stated in the record"
+  },
+  {
+   "assay": "RNA-seq",
+   "contrasts": [
+    {
+     "age": "P30",
+     "case": [
+      "GSM2477835",
+      "GSM2477836",
+      "GSM2477837"
+     ],
+     "case_columns": [
+      "Rd10-3_Counts",
+      "Rd10-4_Counts",
+      "Rd10-5_Counts"
+     ],
+     "control": [
+      "GSM2477832",
+      "GSM2477833",
+      "GSM2477834"
+     ],
+     "control_columns": [
+      "WT-1_Counts",
+      "WT-4_Counts",
+      "WT-23_Counts"
+     ],
+     "name": "rd10 vs wild type at P30",
+     "stage": {
+      "basis": "The sampled age is at or after the earliest age of the source. That the decrease is still present at the sampled age is our inference, not a statement of the source.",
+      "source": "KAR-06",
+      "tier": "LATER"
+     }
+    }
+   ],
+   "decided_by": "review",
+   "id": "GSE94534",
+   "limits": [
+    "The record does not map its replicate numbers to the column names of the table. Group membership is read from the column names."
+   ],
+   "models": [
+    "rd10"
+   ],
+   "note": "rd10 and C57Bl6/J at P30, three samples per group, whole retina. Each sample holds two retinas and the record does not say whether both come from one animal.",
+   "origin": "catalogue",
+   "project": "PRJNA371448",
+   "publication": "PMID 28384715",
+   "reasons": [],
+   "samples": 6,
+   "status": "ELIGIBLE",
+   "table": {
+    "bytes": 247185,
+    "kind": "tab-delimited text, gene symbols",
+    "name": "GSE94534_HTSeq-WT-Rd10_Counts-Retina.txt.gz",
+    "sha256": "4237d876bceeb577ab2c439a10e1dfe6394e5a4bfbb5eaef31d04799c5a58cad",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE94nnn/GSE94534/suppl/GSE94534_HTSeq-WT-Rd10_Counts-Retina.txt.gz",
+    "values": "HTSeq read counts"
+   },
+   "unit": "sample of two retinas"
+  },
+  {
+   "assay": "RNA-seq",
+   "contrasts": [
+    {
+     "age": "P90",
+     "case": [
+      "GSM4733112",
+      "GSM4733113",
+      "GSM4733114",
+      "GSM4733115"
+     ],
+     "case_columns": [
+      "P23H_6",
+      "P23H_8",
+      "P23H_11",
+      "P23H_13"
+     ],
+     "control": [
+      "GSM4733116",
+      "GSM4733117",
+      "GSM4733118"
+     ],
+     "control_columns": [
+      "WT_7",
+      "WT_9",
+      "WT_12"
+     ],
+     "name": "Rho P23H/WT vs wild-type littermates at P90",
+     "stage": {
+      "basis": "The sampled age is at or after the earliest age of the source. That the decrease is still present at the sampled age is our inference, not a statement of the source.",
+      "source": "TOM-06",
+      "tier": "LATER"
+     }
+    }
+   ],
+   "decided_by": "review",
+   "id": "GSE156533",
+   "limits": [],
+   "models": [
+    "P23H"
+   ],
+   "note": "Rho P23H/WT (4) and wild-type littermates (3) at P90, whole retina.",
+   "origin": "catalogue",
+   "project": "PRJNA658272",
+   "publication": "PMID 32960171",
+   "reasons": [],
+   "samples": 7,
+   "status": "ELIGIBLE",
+   "table": {
+    "bytes": 8182362,
+    "kind": "xlsx, Ensembl gene with a gene_name column",
+    "name": "GSE156533_All_genes_FPKMS_organized_by_expression_level.xlsx",
+    "sha256": "5a7a878095bc47cdc30fcbcd4468843a600bfbcbb9db0b29c35ba30d64f16ea7",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE156nnn/GSE156533/suppl/GSE156533_All_genes_FPKMS_organized_by_expression_level.xlsx",
+    "values": "FPKM"
+   },
+   "unit": "whole retina of one mouse, as the record lists sex per sample"
+  },
+  {
+   "assay": "RNA-seq",
+   "contrasts": [
+    {
+     "age": "P28",
+     "case": [
+      "GSM6039209",
+      "GSM6039210",
+      "GSM6039211"
+     ],
+     "case_columns": [
+      "NS1_count",
+      "NS2_count",
+      "NS3_count"
+     ],
+     "control": [
+      "GSM6039206",
+      "GSM6039207",
+      "GSM6039208"
+     ],
+     "control_columns": [
+      "WT1_count",
+      "WT2_count",
+      "WT3_count"
+     ],
+     "name": "rd10 with saline vs wild type at P28",
+     "stage": {
+      "basis": "The sampled age is at or after the earliest age of the source. That the decrease is still present at the sampled age is our inference, not a statement of the source.",
+      "source": "KAR-06",
+      "tier": "LATER"
+     }
+    }
+   ],
+   "decided_by": "review",
+   "id": "GSE200621",
+   "limits": [
+    "The model group was injected with saline and the control group was not injected."
+   ],
+   "models": [
+    "rd10"
+   ],
+   "note": "rd10 with intravitreal saline at P14 and P21 against C57BL/6J without injection, at P28, three samples per group. The injection differs between the groups.",
+   "origin": "catalogue",
+   "project": "PRJNA825553",
+   "publication": "none in the record",
+   "reasons": [],
+   "samples": 9,
+   "status": "ELIGIBLE",
+   "table": {
+    "bytes": 2250754,
+    "kind": "tab-delimited text, Ensembl gene with a Symbol column",
+    "name": "GSE200621_all.genes.expression.annot.xls.gz",
+    "sha256": "e74db870ead9dfc7884a7e9da2d0998401ae6efea3f8fe894cfcae40c06d11bc",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200621/suppl/GSE200621_all.genes.expression.annot.xls.gz",
+    "values": "read counts (the _count columns)"
+   },
+   "unit": "sample; the record does not say what a sample holds"
+  },
+  {
+   "assay": "RNA-seq",
+   "contrasts": [
+    {
+     "age": "P64",
+     "case": [
+      "GSM7660590",
+      "GSM7660591",
+      "GSM7660592",
+      "GSM7660593"
+     ],
+     "case_columns": [
+      "chip.RPE_CtF1",
+      "chip.RPE_CtF2",
+      "chip.RPE_CtM4",
+      "chip.RPE_CtM5"
+     ],
+     "control": [
+      "GSM7660586",
+      "GSM7660587",
+      "GSM7660588",
+      "GSM7660589"
+     ],
+     "control_columns": [
+      "chip.WT_M1_y",
+      "chip.WT_M2_y",
+      "chip.WT_F3_y",
+      "chip.WT_F4_y"
+     ],
+     "name": "Rpe65-/- vs wild type at P64, base diet",
+     "stage": {
+      "basis": "The sampled age is at or after the earliest age of the source. That the decrease is still present at the sampled age is our inference, not a statement of the source.",
+      "source": "PMID:17012256",
+      "tier": "LATER"
+     }
+    }
+   ],
+   "decided_by": "review",
+   "id": "GSE238216",
+   "limits": [
+    "The sheet that holds the counts also holds the authors' fold changes and p values. Those columns are not read.",
+    "RPE65 is a gene of recessive retinitis pigmentosa and of Leber congenital amaurosis; the record labels the mice as a model of the latter."
+   ],
+   "models": [
+    "Rpe65"
+   ],
+   "note": "Rpe65-/- on base diet (4) and C57BL/6J on base diet (4) at P64, one retina per mouse. The design text gives three control mice; the record and the table list four.",
+   "origin": "catalogue",
+   "project": "PRJNA998380",
+   "publication": "PMID 39009597",
+   "reasons": [],
+   "samples": 13,
+   "status": "ELIGIBLE",
+   "table": {
+    "bytes": 8260255,
+    "kind": "xlsx, gene symbols, sheet 1",
+    "name": "GSE238216_RPE65-KO_All_nuclear_plus_TOP5000expression_readcounttables.xlsx",
+    "sha256": "1ec513e1d55fa870ee84fd69f09a2c9b41d2dfaae68b269ab4b46bd5fa8a6df8",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE238nnn/GSE238216/suppl/GSE238216_RPE65-KO_All_nuclear_plus_TOP5000expression_readcounttables.xlsx",
+    "values": "read counts per sample (raw or DESeq2-normalised: not stated for this file)"
+   },
+   "unit": "one retina of one mouse"
+  },
+  {
+   "assay": "RNA-seq",
+   "contrasts": [
+    {
+     "age": "3 months",
+     "case": [
+      "GSM8633568",
+      "GSM8633569",
+      "GSM8633570"
+     ],
+     "case_columns": [
+      "P23H-3m-1",
+      "P23H-3m-2",
+      "P23H-3m-3"
+     ],
+     "control": [
+      "GSM8633577",
+      "GSM8633578",
+      "GSM8633579"
+     ],
+     "control_columns": [
+      "WT-3m-1",
+      "WT-3m-2",
+      "WT-3m-3"
+     ],
+     "name": "Rho P23H/+ vs wild type at 3 months",
+     "stage": {
+      "basis": "The sampled age is at or after the earliest age of the source. That the decrease is still present at the sampled age is our inference, not a statement of the source.",
+      "source": "TOM-06",
+      "tier": "LATER"
+     }
+    },
+    {
+     "age": "6 months",
+     "case": [
+      "GSM8633571",
+      "GSM8633572",
+      "GSM8633573"
+     ],
+     "case_columns": [
+      "P23H-6m-1",
+      "P23H-6m-2",
+      "P23H-6m-3"
+     ],
+     "control": [
+      "GSM8633580",
+      "GSM8633581",
+      "GSM8633582"
+     ],
+     "control_columns": [
+      "WT-6m-1",
+      "WT-6m-2",
+      "WT-6m-3"
+     ],
+     "name": "Rho P23H/+ vs wild type at 6 months",
+     "stage": {
+      "basis": "The sampled age is at or after the earliest age of the source. That the decrease is still present at the sampled age is our inference, not a statement of the source.",
+      "source": "TOM-06",
+      "tier": "LATER"
+     }
+    }
+   ],
+   "contrasts_excluded": [
+    {
+     "name": "Rho P23H/+ vs wild type at 1 month",
+     "reason": "STAGE_NOT_DOCUMENTED"
+    }
+   ],
+   "decided_by": "review",
+   "id": "GSE281959",
+   "limits": [
+    "The contrast at 1 month is before postnatal week 7 of the stage source: STAGE_NOT_DOCUMENTED."
+   ],
+   "models": [
+    "P23H"
+   ],
+   "note": "Rho P23H/+ and wild type at 1, 3 and 6 months, three samples per group and age. The series meets the criteria at 3 and 6 months. Cycle 3 kept its outcomes closed for a possible separate bulk study (manifests/discovery/eligibility.json, candidate GSE281959; docs/discovery/cycle3/HANDOFF.md:25). In this screen the count table was downloaded and hashed, and its column names and gene identifiers were read. No value was read.",
+   "origin": "repository tables",
+   "project": "PRJNA1186154",
+   "publication": "PMID 38340947, PMID 40764481",
+   "reasons": [
+    "HELD_FOR_OWNER"
+   ],
+   "samples": 18,
+   "status": "BLOCKED",
+   "table": {
+    "bytes": 836416,
+    "kind": "tab-delimited text, gene symbols",
+    "name": "GSE281959_rsem_count.txt.gz",
+    "sha256": "8815d502f7c9079f47c483773ccaa464c3c933e1352fe7dddde8e549441a398d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE281nnn/GSE281959/suppl/GSE281959_rsem_count.txt.gz",
+    "values": "RSEM expected counts"
+   },
+   "unit": "sample; one animal per sample by the record"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE327434",
+   "models": [
+    "Cep290",
+    "P23H",
+    "rd10"
+   ],
+   "note": "rd10 with DMSO (3) and wild type with DMSO (4). The preprint collects rd10 retinas at P36 (PMC13193134, line 96) and states no age for the wild-type group. The record has no age field.",
+   "origin": "catalogue",
+   "project": "PRJNA1450705",
+   "reasons": [
+    "CONTROL_AGE_NOT_STATED"
+   ],
+   "samples": 10,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE17423",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA118909",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 4,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE29752",
+   "models": [
+    "Tulp1"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA140961",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 4,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE61239",
+   "models": [
+    "RhoKO"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA260574",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 3,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE68470",
+   "models": [
+    "Rpe65",
+    "light_damage"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA282802",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 4,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE83984",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA327748",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 4,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE86442",
+   "models": [
+    "Nr2e3"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA341941",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 4,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE102247",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA397079",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 4,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE169527",
+   "models": [
+    "rd10"
+   ],
+   "note": "rd10 with saline (3) against C57Bl/6J with saline (2) at PN24. Opened by D01 (docs/discovery/PROTOCOL.md:9), which bars its reuse as unseen data.",
+   "origin": "catalogue",
+   "project": "PRJNA716982",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 11,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq; Non-coding RNA profiling by high throughput sequencing",
+   "decided_by": "review",
+   "id": "GSE178928",
+   "models": [
+    "Prph2",
+    "rd1",
+    "rd10"
+   ],
+   "note": "rd1, rd10 and Prph2 rd2 with three samples each and one wild-type sample per age.",
+   "origin": "catalogue",
+   "project": "PRJNA741503",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE197503",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA810711",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 5,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE239573",
+   "models": [
+    "light_damage"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA999717",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 2,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE253529",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1066215",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 2,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE269710",
+   "models": [
+    "rd1"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1123285",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 5,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE269732",
+   "models": [
+    "rd1"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1123573",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 2,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE270758",
+   "models": [
+    "rd10"
+   ],
+   "note": "rd10 at P15, P18 and P21 and wild type at P15, two samples per group.",
+   "origin": "catalogue",
+   "project": "PRJNA1128127",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 8,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE290933",
+   "models": [
+    "rd10"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1231016",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 4,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE293123",
+   "models": [
+    "P23H"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1242849",
+   "reasons": [
+    "FEWER_THAN_3_PER_GROUP"
+   ],
+   "samples": 5,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "review",
+   "id": "GSE54164",
+   "models": [
+    "rd1"
+   ],
+   "note": "Gtf2ird1-null and wild-type retina.",
+   "origin": "catalogue",
+   "project": "PRJNA235343",
+   "reasons": [
+    "MODEL_IS_NOT_RP"
+   ],
+   "samples": 16,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "review",
+   "id": "GSE80265",
+   "models": [
+    "light_damage"
+   ],
+   "note": "PGC-1 alpha knockout with light damage.",
+   "origin": "catalogue",
+   "project": "PRJNA318452",
+   "reasons": [
+    "MODEL_IS_NOT_RP"
+   ],
+   "samples": 13,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE264349",
+   "models": [
+    "Aipl1"
+   ],
+   "note": "Pilrb1/2 knockout retina.",
+   "origin": "catalogue",
+   "project": "PRJNA1102013",
+   "reasons": [
+    "MODEL_IS_NOT_RP"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE287734",
+   "models": [],
+   "note": "Vhl and Hif1a conditional knockouts.",
+   "origin": "catalogue",
+   "project": "PRJNA1214356",
+   "reasons": [
+    "MODEL_IS_NOT_RP"
+   ],
+   "samples": 17,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE288096",
+   "models": [
+    "Nr2e3"
+   ],
+   "note": "Tet conditional knockout retina.",
+   "origin": "catalogue",
+   "project": "PRJNA1216196",
+   "reasons": [
+    "MODEL_IS_NOT_RP"
+   ],
+   "samples": 9,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE314562",
+   "models": [],
+   "note": "Panky and Panky-like knockouts on Nrl-/-.",
+   "origin": "catalogue",
+   "project": "PRJNA1391506",
+   "reasons": [
+    "MODEL_IS_NOT_RP"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "review",
+   "id": "GSE314807",
+   "models": [
+    "rd10"
+   ],
+   "note": "Rev-erb alpha (Nr1d1) knockout retina.",
+   "origin": "catalogue",
+   "project": "PRJNA1392628",
+   "reasons": [
+    "MODEL_IS_NOT_RP"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "Genome binding/occupancy profiling by high throughput sequencing",
+   "decided_by": "rule",
+   "id": "GSE38500",
+   "models": [
+    "rd1"
+   ],
+   "note": "",
+   "origin": "repository tables",
+   "project": "PRJNA168087",
+   "reasons": [
+    "NOT_EXPRESSION"
+   ],
+   "samples": 10,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "Non-coding RNA profiling by high throughput sequencing",
+   "decided_by": "rule",
+   "id": "GSE55376",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA239438",
+   "reasons": [
+    "NOT_EXPRESSION"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "Genome binding/occupancy profiling by high throughput sequencing",
+   "decided_by": "rule",
+   "id": "GSE74268",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA299611",
+   "reasons": [
+    "NOT_EXPRESSION"
+   ],
+   "samples": 35,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "Genome binding/occupancy profiling by high throughput sequencing",
+   "decided_by": "rule",
+   "id": "GSE74823",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA301604",
+   "reasons": [
+    "NOT_EXPRESSION"
+   ],
+   "samples": 2,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE91029",
+   "models": [
+    "Nr2e3"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA356712",
+   "reasons": [
+    "NOT_EXPRESSION"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "Other",
+   "decided_by": "rule",
+   "id": "GSE128579",
+   "models": [
+    "P23H"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA528206",
+   "reasons": [
+    "NOT_EXPRESSION"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "Non-coding RNA profiling by high throughput sequencing",
+   "decided_by": "rule",
+   "id": "GSE153053",
+   "models": [
+    "P23H"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA641357",
+   "reasons": [
+    "NOT_EXPRESSION"
+   ],
+   "samples": 23,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "Methylation profiling by high throughput sequencing",
+   "decided_by": "rule",
+   "id": "GSE197509",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA810720",
+   "reasons": [
+    "NOT_EXPRESSION"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "Genome binding/occupancy profiling by high throughput sequencing",
+   "decided_by": "rule",
+   "id": "GSE240465",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1003849",
+   "reasons": [
+    "NOT_EXPRESSION"
+   ],
+   "samples": 3,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "Methylation profiling by high throughput sequencing",
+   "decided_by": "rule",
+   "id": "GSE288100",
+   "models": [
+    "Nr2e3"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1216191",
+   "reasons": [
+    "NOT_EXPRESSION"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "Other",
+   "decided_by": "rule",
+   "id": "GSE301933",
+   "models": [
+    "NaIO3"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1287752",
+   "reasons": [
+    "NOT_EXPRESSION"
+   ],
+   "samples": 1,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "Other",
+   "decided_by": "rule",
+   "id": "GSE307031",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1314146",
+   "reasons": [
+    "NOT_EXPRESSION"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "Other",
+   "decided_by": "rule",
+   "id": "GSE324535",
+   "models": [
+    "NaIO3"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1435759",
+   "reasons": [
+    "NOT_EXPRESSION"
+   ],
+   "samples": 1,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "Genome binding/occupancy profiling by high throughput sequencing",
+   "decided_by": "rule",
+   "id": "GSE325477",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1440255",
+   "reasons": [
+    "NOT_EXPRESSION"
+   ],
+   "samples": 17,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "Other",
+   "decided_by": "rule",
+   "id": "GSE342215",
+   "models": [
+    "Prph2"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1506710",
+   "reasons": [
+    "NOT_EXPRESSION"
+   ],
+   "samples": 2,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "Other",
+   "decided_by": "rule",
+   "id": "GSE345289",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1519892",
+   "reasons": [
+    "NOT_EXPRESSION"
+   ],
+   "samples": 2,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "rule",
+   "id": "PRJDB10472",
+   "models": [],
+   "note": "The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here.",
+   "origin": "catalogue",
+   "project": "PRJDB10472",
+   "reasons": [
+    "NOT_IN_GEO"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "rule",
+   "id": "PRJDB12882",
+   "models": [],
+   "note": "The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here.",
+   "origin": "catalogue",
+   "project": "PRJDB12882",
+   "reasons": [
+    "NOT_IN_GEO"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "rule",
+   "id": "PRJDB15171",
+   "models": [],
+   "note": "The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here.",
+   "origin": "catalogue",
+   "project": "PRJDB15171",
+   "reasons": [
+    "NOT_IN_GEO"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "rule",
+   "id": "PRJDB15825",
+   "models": [],
+   "note": "The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here.",
+   "origin": "catalogue",
+   "project": "PRJDB15825",
+   "reasons": [
+    "NOT_IN_GEO"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "rule",
+   "id": "PRJDB38608",
+   "models": [],
+   "note": "The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here.",
+   "origin": "catalogue",
+   "project": "PRJDB38608",
+   "reasons": [
+    "NOT_IN_GEO"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "rule",
+   "id": "PRJDB39784",
+   "models": [],
+   "note": "The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here.",
+   "origin": "catalogue",
+   "project": "PRJDB39784",
+   "reasons": [
+    "NOT_IN_GEO"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "rule",
+   "id": "PRJNA291288",
+   "models": [],
+   "note": "The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here.",
+   "origin": "catalogue",
+   "project": "PRJNA291288",
+   "reasons": [
+    "NOT_IN_GEO"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "rule",
+   "id": "PRJNA310040",
+   "models": [],
+   "note": "The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here.",
+   "origin": "catalogue",
+   "project": "PRJNA310040",
+   "reasons": [
+    "NOT_IN_GEO"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "rule",
+   "id": "PRJNA343133",
+   "models": [],
+   "note": "The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here.",
+   "origin": "catalogue",
+   "project": "PRJNA343133",
+   "reasons": [
+    "NOT_IN_GEO"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "rule",
+   "id": "PRJNA358800",
+   "models": [],
+   "note": "The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here.",
+   "origin": "catalogue",
+   "project": "PRJNA358800",
+   "reasons": [
+    "NOT_IN_GEO"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "rule",
+   "id": "PRJNA417002",
+   "models": [],
+   "note": "The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here.",
+   "origin": "catalogue",
+   "project": "PRJNA417002",
+   "reasons": [
+    "NOT_IN_GEO"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "rule",
+   "id": "PRJNA606092",
+   "models": [],
+   "note": "The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here.",
+   "origin": "catalogue",
+   "project": "PRJNA606092",
+   "reasons": [
+    "NOT_IN_GEO"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "rule",
+   "id": "PRJNA1129541",
+   "models": [],
+   "note": "The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here.",
+   "origin": "catalogue",
+   "project": "PRJNA1129541",
+   "reasons": [
+    "NOT_IN_GEO"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "rule",
+   "id": "PRJNA1489721",
+   "models": [],
+   "note": "The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here.",
+   "origin": "catalogue",
+   "project": "PRJNA1489721",
+   "reasons": [
+    "NOT_IN_GEO"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE234435",
+   "models": [
+    "P23H"
+   ],
+   "note": "",
+   "origin": "repository tables",
+   "project": "PRJNA981359",
+   "reasons": [
+    "NOT_MOUSE"
+   ],
+   "samples": 0,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE307923",
+   "models": [
+    "Prpf31"
+   ],
+   "note": "",
+   "origin": "repository tables",
+   "project": "PRJNA1327834",
+   "reasons": [
+    "NOT_MOUSE"
+   ],
+   "samples": 0,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE337805",
+   "models": [
+    "Usher"
+   ],
+   "note": "",
+   "origin": "repository tables",
+   "project": "PRJNA1491116",
+   "reasons": [
+    "NOT_MOUSE"
+   ],
+   "samples": 0,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "review",
+   "id": "GSE5338",
+   "models": [
+    "Nr2e3"
+   ],
+   "note": "GFP-purified photoreceptors.",
+   "origin": "catalogue",
+   "project": "PRJNA96359",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 8,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "review",
+   "id": "GSE22338",
+   "models": [
+    "rd1"
+   ],
+   "note": "Cones dissected from rd1 retinas.",
+   "origin": "catalogue",
+   "project": "PRJNA127513",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "review",
+   "id": "GSE33134",
+   "models": [
+    "Prph2"
+   ],
+   "note": "Flow-sorted rod photoreceptors.",
+   "origin": "catalogue",
+   "project": "PRJNA149405",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 31,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "review",
+   "id": "GSE43627",
+   "models": [
+    "rd1"
+   ],
+   "note": "Lateral septum of the brain.",
+   "origin": "catalogue",
+   "project": "PRJNA186850",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 18,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "review",
+   "id": "GSE53411",
+   "models": [
+    "Pde6a",
+    "Rpe65"
+   ],
+   "note": "Whole eye.",
+   "origin": "catalogue",
+   "project": "PRJNA231936",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE63810",
+   "models": [],
+   "note": "Whole eye.",
+   "origin": "catalogue",
+   "project": "PRJNA269130",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE77449",
+   "models": [
+    "P23H"
+   ],
+   "note": "NIH3T3 cell lines.",
+   "origin": "catalogue",
+   "project": "PRJNA310601",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 15,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE84927",
+   "models": [
+    "RhoKO"
+   ],
+   "note": "The rhodopsin knockout samples are whole eye; the wild-type samples are retina.",
+   "origin": "catalogue",
+   "project": "PRJNA335658",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 9,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE106298",
+   "models": [
+    "Mertk"
+   ],
+   "note": "Pigment epithelium cells.",
+   "origin": "catalogue",
+   "project": "PRJNA416250",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 15,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE141601",
+   "models": [
+    "rd1"
+   ],
+   "note": "Sorted cones of rd1.",
+   "origin": "catalogue",
+   "project": "PRJNA594036",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE145601",
+   "models": [
+    "rd1"
+   ],
+   "note": "Retinal microglia of rd1.",
+   "origin": "catalogue",
+   "project": "PRJNA607723",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 18,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE161102",
+   "models": [
+    "rd1",
+    "rd10"
+   ],
+   "note": "Pigment epithelium cells of rd1.",
+   "origin": "catalogue",
+   "project": "PRJNA675586",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 32,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE161103",
+   "models": [
+    "rd1"
+   ],
+   "note": "Pigment epithelium cells of rd1.",
+   "origin": "catalogue",
+   "project": "PRJNA675587",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 14,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE161104",
+   "models": [
+    "rd1"
+   ],
+   "note": "Pigment epithelium cells of rd1.",
+   "origin": "catalogue",
+   "project": "PRJNA675588",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 18,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE161105",
+   "models": [],
+   "note": "Pigment epithelium cells of CD1 mice.",
+   "origin": "catalogue",
+   "project": "PRJNA675589",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 10,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE161622",
+   "models": [
+    "RhoKO",
+    "rd1"
+   ],
+   "note": "Sorted cones of rd1 and of Rho-/-.",
+   "origin": "catalogue",
+   "project": "PRJNA678960",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 17,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE168503",
+   "models": [],
+   "note": "Sorted cones of wild-type mice.",
+   "origin": "catalogue",
+   "project": "PRJNA707576",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 18,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE179754",
+   "models": [
+    "P23H"
+   ],
+   "note": "Retinal explants.",
+   "origin": "catalogue",
+   "project": "PRJNA744905",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 15,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE183117",
+   "models": [
+    "rd1"
+   ],
+   "note": "Flow-sorted Nrl-GFP cells.",
+   "origin": "catalogue",
+   "project": "PRJNA759217",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 28,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE192601",
+   "models": [
+    "Mertk"
+   ],
+   "note": "Retinal microglia.",
+   "origin": "catalogue",
+   "project": "PRJNA792269",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 15,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE205070",
+   "models": [
+    "Mertk"
+   ],
+   "note": "Macrophages and pigment epithelium.",
+   "origin": "catalogue",
+   "project": "PRJNA843677",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 30,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE214005",
+   "models": [
+    "Mertk"
+   ],
+   "note": "Pigment epithelium.",
+   "origin": "catalogue",
+   "project": "PRJNA883604",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 18,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE256407",
+   "models": [
+    "Nr2e3",
+    "P23H",
+    "RhoKO",
+    "rd10"
+   ],
+   "note": "FACS-purified photoreceptors.",
+   "origin": "catalogue",
+   "project": "PRJNA1079361",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE283089",
+   "models": [],
+   "note": "Pigment epithelium.",
+   "origin": "catalogue",
+   "project": "PRJNA1191850",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE298665",
+   "models": [
+    "Rpe65"
+   ],
+   "note": "Pigment epithelium.",
+   "origin": "catalogue",
+   "project": "PRJNA1270835",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 15,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE305830",
+   "models": [],
+   "note": "Eyeball.",
+   "origin": "catalogue",
+   "project": "PRJNA1307978",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 7,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE312253",
+   "models": [
+    "Usher"
+   ],
+   "note": "Cochlea.",
+   "origin": "catalogue",
+   "project": "PRJNA1372729",
+   "reasons": [
+    "NOT_WHOLE_RETINA"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "review",
+   "id": "GSE4756",
+   "models": [
+    "Prph2"
+   ],
+   "note": "Rds null retinas with and without a CNTF vector, by the series summary. No wild-type group and no design field per sample.",
+   "origin": "catalogue",
+   "project": "PRJNA95565",
+   "reasons": [
+    "NO_CONTROL_AT_SAME_AGE"
+   ],
+   "samples": 8,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE56473",
+   "models": [
+    "rd10"
+   ],
+   "note": "rd10 (3) and wild type (3), whole retina. The paper samples rd10 at P61 and wild type at P48 (PMC4235044, line 84). The record gives no age per sample.",
+   "origin": "catalogue",
+   "project": "PRJNA243383",
+   "reasons": [
+    "NO_CONTROL_AT_SAME_AGE"
+   ],
+   "samples": 9,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "review",
+   "id": "GSE79398",
+   "models": [
+    "rd1"
+   ],
+   "note": "Six rd1/rd1 retinas. No wild-type group.",
+   "origin": "catalogue",
+   "project": "PRJNA315697",
+   "reasons": [
+    "NO_CONTROL_AT_SAME_AGE"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE198893",
+   "models": [
+    "P23H"
+   ],
+   "note": "Rho P23H/+ retinas after one of two guide RNA treatments. No wild-type group.",
+   "origin": "catalogue",
+   "project": "PRJNA817253",
+   "reasons": [
+    "NO_CONTROL_AT_SAME_AGE"
+   ],
+   "samples": 7,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE272674",
+   "models": [
+    "P23H"
+   ],
+   "note": "Rho P23H/+ optic cups after one of two viral vectors. No wild-type group.",
+   "origin": "catalogue",
+   "project": "PRJNA1137943",
+   "reasons": [
+    "NO_CONTROL_AT_SAME_AGE"
+   ],
+   "samples": 18,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE295538",
+   "models": [
+    "Cep290",
+    "rd10"
+   ],
+   "note": "rd10 retinas with and without epigenetic drugs. No wild-type group.",
+   "origin": "catalogue",
+   "project": "PRJNA1255151",
+   "reasons": [
+    "NO_CONTROL_AT_SAME_AGE"
+   ],
+   "samples": 26,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE309223",
+   "models": [
+    "rd10"
+   ],
+   "note": "rd10 retinas after vesicles or PBS. No wild-type group.",
+   "origin": "catalogue",
+   "project": "PRJNA1334369",
+   "reasons": [
+    "NO_CONTROL_AT_SAME_AGE"
+   ],
+   "samples": 8,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE337998",
+   "models": [
+    "rd1"
+   ],
+   "note": "rd1 retinas after one of two viral vectors. No wild-type group.",
+   "origin": "catalogue",
+   "project": "PRJNA1492080",
+   "reasons": [
+    "NO_CONTROL_AT_SAME_AGE"
+   ],
+   "samples": 8,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE216208",
+   "models": [
+    "Prph2"
+   ],
+   "note": "Rds with control vector (3) against wild type without injection (3). The only supplementary file is a workbook of 39 KB, too small for a table of all genes.",
+   "origin": "catalogue",
+   "project": "PRJNA892591",
+   "reasons": [
+    "NO_PROCESSED_TABLE"
+   ],
+   "samples": 9,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE3634",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA93749",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 30,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "review",
+   "id": "GSE7855",
+   "models": [
+    "rd1"
+   ],
+   "note": "Sighted C3H mice: brain, eye and heart.",
+   "origin": "catalogue",
+   "project": "PRJNA99995",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 32,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE10535",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA108947",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE13869",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA110473",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 8,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE14366",
+   "models": [
+    "light_damage"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA111405",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 24,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE18151",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA119485",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 16,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE21237",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA126507",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 23,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE21944",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA127231",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE22317",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA127547",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE23437",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA131109",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 8,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE35396",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA152703",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 24,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE38359",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA168144",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 9,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE52348",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA227465",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 8,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE55377",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA239439",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "review",
+   "id": "GSE59201",
+   "models": [],
+   "note": "Retinal development in Rho-eGFP mice. No degeneration model.",
+   "origin": "catalogue",
+   "project": "PRJNA254760",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 20,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE65506",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA274250",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 30,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE71025",
+   "models": [
+    "light_damage"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA290121",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE74181",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA299271",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 46,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE74695",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA301169",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 30,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE74822",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA301605",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE79061",
+   "models": [
+    "light_damage"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA314841",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 30,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE93674",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA361513",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE95016",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA375737",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE118664",
+   "models": [
+    "light_damage"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA486374",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 10,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE131954",
+   "models": [],
+   "note": "Wild-type retina after spaceflight.",
+   "origin": "catalogue",
+   "project": "PRJNA545432",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 16,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq; Genome binding/occupancy profiling by high throughput sequencing",
+   "decided_by": "rule",
+   "id": "GSE136360",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA562293",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 30,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE138672",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA576715",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 17,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE146176",
+   "models": [
+    "light_damage"
+   ],
+   "note": "BALB/c retina after light damage.",
+   "origin": "catalogue",
+   "project": "PRJNA609651",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 10,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq; Genome binding/occupancy profiling by high throughput sequencing",
+   "decided_by": "rule",
+   "id": "GSE153817",
+   "models": [
+    "light_damage"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA644202",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 67,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq; Genome binding/occupancy profiling by high throughput sequencing",
+   "decided_by": "rule",
+   "id": "GSE168129",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA706189",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 14,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE171665",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA720441",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE177039",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA736942",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 8,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE178312",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA738469",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 18,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE178653",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA739908",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 9,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE180641",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA749017",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE184815",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA766600",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 8,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE184817",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA766601",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 8,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE192458",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA791604",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE193808",
+   "models": [
+    "NaIO3"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA798019",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE197481",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA810493",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 14,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE197500",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA810714",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE197507",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA810718",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 9,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE210492",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA865781",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 93,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE211119",
+   "models": [
+    "light_damage"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA869031",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 18,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE246802",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1034631",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 8,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE261021",
+   "models": [
+    "Rpe65"
+   ],
+   "note": "Wild-type eye after retinal detachment.",
+   "origin": "catalogue",
+   "project": "PRJNA1084835",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 17,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE266332",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1106775",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 64,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE269514",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1122170",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE271791",
+   "models": [
+    "NaIO3"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1133187",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE272353",
+   "models": [],
+   "note": "Ageing retina across inbred strains.",
+   "origin": "catalogue",
+   "project": "PRJNA1136503",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 201,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE278881",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1169351",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 24,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE282222",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1187608",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE296005",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1257309",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 18,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE301932",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1287750",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE307930",
+   "models": [
+    "NaIO3"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1327831",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 9,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE308042",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1328629",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE309258",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1334826",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 8,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE315977",
+   "models": [
+    "light_damage"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1400053",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 18,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE345018",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1518201",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 10,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE345194",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1518998",
+   "reasons": [
+    "NO_RP_MODEL_ARM"
+   ],
+   "samples": 16,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "review",
+   "id": "GSE31990",
+   "models": [],
+   "note": "Rhodopsin P347S and normal mice at 1 to 4 months, three per group and age, on the Glyco v4 GeneChip (GPL11098, 1246 probe sets for glycobiology genes).",
+   "origin": "catalogue",
+   "project": "PRJNA145161",
+   "reasons": [
+    "PLATFORM_NOT_GENOME_WIDE"
+   ],
+   "samples": 24,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "reserve mark",
+   "id": "GSE72550",
+   "models": [],
+   "note": "Not fetched and not opened.",
+   "origin": "catalogue",
+   "project": "PRJNA294311",
+   "reasons": [
+    "RESERVED"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "reserve mark",
+   "id": "GSE152474",
+   "models": [],
+   "note": "Not fetched and not opened.",
+   "origin": "catalogue",
+   "project": "PRJNA639510",
+   "reasons": [
+    "RESERVED"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "reserve mark",
+   "id": "GSE355465",
+   "models": [],
+   "note": "Not fetched and not opened.",
+   "origin": "catalogue",
+   "project": "PRJNA1565336",
+   "reasons": [
+    "RESERVED"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "reserve mark",
+   "id": "E-MTAB-12183",
+   "models": [],
+   "note": "Not fetched and not opened.",
+   "origin": "reserve marks of the Cycle 5 table",
+   "project": "",
+   "reasons": [
+    "RESERVED"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "reserve mark",
+   "id": "E-MTAB-16122",
+   "models": [],
+   "note": "Not fetched and not opened.",
+   "origin": "reserve marks of the Cycle 5 table",
+   "project": "",
+   "reasons": [
+    "RESERVED"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "reserve mark",
+   "id": "PRJNA605144",
+   "models": [],
+   "note": "Not fetched and not opened.",
+   "origin": "reserve marks of the Cycle 5 table",
+   "project": "PRJNA605144",
+   "reasons": [
+    "RESERVED"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "reserve mark",
+   "id": "PRJNA605145",
+   "models": [],
+   "note": "Not fetched and not opened.",
+   "origin": "reserve marks of the Cycle 5 table",
+   "project": "PRJNA605145",
+   "reasons": [
+    "RESERVED"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "reserve mark",
+   "id": "PRJNA1192307",
+   "models": [],
+   "note": "Not fetched and not opened.",
+   "origin": "reserve marks of the Cycle 5 table",
+   "project": "PRJNA1192307",
+   "reasons": [
+    "RESERVED"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "reserve mark",
+   "id": "PMID:37440060",
+   "models": [],
+   "note": "Not fetched and not opened.",
+   "origin": "reserve marks of the Cycle 5 table",
+   "project": "",
+   "reasons": [
+    "RESERVED"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "",
+   "decided_by": "reserve mark",
+   "id": "PMID:41324324",
+   "models": [],
+   "note": "Not fetched and not opened.",
+   "origin": "reserve marks of the Cycle 5 table",
+   "project": "",
+   "reasons": [
+    "RESERVED"
+   ],
+   "samples": "",
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "rule",
+   "id": "GSE35386",
+   "models": [
+    "RhoKO",
+    "rd1"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA152627",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 28,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE121081",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA495589",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 2,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE126783",
+   "models": [
+    "light_damage"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA523252",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 2,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq; Genome binding/occupancy profiling by high throughput sequencing",
+   "decided_by": "rule",
+   "id": "GSE136880",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA563908",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 8,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE148676",
+   "models": [
+    "Mertk"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA625324",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 20,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE183206",
+   "models": [
+    "rd10"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA759613",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 4,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE183572",
+   "models": [
+    "Rpe65"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA761340",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 2,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE184902",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA767003",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 22,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE195891",
+   "models": [
+    "NaIO3",
+    "P23H"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA802562",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 4,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE211702",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA871778",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 9,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE212183",
+   "models": [
+    "rd1"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA874429",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE220625",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA910551",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE234797",
+   "models": [
+    "rd10"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA983249",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 3,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE238218",
+   "models": [
+    "Crb1",
+    "Rpe65",
+    "rd10"
+   ],
+   "note": "",
+   "origin": "repository tables",
+   "project": "PRJNA998379",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 40,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE239347",
+   "models": [
+    "light_damage"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA998873",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 27,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE240312",
+   "models": [
+    "rd1"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1003125",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 2,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE255851",
+   "models": [
+    "Rpe65"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1076855",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 9,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE261060",
+   "models": [
+    "rd1"
+   ],
+   "note": "",
+   "origin": "repository tables",
+   "project": "",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 4,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE263877",
+   "models": [
+    "Rpe65"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1099665",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 3,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE266377",
+   "models": [
+    "P23H"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1106854",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 2,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE277399",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1162105",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 18,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE284125",
+   "models": [
+    "light_damage"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1197399",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 12,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE286529",
+   "models": [
+    "rd1",
+    "rd10"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1209861",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 5,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE288098",
+   "models": [
+    "Nr2e3"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1216193",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 2,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE291654",
+   "models": [
+    "light_damage"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1234598",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 2,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE291775",
+   "models": [
+    "P23H",
+    "rd10"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1235223",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 2,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE291972",
+   "models": [
+    "P23H"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1236275",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 2,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE294049",
+   "models": [
+    "Rpgr"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1247953",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 4,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE296646",
+   "models": [
+    "rd1",
+    "rd10"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1260435",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 13,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE301934",
+   "models": [
+    "NaIO3"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1287754",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 2,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE302157",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1289094",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 3,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE303947",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1298285",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 4,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE307302",
+   "models": [
+    "rd10"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1315172",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 6,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE324526",
+   "models": [
+    "NaIO3"
+   ],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1435755",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 10,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "rule",
+   "id": "GSE325478",
+   "models": [],
+   "note": "",
+   "origin": "catalogue",
+   "project": "PRJNA1440256",
+   "reasons": [
+    "SINGLE_CELL"
+   ],
+   "samples": 18,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "review",
+   "id": "GSE41821",
+   "models": [
+    "rd1"
+   ],
+   "note": "rd1 and wild type at P2 to P8, four per group. No source read reports lower cone transcripts in rd1 at these ages.",
+   "origin": "catalogue",
+   "project": "PRJNA178665",
+   "reasons": [
+    "STAGE_NOT_DOCUMENTED"
+   ],
+   "samples": 32,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "array",
+   "decided_by": "review",
+   "id": "GSE62020",
+   "models": [
+    "rd1"
+   ],
+   "note": "rd1 and C3H wild type from PN5 to PN35, with three per group only at PN7, PN8, PN9, PN11 and PN13. No source read reports lower cone transcripts in rd1 at these ages.",
+   "origin": "catalogue",
+   "project": "PRJNA262966",
+   "reasons": [
+    "STAGE_NOT_DOCUMENTED"
+   ],
+   "samples": 54,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE238217",
+   "models": [
+    "Crb1",
+    "rd10"
+   ],
+   "note": "rd10 reared in darkness to P29 and then in light to P37 (8 on base diet), with C57BL/6J at P37 (4), one retina per mouse. Dark rearing shifts the course of rd10, so the P21 source does not transfer. A second rd10 group stayed in darkness to P28 and has no control of that age.",
+   "origin": "catalogue",
+   "project": "PRJNA998385",
+   "reasons": [
+    "STAGE_NOT_DOCUMENTED"
+   ],
+   "samples": 24,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE239456",
+   "models": [
+    "Crb1"
+   ],
+   "note": "Crb1 knockout, Crb1 Crb2 double knockout and wild type at E15.5, E17.5 and P1.",
+   "origin": "catalogue",
+   "project": "PRJNA999329",
+   "reasons": [
+    "STAGE_NOT_DOCUMENTED"
+   ],
+   "samples": 48,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE304732",
+   "models": [
+    "light_damage"
+   ],
+   "note": "Rho M39R/M39R (3) and wild type (4), untreated. No source read reports cone transcripts for this model.",
+   "origin": "catalogue",
+   "project": "PRJNA1302420",
+   "reasons": [
+    "STAGE_NOT_DOCUMENTED"
+   ],
+   "samples": 7,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE313062",
+   "models": [],
+   "note": "Human RHO L125R and P347L knock-in and wild type at 3 weeks, three per group. No source read reports cone transcripts for these models at this age.",
+   "origin": "catalogue",
+   "project": "PRJNA1378206",
+   "reasons": [
+    "STAGE_NOT_DOCUMENTED"
+   ],
+   "samples": 9,
+   "status": "EXCLUDED"
+  },
+  {
+   "assay": "RNA-seq",
+   "decided_by": "review",
+   "id": "GSE334684",
+   "models": [
+    "P23H",
+    "rd10"
+   ],
+   "note": "Rho P23H heterozygotes and wild type at P12 and P18, before postnatal week 7 of the stage source. Opened by D01 (docs/discovery/PROTOCOL.md:10), which bars its reuse as unseen data.",
+   "origin": "catalogue",
+   "project": "PRJNA1476176",
+   "reasons": [
+    "STAGE_NOT_DOCUMENTED"
+   ],
+   "samples": 22,
+   "status": "EXCLUDED"
+  }
+ ],
+ "stage_rule": {
+  "LATER": "The sampled age is at or after the earliest age at which a source below reports lower cone transcripts for the same model under ordinary rearing. This tier assumes that the decrease persists.",
+  "REPORTED": "The series' own record or publication states lower cone or photoreceptor transcripts at the sampled age.",
+  "fixed": "Before any table was downloaded.",
+  "otherwise": "STAGE_NOT_DOCUMENTED. Rearing designed to shift the course of the disease is outside the LATER tier."
+ },
+ "stage_sources": {
+  "KAR-06": {
+   "earliest": "P21",
+   "kind": "committed row of the cone measures table",
+   "model": "rd10",
+   "says": "Phototransduction transcripts Gnat2, Opn1sw, Opn1mw, Guca1b, Pde6g and Pdc are lower in rd10 cones at P21, by single-cell RNA-seq.",
+   "where": "manifests/cycle5/measures/measures.json, row KAR-06 (PMC9006580, line 126)"
+  },
+  "PMID:17012256": {
+   "earliest": "2 months",
+   "kind": "abstract of the publication of GSE3249",
+   "model": "Rpe65-/-",
+   "says": "'We evaluated gene expression in Rpe65-/- mouse model of LCA before and at the onset of photoreceptor cell death in 2, 4, and 6 month old animals.' 'Cone-specific phototransduction genes are strongly decreased, reflecting early loss of cones.'",
+   "where": "Cottet et al. 2006, FASEB J, doi:10.1096/fj.06-6211com, abstract read through the PubMed connector on 2026-12-31"
+  },
+  "TOM-06": {
+   "earliest": "postnatal week 7",
+   "kind": "committed row of the cone measures table",
+   "model": "Rho P23H/+",
+   "says": "Genes of phototransduction are lower in the rod and cone clusters of the P23H heterozygote at postnatal week 7, by single-cell RNA-seq.",
+   "where": "manifests/cycle5/measures/measures.json, row TOM-06 (PMC8639781, line 66)"
+  }
+ },
+ "study": "C5-ARTIFACT/1, step 1"
+}

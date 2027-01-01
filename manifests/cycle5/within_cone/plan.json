@@ -1,0 +1,69 @@
+{
+ "id": "C5-WITHIN/1",
+ "grade": "F2, exploratory. A later question on data that this repository and the paper already exposed.",
+ "written": "2026-12-31. This file is committed before the matrix is opened for this analysis. The commit that adds the result comes after it.",
+ "source": {
+  "series": "GSE183206",
+  "pinned_by": "retina_discovery.single_cell.sources()",
+  "matrix_bytes": 67524013,
+  "matrix_sha256": "daa8700921db912300a378596ad7e452913243ea55e62c693debdeae3d927e51",
+  "metadata_sha256": "7f3b150b9bf90a0dd3c9967b688588050abfc7e43dd0f5117c7c8644a0dd206b",
+  "animals": {"1": "rd10, male", "2": "rd10, female", "3": "wild type, male", "4": "wild type, female"},
+  "age": "postnatal day 21"
+ },
+ "already_exposed": [
+  "The authors of the data report six phototransduction genes lower in rd10 cones (PMID 35413909; row KAR-06 of docs/cycle5/CONE_MEASURES.md). They chose those genes after testing these same cells, so the direction of the pooled contrast is not a new observation.",
+  "D03 of this repository already reported animal-level contrasts for Gnat2, Cnga3 and Pde6c in cones selected with the opsins among the labels.",
+  "What is new here is only the split of the contrast into a part within identity strata and a part due to the mix of strata."
+ ],
+ "hypothesis": "At P21 in rd10, the six phototransduction transcripts are lower within cones that keep their identity markers, and not only because the mix of cone states changed.",
+ "qc": {
+  "rule": "The primary rule of D03: at least 200 detected genes and at most 10% mitochondrial counts. Both are computed without the outcome and control genes.",
+  "min_detected": 200,
+  "max_mito": 0.1
+ },
+ "sets": {
+  "identity": ["Arr3", "Rxrg"],
+  "rod_labels": ["Nrl", "Nr2e3", "Gngt1"],
+  "outcome_primary": ["Gnat2", "Opn1sw", "Opn1mw", "Guca1b", "Pde6g", "Pdc"],
+  "outcome_cone_specific": ["Gnat2", "Opn1sw", "Opn1mw"],
+  "outcome_rod_shared": ["Guca1b", "Pde6g", "Pdc"],
+  "ambient_control": ["Gnat1", "Cnga1", "Pde6a"]
+ },
+ "why_these_sets": [
+  "outcome_primary is the list the authors name in the sentence under test. No gene was added or dropped.",
+  "The identity markers and the rod labels are the labels D03 already used, without the opsins, because the opsins are outcomes here. No outcome gene takes part in choosing a cell.",
+  "outcome_rod_shared holds the three outcome genes that rods also express, by general knowledge that was not checked here. ambient_control holds the rod targets of D03. Rod transcripts reach cone droplets as ambient RNA, and rd10 has fewer rods, so a fall of rod transcripts inside cone droplets would not be a change of the cone."
+ ],
+ "selection": {
+  "candidate": "passes QC, Arr3 detected, and fewer than 2 of the 3 rod labels detected",
+  "retained": "candidate with Rxrg detected: two identity markers",
+  "single": "candidate without Rxrg detected: one identity marker"
+ },
+ "score": "Per cell, log1p(10000 x summed counts of the set / background). The background is the library size without the outcome and control genes.",
+ "animal_level": "The mean score of the cells of one animal in one stratum. The animal is the unit. A stratum with fewer than min_cells cells in any animal is not estimated.",
+ "min_cells": 20,
+ "comparison": "For each set and stratum: the four animal means, the difference of genotype means (rd10 minus wild type), whether the two rd10 animals lie both below or both above the two wild-type animals, and the exact two-sided permutation p over the 6 ways to split 4 animals. Its smallest possible value is 1/3.",
+ "decomposition": "Kitagawa, over the strata retained and single, with wild type as reference: total = within + composition, where within = sum over strata of the mean share times the difference of means, and composition = sum over strata of the mean of means times the difference of shares. Shares and means of a genotype are the averages of its two animals. The same split is also given for each of the 4 pairs of one rd10 and one wild-type animal.",
+ "decision": {
+  "CONSISTENT": "In the retained stratum both rd10 animals are below both wild-type animals for outcome_primary and for outcome_cone_specific, and the within part of outcome_primary is negative and larger in size than its composition part.",
+  "NOT_CONSISTENT": "In the retained stratum both rd10 animals are above both wild-type animals for outcome_primary or for outcome_cone_specific, or the within part of outcome_primary is zero or positive.",
+  "INDETERMINATE": "Anything else.",
+  "INFEASIBLE": "A stratum needed above is not estimated.",
+  "ambient_flag": "Raised when both rd10 animals are below both wild-type animals for ambient_control in the retained stratum. When raised, a fall of outcome_rod_shared cannot be assigned to the cone."
+ },
+ "reported_whatever_the_outcome": [
+  "cells per animal at each step, and the share of each stratum",
+  "every animal mean for every set and stratum, and for each of the nine genes",
+  "both parts of the split, for the genotypes and for each pair of animals",
+  "the verdict by the rule above"
+ ],
+ "limits": [
+  "Two mice per genotype. No test on four animals can give a two-sided p below 1/3, so no result here is statistically significant.",
+  "The same cells produced the published claim. This reading cannot confirm it.",
+  "A cone that lost Arr3 is not a candidate and is not seen. The simulated battery of this cycle showed that such a loss hides a deficit.",
+  "Arr3 takes part in shutting off the cascade. If it falls together with the outcome genes, cells move to the lower stratum or out of the sample, and the part called composition then holds a change of the cells themselves.",
+  "Detecting Rxrg depends on depth. The strata do not separate S from M cones, because the opsins are outcomes.",
+  "No removal of doublets or of ambient RNA beyond the rules above. One fixed set of thresholds and no sensitivity grid."
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "C5-RESERVE-1",
+  "kind": "Conflict record and proposal. Not a decision, not a pre-registration, not an amendment of any locked protocol.",
+  "written_before": [
+    "any Cycle 5 search for cohorts that are not already named in this repository",
+    "any read of a count, matrix, fold change or outcome value of such a cohort"
+  ],
+  "timestamp": {
+    "authoring_utc": "2026-12-31T02:21Z",
+    "verifiable": false,
+    "note": "This file had no commit and no external timestamp when it was written. Its first verifiable timestamp is the commit that adds it. Until then the ordering claim above rests on the session record only."
+  },
+  "contracts_in_tension": {
+    "G6": {
+      "id": "C4-G6-v1",
+      "state": "BLOCKED",
+      "needs": "An independent reserve cohort of untreated rd10 and wild-type mice at P21, whole retina, at least 6 animals per arm, one animal per unique litter, same-sex same-batch pairs, a custodian-ordered register and 13 attestations. Its outcomes must be unseen.",
+      "selection": "The first eligible entry of the custodian's register. The contract forbids switching cohorts."
+    },
+    "M1": {
+      "id": "CONE-M1/1",
+      "where": "Pull request 21, head ecb75d876bb203de792184f12d3e5ede2722ebdc. Draft, not merged.",
+      "needs": "Mouse droplet single-cell RNA-seq of unsorted dissociated retina, a retinitis pigmentosa model and wild type from the same study and age, at least 4 animals per arm with each library assigned to its animal, and an unfiltered matrix.",
+      "selection": "The first eligible series of its registered GEO search. The first eligible cohort ends the registration whatever its result.",
+      "cost": "A cohort opened under M1 is spent. It can no longer serve as the independent reserve of G6."
+    }
+  },
+  "conflict": "The M1 requirements are a subset of what a G6 reserve must offer. A cohort that satisfies G6 on its public design would normally also satisfy M1, and M1 would then claim it first because M1 selects by release date. Opening it under M1 would spend the only reserve that can move D03 beyond F2.",
+  "cycle5_rules": [
+    "Cycle 5 runs neither the registered M1 search nor the M1 selection. Its inventory is a separate, metadata-only activity.",
+    "For a cohort not yet named in this repository, the coordinator reads design fields only: accession, aliases, organism, model, age, tissue, assay, number of libraries and animals, sex, litter, file names and availability. Titles, summaries and abstracts are not relayed to the coordinator by the screening agent.",
+    "No count matrix, processed table, figure or supplementary result of such a cohort is downloaded or opened in Cycle 5.",
+    "A cohort that looks eligible for both contracts is recorded as RESERVED_PENDING_OWNER_DECISION. It is not opened, not assigned to M1 and not called an untouched reserve by anyone but a custodian.",
+    "A cohort that this repository has already consulted, adjusted or opened is never described as an untouched reserve.",
+    "Public design metadata cannot establish G6 eligibility. The custodian attestations and the litter structure are not public fields. The strongest public-metadata verdict for G6 is therefore CANDIDATE_FOR_CUSTODIAN_REVIEW, reported in the matrix as BLOCKED_BY_DATA."
+  ],
+  "proposal_for_the_owner": {
+    "priority": "G6 first. A cohort that can serve G6 is the scarcer resource, because G6 is the only gate that can change the grade of D03.",
+    "m1_path": "Validate M1 on a cohort that cannot serve G6: another genetic model, another age, or fewer than 6 animals per arm. That keeps the M1 question and the D03 question on different data.",
+    "versioning": "If the owner accepts this, record it as a new, separately dated selection rule for M1 (for example CONE-M1/2) that adds the exclusion 'not a G6 candidate'. CONE-M1/1 and its lock stay unchanged in the history. Nothing in Cycle 5 edits either contract.",
+    "if_declined": "CONE-M1/1 stands as written and its first eligible cohort is spent for G6. Cycle 5 records that outcome and does not work around it."
+  },
+  "what_this_record_does_not_do": [
+    "It does not change the state of G4, G6, D02 or D03.",
+    "It does not select, reserve or open any cohort.",
+    "It does not certify that the screening agent stayed blind. That agent sees portal pages that can state results. Only its relayed fields are controlled."
+  ]
+}

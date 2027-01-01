@@ -1,0 +1,7333 @@
+{
+ "filter": "organism matches '^Mus( musculus.*)?$' and the run attributes, library name or sample name match 'retin|photoreceptor|(^|[^a-z])eye'. Only the design keys of retina_cycle5.cohorts.DESIGN_KEYS are kept. A project is stored when a degeneration model label is read in those fields, whatever its declared assay.",
+ "held": {
+  "PRJNA1076855": {
+   "arms": {},
+   "arms_treated": {
+    "Rpe65|M6": 9
+   },
+   "declared_sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 9
+   },
+   "degeneration_label": true,
+   "design_keys": [
+    "genotype",
+    "source_name",
+    "time",
+    "tissue",
+    "treatment"
+   ],
+   "models": [
+    "Rpe65"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "other_keys": [
+    "assemblyname",
+    "bases",
+    "bytes",
+    "collection_date",
+    "intentional_duplicate",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "runs_in_archive": 9,
+   "runs_kept_by_the_retina_filter": 9,
+   "single_cell": true
+  },
+  "PRJNA1084220": {
+   "arms": {
+    "WT|P15": 2,
+    "rd1|P15": 2
+   },
+   "arms_treated": {},
+   "declared_sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 4
+   },
+   "degeneration_label": true,
+   "design_keys": [
+    "age",
+    "genotype",
+    "replicate",
+    "strain",
+    "tissue"
+   ],
+   "models": [
+    "WT",
+    "rd1"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "other_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "runs_in_archive": 4,
+   "runs_kept_by_the_retina_filter": 4,
+   "single_cell": true
+  },
+  "PRJNA1106854": {
+   "arms": {},
+   "arms_treated": {
+    "unlabelled|unknown": 2
+   },
+   "declared_sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 2
+   },
+   "degeneration_label": false,
+   "design_keys": [
+    "age",
+    "source_name",
+    "strain",
+    "tissue",
+    "treatment"
+   ],
+   "models": [],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "other_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "genetic_modification",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "runs_in_archive": 2,
+   "runs_kept_by_the_retina_filter": 2,
+   "single_cell": true
+  },
+  "PRJNA1186154": {
+   "arms": {
+    "P23H|M1": 3,
+    "P23H|M3": 3,
+    "P23H|M6": 3,
+    "WT|M1": 3,
+    "WT|M3": 3,
+    "WT|M6": 3
+   },
+   "arms_treated": {},
+   "declared_sources": {
+    "TRANSCRIPTOMIC": 18
+   },
+   "degeneration_label": true,
+   "design_keys": [
+    "age",
+    "strain",
+    "tissue"
+   ],
+   "models": [
+    "P23H",
+    "WT"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "other_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "isolate",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "runs_in_archive": 18,
+   "runs_kept_by_the_retina_filter": 18,
+   "single_cell": false
+  },
+  "PRJNA1209861": {
+   "arms": {
+    "rd10|unknown": 2,
+    "rd1|unknown": 3
+   },
+   "arms_treated": {},
+   "declared_sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 5
+   },
+   "degeneration_label": true,
+   "design_keys": [
+    "genotype",
+    "source_name",
+    "tissue"
+   ],
+   "models": [
+    "rd1",
+    "rd10"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "other_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "runs_in_archive": 5,
+   "runs_kept_by_the_retina_filter": 5,
+   "single_cell": true
+  },
+  "PRJNA1235223": {
+   "arms": {},
+   "arms_treated": {
+    "unlabelled|unknown": 2
+   },
+   "declared_sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 10
+   },
+   "degeneration_label": false,
+   "design_keys": [
+    "age",
+    "source_name",
+    "strain",
+    "tissue",
+    "treatment"
+   ],
+   "models": [],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "other_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "genetic_modification",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "runs_in_archive": 10,
+   "runs_kept_by_the_retina_filter": 10,
+   "single_cell": true
+  },
+  "PRJNA1236275": {
+   "arms": {
+    "P23H|unknown": 1,
+    "unlabelled|unknown": 1
+   },
+   "arms_treated": {},
+   "declared_sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 2
+   },
+   "degeneration_label": true,
+   "design_keys": [
+    "batch",
+    "genotype",
+    "source_name",
+    "tissue"
+   ],
+   "models": [
+    "P23H"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "other_keys": [
+    "assemblyname",
+    "bases",
+    "bytes",
+    "collection_date",
+    "intentional_duplicate",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "runs_in_archive": 2,
+   "runs_kept_by_the_retina_filter": 2,
+   "single_cell": true
+  },
+  "PRJNA1260435": {
+   "arms": {
+    "WT|P10": 1,
+    "WT|P18": 1,
+    "WT|P30": 2,
+    "WT|P60": 2,
+    "rd10|P10": 1,
+    "rd10|P18": 1,
+    "rd10|P30": 1,
+    "unlabelled|P10": 2,
+    "unlabelled|P30": 1,
+    "unlabelled|P60": 1
+   },
+   "arms_treated": {},
+   "declared_sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 26
+   },
+   "degeneration_label": true,
+   "design_keys": [
+    "batch",
+    "genotype",
+    "source_name",
+    "time_point",
+    "tissue"
+   ],
+   "models": [
+    "WT",
+    "rd10"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "other_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "runs_in_archive": 26,
+   "runs_kept_by_the_retina_filter": 0,
+   "single_cell": true
+  },
+  "PRJNA563908": {
+   "arms": {
+    "WT|M1": 1,
+    "WT|M3": 1,
+    "WT|M6": 1,
+    "WT|M7": 1,
+    "unlabelled|M1": 1,
+    "unlabelled|M3": 1,
+    "unlabelled|M6": 2
+   },
+   "arms_treated": {},
+   "declared_sources": {
+    "GENOMIC": 2,
+    "TRANSCRIPTOMIC": 6
+   },
+   "degeneration_label": false,
+   "design_keys": [
+    "age",
+    "source_name",
+    "strain",
+    "tissue"
+   ],
+   "models": [
+    "WT"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "other_keys": [
+    "background_strain_sam_s_dpl78",
+    "bases",
+    "bytes",
+    "genotype_variation",
+    "geo_accession",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "runs_in_archive": 8,
+   "runs_kept_by_the_retina_filter": 8,
+   "single_cell": false
+  },
+  "PRJNA707351": {
+   "arms": {
+    "WT|W7": 8,
+    "unlabelled|W7": 8
+   },
+   "arms_treated": {},
+   "declared_sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 16
+   },
+   "degeneration_label": false,
+   "design_keys": [
+    "age",
+    "replicate",
+    "strain",
+    "tissue"
+   ],
+   "models": [
+    "WT"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "other_keys": [
+    "bases",
+    "bytes",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "runs_in_archive": 16,
+   "runs_kept_by_the_retina_filter": 16,
+   "single_cell": true
+  },
+  "PRJNA759613": {
+   "arms": {
+    "WT|P21": 2,
+    "rd10|P21": 2
+   },
+   "arms_treated": {},
+   "declared_sources": {
+    "TRANSCRIPTOMIC": 8
+   },
+   "degeneration_label": true,
+   "design_keys": [
+    "age",
+    "genotype",
+    "source_name",
+    "strain",
+    "tissue"
+   ],
+   "models": [
+    "WT",
+    "rd10"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "other_keys": [
+    "bases",
+    "bytes",
+    "geo_accession",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "runs_in_archive": 8,
+   "runs_kept_by_the_retina_filter": 8,
+   "single_cell": false
+  },
+  "PRJNA767003": {
+   "arms": {
+    "WT|unknown": 11,
+    "unlabelled|unknown": 11
+   },
+   "arms_treated": {},
+   "declared_sources": {
+    "TRANSCRIPTOMIC": 22
+   },
+   "degeneration_label": false,
+   "design_keys": [
+    "genotype",
+    "source_name",
+    "strain",
+    "tissue"
+   ],
+   "models": [
+    "WT"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "other_keys": [
+    "assemblyname",
+    "bases",
+    "bytes",
+    "intentional_duplicate",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "runs_in_archive": 22,
+   "runs_kept_by_the_retina_filter": 22,
+   "single_cell": false
+  },
+  "PRJNA826720": {
+   "arms": {
+    "unlabelled|P14": 1,
+    "unlabelled|unknown": 2
+   },
+   "arms_treated": {},
+   "declared_sources": {
+    "TRANSCRIPTOMIC": 90
+   },
+   "degeneration_label": false,
+   "design_keys": [
+    "age",
+    "dev_stage",
+    "strain",
+    "tissue"
+   ],
+   "models": [],
+   "organisms": [
+    "Mus musculus",
+    "mouse metagenome"
+   ],
+   "other_keys": [
+    "bases",
+    "breed",
+    "bytes",
+    "collection_date",
+    "cultivar",
+    "ecotype",
+    "host",
+    "isolate",
+    "isolation_source",
+    "lat_lon_sam_s_dpl34",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "runs_in_archive": 90,
+   "runs_kept_by_the_retina_filter": 72,
+   "single_cell": false
+  },
+  "PRJNA840925": {
+   "arms": {
+    "unlabelled|M2": 230,
+    "unlabelled|unknown": 208
+   },
+   "arms_treated": {},
+   "declared_sources": {
+    "GENOMIC": 8,
+    "TRANSCRIPTOMIC SINGLE CELL": 430
+   },
+   "degeneration_label": false,
+   "design_keys": [
+    "age",
+    "genotype",
+    "source_name",
+    "strain",
+    "tissue"
+   ],
+   "models": [],
+   "organisms": [
+    "Mus"
+   ],
+   "other_keys": [
+    "assemblyname",
+    "bases",
+    "bytes",
+    "intentional_duplicate",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "runs_in_archive": 438,
+   "runs_kept_by_the_retina_filter": 4,
+   "single_cell": true
+  },
+  "PRJNA874429": {
+   "arms": {
+    "unlabelled|P11": 2,
+    "unlabelled|P13": 2,
+    "unlabelled|P17": 2
+   },
+   "arms_treated": {},
+   "declared_sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 32
+   },
+   "degeneration_label": false,
+   "design_keys": [
+    "age",
+    "cell_type",
+    "source_name",
+    "strain",
+    "tissue"
+   ],
+   "models": [],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "other_keys": [
+    "bases",
+    "bytes",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "runs_in_archive": 32,
+   "runs_kept_by_the_retina_filter": 32,
+   "single_cell": true
+  },
+  "PRJNA983249": {
+   "arms": {},
+   "arms_treated": {
+    "WT|W8": 1,
+    "rd10|W8": 2
+   },
+   "declared_sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 3
+   },
+   "degeneration_label": true,
+   "design_keys": [
+    "age",
+    "agent",
+    "genotype",
+    "source_name",
+    "strain"
+   ],
+   "models": [
+    "WT",
+    "rd10"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "other_keys": [
+    "assemblyname",
+    "bases",
+    "bytes",
+    "collection_date",
+    "intentional_duplicate",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "runs_in_archive": 3,
+   "runs_kept_by_the_retina_filter": 3,
+   "single_cell": true
+  }
+ },
+ "id": "C5-SRA-SCAN/1",
+ "projects": {
+  "PRJDB12378": {
+   "arms": {},
+   "arms_treated": {
+    "light_damage|W10": 1,
+    "unlabelled|W10": 1
+   },
+   "attribute_values": {
+    "age": 1,
+    "strain": 1,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "age": [
+     "10-week-old"
+    ],
+    "strain": [
+     "BALB/c"
+    ],
+    "tissue": [
+     "lacrimal gland"
+    ],
+    "treatment": [
+     "Light-induced retinal damage",
+     "NMDA-induced retinal damage"
+    ]
+   },
+   "biosamples": 2,
+   "dropped_keys": [
+    "bases",
+    "biological_replicate",
+    "bytes",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc",
+    "technical_replicate_sam_s_dpl51"
+   ],
+   "experiments": 2,
+   "filetypes": [
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "light_damage"
+   ],
+   "release": [
+    "2022-02-21",
+    "2022-02-21"
+   ],
+   "runs": 2,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 2
+   },
+   "studies": [
+    "DRP008212"
+   ]
+  },
+  "PRJEB40891": {
+   "arms": {
+    "rd1|unknown": 4
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "cell_type": 1,
+    "developmental_stage": 1,
+    "genotype": 2,
+    "organism_part": 1,
+    "strain": 1
+   },
+   "attributes": {
+    "age": [
+     "1"
+    ],
+    "cell_type": [
+     "retinal cell"
+    ],
+    "developmental_stage": [
+     "adult"
+    ],
+    "genotype": [
+     "Pde6b (rd1 wild type)",
+     "Pde6b (rd1 mutant)"
+    ],
+    "organism_part": [
+     "retina"
+    ],
+    "strain": [
+     "C57BL/6"
+    ]
+   },
+   "biosamples": 4,
+   "dropped_keys": [
+    "bases",
+    "broker_name",
+    "bytes",
+    "common_name",
+    "ena_first_public",
+    "ena_last_update",
+    "experimental_factor__genotype",
+    "experimental_factor__organism",
+    "experimental_factor__phenotype",
+    "external_id",
+    "insdc_center_name",
+    "insdc_first_public",
+    "insdc_last_update",
+    "insdc_status",
+    "phenotype",
+    "primary_search",
+    "run_file_create_date",
+    "scientific_name",
+    "sex_calc",
+    "submitter_id"
+   ],
+   "experiments": 4,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina HiSeq 4000"
+   ],
+   "models": [
+    "WT",
+    "rd1"
+   ],
+   "release": [
+    "2021-02-01",
+    "2021-02-01"
+   ],
+   "runs": 4,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 4
+   },
+   "studies": [
+    "ERP124597"
+   ]
+  },
+  "PRJEB56094": {
+   "arms": {
+    "Nr2e3|unknown": 4,
+    "WT|unknown": 3
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "developmental_stage": 1,
+    "genotype": 3,
+    "organism_part": 1,
+    "strain": 1
+   },
+   "attributes": {
+    "age": [
+     "6 to 8"
+    ],
+    "developmental_stage": [
+     "adult"
+    ],
+    "genotype": [
+     "Nr2e3 ?27",
+     "Nr2e3 ?E8",
+     "wild type genotype"
+    ],
+    "organism_part": [
+     "retina"
+    ],
+    "strain": [
+     "C57BL/6"
+    ]
+   },
+   "biosamples": 7,
+   "dropped_keys": [
+    "bases",
+    "broker_name",
+    "bytes",
+    "common_name",
+    "ena_first_public",
+    "ena_last_update",
+    "experimental_factor__genotype",
+    "external_id",
+    "individual",
+    "insdc_center_name",
+    "insdc_last_update",
+    "insdc_status",
+    "isolate",
+    "organism",
+    "primary_search",
+    "run_file_create_date",
+    "scientific_name",
+    "sex_calc",
+    "submitter_id"
+   ],
+   "experiments": 7,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "Nr2e3",
+    "WT"
+   ],
+   "release": [
+    "2024-07-20",
+    "2024-07-21"
+   ],
+   "runs": 28,
+   "single_cell": true,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 28
+   },
+   "studies": [
+    "ERP141012"
+   ]
+  },
+  "PRJNA1018286": {
+   "arms": {
+    "light_damage|W8": 4,
+    "unlabelled|W8": 4
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "dev_stage": 1,
+    "strain": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "8weeks"
+    ],
+    "dev_stage": [
+     "Adult"
+    ],
+    "strain": [
+     "C57BL6J"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "biosamples": 8,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "repeat",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 8,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "light_damage"
+   ],
+   "release": [
+    "2023-09-18",
+    "2023-09-18"
+   ],
+   "runs": 8,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 8
+   },
+   "studies": [
+    "SRP461298"
+   ]
+  },
+  "PRJNA1023978": {
+   "arms": {},
+   "arms_treated": {
+    "NaIO3|unknown": 2
+   },
+   "attribute_values": {
+    "genotype": 2,
+    "source_name": 1,
+    "tissue": 1,
+    "treatment": 1
+   },
+   "attributes": {
+    "genotype": [
+     "IL-17ra fl",
+     "IL-17RA CKO"
+    ],
+    "source_name": [
+     "eye"
+    ],
+    "tissue": [
+     "eye"
+    ],
+    "treatment": [
+     "NaIO3"
+    ]
+   },
+   "biosamples": 2,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 2,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 2,
+   "instruments": [
+    "NextSeq 500"
+   ],
+   "models": [
+    "NaIO3"
+   ],
+   "release": [
+    "2023-11-29",
+    "2023-11-29"
+   ],
+   "runs": 2,
+   "single_cell": true,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 2
+   },
+   "studies": [
+    "SRP464540"
+   ]
+  },
+  "PRJNA1032747": {
+   "arms": {},
+   "arms_treated": {
+    "NaIO3|W6": 4,
+    "unlabelled|W6": 4
+   },
+   "attribute_values": {
+    "age": 1,
+    "dev_stage": 1,
+    "strain": 1,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "age": [
+     "6 weeks"
+    ],
+    "dev_stage": [
+     "not collected"
+    ],
+    "strain": [
+     "C57BL/6"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "Control",
+     "Sodium iodate"
+    ]
+   },
+   "biosamples": 8,
+   "dropped_keys": [
+    "bases",
+    "breed",
+    "bytes",
+    "collection_date",
+    "cultivar",
+    "ecotype",
+    "isolate",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 8,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "NaIO3"
+   ],
+   "release": [
+    "2024-01-03",
+    "2024-01-03"
+   ],
+   "runs": 8,
+   "single_cell": true,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 8
+   },
+   "studies": [
+    "SRP468728"
+   ]
+  },
+  "PRJNA1051616": {
+   "arms": {},
+   "arms_treated": {
+    "light_damage|unknown": 3,
+    "unlabelled|unknown": 3
+   },
+   "attribute_values": {
+    "source_name": 1,
+    "tissue": 1,
+    "treatment": 6
+   },
+   "attributes": {
+    "source_name": [
+     "retina"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "(1) Ascl1 expression in MG (2) NMDA injury",
+     "(1) Ascl1-Atoh1 expression in MG (2) NMDA injury",
+     "(1) light-damage (2) Ascl1-Atoh1 expression in MG",
+     "(1) light-damage (2) Ascl1 expression in MG",
+     "(1) Ascl1-Atoh1 expression in MG (2) light-damage",
+     "(1) Ascl1-Atoh1 expression in MG without injury"
+    ]
+   },
+   "biosamples": 6,
+   "dropped_keys": [
+    "assemblyname",
+    "bases",
+    "bytes",
+    "cellranger_version",
+    "collection_date",
+    "dangling_references",
+    "intentional_duplicate",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 6,
+   "filetypes": [
+    "TenX",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 6,
+   "instruments": [
+    "NextSeq 500"
+   ],
+   "models": [
+    "light_damage"
+   ],
+   "release": [
+    "2023-12-21",
+    "2023-12-21"
+   ],
+   "runs": 6,
+   "single_cell": true,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 6
+   },
+   "studies": [
+    "SRP477656"
+   ]
+  },
+  "PRJNA1067212": {
+   "arms": {
+    "NaIO3|unknown": 2,
+    "unlabelled|unknown": 2
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "cell_type": 1,
+    "dev_stage": 4,
+    "strain": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "2m"
+    ],
+    "cell_type": [
+     "retina cells"
+    ],
+    "dev_stage": [
+     "NaIO3X3",
+     "NMDA_VVX3",
+     "NMDAX3",
+     "NaIO3_VVX3"
+    ],
+    "strain": [
+     "not collected"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "biosamples": 4,
+   "dropped_keys": [
+    "bases",
+    "biomaterial_provider",
+    "breed",
+    "bytes",
+    "collection_date",
+    "cultivar",
+    "ecotype",
+    "isolate",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 4,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "NaIO3"
+   ],
+   "release": [
+    "2025-02-01",
+    "2025-02-01"
+   ],
+   "runs": 4,
+   "single_cell": true,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 4
+   },
+   "studies": [
+    "SRP487311"
+   ]
+  },
+  "PRJNA1076855": {
+   "arms": {},
+   "arms_treated": {
+    "Rpe65|M6": 9
+   },
+   "attribute_values": {
+    "genotype": 1,
+    "source_name": 1,
+    "time": 1,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "genotype": [
+     "RPE65-ERT2-Cre.miR-211fl.miR-204fl"
+    ],
+    "source_name": [
+     "retina"
+    ],
+    "time": [
+     "6 months"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "Corn oil, P28",
+     "Tamoxifen, P28"
+    ]
+   },
+   "biosamples": 9,
+   "dropped_keys": [
+    "assemblyname",
+    "bases",
+    "bytes",
+    "collection_date",
+    "intentional_duplicate",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 9,
+   "filetypes": [
+    "TenX",
+    "sra"
+   ],
+   "gsm": 9,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "Rpe65"
+   ],
+   "release": [
+    "2024-06-05",
+    "2024-06-05"
+   ],
+   "runs": 9,
+   "single_cell": true,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 9
+   },
+   "studies": [
+    "SRP489876"
+   ]
+  },
+  "PRJNA1079361": {
+   "arms": {},
+   "arms_treated": {
+    "Nr2e3|unknown": 3,
+    "unlabelled|unknown": 3
+   },
+   "attribute_values": {
+    "cell_type": 1,
+    "genotype": 1,
+    "source_name": 1,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "cell_type": [
+     "FACs-purified photoreceptor"
+    ],
+    "genotype": [
+     "Rosa26-Cas9"
+    ],
+    "source_name": [
+     "retina"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "control guide RNA",
+     "anti Nr2e3 guide RNA"
+    ]
+   },
+   "biosamples": 6,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 6,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 6,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "Nr2e3"
+   ],
+   "release": [
+    "2025-04-22",
+    "2025-04-22"
+   ],
+   "runs": 6,
+   "single_cell": false,
+   "sorted": true,
+   "sources": {
+    "TRANSCRIPTOMIC": 6
+   },
+   "studies": [
+    "SRP491144"
+   ]
+  },
+  "PRJNA1084220": {
+   "arms": {
+    "WT|P15": 2,
+    "rd1|P15": 2
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "genotype": 2,
+    "replicate": 2,
+    "strain": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "P15"
+    ],
+    "genotype": [
+     "rd1",
+     "WT"
+    ],
+    "replicate": [
+     "replicate1",
+     "replicate2"
+    ],
+    "strain": [
+     "B6C3"
+    ],
+    "tissue": [
+     "retinna"
+    ]
+   },
+   "biosamples": 4,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 4,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "WT",
+    "rd1"
+   ],
+   "release": [
+    "2024-06-23",
+    "2024-06-23"
+   ],
+   "runs": 4,
+   "single_cell": true,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 4
+   },
+   "studies": [
+    "SRP493538"
+   ]
+  },
+  "PRJNA1088104": {
+   "arms": {},
+   "arms_treated": {
+    "P23H|W9": 11
+   },
+   "attribute_values": {
+    "age": 1,
+    "strain": 1,
+    "tissue": 1,
+    "treatment": 11
+   },
+   "attributes": {
+    "age": [
+     "9 weeks"
+    ],
+    "strain": [
+     "P23H-hRho-TagRFP"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "CoCas9 AAV8 retina 3",
+     "CoCas9 AAV8 retina 7",
+     "CoCas9 AAV8 retina 2",
+     "CoCas9 AAV8 retina 6",
+     "PBS control 1",
+     "PBS control 2",
+     "CoCas9 AAV8 retina 1",
+     "CoCas9 AAV8 retina 4",
+     "PBS control 3",
+     "PBS control 4",
+     "CoCas9 AAV8 retina 5"
+    ]
+   },
+   "biosamples": 11,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 11,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina MiSeq"
+   ],
+   "models": [
+    "P23H"
+   ],
+   "release": [
+    "2024-03-15",
+    "2024-03-15"
+   ],
+   "runs": 11,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "GENOMIC": 11
+   },
+   "studies": [
+    "SRP495459"
+   ]
+  },
+  "PRJNA1099665": {
+   "arms": {},
+   "arms_treated": {
+    "Rpe65|M2": 2,
+    "unlabelled|M2": 1
+   },
+   "attribute_values": {
+    "genotype": 2,
+    "source_name": 1,
+    "time": 1,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "genotype": [
+     "Rpe65-KO",
+     "C57BL/6J"
+    ],
+    "source_name": [
+     "retina"
+    ],
+    "time": [
+     "2 months"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "TMB pellet",
+     "Standard pellet"
+    ]
+   },
+   "biosamples": 3,
+   "dropped_keys": [
+    "assemblyname",
+    "bases",
+    "bytes",
+    "collection_date",
+    "intentional_duplicate",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 3,
+   "filetypes": [
+    "TenX",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 3,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "Rpe65"
+   ],
+   "release": [
+    "2024-06-06",
+    "2024-06-06"
+   ],
+   "runs": 3,
+   "single_cell": true,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 3
+   },
+   "studies": [
+    "SRP501489"
+   ]
+  },
+  "PRJNA1128127": {
+   "arms": {
+    "WT|P15": 2,
+    "rd10|P15": 2,
+    "rd10|P18": 2,
+    "rd10|P21": 2
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 3,
+    "genotype": 2,
+    "source_name": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "P15",
+     "P18",
+     "P21"
+    ],
+    "genotype": [
+     "wild type",
+     "rd10"
+    ],
+    "source_name": [
+     "retina"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "biosamples": 8,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 8,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 8,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "WT",
+    "rd10"
+   ],
+   "release": [
+    "2024-07-02",
+    "2024-07-02"
+   ],
+   "runs": 8,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 8
+   },
+   "studies": [
+    "SRP516072"
+   ]
+  },
+  "PRJNA1135536": {
+   "arms": {
+    "WT|M3": 1,
+    "rd1|M5": 1,
+    "rd1|M7": 1
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 3,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "5 months",
+     "3 months",
+     "7 months"
+    ],
+    "tissue": [
+     "RPE and subretinal cells"
+    ]
+   },
+   "biosamples": 3,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "isolate",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 3,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina HiSeq 2500"
+   ],
+   "models": [
+    "WT",
+    "rd1"
+   ],
+   "release": [
+    "2025-12-31",
+    "2025-12-31"
+   ],
+   "runs": 3,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 3
+   },
+   "studies": [
+    "SRP519793"
+   ]
+  },
+  "PRJNA1186154": {
+   "arms": {
+    "P23H|M1": 3,
+    "P23H|M3": 3,
+    "P23H|M6": 3,
+    "WT|M1": 3,
+    "WT|M3": 3,
+    "WT|M6": 3
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 3,
+    "strain": 2,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "1 month",
+     "3 months",
+     "6 months"
+    ],
+    "strain": [
+     "B6.129S6(Cg)-Rhotm1.1Kpal/J Heterozygous",
+     "C57BL/6J"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "biosamples": 18,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "isolate",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 18,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina HiSeq 4000"
+   ],
+   "models": [
+    "P23H",
+    "WT"
+   ],
+   "release": [
+    "2025-02-28",
+    "2025-02-28"
+   ],
+   "runs": 18,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 18
+   },
+   "studies": [
+    "SRP545291"
+   ]
+  },
+  "PRJNA1192307": {
+   "arms": {
+    "WT|M1": 5,
+    "rd10|M1": 5
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "genotype": 10,
+    "strain": 2,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "1 month"
+    ],
+    "genotype": [
+     "rd10_3",
+     "wt_4",
+     "wt_2",
+     "wt_3",
+     "rd10_5",
+     "rd10_2",
+     "rd10_1",
+     "wt_1",
+     "wt_5",
+     "rd10_4"
+    ],
+    "strain": [
+     "rd10",
+     "C57BL/6J"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "biosamples": 10,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 10,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina NovaSeq X Plus"
+   ],
+   "models": [
+    "WT",
+    "rd10"
+   ],
+   "release": [
+    "2025-07-04",
+    "2025-07-04"
+   ],
+   "runs": 10,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 10
+   },
+   "studies": [
+    "SRP548431"
+   ]
+  },
+  "PRJNA1209861": {
+   "arms": {
+    "rd10|unknown": 2,
+    "rd1|unknown": 3
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "genotype": 2,
+    "source_name": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "genotype": [
+     "rd1",
+     "rd10"
+    ],
+    "source_name": [
+     "Retina"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "biosamples": 5,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 5,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 5,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "rd1",
+    "rd10"
+   ],
+   "release": [
+    "2025-01-13",
+    "2025-01-13"
+   ],
+   "runs": 5,
+   "single_cell": true,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 5
+   },
+   "studies": [
+    "SRP556992"
+   ]
+  },
+  "PRJNA1223949": {
+   "arms": {
+    "P23H|P30": 2
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "strain": 2,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "P30"
+    ],
+    "strain": [
+     "P23H Nrl-Cas9",
+     "P23H"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "biosamples": 2,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 2,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina NovaSeq X"
+   ],
+   "models": [
+    "P23H"
+   ],
+   "release": [
+    "2026-02-13",
+    "2026-02-13"
+   ],
+   "runs": 2,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "GENOMIC": 2
+   },
+   "studies": [
+    "SRP564059"
+   ]
+  },
+  "PRJNA1226083": {
+   "arms": {},
+   "arms_treated": {
+    "MNU|M3": 2,
+    "unlabelled|M3": 2
+   },
+   "attribute_values": {
+    "age": 1,
+    "dev_stage": 2,
+    "tissue": 1,
+    "treatment": 4
+   },
+   "attributes": {
+    "age": [
+     "3 month"
+    ],
+    "dev_stage": [
+     "d4",
+     "d0"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "AAV2-aProx1 Ab + MNU",
+     "AAV2-Ctrl Ab",
+     "AAV2-Ctrl Ab + MNU",
+     "AAV2-aProx1 Ab"
+    ]
+   },
+   "biosamples": 4,
+   "dropped_keys": [
+    "bases",
+    "breed",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 3933,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "NextSeq 550"
+   ],
+   "models": [
+    "MNU"
+   ],
+   "release": [
+    "2025-02-21",
+    "2025-02-21"
+   ],
+   "runs": 3933,
+   "single_cell": true,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 3933
+   },
+   "studies": [
+    "SRP565417"
+   ]
+  },
+  "PRJNA1226294": {
+   "arms": {
+    "WT|M3": 1,
+    "unlabelled|M3": 1
+   },
+   "arms_treated": {
+    "MNU|M3": 2
+   },
+   "attribute_values": {
+    "age": 1,
+    "dev_stage": 2,
+    "genotype": 2,
+    "tissue": 1,
+    "treatment": 1
+   },
+   "attributes": {
+    "age": [
+     "3 month"
+    ],
+    "dev_stage": [
+     "d4",
+     "d0"
+    ],
+    "genotype": [
+     "WT",
+     "cKO"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "MNU injection"
+    ]
+   },
+   "biosamples": 4,
+   "dropped_keys": [
+    "bases",
+    "breed",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 6,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "HiSeq X Ten"
+   ],
+   "models": [
+    "MNU",
+    "WT"
+   ],
+   "release": [
+    "2025-02-20",
+    "2025-02-20"
+   ],
+   "runs": 6,
+   "single_cell": true,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 6
+   },
+   "studies": [
+    "SRP565399"
+   ]
+  },
+  "PRJNA1226501": {
+   "arms": {},
+   "arms_treated": {
+    "MNU|M3": 3,
+    "unlabelled|M3": 2
+   },
+   "attribute_values": {
+    "age": 1,
+    "dev_stage": 2,
+    "tissue": 1,
+    "treatment": 4
+   },
+   "attributes": {
+    "age": [
+     "3 month"
+    ],
+    "dev_stage": [
+     "d0",
+     "d4"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "AAV2-Ctrl Ab",
+     "AAV2-Ctrl Ab + MNU",
+     "AAV2-aProx1 Ab",
+     "AAV2-aProx1 Ab + MNU"
+    ]
+   },
+   "biosamples": 5,
+   "dropped_keys": [
+    "bases",
+    "breed",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 5376,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "NextSeq 550"
+   ],
+   "models": [
+    "MNU"
+   ],
+   "release": [
+    "2025-02-21",
+    "2025-02-22"
+   ],
+   "runs": 5376,
+   "single_cell": true,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 5376
+   },
+   "studies": [
+    "SRP565571"
+   ]
+  },
+  "PRJNA1236275": {
+   "arms": {
+    "P23H|unknown": 1,
+    "unlabelled|unknown": 1
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "batch": 1,
+    "genotype": 2,
+    "source_name": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "batch": [
+     "1"
+    ],
+    "genotype": [
+     "Gnat2-KO",
+     "P23H/Gnat2-KO"
+    ],
+    "source_name": [
+     "retina"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "biosamples": 2,
+   "dropped_keys": [
+    "assemblyname",
+    "bases",
+    "bytes",
+    "collection_date",
+    "intentional_duplicate",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 2,
+   "filetypes": [
+    "TenX",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 2,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "P23H"
+   ],
+   "release": [
+    "2025-12-02",
+    "2025-12-02"
+   ],
+   "runs": 2,
+   "single_cell": true,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 2
+   },
+   "studies": [
+    "SRP570464"
+   ]
+  },
+  "PRJNA1242849": {
+   "arms": {},
+   "arms_treated": {
+    "P23H|unknown": 1,
+    "WT|unknown": 2,
+    "unlabelled|unknown": 2
+   },
+   "attribute_values": {
+    "cell_type": 1,
+    "genotype": 3,
+    "source_name": 1,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "cell_type": [
+     "Retinal cells"
+    ],
+    "genotype": [
+     "RhoQ344X/+",
+     "Wild-type",
+     "RhoP23H/+"
+    ],
+    "source_name": [
+     "Retina"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "Standard cyclic 200 lux",
+     "Dark"
+    ]
+   },
+   "biosamples": 5,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 5,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 5,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "P23H",
+    "WT"
+   ],
+   "release": [
+    "2025-09-08",
+    "2025-09-08"
+   ],
+   "runs": 5,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 5
+   },
+   "studies": [
+    "SRP573630"
+   ]
+  },
+  "PRJNA1247953": {
+   "arms": {
+    "Rpgr|unknown": 2,
+    "WT|unknown": 2
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "genotype": 3,
+    "source_name": 1,
+    "tissue": 1,
+    "treatment": 1
+   },
+   "attributes": {
+    "genotype": [
+     "wild-type",
+     "RpgrORFd5",
+     "RpgrEx3d8"
+    ],
+    "source_name": [
+     "Mouse retina, C57BL/6"
+    ],
+    "tissue": [
+     "Mouse retina, C57BL/6"
+    ],
+    "treatment": [
+     "untreated"
+    ]
+   },
+   "biosamples": 4,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 4,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 4,
+   "instruments": [
+    "NextSeq 550"
+   ],
+   "models": [
+    "Rpgr",
+    "WT"
+   ],
+   "release": [
+    "2025-04-14",
+    "2025-04-14"
+   ],
+   "runs": 10,
+   "single_cell": true,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 10
+   },
+   "studies": [
+    "SRP577216"
+   ]
+  },
+  "PRJNA1255151": {
+   "arms": {
+    "Cep290+rd10|unknown": 1,
+    "rd10|unknown": 13
+   },
+   "arms_treated": {
+    "rd10|unknown": 12
+   },
+   "attribute_values": {
+    "cell_type": 1,
+    "genotype": 13,
+    "source_name": 1,
+    "tissue": 1,
+    "treatment": 8
+   },
+   "attributes": {
+    "cell_type": [
+     "FACS sorted rod photoreceptors"
+    ],
+    "genotype": [
+     "rd10 x B6.Cg-Tg(Nrl-EGFP)1Asw/J",
+     "B6.CXB1-Pde6brd10/Jrd10",
+     "B6.CXB1-Pde6brd10/Jrd21",
+     "B6.CXB1-Pde6brd10/Jrd14",
+     "B6.CXB1-Pde6brd10/Jrd19",
+     "B6.CXB1-Pde6brd10/Jrd13",
+     "B6.CXB1-Pde6brd10/Jrd16",
+     "B6.CXB1-Pde6brd10/Jrd20",
+     "B6.CXB1-Pde6brd10/Jrd11",
+     "B6.CXB1-Pde6brd10/Jrd17",
+     "B6.CXB1-Pde6brd10/Jrd18",
+     "B6.CXB1-Pde6brd10/Jrd15"
+    ],
+    "source_name": [
+     "retina"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "no",
+     "GSK2879552",
+     "Romidepsin",
+     "UNC2001",
+     "DZNep",
+     "UNC1999",
+     "UNC2000",
+     "UNC0642"
+    ]
+   },
+   "biosamples": 26,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 26,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 26,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "Cep290",
+    "rd10"
+   ],
+   "release": [
+    "2025-05-13",
+    "2025-05-13"
+   ],
+   "runs": 26,
+   "single_cell": false,
+   "sorted": true,
+   "sources": {
+    "TRANSCRIPTOMIC": 26
+   },
+   "studies": [
+    "SRP581130"
+   ]
+  },
+  "PRJNA1255768": {
+   "arms": {},
+   "arms_treated": {
+    "NaIO3|W6": 3,
+    "unlabelled|W6": 12
+   },
+   "attribute_values": {
+    "age": 1,
+    "strain": 1,
+    "tissue": 1,
+    "treatment": 15
+   },
+   "attributes": {
+    "age": [
+     "5-6 weeks"
+    ],
+    "strain": [
+     "C57BL/6"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "NaIO3-1",
+     "Tunicamycin-1",
+     "PBS-3",
+     "PBS-2",
+     "NaIO3-3",
+     "PBS-1",
+     "Tunicamycin-2",
+     "NaIO3-2",
+     "Tunicamycin-3",
+     "CoCl2-2",
+     "LPS-1",
+     "LPS-3"
+    ]
+   },
+   "biosamples": 15,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 15,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina NovaSeq X Plus"
+   ],
+   "models": [
+    "NaIO3"
+   ],
+   "release": [
+    "2025-04-26",
+    "2025-04-26"
+   ],
+   "runs": 15,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 15
+   },
+   "studies": [
+    "SRP581428"
+   ]
+  },
+  "PRJNA1287754": {
+   "arms": {},
+   "arms_treated": {
+    "NaIO3|unknown": 1,
+    "unlabelled|unknown": 1
+   },
+   "attribute_values": {
+    "cell_type": 1,
+    "source_name": 1,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "cell_type": [
+     "CD11b+ microglia"
+    ],
+    "source_name": [
+     "retina"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "PBS treated control",
+     "NaIO3 induced retinal degeneration mice"
+    ]
+   },
+   "biosamples": 2,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 2,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 2,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "NaIO3"
+   ],
+   "release": [
+    "2026-07-27",
+    "2026-07-27"
+   ],
+   "runs": 16,
+   "single_cell": true,
+   "sorted": true,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 16
+   },
+   "studies": [
+    "SRP598760"
+   ]
+  },
+  "PRJNA1315172": {
+   "arms": {},
+   "arms_treated": {
+    "rd10|unknown": 6
+   },
+   "attribute_values": {
+    "age": 1,
+    "source_name": 1,
+    "strain": 1,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "age": [
+     "post-natal day 20"
+    ],
+    "source_name": [
+     "Retina"
+    ],
+    "strain": [
+     "B6.CXB1-Pde6b-rd10/J"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "Saline",
+     "IL-27"
+    ]
+   },
+   "biosamples": 6,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 6,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 6,
+   "instruments": [
+    "Illumina NovaSeq X"
+   ],
+   "models": [
+    "rd10"
+   ],
+   "release": [
+    "2026-06-03",
+    "2026-06-03"
+   ],
+   "runs": 6,
+   "single_cell": true,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 6
+   },
+   "studies": [
+    "SRP617534"
+   ]
+  },
+  "PRJNA1368926": {
+   "arms": {
+    "rd10|P23": 20
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "dev_stage": 1,
+    "strain": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "P23"
+    ],
+    "dev_stage": [
+     "P23"
+    ],
+    "strain": [
+     "rd10"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "biosamples": 20,
+   "dropped_keys": [
+    "bases",
+    "breed",
+    "bytes",
+    "collection_date",
+    "cultivar",
+    "ecotype",
+    "isolate",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 20,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Element AVITI"
+   ],
+   "models": [
+    "rd10"
+   ],
+   "release": [
+    "2026-12-01",
+    "2026-12-01"
+   ],
+   "runs": 20,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 20
+   },
+   "studies": [
+    "SRP649351"
+   ]
+  },
+  "PRJNA1381083": {
+   "arms": {
+    "WT|P33": 3,
+    "rd10|P153": 6,
+    "rd10|P33": 3
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 2,
+    "strain": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "33 days",
+     "153 days"
+    ],
+    "strain": [
+     "not collected"
+    ],
+    "tissue": [
+     "eye"
+    ]
+   },
+   "biosamples": 12,
+   "dropped_keys": [
+    "bases",
+    "breed",
+    "bytes",
+    "collection_date",
+    "cultivar",
+    "ecotype",
+    "isolate",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 12,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina NovaSeq X"
+   ],
+   "models": [
+    "WT",
+    "rd10"
+   ],
+   "release": [
+    "2026-01-18",
+    "2026-01-18"
+   ],
+   "runs": 12,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 12
+   },
+   "studies": [
+    "SRP655049"
+   ]
+  },
+  "PRJNA1450705": {
+   "arms": {},
+   "arms_treated": {
+    "WT|unknown": 4,
+    "rd10|unknown": 6
+   },
+   "attribute_values": {
+    "batch": 2,
+    "genotype": 2,
+    "source_name": 1,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "batch": [
+     "Batch1",
+     "Batch2"
+    ],
+    "genotype": [
+     "WT",
+     "rd10"
+    ],
+    "source_name": [
+     "Retina"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "DMSO",
+     "HAL"
+    ]
+   },
+   "biosamples": 10,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "group",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 10,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 10,
+   "instruments": [
+    "NextSeq 2000"
+   ],
+   "models": [
+    "WT",
+    "rd10"
+   ],
+   "release": [
+    "2026-08-06",
+    "2026-08-06"
+   ],
+   "runs": 10,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 10
+   },
+   "studies": [
+    "SRP690277"
+   ]
+  },
+  "PRJNA1476176": {
+   "arms": {
+    "P23H|P12": 6,
+    "P23H|P18": 6,
+    "WT|P12": 5,
+    "WT|P18": 5
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 2,
+    "genotype": 2,
+    "replicate": 6,
+    "source_name": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "P12",
+     "P18"
+    ],
+    "genotype": [
+     "P23H heterozygote",
+     "wild type"
+    ],
+    "replicate": [
+     "4",
+     "3",
+     "2",
+     "5",
+     "1",
+     "6"
+    ],
+    "source_name": [
+     "retina"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "biosamples": 22,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "comparison",
+    "group",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 22,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 22,
+   "instruments": [
+    "Illumina NovaSeq X Plus"
+   ],
+   "models": [
+    "P23H",
+    "WT"
+   ],
+   "release": [
+    "2026-09-10",
+    "2026-09-10"
+   ],
+   "runs": 22,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 22
+   },
+   "studies": [
+    "SRP707725"
+   ]
+  },
+  "PRJNA1482601": {
+   "arms": {},
+   "arms_treated": {
+    "NaIO3|unknown": 1
+   },
+   "attribute_values": {
+    "batch": 1,
+    "cell_type": 1,
+    "genotype": 1,
+    "source_name": 1,
+    "tissue": 1,
+    "treatment": 1
+   },
+   "attributes": {
+    "batch": [
+     "1/6/2026"
+    ],
+    "cell_type": [
+     "Muller glia"
+    ],
+    "genotype": [
+     "GlastCreERT2+/tg; ROSA26R-tdTomato+/tg"
+    ],
+    "source_name": [
+     "retina"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "sodium iodate and TDI-011536"
+    ]
+   },
+   "biosamples": 1,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "cell_line",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 1,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 1,
+   "instruments": [
+    "NextSeq 500"
+   ],
+   "models": [
+    "NaIO3"
+   ],
+   "release": [
+    "2026-07-31",
+    "2026-07-31"
+   ],
+   "runs": 1,
+   "single_cell": true,
+   "sorted": true,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 1
+   },
+   "studies": [
+    "SRP713004"
+   ]
+  },
+  "PRJNA1492080": {
+   "arms": {},
+   "arms_treated": {
+    "rd1|unknown": 8
+   },
+   "attribute_values": {
+    "batch": 4,
+    "genotype": 1,
+    "source_name": 1,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "batch": [
+     "animal 4",
+     "animal 2",
+     "animal 1",
+     "animal 3"
+    ],
+    "genotype": [
+     "rd1 (B6.C3-Pde6b^rd1 Hps4^le/J)"
+    ],
+    "source_name": [
+     "retina"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "intravitreal AAV-GFP, 3.4 x 10^9 vg/eye; retina collected 1 month post-injection",
+     "intravitreal AAV-hChRmine-v1, 3.4 x 10^9 vg/eye; retina collected 1 month post-i"
+    ]
+   },
+   "biosamples": 8,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 8,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 8,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "rd1"
+   ],
+   "release": [
+    "2026-12-04",
+    "2026-12-04"
+   ],
+   "runs": 8,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 8
+   },
+   "studies": [
+    "SRP716342"
+   ]
+  },
+  "PRJNA1560323": {
+   "arms": {},
+   "arms_treated": {
+    "Rpe65|W9": 11
+   },
+   "attribute_values": {
+    "age": 1,
+    "genotype": 1,
+    "replicate": 4,
+    "strain": 1,
+    "tissue": 1,
+    "treatment": 3
+   },
+   "attributes": {
+    "age": [
+     "9 weeks"
+    ],
+    "genotype": [
+     "rd12 (Rpe65 nonsense mutation)"
+    ],
+    "replicate": [
+     "biological replicate 2",
+     "biological replicate 4",
+     "biological replicate 1",
+     "biological replicate 3"
+    ],
+    "strain": [
+     "C57BL/6J"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "Subretinal injection of AAV expressing 1 copy of suppressor tRNA (sup-tRNA)",
+     "Untreated control",
+     "Subretinal injection of AAV expressing 4 tandem copies of suppressor tRNA (sup-t"
+    ]
+   },
+   "biosamples": 11,
+   "dropped_keys": [
+    "bases",
+    "biomaterial_provider",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 11,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina NovaSeq X Plus"
+   ],
+   "models": [
+    "Rpe65"
+   ],
+   "release": [
+    "2026-11-12",
+    "2026-11-12"
+   ],
+   "runs": 11,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 11
+   },
+   "studies": [
+    "SRP755224"
+   ]
+  },
+  "PRJNA1565336": {
+   "arms": {
+    "rd10|unknown": 57,
+    "unlabelled|unknown": 61
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "batch": 3,
+    "genotype": 2,
+    "source_name": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "batch": [
+     "RNAseq51",
+     "RNAseq44",
+     "RNAseq77"
+    ],
+    "genotype": [
+     "B6.CXB1-Pde6b<rd10>/J",
+     "C57BL/6"
+    ],
+    "source_name": [
+     "Retina"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "biosamples": 118,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 118,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 118,
+   "instruments": [
+    "Illumina NovaSeq X"
+   ],
+   "models": [
+    "rd10"
+   ],
+   "release": [
+    "2026-11-28",
+    "2026-11-28"
+   ],
+   "runs": 118,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 118
+   },
+   "studies": [
+    "SRP758127"
+   ]
+  },
+  "PRJNA168087": {
+   "arms": {
+    "rd1|P15": 2,
+    "rd1|P30": 1,
+    "rd1|unknown": 7
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "development_stage": 5,
+    "source_name": 1,
+    "strain": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "development_stage": [
+     "PN1",
+     "E17",
+     "PN7",
+     "P15",
+     "P30"
+    ],
+    "source_name": [
+     "retina"
+    ],
+    "strain": [
+     "Pde6b (rd1/rd1) mutant mice"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "biosamples": 10,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "chip_antibody",
+    "geo_accession",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 10,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 10,
+   "instruments": [
+    "Illumina Genome Analyzer"
+   ],
+   "models": [
+    "rd1"
+   ],
+   "release": [
+    "2012-12-13",
+    "2012-12-13"
+   ],
+   "runs": 10,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "GENOMIC": 10
+   },
+   "studies": [
+    "SRP013559"
+   ]
+  },
+  "PRJNA243383": {
+   "arms": {
+    "WT|unknown": 3,
+    "rd10|unknown": 3,
+    "unlabelled|unknown": 3
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "genotype": 3,
+    "source_name": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "genotype": [
+     "rd10",
+     "GFP-expressing",
+     "wild type"
+    ],
+    "source_name": [
+     "whole retina, mouse"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "biosamples": 9,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "geo_accession",
+    "primary_search",
+    "retina_condition",
+    "run_file_create_date"
+   ],
+   "experiments": 9,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 9,
+   "instruments": [
+    "Illumina HiSeq 2000"
+   ],
+   "models": [
+    "WT",
+    "rd10"
+   ],
+   "release": [
+    "2015-07-22",
+    "2015-07-22"
+   ],
+   "runs": 9,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 9
+   },
+   "studies": [
+    "SRP040817"
+   ]
+  },
+  "PRJNA260574": {
+   "arms": {
+    "RhoKO|W4": 3
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "source_name": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "4 Weeks"
+    ],
+    "source_name": [
+     "RHO_KO_eye"
+    ],
+    "tissue": [
+     "eye"
+    ]
+   },
+   "biosamples": 3,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "genotype_variation",
+    "geo_accession",
+    "primary_search",
+    "run_file_create_date",
+    "strain_background_sam_s_dpl381"
+   ],
+   "experiments": 3,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 3,
+   "instruments": [
+    "Illumina Genome Analyzer IIx"
+   ],
+   "models": [
+    "RhoKO"
+   ],
+   "release": [
+    "2017-01-03",
+    "2017-01-03"
+   ],
+   "runs": 3,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 3
+   },
+   "studies": [
+    "SRP046698"
+   ]
+  },
+  "PRJNA294311": {
+   "arms": {
+    "Nr2e3|W11": 4,
+    "Nr2e3|W5": 2,
+    "WT|W11": 23,
+    "WT|W5": 2,
+    "unlabelled|W5": 2
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 2,
+    "cell_type": 6,
+    "source_name": 6,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "8 to 11 weeks",
+     "3 to 3.5 weeks"
+    ],
+    "cell_type": [
+     "rd7 rod photoreceptors",
+     "WT cone photoreceptors",
+     "WT rod photoreceptors",
+     "Nr2e3rd7/rd7 retina",
+     "Nrl-/-retina",
+     "WT retina"
+    ],
+    "source_name": [
+     "Rods from rd7 mouse retina",
+     "Cones from WT mouse retina",
+     "Rods from WT mouse retina",
+     "rd7 mouse retina",
+     "Nrl KO mouse retina",
+     "WT mouse retina"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "biosamples": 33,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "chip_antibody",
+    "genotype_variation",
+    "geo_accession",
+    "molecule_subtype",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc",
+    "strain_background_sam_s_dpl381"
+   ],
+   "experiments": 33,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 33,
+   "instruments": [
+    "Illumina HiSeq 2000",
+    "Illumina HiSeq 2500"
+   ],
+   "models": [
+    "Nr2e3",
+    "WT"
+   ],
+   "release": [
+    "2016-03-08",
+    "2016-03-08"
+   ],
+   "runs": 33,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "GENOMIC": 27,
+    "TRANSCRIPTOMIC": 6
+   },
+   "studies": [
+    "SRP063015"
+   ]
+  },
+  "PRJNA309186": {
+   "arms": {
+    "Aipl1|P50": 1,
+    "WT|P50": 1
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "dev_stage": 1,
+    "genotype": 2,
+    "strain": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "50 days"
+    ],
+    "dev_stage": [
+     "adult"
+    ],
+    "genotype": [
+     "Aipl1(-/-)",
+     "wild type"
+    ],
+    "strain": [
+     "C57BL/6J"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "biosamples": 2,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "disease",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 8,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina HiSeq 1500"
+   ],
+   "models": [
+    "Aipl1",
+    "WT"
+   ],
+   "release": [
+    "2017-07-29",
+    "2017-07-29"
+   ],
+   "runs": 8,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 8
+   },
+   "studies": [
+    "SRP068928"
+   ]
+  },
+  "PRJNA310040": {
+   "arms": {
+    "Aipl1|P50": 1,
+    "WT|P50": 1
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "dev_stage": 1,
+    "genotype": 2,
+    "strain": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "50 days"
+    ],
+    "dev_stage": [
+     "adult"
+    ],
+    "genotype": [
+     "wild type",
+     "Aipl1(-/-)"
+    ],
+    "strain": [
+     "C57BL/6J"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "biosamples": 2,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "disease",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 8,
+   "filetypes": [
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina HiSeq 1500"
+   ],
+   "models": [
+    "Aipl1",
+    "WT"
+   ],
+   "release": [
+    "2016-07-29",
+    "2016-07-29"
+   ],
+   "runs": 16,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 16
+   },
+   "studies": [
+    "SRP068974"
+   ]
+  },
+  "PRJNA335658": {
+   "arms": {
+    "RhoKO|unknown": 3,
+    "WT|unknown": 6
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "genotype": 2,
+    "source_name": 6,
+    "strain": 2,
+    "tissue": 2
+   },
+   "attributes": {
+    "genotype": [
+     "Rhodopsin Knockout",
+     "Wild Type"
+    ],
+    "source_name": [
+     "Eye tissue-RHO KO1",
+     "Eye tissue-RHO KO2",
+     "Retina tissue-WT3",
+     "Retina tissue-WT2",
+     "Eye tissue-RHO KO3",
+     "Retina tissue-WT1"
+    ],
+    "strain": [
+     "C57BL6/J RHO KO",
+     "C57BL6/J"
+    ],
+    "tissue": [
+     "Whole Eye",
+     "Retina"
+    ]
+   },
+   "biosamples": 9,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "geo_accession",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 9,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 9,
+   "instruments": [
+    "Illumina Genome Analyzer IIx"
+   ],
+   "models": [
+    "RhoKO",
+    "WT"
+   ],
+   "release": [
+    "2016-09-15",
+    "2016-09-15"
+   ],
+   "runs": 9,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 9
+   },
+   "studies": [
+    "SRP080001"
+   ]
+  },
+  "PRJNA343133": {
+   "arms": {
+    "WT|P4": 2,
+    "WT|P6": 2,
+    "rd1|P4": 2,
+    "rd1|P6": 2
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 2,
+    "dev_stage": 2,
+    "strain": 2,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "P6",
+     "P4"
+    ],
+    "dev_stage": [
+     "P6",
+     "P4"
+    ],
+    "strain": [
+     "C57Bl6 rd1",
+     "C57BL6"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "biosamples": 8,
+   "dropped_keys": [
+    "bases",
+    "breed",
+    "bytes",
+    "description",
+    "ecotype",
+    "isolate",
+    "organism",
+    "primary_search",
+    "run_file_create_date",
+    "sample_title",
+    "sex_calc"
+   ],
+   "experiments": 8,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "NextSeq 500"
+   ],
+   "models": [
+    "WT",
+    "rd1"
+   ],
+   "release": [
+    "2017-08-31",
+    "2017-08-31"
+   ],
+   "runs": 8,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 8
+   },
+   "studies": [
+    "SRP089973"
+   ]
+  },
+  "PRJNA371448": {
+   "arms": {
+    "WT|unknown": 3,
+    "rd10|unknown": 3
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "source_name": 2,
+    "strain": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "post natal day 30"
+    ],
+    "source_name": [
+     "wild type mouse retina at age postnatal day 30",
+     "rd10 mouse retina at age postnatal day 30"
+    ],
+    "strain": [
+     "C57Bl6/J"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "biosamples": 6,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "genotype_variation",
+    "geo_accession",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 6,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 6,
+   "instruments": [
+    "Illumina HiSeq 2500"
+   ],
+   "models": [
+    "WT",
+    "rd10"
+   ],
+   "release": [
+    "2017-05-29",
+    "2017-05-29"
+   ],
+   "runs": 6,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 6
+   },
+   "studies": [
+    "SRP098901"
+   ]
+  },
+  "PRJNA416250": {
+   "arms": {
+    "Mertk|P14": 15
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "source_name": 1,
+    "strain": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "P14"
+    ],
+    "source_name": [
+     "retinal pigmented epithelial cells"
+    ],
+    "strain": [
+     "mixed c57Bl/6J and B6; 129-Mertktm1Grl/J"
+    ],
+    "tissue": [
+     "retinal pigment epithelium"
+    ]
+   },
+   "biosamples": 15,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "genotype_variation",
+    "geo_accession",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 15,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 15,
+   "instruments": [
+    "Illumina HiSeq 2000"
+   ],
+   "models": [
+    "Mertk"
+   ],
+   "release": [
+    "2020-10-27",
+    "2020-10-27"
+   ],
+   "runs": 15,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 15
+   },
+   "studies": [
+    "SRP122884"
+   ]
+  },
+  "PRJNA417002": {
+   "arms": {
+    "Prpf31|M2": 9
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "dev_stage": 1,
+    "genotype": 2,
+    "replicate": 9,
+    "sample_type": 1,
+    "strain": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "2 months"
+    ],
+    "dev_stage": [
+     "adult"
+    ],
+    "genotype": [
+     "prpf31+/+",
+     "prpf31-/+"
+    ],
+    "replicate": [
+     "retina wt 4",
+     "retina wt 1",
+     "retina mut 2",
+     "retina mut 4",
+     "retina wt 3",
+     "retina mut 5",
+     "retina mut 1",
+     "retina wt 2",
+     "retina mut 3"
+    ],
+    "sample_type": [
+     "mRNA"
+    ],
+    "strain": [
+     "129SV"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "biosamples": 9,
+   "dropped_keys": [
+    "bases",
+    "birth_location",
+    "breed",
+    "bytes",
+    "collection_date",
+    "cultivar",
+    "disease",
+    "disease_stage",
+    "ecotype",
+    "health_state",
+    "isolate",
+    "phenotype",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 9,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina HiSeq 2000"
+   ],
+   "models": [
+    "Prpf31",
+    "WT"
+   ],
+   "release": [
+    "2018-11-08",
+    "2018-11-08"
+   ],
+   "runs": 9,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 9
+   },
+   "studies": [
+    "SRP124639"
+   ]
+  },
+  "PRJNA431826": {
+   "arms": {
+    "Rpgr|M12": 1
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "genotype": 1,
+    "sample_type": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "12 months"
+    ],
+    "genotype": [
+     "RPGR"
+    ],
+    "sample_type": [
+     "PCR product"
+    ],
+    "tissue": [
+     "retinal"
+    ]
+   },
+   "biosamples": 1,
+   "dropped_keys": [
+    "bases",
+    "breed",
+    "bytes",
+    "phenotype",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 9,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina MiSeq"
+   ],
+   "models": [
+    "Rpgr"
+   ],
+   "release": [
+    "2018-01-26",
+    "2018-01-26"
+   ],
+   "runs": 9,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "GENOMIC": 9
+   },
+   "studies": [
+    "SRP131541"
+   ]
+  },
+  "PRJNA558770": {
+   "arms": {
+    "light_damage|P60": 4,
+    "light_damage|unknown": 30,
+    "unlabelled|P60": 6,
+    "unlabelled|unknown": 28
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "condition": 5,
+    "genotype": 2,
+    "replicate": 2,
+    "source_name": 1,
+    "time": 12,
+    "tissue": 1
+   },
+   "attributes": {
+    "condition": [
+     "Light damage",
+     "NMDA treatment",
+     "Control for NMDA treatment",
+     "Control for light damage",
+     "Control"
+    ],
+    "genotype": [
+     "GlastCreERT2/Sun1-sGFP, CD1",
+     "GlastCreERT2/Sun1-sGFP CD1"
+    ],
+    "replicate": [
+     "Replicate 2",
+     "Replicate 1"
+    ],
+    "source_name": [
+     "Retina"
+    ],
+    "time": [
+     "36hr",
+     "16hr",
+     "3hr",
+     "6hr",
+     "4hr",
+     "P60",
+     "0hr",
+     "Adult",
+     "12hr",
+     "24hr",
+     "10hr",
+     "48hr"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "biosamples": 68,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "cell_population_of_facs_sorting",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 68,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 68,
+   "instruments": [
+    "NextSeq 500"
+   ],
+   "models": [
+    "light_damage"
+   ],
+   "release": [
+    "2019-09-30",
+    "2019-09-30"
+   ],
+   "runs": 68,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "GENOMIC": 20,
+    "TRANSCRIPTOMIC": 48
+   },
+   "studies": [
+    "SRP217505"
+   ]
+  },
+  "PRJNA594036": {
+   "arms": {},
+   "arms_treated": {
+    "rd1|unknown": 6
+   },
+   "attribute_values": {
+    "source_name": 2,
+    "time_point": 6,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "source_name": [
+     "TNXL-positive cones sorted from TSA-treated rd1TN-XL retinal explants cultured a",
+     "TNXL-positive cones sorted from untreated rd1TN-XL retinal explants cultured at "
+    ],
+    "time_point": [
+     "Explants cultured at PN19 and harvested at PN30",
+     "Explants cultured at PN19 and harvested at PN26",
+     "Explants cultured at PN19 and harvested at PN31",
+     "Explants cultured at PN19 and harvested at PN28",
+     "Explants cultured at PN19 and harvested at PN27",
+     "Explants cultured at PN19 and harvested at PN29"
+    ],
+    "tissue": [
+     "Purified cone photoreceptors"
+    ],
+    "treatment": [
+     "10 nM TSA",
+     "DMSO"
+    ]
+   },
+   "biosamples": 6,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "genotype_variation",
+    "geo_accession",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 6,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 6,
+   "instruments": [
+    "NextSeq 500"
+   ],
+   "models": [
+    "rd1"
+   ],
+   "release": [
+    "2020-11-05",
+    "2020-11-05"
+   ],
+   "runs": 6,
+   "single_cell": false,
+   "sorted": true,
+   "sources": {
+    "TRANSCRIPTOMIC": 6
+   },
+   "studies": [
+    "SRP235002"
+   ]
+  },
+  "PRJNA605144": {
+   "arms": {
+    "Bbs|unknown": 4,
+    "WT|unknown": 4
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "developmental_stage": 1,
+    "gender": 1,
+    "genotype": 2,
+    "source_name": 1,
+    "strain": 1
+   },
+   "attributes": {
+    "developmental_stage": [
+     "Post natal day 29 - Isolated RPE cells"
+    ],
+    "gender": [
+     "not provided"
+    ],
+    "genotype": [
+     "BBs8 knockout",
+     "wild type"
+    ],
+    "source_name": [
+     "Retinal Pigment Epithelial Cells (Isolated)"
+    ],
+    "strain": [
+     "C57BL/6"
+    ]
+   },
+   "biosamples": 8,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "geo_accession",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 8,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 8,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "Bbs",
+    "WT"
+   ],
+   "release": [
+    "2021-03-10",
+    "2021-03-10"
+   ],
+   "runs": 8,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 8
+   },
+   "studies": [
+    "SRP247589"
+   ]
+  },
+  "PRJNA605145": {
+   "arms": {
+    "Bbs|unknown": 4,
+    "WT|unknown": 4
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "developmental_stage": 1,
+    "genotype": 2,
+    "source_name": 1,
+    "strain": 1
+   },
+   "attributes": {
+    "developmental_stage": [
+     "Post natal day 11 - RPE Eye Cups"
+    ],
+    "genotype": [
+     "wild type",
+     "BBs8 knockout"
+    ],
+    "source_name": [
+     "Retinal Pigment Epithelial (Eye Cups)"
+    ],
+    "strain": [
+     "C57BL/6"
+    ]
+   },
+   "biosamples": 8,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "geo_accession",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 8,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 8,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "Bbs",
+    "WT"
+   ],
+   "release": [
+    "2021-03-10",
+    "2021-03-10"
+   ],
+   "runs": 8,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 8
+   },
+   "studies": [
+    "SRP247588"
+   ]
+  },
+  "PRJNA607723": {
+   "arms": {},
+   "arms_treated": {
+    "rd1|P30": 18
+   },
+   "attribute_values": {
+    "age": 1,
+    "cell_type": 2,
+    "source_name": 2,
+    "strain": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "age": [
+     "postnatal day 30"
+    ],
+    "cell_type": [
+     "Retinal non-microglia cells",
+     "Retinal microglia"
+    ],
+    "source_name": [
+     "Retinal non-microglia cells",
+     "Retinal microglia"
+    ],
+    "strain": [
+     "rd1 (FVB)"
+    ],
+    "treatment": [
+     "AAV8-GFP",
+     "AAV8-GFP + AAV8-TGFB1"
+    ]
+   },
+   "biosamples": 18,
+   "dropped_keys": [
+    "assemblyname",
+    "bases",
+    "bytes",
+    "geo_accession",
+    "intentional_duplicate",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 18,
+   "filetypes": [
+    "bam",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 18,
+   "instruments": [
+    "NextSeq 500"
+   ],
+   "models": [
+    "rd1"
+   ],
+   "release": [
+    "2020-02-22",
+    "2020-02-22"
+   ],
+   "runs": 18,
+   "single_cell": false,
+   "sorted": true,
+   "sources": {
+    "TRANSCRIPTOMIC": 18
+   },
+   "studies": [
+    "SRP250110"
+   ]
+  },
+  "PRJNA639510": {
+   "arms": {
+    "P23H|P30": 7,
+    "WT|P30": 7
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "genotype": 2,
+    "source_name": 1
+   },
+   "attributes": {
+    "age": [
+     "Postnatal day 30"
+    ],
+    "genotype": [
+     "RhoWT (wild-type)",
+     "RhoP23H/WT (mutant)"
+    ],
+    "source_name": [
+     "Whole retina"
+    ]
+   },
+   "biosamples": 14,
+   "dropped_keys": [
+    "assemblyname",
+    "background_strain_sam_s_dpl78",
+    "bases",
+    "bytes",
+    "geo_accession",
+    "intentional_duplicate",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 14,
+   "filetypes": [
+    "bam",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 14,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "P23H",
+    "WT"
+   ],
+   "release": [
+    "2020-06-16",
+    "2020-06-16"
+   ],
+   "runs": 14,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 14
+   },
+   "studies": [
+    "SRP267349"
+   ]
+  },
+  "PRJNA641357": {
+   "arms": {
+    "P23H|unknown": 5,
+    "WT|unknown": 2
+   },
+   "arms_treated": {
+    "P23H|unknown": 16
+   },
+   "attribute_values": {
+    "age": 1,
+    "source_name": 5,
+    "strain": 2,
+    "tissue": 1,
+    "treatment": 4
+   },
+   "attributes": {
+    "age": [
+     "post natal day 90"
+    ],
+    "source_name": [
+     "Saline Injected",
+     "Un-injected P23H+/-",
+     "Human gRHO",
+     "Mouse gRhO",
+     "Wild Type C57B"
+    ],
+    "strain": [
+     "P23H+/- KI",
+     "C57B"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "treated with saline",
+     "untreated",
+     "treated with human rhodopsin gene",
+     "treated with mouse rhodopsin gene"
+    ]
+   },
+   "biosamples": 23,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "geo_accession",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 23,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 23,
+   "instruments": [
+    "Illumina HiSeq 4000"
+   ],
+   "models": [
+    "P23H",
+    "WT"
+   ],
+   "release": [
+    "2020-06-24",
+    "2020-06-24"
+   ],
+   "runs": 23,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 23
+   },
+   "studies": [
+    "SRP268467"
+   ]
+  },
+  "PRJNA658272": {
+   "arms": {
+    "P23H|P90": 4,
+    "unlabelled|P90": 3
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "source_name": 2,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "Postnatal day 90"
+    ],
+    "source_name": [
+     "RhoWT_whole retina",
+     "RhoP23H/WT_whole retina"
+    ],
+    "tissue": [
+     "Whole retina"
+    ]
+   },
+   "biosamples": 7,
+   "dropped_keys": [
+    "assemblyname",
+    "bases",
+    "bytes",
+    "genotype_variation",
+    "geo_accession",
+    "intentional_duplicate",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc",
+    "strain_background_sam_s_dpl381"
+   ],
+   "experiments": 7,
+   "filetypes": [
+    "bam",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 7,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "P23H",
+    "WT"
+   ],
+   "release": [
+    "2020-08-21",
+    "2020-08-21"
+   ],
+   "runs": 7,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 7
+   },
+   "studies": [
+    "SRP278188"
+   ]
+  },
+  "PRJNA675586": {
+   "arms": {},
+   "arms_treated": {
+    "rd1|P20": 14,
+    "rd1|P40": 18
+   },
+   "attribute_values": {
+    "age": 2,
+    "cell_type": 1,
+    "source_name": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "age": [
+     "p40",
+     "p20"
+    ],
+    "cell_type": [
+     "retinal pigment epithelial cells (RPE)"
+    ],
+    "source_name": [
+     "rd1 RPE cells"
+    ],
+    "treatment": [
+     "NRF2_CTL",
+     "NRF2"
+    ]
+   },
+   "biosamples": 32,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "geo_accession",
+    "individual",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 32,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 32,
+   "instruments": [
+    "Illumina HiSeq 2000"
+   ],
+   "models": [
+    "rd1"
+   ],
+   "release": [
+    "2021-04-29",
+    "2021-04-29"
+   ],
+   "runs": 64,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 64
+   },
+   "studies": [
+    "SRP291724"
+   ]
+  },
+  "PRJNA675587": {
+   "arms": {},
+   "arms_treated": {
+    "rd1|P20": 14
+   },
+   "attribute_values": {
+    "age": 1,
+    "cell_type": 1,
+    "source_name": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "age": [
+     "p20"
+    ],
+    "cell_type": [
+     "retinal pigment epithelial cells (RPE)"
+    ],
+    "source_name": [
+     "rd1 RPE cells"
+    ],
+    "treatment": [
+     "NRF2_CTL",
+     "NRF2"
+    ]
+   },
+   "biosamples": 14,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "geo_accession",
+    "individual",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 14,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 14,
+   "instruments": [
+    "Illumina HiSeq 2000"
+   ],
+   "models": [
+    "rd1"
+   ],
+   "release": [
+    "2021-04-29",
+    "2021-04-29"
+   ],
+   "runs": 28,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 28
+   },
+   "studies": [
+    "SRP291725"
+   ]
+  },
+  "PRJNA675588": {
+   "arms": {},
+   "arms_treated": {
+    "rd1|P40": 15
+   },
+   "attribute_values": {
+    "age": 1,
+    "cell_type": 1,
+    "source_name": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "age": [
+     "p40"
+    ],
+    "cell_type": [
+     "retinal pigment epithelial cells (RPE)"
+    ],
+    "source_name": [
+     "rd1 RPE cells"
+    ],
+    "treatment": [
+     "NRF2_CTL",
+     "NRF2"
+    ]
+   },
+   "biosamples": 15,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "geo_accession",
+    "individual",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 15,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 15,
+   "instruments": [
+    "Illumina HiSeq 2000"
+   ],
+   "models": [
+    "rd1"
+   ],
+   "release": [
+    "2021-04-29",
+    "2021-04-29"
+   ],
+   "runs": 30,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 30
+   },
+   "studies": [
+    "SRP291726"
+   ]
+  },
+  "PRJNA678960": {
+   "arms": {},
+   "arms_treated": {
+    "RhoKO|unknown": 8,
+    "rd1|unknown": 9
+   },
+   "attribute_values": {
+    "age": 2,
+    "cell_type": 1,
+    "source_name": 4,
+    "treatment": 2
+   },
+   "attributes": {
+    "age": [
+     "post natal day 21",
+     "post natal day 90"
+    ],
+    "cell_type": [
+     "retinal cones"
+    ],
+    "source_name": [
+     "P21 rd1 Txnip cones",
+     "P90 Rho-/- control cones",
+     "P21 rd1 control cones",
+     "P90 Rho-/- Txnip cones"
+    ],
+    "treatment": [
+     "Txnip",
+     "Control"
+    ]
+   },
+   "biosamples": 17,
+   "dropped_keys": [
+    "assemblyname",
+    "bases",
+    "bytes",
+    "geo_accession",
+    "intentional_duplicate",
+    "labeling",
+    "primary_search",
+    "run_file_create_date",
+    "strain_genotype"
+   ],
+   "experiments": 17,
+   "filetypes": [
+    "bam",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 17,
+   "instruments": [
+    "NextSeq 500"
+   ],
+   "models": [
+    "RhoKO",
+    "rd1"
+   ],
+   "release": [
+    "2021-01-21",
+    "2021-01-21"
+   ],
+   "runs": 17,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 17
+   },
+   "studies": [
+    "SRP292909"
+   ]
+  },
+  "PRJNA716982": {
+   "arms": {},
+   "arms_treated": {
+    "rd10|unknown": 6,
+    "unlabelled|unknown": 5
+   },
+   "attribute_values": {
+    "source_name": 4,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "source_name": [
+     "rd10 B6.CXB1-Pde6brd10/Jrd10+ GSK2879552",
+     "controls C57Bl/6J",
+     "C57Bl/6J + GSK2879552",
+     "rd10 B6.CXB1-Pde6brd10/Jrd10"
+    ],
+    "tissue": [
+     "retina at PN24"
+    ],
+    "treatment": [
+     "GSK daily ip injection from PN9 till PN24",
+     "saline daily ip injection from PN9 till PN24"
+    ]
+   },
+   "biosamples": 11,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "genotype_variation",
+    "geo_accession",
+    "primary_search",
+    "run_file_create_date",
+    "strain_background_sam_s_dpl381"
+   ],
+   "experiments": 11,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 11,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "rd10"
+   ],
+   "release": [
+    "2021-08-12",
+    "2021-08-12"
+   ],
+   "runs": 11,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 11
+   },
+   "studies": [
+    "SRP311963"
+   ]
+  },
+  "PRJNA741503": {
+   "arms": {
+    "WT|P13": 1,
+    "WT|P23": 1,
+    "WT|P29": 1,
+    "rd10|P23": 3,
+    "rd1|P13": 3,
+    "unlabelled|P29": 3
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 3,
+    "source_name": 4,
+    "strain": 3
+   },
+   "attributes": {
+    "age": [
+     "Postnatal day 29",
+     "Postnatal day 13",
+     "Postnatal day 23"
+    ],
+    "source_name": [
+     "Retina Prphrd2",
+     "Retina WT",
+     "Retina Pde6brd10",
+     "Retina Pde6brd1"
+    ],
+    "strain": [
+     "Peripherin (PRPH) / C57BL6/J",
+     "Wide type / PDE6B",
+     "PDE6B"
+    ]
+   },
+   "biosamples": 12,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "geo_accession",
+    "primary_search",
+    "run_file_create_date",
+    "tag"
+   ],
+   "experiments": 12,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 12,
+   "instruments": [
+    "Illumina HiSeq 4000"
+   ],
+   "models": [
+    "WT",
+    "rd1",
+    "rd10"
+   ],
+   "release": [
+    "2021-06-27",
+    "2021-06-27"
+   ],
+   "runs": 12,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 12
+   },
+   "studies": [
+    "SRP325646"
+   ]
+  },
+  "PRJNA759217": {
+   "arms": {
+    "WT|unknown": 15,
+    "rd1|unknown": 13
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "genotype": 2,
+    "replicate": 5,
+    "source_name": 1
+   },
+   "attributes": {
+    "genotype": [
+     "wild-type",
+     "rd1"
+    ],
+    "replicate": [
+     "2",
+     "1",
+     "3",
+     "5",
+     "4"
+    ],
+    "source_name": [
+     "flow-sorted Nrl-GFP positive cells from retina"
+    ]
+   },
+   "biosamples": 28,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "geo_accession",
+    "post_natal_age",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 28,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 28,
+   "instruments": [
+    "Illumina HiSeq 2500"
+   ],
+   "models": [
+    "WT",
+    "rd1"
+   ],
+   "release": [
+    "2022-02-02",
+    "2022-02-02"
+   ],
+   "runs": 28,
+   "single_cell": false,
+   "sorted": true,
+   "sources": {
+    "TRANSCRIPTOMIC": 28
+   },
+   "studies": [
+    "SRP334999"
+   ]
+  },
+  "PRJNA759613": {
+   "arms": {
+    "WT|P21": 2,
+    "rd10|P21": 2
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "genotype": 2,
+    "source_name": 1,
+    "strain": 2,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "Postnatal day 21"
+    ],
+    "genotype": [
+     "wild type",
+     "rd10"
+    ],
+    "source_name": [
+     "Retina"
+    ],
+    "strain": [
+     "C57BL/6",
+     "Pde6b(rd10/rd10)"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "biosamples": 4,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "geo_accession",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 4,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 4,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "WT",
+    "rd10"
+   ],
+   "release": [
+    "2022-04-14",
+    "2022-04-14"
+   ],
+   "runs": 8,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 8
+   },
+   "studies": [
+    "SRP335230"
+   ]
+  },
+  "PRJNA769116": {
+   "arms": {
+    "Rpe65|W14": 6
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "dev_stage": 1,
+    "strain": 1,
+    "tissue": 3
+   },
+   "attributes": {
+    "age": [
+     "14w"
+    ],
+    "dev_stage": [
+     "adulthood"
+    ],
+    "strain": [
+     "B6(A)-Rpe65<rd12>/J"
+    ],
+    "tissue": [
+     "Retina + pMSCs",
+     "Retina + RPCs",
+     "Retina"
+    ]
+   },
+   "biosamples": 6,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "isolate",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 6,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "Rpe65"
+   ],
+   "release": [
+    "2022-03-22",
+    "2022-03-22"
+   ],
+   "runs": 6,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 6
+   },
+   "studies": [
+    "SRP340293"
+   ]
+  },
+  "PRJNA781828": {
+   "arms": {},
+   "arms_treated": {
+    "NaIO3|W8": 5,
+    "unlabelled|W8": 5
+   },
+   "attribute_values": {
+    "age": 1,
+    "replicate": 5,
+    "strain": 1,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "age": [
+     "8 weeks"
+    ],
+    "replicate": [
+     "biological replicate 1",
+     "biological replicate 5",
+     "biological replicate 2",
+     "biological replicate 4",
+     "biological replicate 3"
+    ],
+    "strain": [
+     "C57BL/6J"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "35-mg/kg NaIO3",
+     "Control"
+    ]
+   },
+   "biosamples": 10,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 10,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina HiSeq 2500"
+   ],
+   "models": [
+    "NaIO3"
+   ],
+   "release": [
+    "2021-11-24",
+    "2021-11-24"
+   ],
+   "runs": 10,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 10
+   },
+   "studies": [
+    "SRP346887"
+   ]
+  },
+  "PRJNA784338": {
+   "arms": {
+    "rd10|P120": 2
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "dev_stage": 1,
+    "strain": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "p120"
+    ],
+    "dev_stage": [
+     "not applicable"
+    ],
+    "strain": [
+     "Pde6brd10"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "biosamples": 2,
+   "dropped_keys": [
+    "bases",
+    "breed",
+    "bytes",
+    "cell_line",
+    "cultivar",
+    "ecotype",
+    "id",
+    "isolate",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 2,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "WT",
+    "rd10"
+   ],
+   "release": [
+    "2023-02-27",
+    "2023-02-27"
+   ],
+   "runs": 2,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "GENOMIC": 2
+   },
+   "studies": [
+    "SRP348471"
+   ]
+  },
+  "PRJNA792269": {
+   "arms": {
+    "Mertk|P4": 6,
+    "Mertk|P7": 6,
+    "unlabelled|P4": 3
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 2,
+    "genotype": 4,
+    "source_name": 1,
+    "strain": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "postnatal day 7",
+     "postnatal day 4"
+    ],
+    "genotype": [
+     "Mertk +/+ Axl +/+",
+     "Mertk -/- Axl -/-",
+     "Mertk -/-",
+     "Axl -/-"
+    ],
+    "source_name": [
+     "Retinal microglia"
+    ],
+    "strain": [
+     "C57BL/6"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "biosamples": 15,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 15,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 15,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "Mertk",
+    "WT"
+   ],
+   "release": [
+    "2022-04-27",
+    "2022-04-27"
+   ],
+   "runs": 15,
+   "single_cell": false,
+   "sorted": true,
+   "sources": {
+    "TRANSCRIPTOMIC": 15
+   },
+   "studies": [
+    "SRP352451"
+   ]
+  },
+  "PRJNA802562": {
+   "arms": {
+    "P23H|P60": 1,
+    "WT|P60": 2,
+    "WT|unknown": 1
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 2,
+    "cell_type": 1,
+    "genotype": 2,
+    "source_name": 1,
+    "strain": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "post natal 60 days",
+     "post natal 2 years"
+    ],
+    "cell_type": [
+     "retinal immune cells"
+    ],
+    "genotype": [
+     "WT",
+     "Rho-P23H/+"
+    ],
+    "source_name": [
+     "retina"
+    ],
+    "strain": [
+     "C57BL/6"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "biosamples": 4,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 4,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 4,
+   "instruments": [
+    "NextSeq 500"
+   ],
+   "models": [
+    "P23H",
+    "WT"
+   ],
+   "release": [
+    "2024-01-07",
+    "2024-01-07"
+   ],
+   "runs": 8,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 8
+   },
+   "studies": [
+    "SRP357716"
+   ]
+  },
+  "PRJNA817253": {
+   "arms": {},
+   "arms_treated": {
+    "P23H|unknown": 7
+   },
+   "attribute_values": {
+    "age": 1,
+    "genotype": 1,
+    "source_name": 1,
+    "strain": 1,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "age": [
+     "post natal day 49"
+    ],
+    "genotype": [
+     "RhoP23H/+"
+    ],
+    "source_name": [
+     "Retina"
+    ],
+    "strain": [
+     "B6.129S6(Cg)-Rhotm1.1Kpal/J"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "sgLacZ",
+     "sgRho-3xsgOpn1mw"
+    ]
+   },
+   "biosamples": 7,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 7,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 7,
+   "instruments": [
+    "Illumina HiSeq 4000"
+   ],
+   "models": [
+    "P23H"
+   ],
+   "release": [
+    "2023-09-06",
+    "2023-09-06"
+   ],
+   "runs": 7,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 7
+   },
+   "studies": [
+    "SRP364710"
+   ]
+  },
+  "PRJNA825553": {
+   "arms": {},
+   "arms_treated": {
+    "rd10|unknown": 6,
+    "unlabelled|unknown": 3
+   },
+   "attribute_values": {
+    "genotype": 2,
+    "source_name": 1,
+    "tissue": 1,
+    "treatment": 3
+   },
+   "attributes": {
+    "genotype": [
+     "rd10 mouse",
+     "C57 BL/6J mouse"
+    ],
+    "source_name": [
+     "retina"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "NS-treated",
+     "non-treated",
+     "MSC-EVs (Exo)-treated"
+    ]
+   },
+   "biosamples": 9,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 9,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 9,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "rd10"
+   ],
+   "release": [
+    "2022-04-16",
+    "2022-04-16"
+   ],
+   "runs": 9,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 9
+   },
+   "studies": [
+    "SRP369587"
+   ]
+  },
+  "PRJNA883604": {
+   "arms": {},
+   "arms_treated": {
+    "Mertk|unknown": 3,
+    "unlabelled|unknown": 15
+   },
+   "attribute_values": {
+    "cell_type": 1,
+    "genotype": 5,
+    "source_name": 1,
+    "tissue": 1,
+    "treatment": 1
+   },
+   "attributes": {
+    "cell_type": [
+     "epithelial"
+    ],
+    "genotype": [
+     "WT129",
+     "Tyro3-/-V1",
+     "Itgb5-/-",
+     "Mertk-/-V2Tyro3-/-V2",
+     "C57BL/6J"
+    ],
+    "source_name": [
+     "retinal pigment epithelium (RPE)"
+    ],
+    "tissue": [
+     "retinal pigment epithelium (RPE)"
+    ],
+    "treatment": [
+     "none, direct ex-vivo use"
+    ]
+   },
+   "biosamples": 18,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 18,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 18,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "Mertk"
+   ],
+   "release": [
+    "2023-01-20",
+    "2023-01-20"
+   ],
+   "runs": 18,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 18
+   },
+   "studies": [
+    "SRP399196"
+   ]
+  },
+  "PRJNA884754": {
+   "arms": {
+    "rd10|unknown": 6,
+    "unlabelled|unknown": 1
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "dev_stage": 1,
+    "strain": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "not provided"
+    ],
+    "dev_stage": [
+     "not provided"
+    ],
+    "strain": [
+     "not provided"
+    ],
+    "tissue": [
+     "eye"
+    ]
+   },
+   "biosamples": 7,
+   "dropped_keys": [
+    "bases",
+    "breed",
+    "bytes",
+    "cultivar",
+    "ecotype",
+    "isolate",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc",
+    "stud_book_number"
+   ],
+   "experiments": 7,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "HiSeq X Ten"
+   ],
+   "models": [
+    "rd10"
+   ],
+   "release": [
+    "2022-09-28",
+    "2023-03-13"
+   ],
+   "runs": 7,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 7
+   },
+   "studies": [
+    "SRP399907"
+   ]
+  },
+  "PRJNA892591": {
+   "arms": {},
+   "arms_treated": {
+    "Prph2|unknown": 6,
+    "WT|unknown": 3
+   },
+   "attribute_values": {
+    "genotype": 2,
+    "source_name": 1,
+    "tissue": 1,
+    "treatment": 3
+   },
+   "attributes": {
+    "genotype": [
+     "Rds",
+     "Wild type"
+    ],
+    "source_name": [
+     "retina"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "Subretinal injection of LV-CNTF",
+     "missing",
+     "Subretinal injection of LV-IG"
+    ]
+   },
+   "biosamples": 9,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 9,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 9,
+   "instruments": [
+    "Illumina HiSeq 4000"
+   ],
+   "models": [
+    "Prph2",
+    "WT"
+   ],
+   "release": [
+    "2022-10-25",
+    "2022-10-25"
+   ],
+   "runs": 9,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 9
+   },
+   "studies": [
+    "SRP403682"
+   ]
+  },
+  "PRJNA901526": {
+   "arms": {
+    "P23H|P20": 1
+   },
+   "arms_treated": {},
+   "attribute_values": {
+    "age": 1,
+    "strain": 1,
+    "tissue": 1
+   },
+   "attributes": {
+    "age": [
+     "P20"
+    ],
+    "strain": [
+     "mouse with Rho P23H+/-"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "biosamples": 1,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "isolate",
+    "primary_search",
+    "run_file_create_date",
+    "sex_calc"
+   ],
+   "experiments": 1,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 0,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "P23H"
+   ],
+   "release": [
+    "2023-12-09",
+    "2023-12-09"
+   ],
+   "runs": 1,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "GENOMIC": 1
+   },
+   "studies": [
+    "SRP407954"
+   ]
+  },
+  "PRJNA983249": {
+   "arms": {},
+   "arms_treated": {
+    "WT|W8": 1,
+    "rd10|W8": 2
+   },
+   "attribute_values": {
+    "age": 1,
+    "agent": 2,
+    "genotype": 2,
+    "source_name": 1,
+    "strain": 1
+   },
+   "attributes": {
+    "age": [
+     "8 weeks"
+    ],
+    "agent": [
+     "Tamsulosin+metoprolol+bromocriptine",
+     "Vehicle"
+    ],
+    "genotype": [
+     "Rd10",
+     "wildtype"
+    ],
+    "source_name": [
+     "retina"
+    ],
+    "strain": [
+     "C57BL/6J"
+    ]
+   },
+   "biosamples": 3,
+   "dropped_keys": [
+    "assemblyname",
+    "bases",
+    "bytes",
+    "collection_date",
+    "intentional_duplicate",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 3,
+   "filetypes": [
+    "TenX",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 3,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "WT",
+    "rd10"
+   ],
+   "release": [
+    "2024-06-06",
+    "2024-06-06"
+   ],
+   "runs": 3,
+   "single_cell": true,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC SINGLE CELL": 3
+   },
+   "studies": [
+    "SRP443150"
+   ]
+  },
+  "PRJNA998380": {
+   "arms": {},
+   "arms_treated": {
+    "Rpe65|unknown": 9,
+    "WT|unknown": 4
+   },
+   "attribute_values": {
+    "cell_type": 2,
+    "condition": 3,
+    "genotype": 2,
+    "source_name": 1,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "cell_type": [
+     "LCA disease",
+     "Healthy"
+    ],
+    "condition": [
+     "Rpe65-/- TMB",
+     "Wild-type",
+     "Rpe65-/- vehicle"
+    ],
+    "genotype": [
+     "Rpe65-/- (C57BL/6J background)",
+     "C57BL/6J"
+    ],
+    "source_name": [
+     "Retina"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "TMB diet",
+     "Vehicle/base diet"
+    ]
+   },
+   "biosamples": 13,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "cell_line",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 13,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 13,
+   "instruments": [
+    "Illumina NovaSeq 6000"
+   ],
+   "models": [
+    "Rpe65",
+    "WT"
+   ],
+   "release": [
+    "2024-06-06",
+    "2024-06-06"
+   ],
+   "runs": 13,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 13
+   },
+   "studies": [
+    "SRP451417"
+   ]
+  },
+  "PRJNA998385": {
+   "arms": {},
+   "arms_treated": {
+    "WT|unknown": 4,
+    "rd10|unknown": 20
+   },
+   "attribute_values": {
+    "cell_type": 3,
+    "condition": 4,
+    "genotype": 2,
+    "source_name": 1,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "cell_type": [
+     "Strong disease",
+     "Mild disease",
+     "Healthy"
+    ],
+    "condition": [
+     "Rd10 TMB, DR P0-P29 vivarium P29-P36",
+     "Rd10 vehicle, DR P0-P29 vivarium P29-P36",
+     "Rd10, dark-reared, P30",
+     "Wild-type"
+    ],
+    "genotype": [
+     "Rd10 (C57BL/6J background)",
+     "C57BL/6J"
+    ],
+    "source_name": [
+     "Retina"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "Tamsulosin+metoprolol+bromocriptine diet",
+     "Vehicle/base diet"
+    ]
+   },
+   "biosamples": 24,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "cell_line",
+    "collection_date",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 24,
+   "filetypes": [
+    "fastq",
+    "run.zq",
+    "sra"
+   ],
+   "gsm": 24,
+   "instruments": [
+    "Illumina HiSeq 2500"
+   ],
+   "models": [
+    "WT",
+    "rd10"
+   ],
+   "release": [
+    "2024-06-06",
+    "2024-06-06"
+   ],
+   "runs": 48,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 48
+   },
+   "studies": [
+    "SRP451345"
+   ]
+  },
+  "PRJNA999329": {
+   "arms": {
+    "WT|P1": 5,
+    "WT|unknown": 10
+   },
+   "arms_treated": {
+    "Crb1|P1": 10,
+    "Crb1|unknown": 23
+   },
+   "attribute_values": {
+    "cell_type": 1,
+    "developmental_stage": 3,
+    "genotype": 3,
+    "source_name": 1,
+    "tissue": 1,
+    "treatment": 2
+   },
+   "attributes": {
+    "cell_type": [
+     "retinal cells"
+    ],
+    "developmental_stage": [
+     "E15.5",
+     "E17.5",
+     "P1"
+    ],
+    "genotype": [
+     "Crb1 knockout",
+     "wild type",
+     "Crb1Crb2 double KO"
+    ],
+    "source_name": [
+     "neuro retina"
+    ],
+    "tissue": [
+     "neuro retina"
+    ],
+    "treatment": [
+     "Crb1(-/-),Snca (-/-),Mmrn1 (-/-),Abcd4+++",
+     "Crb1(-/-),mosaicCrb2(-/-), Snca (-/-),Mmrn1 (-/-),Abcd4+++"
+    ]
+   },
+   "biosamples": 48,
+   "dropped_keys": [
+    "bases",
+    "bytes",
+    "collection_date",
+    "genetic_background",
+    "primary_search",
+    "run_file_create_date"
+   ],
+   "experiments": 48,
+   "filetypes": [
+    "fastq",
+    "sra"
+   ],
+   "gsm": 48,
+   "instruments": [
+    "AB 5500 Genetic Analyzer"
+   ],
+   "models": [
+    "Crb1",
+    "WT"
+   ],
+   "release": [
+    "2023-08-01",
+    "2023-08-01"
+   ],
+   "runs": 356,
+   "single_cell": false,
+   "sorted": false,
+   "sources": {
+    "TRANSCRIPTOMIC": 356
+   },
+   "studies": [
+    "SRP451842"
+   ]
+  }
+ },
+ "single_cell_without_a_degeneration_label": [
+  [
+   "",
+   36,
+   "2026-09-29"
+  ],
+  [
+   "PRJDB19421",
+   2,
+   "2025-05-17"
+  ],
+  [
+   "PRJDB19438",
+   1,
+   "2025-05-18"
+  ],
+  [
+   "PRJDB19493",
+   2,
+   "2025-05-18"
+  ],
+  [
+   "PRJDB19494",
+   2,
+   "2025-05-18"
+  ],
+  [
+   "PRJDB19495",
+   2,
+   "2025-05-17"
+  ],
+  [
+   "PRJDB19496",
+   2,
+   "2025-05-17"
+  ],
+  [
+   "PRJDB19498",
+   2,
+   "2026-02-28"
+  ],
+  [
+   "PRJDB36142",
+   1,
+   "2025-11-17"
+  ],
+  [
+   "PRJDB36143",
+   1,
+   "2025-11-17"
+  ],
+  [
+   "PRJDB36315",
+   2,
+   "2025-11-17"
+  ],
+  [
+   "PRJDB40589",
+   3,
+   "2026-03-30"
+  ],
+  [
+   "PRJDB41450",
+   3,
+   "2026-05-01"
+  ],
+  [
+   "PRJDB43500",
+   2,
+   "2026-09-25"
+  ],
+  [
+   "PRJEB102296",
+   4,
+   "2026-02-20"
+  ],
+  [
+   "PRJEB38302",
+   2,
+   "2020-05-24"
+  ],
+  [
+   "PRJEB39543",
+   14,
+   "2021-07-01"
+  ],
+  [
+   "PRJEB52990",
+   6,
+   "2023-09-27"
+  ],
+  [
+   "PRJEB78521",
+   12,
+   "2025-11-23"
+  ],
+  [
+   "PRJNA1000634",
+   5,
+   "2024-04-09"
+  ],
+  [
+   "PRJNA1001664",
+   8,
+   "2024-02-28"
+  ],
+  [
+   "PRJNA1002454",
+   8,
+   "2024-07-02"
+  ],
+  [
+   "PRJNA1003125",
+   2,
+   "2023-11-02"
+  ],
+  [
+   "PRJNA1007621",
+   7,
+   "2023-10-01"
+  ],
+  [
+   "PRJNA1009136",
+   3,
+   "2024-08-29"
+  ],
+  [
+   "PRJNA1010790",
+   2,
+   "2024-08-03"
+  ],
+  [
+   "PRJNA1013575",
+   12,
+   "2024-04-19"
+  ],
+  [
+   "PRJNA1015665",
+   2,
+   "2024-12-03"
+  ],
+  [
+   "PRJNA1016358",
+   4,
+   "2024-01-01"
+  ],
+  [
+   "PRJNA1018454",
+   22,
+   "2024-02-15"
+  ],
+  [
+   "PRJNA1020105",
+   6,
+   "2024-10-01"
+  ],
+  [
+   "PRJNA1026146",
+   4,
+   "2023-12-30"
+  ],
+  [
+   "PRJNA1026993",
+   2,
+   "2025-03-03"
+  ],
+  [
+   "PRJNA1028971",
+   4,
+   "2024-06-06"
+  ],
+  [
+   "PRJNA1033654",
+   2,
+   "2023-11-03"
+  ],
+  [
+   "PRJNA1033690",
+   6,
+   "2024-06-12"
+  ],
+  [
+   "PRJNA1039519",
+   3,
+   "2024-06-26"
+  ],
+  [
+   "PRJNA1044446",
+   2,
+   "2023-12-26"
+  ],
+  [
+   "PRJNA1046136",
+   4,
+   "2023-12-26"
+  ],
+  [
+   "PRJNA1046563",
+   1,
+   "2023-11-29"
+  ],
+  [
+   "PRJNA1048937",
+   6,
+   "2024-01-10"
+  ],
+  [
+   "PRJNA1055109",
+   2,
+   "2024-04-10"
+  ],
+  [
+   "PRJNA1061469",
+   2,
+   "2024-09-07"
+  ],
+  [
+   "PRJNA1062840",
+   12,
+   "2025-01-01"
+  ],
+  [
+   "PRJNA1062844",
+   3,
+   "2024-05-16"
+  ],
+  [
+   "PRJNA1070964",
+   4,
+   "2024-04-17"
+  ],
+  [
+   "PRJNA1071096",
+   11,
+   "2024-06-12"
+  ],
+  [
+   "PRJNA1071483",
+   244,
+   "2024-07-05"
+  ],
+  [
+   "PRJNA1075146",
+   4,
+   "2024-11-04"
+  ],
+  [
+   "PRJNA1079322",
+   8,
+   "2025-02-20"
+  ],
+  [
+   "PRJNA1084724",
+   8,
+   "2024-08-28"
+  ],
+  [
+   "PRJNA1101555",
+   2,
+   "2024-10-16"
+  ],
+  [
+   "PRJNA1103333",
+   1,
+   "2024-04-27"
+  ],
+  [
+   "PRJNA1103805",
+   31,
+   "2025-12-01"
+  ],
+  [
+   "PRJNA1103951",
+   4,
+   "2024-06-01"
+  ],
+  [
+   "PRJNA1106854",
+   2,
+   "2025-07-31"
+  ],
+  [
+   "PRJNA1107131",
+   2,
+   "2025-09-02"
+  ],
+  [
+   "PRJNA1117415",
+   7,
+   "2024-12-13"
+  ],
+  [
+   "PRJNA1121243",
+   2,
+   "2025-02-13"
+  ],
+  [
+   "PRJNA1122597",
+   2,
+   "2025-01-01"
+  ],
+  [
+   "PRJNA1122598",
+   2,
+   "2025-01-01"
+  ],
+  [
+   "PRJNA1122599",
+   2,
+   "2025-01-01"
+  ],
+  [
+   "PRJNA1130033",
+   4,
+   "2024-07-04"
+  ],
+  [
+   "PRJNA1130615",
+   4,
+   "2024-12-31"
+  ],
+  [
+   "PRJNA1134259",
+   2,
+   "2024-09-05"
+  ],
+  [
+   "PRJNA1138553",
+   1,
+   "2026-04-01"
+  ],
+  [
+   "PRJNA1150598",
+   4,
+   "2026-02-08"
+  ],
+  [
+   "PRJNA1159291",
+   4,
+   "2025-01-15"
+  ],
+  [
+   "PRJNA1162090",
+   10,
+   "2024-09-27"
+  ],
+  [
+   "PRJNA1162833",
+   2,
+   "2025-09-18"
+  ],
+  [
+   "PRJNA1174746",
+   6,
+   "2024-12-03"
+  ],
+  [
+   "PRJNA1180535",
+   2,
+   "2025-04-22"
+  ],
+  [
+   "PRJNA1181314",
+   2,
+   "2025-03-31"
+  ],
+  [
+   "PRJNA1183818",
+   5,
+   "2025-03-19"
+  ],
+  [
+   "PRJNA1188059",
+   6,
+   "2026-02-20"
+  ],
+  [
+   "PRJNA1190394",
+   5,
+   "2024-12-03"
+  ],
+  [
+   "PRJNA1193014",
+   2,
+   "2024-12-02"
+  ],
+  [
+   "PRJNA1194001",
+   7,
+   "2025-09-01"
+  ],
+  [
+   "PRJNA1195212",
+   2,
+   "2026-01-31"
+  ],
+  [
+   "PRJNA1204365",
+   2,
+   "2025-12-12"
+  ],
+  [
+   "PRJNA1207114",
+   10,
+   "2025-01-08"
+  ],
+  [
+   "PRJNA1215754",
+   2,
+   "2025-01-26"
+  ],
+  [
+   "PRJNA1216193",
+   2,
+   "2025-03-01"
+  ],
+  [
+   "PRJNA1217330",
+   18,
+   "2025-09-18"
+  ],
+  [
+   "PRJNA1218203",
+   16,
+   "2025-06-30"
+  ],
+  [
+   "PRJNA1220049",
+   3,
+   "2025-02-11"
+  ],
+  [
+   "PRJNA1223411",
+   12,
+   "2025-03-11"
+  ],
+  [
+   "PRJNA1224789",
+   2,
+   "2025-02-17"
+  ],
+  [
+   "PRJNA1234598",
+   2,
+   "2025-08-20"
+  ],
+  [
+   "PRJNA1235223",
+   2,
+   "2025-09-26"
+  ],
+  [
+   "PRJNA1237794",
+   3,
+   "2026-01-06"
+  ],
+  [
+   "PRJNA1242865",
+   2,
+   "2025-09-10"
+  ],
+  [
+   "PRJNA1244021",
+   2,
+   "2025-06-30"
+  ],
+  [
+   "PRJNA1244245",
+   7,
+   "2026-07-22"
+  ],
+  [
+   "PRJNA1244320",
+   6,
+   "2025-05-09"
+  ],
+  [
+   "PRJNA1245366",
+   3,
+   "2026-04-02"
+  ],
+  [
+   "PRJNA1247415",
+   7,
+   "2025-04-09"
+  ],
+  [
+   "PRJNA1253974",
+   8,
+   "2026-01-08"
+  ],
+  [
+   "PRJNA1255593",
+   20,
+   "2025-10-07"
+  ],
+  [
+   "PRJNA1258771",
+   4,
+   "2026-03-10"
+  ],
+  [
+   "PRJNA1260542",
+   2,
+   "2026-04-23"
+  ],
+  [
+   "PRJNA1262423",
+   6,
+   "2026-05-29"
+  ],
+  [
+   "PRJNA1268389",
+   2,
+   "2025-07-18"
+  ],
+  [
+   "PRJNA1279178",
+   1,
+   "2025-09-02"
+  ],
+  [
+   "PRJNA1281536",
+   2,
+   "2025-07-16"
+  ],
+  [
+   "PRJNA1289094",
+   3,
+   "2026-01-29"
+  ],
+  [
+   "PRJNA1290320",
+   2,
+   "2026-02-23"
+  ],
+  [
+   "PRJNA1297315",
+   2,
+   "2025-07-28"
+  ],
+  [
+   "PRJNA1297691",
+   6,
+   "2025-09-30"
+  ],
+  [
+   "PRJNA1298285",
+   4,
+   "2026-02-25"
+  ],
+  [
+   "PRJNA1300372",
+   8,
+   "2026-06-04"
+  ],
+  [
+   "PRJNA1302379",
+   6,
+   "2026-06-30"
+  ],
+  [
+   "PRJNA1307562",
+   3,
+   "2026-02-13"
+  ],
+  [
+   "PRJNA1309089",
+   12,
+   "2025-08-28"
+  ],
+  [
+   "PRJNA1336094",
+   7,
+   "2025-10-02"
+  ],
+  [
+   "PRJNA1344787",
+   1,
+   "2025-10-12"
+  ],
+  [
+   "PRJNA1364053",
+   4,
+   "2025-11-17"
+  ],
+  [
+   "PRJNA1366829",
+   2,
+   "2025-12-01"
+  ],
+  [
+   "PRJNA1368767",
+   8,
+   "2026-10-06"
+  ],
+  [
+   "PRJNA1372054",
+   3,
+   "2026-06-04"
+  ],
+  [
+   "PRJNA1372129",
+   2,
+   "2025-12-31"
+  ],
+  [
+   "PRJNA1375830",
+   6,
+   "2026-12-05"
+  ],
+  [
+   "PRJNA1377522",
+   8,
+   "2026-03-19"
+  ],
+  [
+   "PRJNA1378747",
+   35,
+   "2025-12-10"
+  ],
+  [
+   "PRJNA1390720",
+   16,
+   "2026-04-01"
+  ],
+  [
+   "PRJNA1393018",
+   4,
+   "2026-06-18"
+  ],
+  [
+   "PRJNA1394987",
+   2,
+   "2026-01-27"
+  ],
+  [
+   "PRJNA1402153",
+   1,
+   "2026-01-18"
+  ],
+  [
+   "PRJNA1402361",
+   7,
+   "2026-01-20"
+  ],
+  [
+   "PRJNA1418650",
+   2,
+   "2026-02-09"
+  ],
+  [
+   "PRJNA1419233",
+   4,
+   "2026-04-08"
+  ],
+  [
+   "PRJNA1422688",
+   2,
+   "2026-09-23"
+  ],
+  [
+   "PRJNA1430759",
+   5,
+   "2026-06-24"
+  ],
+  [
+   "PRJNA1438672",
+   10,
+   "2026-04-09"
+  ],
+  [
+   "PRJNA1440255",
+   17,
+   "2026-04-03"
+  ],
+  [
+   "PRJNA1440256",
+   18,
+   "2026-04-03"
+  ],
+  [
+   "PRJNA1442226",
+   6,
+   "2026-05-08"
+  ],
+  [
+   "PRJNA1442636",
+   32,
+   "2026-04-01"
+  ],
+  [
+   "PRJNA1446069",
+   4,
+   "2026-12-09"
+  ],
+  [
+   "PRJNA1447977",
+   4,
+   "2026-10-05"
+  ],
+  [
+   "PRJNA1451509",
+   4,
+   "2026-08-19"
+  ],
+  [
+   "PRJNA1453907",
+   4,
+   "2026-04-16"
+  ],
+  [
+   "PRJNA1457098",
+   4,
+   "2026-04-28"
+  ],
+  [
+   "PRJNA1462055",
+   2,
+   "2026-09-26"
+  ],
+  [
+   "PRJNA1467467",
+   6,
+   "2026-05-21"
+  ],
+  [
+   "PRJNA1467586",
+   16,
+   "2026-09-12"
+  ],
+  [
+   "PRJNA1481035",
+   3,
+   "2026-07-22"
+  ],
+  [
+   "PRJNA1491440",
+   2,
+   "2026-11-18"
+  ],
+  [
+   "PRJNA1494416",
+   18,
+   "2026-11-25"
+  ],
+  [
+   "PRJNA1497579",
+   8,
+   "2026-07-20"
+  ],
+  [
+   "PRJNA1508101",
+   1,
+   "2026-08-07"
+  ],
+  [
+   "PRJNA1541255",
+   16,
+   "2026-12-21"
+  ],
+  [
+   "PRJNA1549695",
+   5,
+   "2026-10-30"
+  ],
+  [
+   "PRJNA1565331",
+   3,
+   "2026-11-25"
+  ],
+  [
+   "PRJNA1575935",
+   12,
+   "2026-12-10"
+  ],
+  [
+   "PRJNA1579881",
+   68,
+   "2026-12-21"
+  ],
+  [
+   "PRJNA388810",
+   11,
+   "2017-07-27"
+  ],
+  [
+   "PRJNA600544",
+   2,
+   "2022-02-01"
+  ],
+  [
+   "PRJNA625994",
+   10,
+   "2021-03-03"
+  ],
+  [
+   "PRJNA653629",
+   6,
+   "2022-03-01"
+  ],
+  [
+   "PRJNA707351",
+   16,
+   "2023-06-15"
+  ],
+  [
+   "PRJNA715208",
+   5,
+   "2021-06-30"
+  ],
+  [
+   "PRJNA716964",
+   4,
+   "2023-05-04"
+  ],
+  [
+   "PRJNA719245",
+   6,
+   "2023-04-01"
+  ],
+  [
+   "PRJNA735262",
+   2,
+   "2021-06-06"
+  ],
+  [
+   "PRJNA739996",
+   3,
+   "2022-02-19"
+  ],
+  [
+   "PRJNA767059",
+   3,
+   "2021-12-09"
+  ],
+  [
+   "PRJNA779733",
+   6,
+   "2025-05-10"
+  ],
+  [
+   "PRJNA819392",
+   105,
+   "2023-02-23"
+  ],
+  [
+   "PRJNA825099",
+   5,
+   "2022-04-12"
+  ],
+  [
+   "PRJNA830507",
+   39,
+   "2022-06-28"
+  ],
+  [
+   "PRJNA831452",
+   2,
+   "2022-05-02"
+  ],
+  [
+   "PRJNA837191",
+   4,
+   "2023-02-15"
+  ],
+  [
+   "PRJNA837223",
+   2,
+   "2023-06-07"
+  ],
+  [
+   "PRJNA842665",
+   2,
+   "2023-08-15"
+  ],
+  [
+   "PRJNA843960",
+   2,
+   "2022-06-03"
+  ],
+  [
+   "PRJNA848800",
+   2,
+   "2023-05-31"
+  ],
+  [
+   "PRJNA851590",
+   384,
+   "2022-08-20"
+  ],
+  [
+   "PRJNA851595",
+   384,
+   "2022-08-20"
+  ],
+  [
+   "PRJNA851596",
+   384,
+   "2022-08-20"
+  ],
+  [
+   "PRJNA851597",
+   383,
+   "2022-08-20"
+  ],
+  [
+   "PRJNA857703",
+   8,
+   "2022-07-11"
+  ],
+  [
+   "PRJNA859902",
+   2,
+   "2025-07-16"
+  ],
+  [
+   "PRJNA862370",
+   2,
+   "2022-11-08"
+  ],
+  [
+   "PRJNA864030",
+   1,
+   "2023-04-11"
+  ],
+  [
+   "PRJNA864092",
+   3,
+   "2023-08-01"
+  ],
+  [
+   "PRJNA868726",
+   472,
+   "2022-08-18"
+  ],
+  [
+   "PRJNA869926",
+   719,
+   "2022-08-19"
+  ],
+  [
+   "PRJNA871778",
+   9,
+   "2023-01-06"
+  ],
+  [
+   "PRJNA874429",
+   6,
+   "2022-10-19"
+  ],
+  [
+   "PRJNA882852",
+   3,
+   "2023-05-23"
+  ],
+  [
+   "PRJNA894955",
+   14,
+   "2025-04-01"
+  ],
+  [
+   "PRJNA894996",
+   38,
+   "2024-06-19"
+  ],
+  [
+   "PRJNA906577",
+   6,
+   "2024-07-31"
+  ],
+  [
+   "PRJNA910477",
+   25,
+   "2022-12-21"
+  ],
+  [
+   "PRJNA912849",
+   12,
+   "2022-12-30"
+  ],
+  [
+   "PRJNA916923",
+   4,
+   "2024-08-09"
+  ],
+  [
+   "PRJNA917688",
+   8,
+   "2023-02-28"
+  ],
+  [
+   "PRJNA924281",
+   2,
+   "2023-02-15"
+  ],
+  [
+   "PRJNA926592",
+   3,
+   "2023-01-31"
+  ],
+  [
+   "PRJNA926655",
+   2,
+   "2024-02-21"
+  ],
+  [
+   "PRJNA931936",
+   384,
+   "2023-05-01"
+  ],
+  [
+   "PRJNA934081",
+   3,
+   "2024-08-01"
+  ],
+  [
+   "PRJNA940371",
+   2,
+   "2023-07-27"
+  ],
+  [
+   "PRJNA947200",
+   3,
+   "2024-02-25"
+  ],
+  [
+   "PRJNA948461",
+   4,
+   "2024-03-24"
+  ],
+  [
+   "PRJNA950887",
+   4,
+   "2023-12-14"
+  ],
+  [
+   "PRJNA952505",
+   6,
+   "2025-08-20"
+  ],
+  [
+   "PRJNA957276",
+   8,
+   "2024-12-31"
+  ],
+  [
+   "PRJNA964468",
+   144,
+   "2023-09-30"
+  ],
+  [
+   "PRJNA972278",
+   4,
+   "2023-05-31"
+  ],
+  [
+   "PRJNA973685",
+   144,
+   "2024-09-30"
+  ],
+  [
+   "PRJNA977695",
+   144,
+   "2023-09-30"
+  ],
+  [
+   "PRJNA987385",
+   2,
+   "2023-11-27"
+  ],
+  [
+   "PRJNA988140",
+   3,
+   "2024-06-27"
+  ],
+  [
+   "PRJNA997316",
+   1,
+   "2023-07-26"
+  ]
+ ],
+ "source": {
+  "bucket": "https://sra-pub-metadata-us-east-1.s3.amazonaws.com",
+  "objects": [
+   {
+    "etag": "8097fbabdf778ab9eb80056b46b3d150-59",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_015a2690-d8e7-479c-b62d-55f4eb436541",
+    "modified": "2026-12-30T09:53:42.000Z",
+    "size": 489856408
+   },
+   {
+    "etag": "92293c038084359b2dd18705e00c23b9-59",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_086fffa3-39e8-414d-82fd-e441cd659a93",
+    "modified": "2026-12-30T09:53:47.000Z",
+    "size": 488535171
+   },
+   {
+    "etag": "fee6f7d239d03e3afccc525343e5b6fd-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_0c5a7d05-6216-4533-9b6e-1f5cd69ffd8d",
+    "modified": "2026-12-30T09:53:51.000Z",
+    "size": 480412623
+   },
+   {
+    "etag": "8bab41a98e6dba799e48cceeb08b1ac4-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_1a927940-09df-40b3-96b4-37de0af39d04",
+    "modified": "2026-12-30T09:53:55.000Z",
+    "size": 480706119
+   },
+   {
+    "etag": "769985a608fbbe23b794860784bf5f1e-56",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_1c21124b-859c-4d44-b8f1-9e5027372f3d",
+    "modified": "2026-12-30T09:53:59.000Z",
+    "size": 468199357
+   },
+   {
+    "etag": "50b6b26321b3add1d6934c4a006a248b-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_344d0ace-79e9-4eb6-843d-1532a18eba03",
+    "modified": "2026-12-30T09:54:02.000Z",
+    "size": 480500851
+   },
+   {
+    "etag": "1e3991ff6d55e18d17036bad918cc959-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_3589e372-a2b9-4f64-98d3-cefd61e6309c",
+    "modified": "2026-12-30T09:54:06.000Z",
+    "size": 483311264
+   },
+   {
+    "etag": "bfafbe8eddf8e5a0564507c28bfe9187-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_3dc2c3f5-500e-475c-b85b-5387595a8920",
+    "modified": "2026-12-30T09:54:10.000Z",
+    "size": 480355688
+   },
+   {
+    "etag": "47856fc9d0ecfb62f55cd8ebf8a7955b-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_3fdbab17-2daf-447d-bbac-b88c767ab23f",
+    "modified": "2026-12-30T09:54:14.000Z",
+    "size": 483767010
+   },
+   {
+    "etag": "f5a6fc5ca6b34197d4ec3a417bc1fdc6-56",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_4060f6c6-5164-4023-a04f-db3bcd580182",
+    "modified": "2026-12-30T09:54:18.000Z",
+    "size": 462005974
+   },
+   {
+    "etag": "c1d8005294368a880b9daa337c238bf4-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_4194adcb-d15a-490c-9cc7-d46c633b2877",
+    "modified": "2026-12-30T09:54:22.000Z",
+    "size": 483719918
+   },
+   {
+    "etag": "0bf5039ae6d116eeedcc75158ce2efb1-59",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_4b9bd8f7-cda6-43a9-a076-69b312ad0c10",
+    "modified": "2026-12-30T09:54:26.000Z",
+    "size": 487931104
+   },
+   {
+    "etag": "a85d5d55946099d60cfb633d58caf79b-59",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_4f5112df-376e-4c01-b0c9-ad4eb724e700",
+    "modified": "2026-12-30T09:54:30.000Z",
+    "size": 487678463
+   },
+   {
+    "etag": "b45ec7cae66ea769adc5cb4aa950522a-57",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_4f5eca0b-f25a-46d5-b8a5-080b77c84a96",
+    "modified": "2026-12-30T09:54:34.000Z",
+    "size": 471510935
+   },
+   {
+    "etag": "a2010a9dbc88f6ff0b03e98145662e55-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_52854c4e-b041-4e1b-8e5f-0fddd4c4be78",
+    "modified": "2026-12-30T09:54:41.000Z",
+    "size": 479254611
+   },
+   {
+    "etag": "119b760bbd455da7ec1998d22024199d-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_69157053-47f2-469a-8b98-04270555a41e",
+    "modified": "2026-12-30T09:54:46.000Z",
+    "size": 479303188
+   },
+   {
+    "etag": "866d2178e4b7763136cd8e94dc0cfe3e-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_6bda88dd-7f5d-476e-9c21-d3897cacde94",
+    "modified": "2026-12-30T09:54:50.000Z",
+    "size": 479407512
+   },
+   {
+    "etag": "efe67291ba3764e5f6e440befd293cac-55",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_85afd8e0-93fb-4e3c-b7b6-6654f7412d86",
+    "modified": "2026-12-30T09:54:54.000Z",
+    "size": 458341675
+   },
+   {
+    "etag": "6f149520bb58a31f8c9dbab906e43173-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_8a6f6ca7-27cf-48cf-9985-794c054c55a1",
+    "modified": "2026-12-30T09:54:58.000Z",
+    "size": 479926179
+   },
+   {
+    "etag": "4342ae4cb1029a67d5d323b7111cdb61-59",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_96083dc6-905b-419c-b0a2-80813abfbeeb",
+    "modified": "2026-12-30T09:55:02.000Z",
+    "size": 492174002
+   },
+   {
+    "etag": "c9d1d36fef8a240d54d61ab5e5b57027-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_995ffd47-4914-4059-8305-2de19dfa5b0f",
+    "modified": "2026-12-30T09:55:06.000Z",
+    "size": 483230947
+   },
+   {
+    "etag": "6bf7eea5b3e741cd2a9fca8d1d80c239-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_9d3e4c45-31d5-4e28-abf7-470c10a3872d",
+    "modified": "2026-12-30T09:55:10.000Z",
+    "size": 479354546
+   },
+   {
+    "etag": "6a30f32a67f5fb37aabc30ce1846df47-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_a293db23-2c26-466d-a651-abb839bd9d07",
+    "modified": "2026-12-30T09:55:14.000Z",
+    "size": 480672296
+   },
+   {
+    "etag": "7325c68565c670196e6b89a758ce976f-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_ad20ce04-009b-48c5-beed-e54e86fe48d1",
+    "modified": "2026-12-30T09:55:18.000Z",
+    "size": 484990632
+   },
+   {
+    "etag": "dfaf9243e9c9ed91deaeeeff2f13f3c5-57",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_b15d3a2b-a60b-4cb3-8c40-483816e97574",
+    "modified": "2026-12-30T09:55:22.000Z",
+    "size": 474003374
+   },
+   {
+    "etag": "160f72817dffb62c197bea65f0267460-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_b7ce4b36-3de9-4ed7-aec2-7671ccaf4d97",
+    "modified": "2026-12-30T09:55:26.000Z",
+    "size": 480789198
+   },
+   {
+    "etag": "29d4c2ffdb042c407dfa85f1ddd2e173-55",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_b84db737-390a-46c2-88a2-42894634f8fc",
+    "modified": "2026-12-30T09:55:30.000Z",
+    "size": 460183834
+   },
+   {
+    "etag": "44df62389314d9259a304ada00e2273e-56",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_efd81b1a-8401-4f96-970d-9979c9f9cc15",
+    "modified": "2026-12-30T09:55:34.000Z",
+    "size": 468926639
+   },
+   {
+    "etag": "9f79c5dd38e4790bd6b7f7beab462001-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_f5ed096f-0a91-4e77-98a7-a4ff9d7fc442",
+    "modified": "2026-12-30T09:55:38.000Z",
+    "size": 484811282
+   },
+   {
+    "etag": "545a6ef0421554a2f9339b1ea57afb41-58",
+    "key": "sra/metadata/20261230_095106_00151_dvp6i_f69f0ac6-9f17-4123-8a48-6e0bd607c5a5",
+    "modified": "2026-12-30T09:55:42.000Z",
+    "size": 480301157
+   }
+  ],
+  "prefix": "sra/metadata/"
+ },
+ "totals": {
+  "mouse_rows": 4470901,
+  "projects_with_a_degeneration_label": 80,
+  "retina_projects": 1297,
+  "retina_runs": 41671,
+  "rows": 46115196,
+  "single_cell_projects": 234,
+  "single_cell_with_a_degeneration_label": 18
+ }
+}

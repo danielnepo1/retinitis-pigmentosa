@@ -1,0 +1,4428 @@
+{
+ "id": "C5-SORTED/1",
+ "grade": "F2",
+ "label": "strain-confounded F2",
+ "exploratory": true,
+ "contrast": "rd1_P21_vs_BALBc_P21",
+ "verdict": "LOWER",
+ "reasons": [],
+ "by_scale": {
+  "primary": {
+   "verdict": "LOWER",
+   "reasons": []
+  },
+  "co_primary": {
+   "verdict": "LOWER",
+   "reasons": []
+  }
+ },
+ "contrasts": {
+  "rd1_P21_vs_BALBc_P21": {
+   "name": "rd1_P21_vs_BALBc_P21",
+   "kind": "verdict",
+   "case": "rd1_P21",
+   "control": "BALBc_P21",
+   "retinas": [
+    {
+     "gsm": "GSM4911295",
+     "group": "rd1_P21",
+     "side": "case",
+     "title": "P21 rd1 control cones 1",
+     "label": "A2-1",
+     "well": "F04",
+     "assigned_counts": 1589747,
+     "genes_detected": 19655,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 4037,
+       "cpm": 2539.397778,
+       "level": 11.310839
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 504,
+       "cpm": 317.031578,
+       "level": 8.313026
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 5519,
+       "cpm": 3471.621585,
+       "level": 11.761809
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 4995,
+       "cpm": 3142.009389,
+       "level": 11.617931
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 11876,
+       "cpm": 7470.371072,
+       "level": 12.867157
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 292,
+       "cpm": 183.677025,
+       "level": 7.528861
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 11245,
+       "cpm": 7073.452568,
+       "level": 12.788403
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 123,
+       "cpm": 77.370802,
+       "level": 6.292244
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 115,
+       "cpm": 72.338554,
+       "level": 6.1965
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 18,
+       "cpm": 11.322556,
+       "level": 3.62323
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 8,
+       "cpm": 5.032247,
+       "level": 2.592696
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 0,
+       "cpm": 0.0,
+       "level": 0.0
+      }
+     },
+     "primary": 10.566604,
+     "identity": 9.540324,
+     "co_primary": 1.02628,
+     "rod": 3.103106,
+     "rod_minus_identity": -6.437217
+    },
+    {
+     "gsm": "GSM4911296",
+     "group": "rd1_P21",
+     "side": "case",
+     "title": "P21 rd1 control cones 2",
+     "label": "A2-2",
+     "well": "F05",
+     "assigned_counts": 2112003,
+     "genes_detected": 20486,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 5415,
+       "cpm": 2563.916813,
+       "level": 11.324696
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 664,
+       "cpm": 314.393493,
+       "level": 8.301009
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 7911,
+       "cpm": 3745.733316,
+       "level": 11.871418
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 6778,
+       "cpm": 3209.275744,
+       "level": 11.648482
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 12838,
+       "cpm": 6078.58985,
+       "level": 12.569758
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 308,
+       "cpm": 145.833126,
+       "level": 7.198034
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 13982,
+       "cpm": 6620.255748,
+       "level": 12.692889
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 157,
+       "cpm": 74.337016,
+       "level": 6.235287
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 224,
+       "cpm": 106.060455,
+       "level": 6.742282
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 22,
+       "cpm": 10.416652,
+       "level": 3.513068
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 23,
+       "cpm": 10.890136,
+       "level": 3.571693
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 2,
+       "cpm": 0.946968,
+       "level": 0.961229
+      }
+     },
+     "primary": 10.485566,
+     "identity": 9.464088,
+     "co_primary": 1.021478,
+     "rod": 3.697068,
+     "rod_minus_identity": -5.76702
+    },
+    {
+     "gsm": "GSM4911297",
+     "group": "rd1_P21",
+     "side": "case",
+     "title": "P21 rd1 control cones 3",
+     "label": "A2-3",
+     "well": "F06",
+     "assigned_counts": 2240616,
+     "genes_detected": 21127,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 5328,
+       "cpm": 2377.917501,
+       "level": 11.21609
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 645,
+       "cpm": 287.867265,
+       "level": 8.174263
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 7791,
+       "cpm": 3477.168779,
+       "level": 11.764112
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 6437,
+       "cpm": 2872.870675,
+       "level": 11.488779
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 13750,
+       "cpm": 6136.705263,
+       "level": 12.583484
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 342,
+       "cpm": 152.636596,
+       "level": 7.263378
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 13809,
+       "cpm": 6163.037308,
+       "level": 12.58966
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 195,
+       "cpm": 87.029638,
+       "level": 6.459917
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 140,
+       "cpm": 62.482817,
+       "level": 5.988294
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 25,
+       "cpm": 11.157646,
+       "level": 3.603792
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 32,
+       "cpm": 14.281787,
+       "level": 3.933741
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 2,
+       "cpm": 0.892612,
+       "level": 0.920378
+      }
+     },
+     "primary": 10.415018,
+     "identity": 9.524789,
+     "co_primary": 0.890229,
+     "rod": 3.611552,
+     "rod_minus_identity": -5.913237
+    },
+    {
+     "gsm": "GSM4911298",
+     "group": "rd1_P21",
+     "side": "case",
+     "title": "P21 rd1 control cones 4",
+     "label": "A2-4",
+     "well": "F07",
+     "assigned_counts": 5203842,
+     "genes_detected": 24553,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 12481,
+       "cpm": 2398.420244,
+       "level": 11.22847
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 1351,
+       "cpm": 259.615876,
+       "level": 8.025781
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 18533,
+       "cpm": 3561.40713,
+       "level": 11.798637
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 16634,
+       "cpm": 3196.484444,
+       "level": 11.642722
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 27994,
+       "cpm": 5379.486925,
+       "level": 12.393521
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 727,
+       "cpm": 139.704472,
+       "level": 7.136524
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 29379,
+       "cpm": 5645.636436,
+       "level": 12.463176
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 336,
+       "cpm": 64.567679,
+       "level": 6.034913
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 387,
+       "cpm": 74.36813,
+       "level": 6.235883
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 18,
+       "cpm": 3.458983,
+       "level": 2.156715
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 42,
+       "cpm": 8.07096,
+       "level": 3.181255
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 1,
+       "cpm": 0.192166,
+       "level": 0.253585
+      }
+     },
+     "primary": 10.370943,
+     "identity": 9.249044,
+     "co_primary": 1.121898,
+     "rod": 2.956859,
+     "rod_minus_identity": -6.292185
+    },
+    {
+     "gsm": "GSM4911299",
+     "group": "rd1_P21",
+     "side": "case",
+     "title": "P21 rd1 control cones 5",
+     "label": "A2-5",
+     "well": "F08",
+     "assigned_counts": 5359709,
+     "genes_detected": 23882,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 12695,
+       "cpm": 2368.598743,
+       "level": 11.210427
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 1359,
+       "cpm": 253.558542,
+       "level": 7.991854
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 19002,
+       "cpm": 3545.341734,
+       "level": 11.792116
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 16059,
+       "cpm": 2996.244759,
+       "level": 11.549421
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 27890,
+       "cpm": 5203.64072,
+       "level": 12.345583
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 687,
+       "cpm": 128.178601,
+       "level": 7.013223
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 32709,
+       "cpm": 6102.756698,
+       "level": 12.575482
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 405,
+       "cpm": 75.563804,
+       "level": 6.258591
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 497,
+       "cpm": 92.728915,
+       "level": 6.550422
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 57,
+       "cpm": 10.634906,
+       "level": 3.540388
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 61,
+       "cpm": 11.381215,
+       "level": 3.630081
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 7,
+       "cpm": 1.306041,
+       "level": 1.205418
+      }
+     },
+     "primary": 10.317104,
+     "identity": 9.417036,
+     "co_primary": 0.900068,
+     "rod": 3.731577,
+     "rod_minus_identity": -5.685459
+    },
+    {
+     "gsm": "GSM4911300",
+     "group": "rd1_P21",
+     "side": "case",
+     "title": "P21 rd1 control cones 6",
+     "label": "A2-6",
+     "well": "F09",
+     "assigned_counts": 6928174,
+     "genes_detected": 24833,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 17218,
+       "cpm": 2485.214719,
+       "level": 11.279735
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 2014,
+       "cpm": 290.697087,
+       "level": 8.188327
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 25573,
+       "cpm": 3691.160182,
+       "level": 11.850249
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 21839,
+       "cpm": 3152.201431,
+       "level": 11.622602
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 37649,
+       "cpm": 5434.187998,
+       "level": 12.408114
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 1044,
+       "cpm": 150.689056,
+       "level": 7.244973
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 47972,
+       "cpm": 6924.190992,
+       "level": 12.757638
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 410,
+       "cpm": 59.178652,
+       "level": 5.91118
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 707,
+       "cpm": 102.047091,
+       "level": 6.68716
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 78,
+       "cpm": 11.258378,
+       "level": 3.615696
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 57,
+       "cpm": 8.227276,
+       "level": 3.205905
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 8,
+       "cpm": 1.154705,
+       "level": 1.107491
+      }
+     },
+     "primary": 10.432333,
+     "identity": 9.334409,
+     "co_primary": 1.097924,
+     "rod": 3.654063,
+     "rod_minus_identity": -5.680346
+    },
+    {
+     "gsm": "GSM5144836",
+     "group": "BALBc_P21",
+     "side": "control",
+     "title": "P21 BALB/c control cones 1",
+     "label": "C-R1",
+     "well": "G04",
+     "assigned_counts": 1752535,
+     "genes_detected": 20014,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 7143,
+       "cpm": 4075.810184,
+       "level": 11.993225
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 516,
+       "cpm": 294.430639,
+       "level": 8.206676
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 780,
+       "cpm": 445.069571,
+       "level": 8.801125
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 5866,
+       "cpm": 3347.151412,
+       "level": 11.709149
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 47507,
+       "cpm": 27107.589863,
+       "level": 14.726462
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 570,
+       "cpm": 325.243148,
+       "level": 8.349804
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 8954,
+       "cpm": 5109.17043,
+       "level": 12.319156
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 159,
+       "cpm": 90.72572,
+       "level": 6.519254
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 1022,
+       "cpm": 583.155258,
+       "level": 9.190208
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 585,
+       "cpm": 333.802178,
+       "level": 8.387165
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 193,
+       "cpm": 110.126189,
+       "level": 6.796055
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 45,
+       "cpm": 25.677091,
+       "level": 4.737529
+      }
+     },
+     "primary": 10.631073,
+     "identity": 9.419205,
+     "co_primary": 1.211868,
+     "rod": 7.277739,
+     "rod_minus_identity": -2.141466
+    },
+    {
+     "gsm": "GSM5144837",
+     "group": "BALBc_P21",
+     "side": "control",
+     "title": "P21 BALB/c control cones 2",
+     "label": "C-R2",
+     "well": "G05",
+     "assigned_counts": 1723214,
+     "genes_detected": 23458,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 9277,
+       "cpm": 5383.544934,
+       "level": 12.394609
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 515,
+       "cpm": 298.860153,
+       "level": 8.228146
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 703,
+       "cpm": 407.958617,
+       "level": 8.675811
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 5543,
+       "cpm": 3216.663746,
+       "level": 11.651798
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 58751,
+       "cpm": 34093.850212,
+       "level": 15.057266
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 578,
+       "cpm": 335.419745,
+       "level": 8.394119
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 8658,
+       "cpm": 5024.332439,
+       "level": 12.295003
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 175,
+       "cpm": 101.554421,
+       "level": 6.680246
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 1098,
+       "cpm": 637.181453,
+       "level": 9.317823
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 690,
+       "cpm": 400.414574,
+       "level": 8.648949
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 277,
+       "cpm": 160.746141,
+       "level": 7.337587
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 33,
+       "cpm": 19.150262,
+       "level": 4.332727
+      }
+     },
+     "primary": 10.733625,
+     "identity": 9.487625,
+     "co_primary": 1.246,
+     "rod": 7.409272,
+     "rod_minus_identity": -2.078353
+    },
+    {
+     "gsm": "GSM5144838",
+     "group": "BALBc_P21",
+     "side": "control",
+     "title": "P21 BALB/c control cones 3",
+     "label": "C-R3",
+     "well": "G06",
+     "assigned_counts": 2041271,
+     "genes_detected": 20790,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 8572,
+       "cpm": 4199.344428,
+       "level": 12.036292
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 534,
+       "cpm": 261.601718,
+       "level": 8.036733
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 837,
+       "cpm": 410.038647,
+       "level": 8.68313
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 6779,
+       "cpm": 3320.970121,
+       "level": 11.697823
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 49882,
+       "cpm": 24436.73574,
+       "level": 14.576823
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 569,
+       "cpm": 278.747898,
+       "level": 8.127983
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 10152,
+       "cpm": 4973.371982,
+       "level": 12.280299
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 179,
+       "cpm": 87.690463,
+       "level": 6.470707
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 1450,
+       "cpm": 710.341743,
+       "level": 9.474399
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 736,
+       "cpm": 360.559671,
+       "level": 8.49809
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 301,
+       "cpm": 147.457148,
+       "level": 7.213903
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 50,
+       "cpm": 24.494543,
+       "level": 4.672117
+      }
+     },
+     "primary": 10.526464,
+     "identity": 9.375503,
+     "co_primary": 1.150961,
+     "rod": 7.464627,
+     "rod_minus_identity": -1.910876
+    },
+    {
+     "gsm": "GSM5144839",
+     "group": "BALBc_P21",
+     "side": "control",
+     "title": "P21 BALB/c control cones 4",
+     "label": "C-R4",
+     "well": "G07",
+     "assigned_counts": 2128966,
+     "genes_detected": 29629,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 10976,
+       "cpm": 5155.554386,
+       "level": 12.332192
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 510,
+       "cpm": 239.55291,
+       "level": 7.91021
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 727,
+       "cpm": 341.480324,
+       "level": 8.419877
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 6593,
+       "cpm": 3096.808498,
+       "level": 11.597032
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 78067,
+       "cpm": 36668.974516,
+       "level": 15.162312
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 594,
+       "cpm": 279.008683,
+       "level": 8.129328
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 6555,
+       "cpm": 3078.959457,
+       "level": 11.588696
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 234,
+       "cpm": 109.912512,
+       "level": 6.793278
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 1234,
+       "cpm": 579.624099,
+       "level": 9.181461
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 1042,
+       "cpm": 489.439474,
+       "level": 8.937931
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 370,
+       "cpm": 173.793287,
+       "level": 7.449506
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 29,
+       "cpm": 13.621636,
+       "level": 3.870033
+      }
+     },
+     "primary": 10.591825,
+     "identity": 9.190987,
+     "co_primary": 1.400838,
+     "rod": 7.359733,
+     "rod_minus_identity": -1.831254
+    },
+    {
+     "gsm": "GSM5144840",
+     "group": "BALBc_P21",
+     "side": "control",
+     "title": "P21 BALB/c control cones 5",
+     "label": "C-R5",
+     "well": "G08",
+     "assigned_counts": 3181107,
+     "genes_detected": 29401,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 17406,
+       "cpm": 5471.680142,
+       "level": 12.418032
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 825,
+       "cpm": 259.343681,
+       "level": 8.024274
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 1189,
+       "cpm": 373.769257,
+       "level": 8.549859
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 9971,
+       "cpm": 3134.44345,
+       "level": 11.614454
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 124419,
+       "cpm": 39111.856344,
+       "level": 15.255355
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 1024,
+       "cpm": 321.900521,
+       "level": 8.334946
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 13590,
+       "cpm": 4272.097732,
+       "level": 12.061067
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 278,
+       "cpm": 87.390962,
+       "level": 6.465827
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 1179,
+       "cpm": 370.625697,
+       "level": 8.537706
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 1052,
+       "cpm": 330.702488,
+       "level": 8.373746
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 508,
+       "cpm": 159.692836,
+       "level": 7.328162
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 24,
+       "cpm": 7.544543,
+       "level": 3.095003
+      }
+     },
+     "primary": 10.699487,
+     "identity": 9.263447,
+     "co_primary": 1.43604,
+     "rod": 6.833654,
+     "rod_minus_identity": -2.429792
+    },
+    {
+     "gsm": "GSM5144841",
+     "group": "BALBc_P21",
+     "side": "control",
+     "title": "P21 BALB/c control cones 6",
+     "label": "C-R6",
+     "well": "G09",
+     "assigned_counts": 5172156,
+     "genes_detected": 24007,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 23614,
+       "cpm": 4565.600883,
+       "level": 12.156905
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 1330,
+       "cpm": 257.146149,
+       "level": 8.012044
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 2115,
+       "cpm": 408.920381,
+       "level": 8.6792
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 16799,
+       "cpm": 3247.968545,
+       "level": 11.665766
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 157960,
+       "cpm": 30540.45547,
+       "level": 14.898481
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 1673,
+       "cpm": 323.462788,
+       "level": 8.341909
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 25857,
+       "cpm": 4999.269164,
+       "level": 12.28779
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 404,
+       "cpm": 78.11056,
+       "level": 6.305798
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 3396,
+       "cpm": 656.592725,
+       "level": 9.361051
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 1887,
+       "cpm": 364.838184,
+       "level": 8.515062
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 749,
+       "cpm": 144.813884,
+       "level": 7.187984
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 130,
+       "cpm": 25.134586,
+       "level": 4.707888
+      }
+     },
+     "primary": 10.625718,
+     "identity": 9.296794,
+     "co_primary": 1.328923,
+     "rod": 7.442996,
+     "rod_minus_identity": -1.853798
+    }
+   ],
+   "kept": {
+    "case": [
+     "GSM4911295",
+     "GSM4911296",
+     "GSM4911297",
+     "GSM4911298",
+     "GSM4911299",
+     "GSM4911300"
+    ],
+    "control": [
+     "GSM5144836",
+     "GSM5144837",
+     "GSM5144838",
+     "GSM5144839",
+     "GSM5144840",
+     "GSM5144841"
+    ]
+   },
+   "estimated": true,
+   "scales": {
+    "primary": {
+     "n": {
+      "case": 6,
+      "control": 6
+     },
+     "means": {
+      "case": 10.431261,
+      "control": 10.634699
+     },
+     "difference": -0.203437,
+     "lower": true,
+     "assignments": 924,
+     "smallest_p": {
+      "exact": "1/462",
+      "value": 0.002165
+     },
+     "feasible": true,
+     "p": {
+      "exact": "1/231",
+      "value": 0.004329
+     },
+     "p_lower": {
+      "exact": "1/462",
+      "value": 0.002165
+     },
+     "p_upper": {
+      "exact": "923/924",
+      "value": 0.998918
+     },
+     "interval": {
+      "level": 0.95,
+      "finite": true,
+      "estimate": -0.203437,
+      "low": -0.312816,
+      "high": -0.094131
+     },
+     "leave_one_out": [
+      {
+       "left_out": "GSM4911295",
+       "group": "case",
+       "difference": -0.230506
+      },
+      {
+       "left_out": "GSM4911296",
+       "group": "case",
+       "difference": -0.214298
+      },
+      {
+       "left_out": "GSM4911297",
+       "group": "case",
+       "difference": -0.200189
+      },
+      {
+       "left_out": "GSM4911298",
+       "group": "case",
+       "difference": -0.191374
+      },
+      {
+       "left_out": "GSM4911299",
+       "group": "case",
+       "difference": -0.180606
+      },
+      {
+       "left_out": "GSM4911300",
+       "group": "case",
+       "difference": -0.203652
+      },
+      {
+       "left_out": "GSM5144836",
+       "group": "control",
+       "difference": -0.204162
+      },
+      {
+       "left_out": "GSM5144837",
+       "group": "control",
+       "difference": -0.183652
+      },
+      {
+       "left_out": "GSM5144838",
+       "group": "control",
+       "difference": -0.225084
+      },
+      {
+       "left_out": "GSM5144839",
+       "group": "control",
+       "difference": -0.212012
+      },
+      {
+       "left_out": "GSM5144840",
+       "group": "control",
+       "difference": -0.19048
+      },
+      {
+       "left_out": "GSM5144841",
+       "group": "control",
+       "difference": -0.205234
+      }
+     ],
+     "leave_one_out_all_lower": true,
+     "verdict": "LOWER",
+     "reasons": []
+    },
+    "co_primary": {
+     "n": {
+      "case": 6,
+      "control": 6
+     },
+     "means": {
+      "case": 1.009646,
+      "control": 1.295772
+     },
+     "difference": -0.286126,
+     "lower": true,
+     "assignments": 924,
+     "smallest_p": {
+      "exact": "1/462",
+      "value": 0.002165
+     },
+     "feasible": true,
+     "p": {
+      "exact": "1/462",
+      "value": 0.002165
+     },
+     "p_lower": {
+      "exact": "1/924",
+      "value": 0.001082
+     },
+     "p_upper": {
+      "exact": "1",
+      "value": 1.0
+     },
+     "interval": {
+      "level": 0.95,
+      "finite": true,
+      "estimate": -0.286126,
+      "low": -0.423701,
+      "high": -0.148076
+     },
+     "leave_one_out": [
+      {
+       "left_out": "GSM4911295",
+       "group": "case",
+       "difference": -0.289452
+      },
+      {
+       "left_out": "GSM4911296",
+       "group": "case",
+       "difference": -0.288492
+      },
+      {
+       "left_out": "GSM4911297",
+       "group": "case",
+       "difference": -0.262242
+      },
+      {
+       "left_out": "GSM4911298",
+       "group": "case",
+       "difference": -0.308576
+      },
+      {
+       "left_out": "GSM4911299",
+       "group": "case",
+       "difference": -0.26421
+      },
+      {
+       "left_out": "GSM4911300",
+       "group": "case",
+       "difference": -0.303781
+      },
+      {
+       "left_out": "GSM5144836",
+       "group": "control",
+       "difference": -0.302906
+      },
+      {
+       "left_out": "GSM5144837",
+       "group": "control",
+       "difference": -0.29608
+      },
+      {
+       "left_out": "GSM5144838",
+       "group": "control",
+       "difference": -0.315088
+      },
+      {
+       "left_out": "GSM5144839",
+       "group": "control",
+       "difference": -0.265112
+      },
+      {
+       "left_out": "GSM5144840",
+       "group": "control",
+       "difference": -0.258072
+      },
+      {
+       "left_out": "GSM5144841",
+       "group": "control",
+       "difference": -0.279495
+      }
+     ],
+     "leave_one_out_all_lower": true,
+     "verdict": "LOWER",
+     "reasons": []
+    }
+   },
+   "quality": {
+    "identity": {
+     "n": {
+      "case": 6,
+      "control": 6
+     },
+     "means": {
+      "case": 9.421615,
+      "control": 9.338927
+     },
+     "difference": 0.082688,
+     "lower": false,
+     "assignments": 924,
+     "smallest_p": {
+      "exact": "1/462",
+      "value": 0.002165
+     },
+     "feasible": true,
+     "p": {
+      "exact": "5/22",
+      "value": 0.227273
+     },
+     "p_lower": {
+      "exact": "205/231",
+      "value": 0.887446
+     },
+     "p_upper": {
+      "exact": "5/44",
+      "value": 0.113636
+     }
+    },
+    "rod": {
+     "n": {
+      "case": 6,
+      "control": 6
+     },
+     "means": {
+      "case": 3.459038,
+      "control": 7.298004
+     },
+     "difference": -3.838966,
+     "lower": true,
+     "assignments": 924,
+     "smallest_p": {
+      "exact": "1/462",
+      "value": 0.002165
+     },
+     "feasible": true,
+     "p": {
+      "exact": "1/462",
+      "value": 0.002165
+     },
+     "p_lower": {
+      "exact": "1/924",
+      "value": 0.001082
+     },
+     "p_upper": {
+      "exact": "1",
+      "value": 1.0
+     }
+    },
+    "rod_minus_identity": {
+     "n": {
+      "case": 6,
+      "control": 6
+     },
+     "means": {
+      "case": -5.962577,
+      "control": -2.040923
+     },
+     "difference": -3.921654,
+     "lower": true,
+     "assignments": 924,
+     "smallest_p": {
+      "exact": "1/462",
+      "value": 0.002165
+     },
+     "feasible": true,
+     "p": {
+      "exact": "1/462",
+      "value": 0.002165
+     },
+     "p_lower": {
+      "exact": "1/924",
+      "value": 0.001082
+     },
+     "p_upper": {
+      "exact": "1",
+      "value": 1.0
+     }
+    }
+   },
+   "sensitivity": {
+    "all_retinas": {
+     "primary": {
+      "n": {
+       "case": 6,
+       "control": 6
+      },
+      "means": {
+       "case": 10.431261,
+       "control": 10.634699
+      },
+      "difference": -0.203437,
+      "lower": true,
+      "assignments": 924,
+      "smallest_p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "feasible": true,
+      "p": {
+       "exact": "1/231",
+       "value": 0.004329
+      },
+      "p_lower": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "p_upper": {
+       "exact": "923/924",
+       "value": 0.998918
+      },
+      "interval": {
+       "level": 0.95,
+       "finite": true,
+       "estimate": -0.203437,
+       "low": -0.312816,
+       "high": -0.094131
+      },
+      "leave_one_out": [
+       {
+        "left_out": "GSM4911295",
+        "group": "case",
+        "difference": -0.230506
+       },
+       {
+        "left_out": "GSM4911296",
+        "group": "case",
+        "difference": -0.214298
+       },
+       {
+        "left_out": "GSM4911297",
+        "group": "case",
+        "difference": -0.200189
+       },
+       {
+        "left_out": "GSM4911298",
+        "group": "case",
+        "difference": -0.191374
+       },
+       {
+        "left_out": "GSM4911299",
+        "group": "case",
+        "difference": -0.180606
+       },
+       {
+        "left_out": "GSM4911300",
+        "group": "case",
+        "difference": -0.203652
+       },
+       {
+        "left_out": "GSM5144836",
+        "group": "control",
+        "difference": -0.204162
+       },
+       {
+        "left_out": "GSM5144837",
+        "group": "control",
+        "difference": -0.183652
+       },
+       {
+        "left_out": "GSM5144838",
+        "group": "control",
+        "difference": -0.225084
+       },
+       {
+        "left_out": "GSM5144839",
+        "group": "control",
+        "difference": -0.212012
+       },
+       {
+        "left_out": "GSM5144840",
+        "group": "control",
+        "difference": -0.19048
+       },
+       {
+        "left_out": "GSM5144841",
+        "group": "control",
+        "difference": -0.205234
+       }
+      ],
+      "leave_one_out_all_lower": true,
+      "verdict": "LOWER",
+      "reasons": []
+     },
+     "co_primary": {
+      "n": {
+       "case": 6,
+       "control": 6
+      },
+      "means": {
+       "case": 1.009646,
+       "control": 1.295772
+      },
+      "difference": -0.286126,
+      "lower": true,
+      "assignments": 924,
+      "smallest_p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "feasible": true,
+      "p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "p_lower": {
+       "exact": "1/924",
+       "value": 0.001082
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      },
+      "interval": {
+       "level": 0.95,
+       "finite": true,
+       "estimate": -0.286126,
+       "low": -0.423701,
+       "high": -0.148076
+      },
+      "leave_one_out": [
+       {
+        "left_out": "GSM4911295",
+        "group": "case",
+        "difference": -0.289452
+       },
+       {
+        "left_out": "GSM4911296",
+        "group": "case",
+        "difference": -0.288492
+       },
+       {
+        "left_out": "GSM4911297",
+        "group": "case",
+        "difference": -0.262242
+       },
+       {
+        "left_out": "GSM4911298",
+        "group": "case",
+        "difference": -0.308576
+       },
+       {
+        "left_out": "GSM4911299",
+        "group": "case",
+        "difference": -0.26421
+       },
+       {
+        "left_out": "GSM4911300",
+        "group": "case",
+        "difference": -0.303781
+       },
+       {
+        "left_out": "GSM5144836",
+        "group": "control",
+        "difference": -0.302906
+       },
+       {
+        "left_out": "GSM5144837",
+        "group": "control",
+        "difference": -0.29608
+       },
+       {
+        "left_out": "GSM5144838",
+        "group": "control",
+        "difference": -0.315088
+       },
+       {
+        "left_out": "GSM5144839",
+        "group": "control",
+        "difference": -0.265112
+       },
+       {
+        "left_out": "GSM5144840",
+        "group": "control",
+        "difference": -0.258072
+       },
+       {
+        "left_out": "GSM5144841",
+        "group": "control",
+        "difference": -0.279495
+       }
+      ],
+      "leave_one_out_all_lower": true,
+      "verdict": "LOWER",
+      "reasons": []
+     }
+    },
+    "leave_one_gene_out": [
+     {
+      "left_out": "Gnat2",
+      "primary": {
+       "n": {
+        "case": 6,
+        "control": 6
+       },
+       "means": {
+        "case": 10.265172,
+        "control": 10.317263
+       },
+       "difference": -0.052092,
+       "lower": true,
+       "assignments": 924,
+       "smallest_p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "feasible": true,
+       "p": {
+        "exact": "139/462",
+        "value": 0.300866
+       },
+       "p_lower": {
+        "exact": "139/924",
+        "value": 0.150433
+       },
+       "p_upper": {
+        "exact": "131/154",
+        "value": 0.850649
+       },
+       "verdict": null,
+       "reasons": []
+      },
+      "co_primary": {
+       "n": {
+        "case": 6,
+        "control": 6
+       },
+       "means": {
+        "case": 0.843557,
+        "control": 0.978336
+       },
+       "difference": -0.13478,
+       "lower": true,
+       "assignments": 924,
+       "smallest_p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "feasible": true,
+       "p": {
+        "exact": "1/22",
+        "value": 0.045455
+       },
+       "p_lower": {
+        "exact": "1/44",
+        "value": 0.022727
+       },
+       "p_upper": {
+        "exact": "226/231",
+        "value": 0.978355
+       },
+       "verdict": null,
+       "reasons": []
+      }
+     },
+     {
+      "left_out": "Cnga3",
+      "primary": {
+       "n": {
+        "case": 6,
+        "control": 6
+       },
+       "means": {
+        "case": 10.884371,
+        "control": 11.147702
+       },
+       "difference": -0.263331,
+       "lower": true,
+       "assignments": 924,
+       "smallest_p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "feasible": true,
+       "p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "p_lower": {
+        "exact": "1/924",
+        "value": 0.001082
+       },
+       "p_upper": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "verdict": null,
+       "reasons": []
+      },
+      "co_primary": {
+       "n": {
+        "case": 6,
+        "control": 6
+       },
+       "means": {
+        "case": 1.462757,
+        "control": 1.808775
+       },
+       "difference": -0.346019,
+       "lower": true,
+       "assignments": 924,
+       "smallest_p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "feasible": true,
+       "p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "p_lower": {
+        "exact": "1/924",
+        "value": 0.001082
+       },
+       "p_upper": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "verdict": null,
+       "reasons": []
+      }
+     },
+     {
+      "left_out": "Pde6c",
+      "primary": {
+       "n": {
+        "case": 6,
+        "control": 6
+       },
+       "means": {
+        "case": 10.156235,
+        "control": 11.034672
+       },
+       "difference": -0.878436,
+       "lower": true,
+       "assignments": 924,
+       "smallest_p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "feasible": true,
+       "p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "p_lower": {
+        "exact": "1/924",
+        "value": 0.001082
+       },
+       "p_upper": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "verdict": null,
+       "reasons": []
+      },
+      "co_primary": {
+       "n": {
+        "case": 6,
+        "control": 6
+       },
+       "means": {
+        "case": 0.73462,
+        "control": 1.695745
+       },
+       "difference": -0.961124,
+       "lower": true,
+       "assignments": 924,
+       "smallest_p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "feasible": true,
+       "p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "p_lower": {
+        "exact": "1/924",
+        "value": 0.001082
+       },
+       "p_upper": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "verdict": null,
+       "reasons": []
+      }
+     },
+     {
+      "left_out": "Opn1mw",
+      "primary": {
+       "n": {
+        "case": 6,
+        "control": 6
+       },
+       "means": {
+        "case": 10.198516,
+        "control": 10.430438
+       },
+       "difference": -0.231922,
+       "lower": true,
+       "assignments": 924,
+       "smallest_p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "feasible": true,
+       "p": {
+        "exact": "1/231",
+        "value": 0.004329
+       },
+       "p_lower": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "p_upper": {
+        "exact": "923/924",
+        "value": 0.998918
+       },
+       "verdict": null,
+       "reasons": []
+      },
+      "co_primary": {
+       "n": {
+        "case": 6,
+        "control": 6
+       },
+       "means": {
+        "case": 0.776901,
+        "control": 1.091511
+       },
+       "difference": -0.31461,
+       "lower": true,
+       "assignments": 924,
+       "smallest_p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "feasible": true,
+       "p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "p_lower": {
+        "exact": "1/924",
+        "value": 0.001082
+       },
+       "p_upper": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "verdict": null,
+       "reasons": []
+      }
+     },
+     {
+      "left_out": "Opn1sw",
+      "primary": {
+       "n": {
+        "case": 6,
+        "control": 6
+       },
+       "means": {
+        "case": 10.011926,
+        "control": 9.772415
+       },
+       "difference": 0.239511,
+       "lower": false,
+       "assignments": 924,
+       "smallest_p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "feasible": true,
+       "p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "p_lower": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "p_upper": {
+        "exact": "1/924",
+        "value": 0.001082
+       },
+       "verdict": null,
+       "reasons": []
+      },
+      "co_primary": {
+       "n": {
+        "case": 6,
+        "control": 6
+       },
+       "means": {
+        "case": 0.590311,
+        "control": 0.433488
+       },
+       "difference": 0.156823,
+       "lower": false,
+       "assignments": 924,
+       "smallest_p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "feasible": true,
+       "p": {
+        "exact": "4/231",
+        "value": 0.017316
+       },
+       "p_lower": {
+        "exact": "131/132",
+        "value": 0.992424
+       },
+       "p_upper": {
+        "exact": "2/231",
+        "value": 0.008658
+       },
+       "verdict": null,
+       "reasons": []
+      }
+     },
+     {
+      "left_out": "Guca1b",
+      "primary": {
+       "n": {
+        "case": 6,
+        "control": 6
+       },
+       "means": {
+        "case": 11.071347,
+        "control": 11.105702
+       },
+       "difference": -0.034355,
+       "lower": true,
+       "assignments": 924,
+       "smallest_p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "feasible": true,
+       "p": {
+        "exact": "193/462",
+        "value": 0.417749
+       },
+       "p_lower": {
+        "exact": "193/924",
+        "value": 0.208874
+       },
+       "p_upper": {
+        "exact": "61/77",
+        "value": 0.792208
+       },
+       "verdict": null,
+       "reasons": []
+      },
+      "co_primary": {
+       "n": {
+        "case": 6,
+        "control": 6
+       },
+       "means": {
+        "case": 1.649732,
+        "control": 1.766775
+       },
+       "difference": -0.117043,
+       "lower": true,
+       "assignments": 924,
+       "smallest_p": {
+        "exact": "1/462",
+        "value": 0.002165
+       },
+       "feasible": true,
+       "p": {
+        "exact": "1/11",
+        "value": 0.090909
+       },
+       "p_lower": {
+        "exact": "1/22",
+        "value": 0.045455
+       },
+       "p_upper": {
+        "exact": "883/924",
+        "value": 0.955628
+       },
+       "verdict": null,
+       "reasons": []
+      }
+     }
+    ],
+    "per_gene": [
+     {
+      "gene": "Gnat2",
+      "set": "cone_phototransduction",
+      "n": {
+       "case": 6,
+       "control": 6
+      },
+      "means": {
+       "case": 11.261709,
+       "control": 12.221876
+      },
+      "difference": -0.960166,
+      "lower": true,
+      "assignments": 924,
+      "smallest_p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "feasible": true,
+      "p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "p_lower": {
+       "exact": "1/924",
+       "value": 0.001082
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      }
+     },
+     {
+      "gene": "Cnga3",
+      "set": "cone_phototransduction",
+      "n": {
+       "case": 6,
+       "control": 6
+      },
+      "means": {
+       "case": 8.16571,
+       "control": 8.06968
+      },
+      "difference": 0.09603,
+      "lower": false,
+      "assignments": 924,
+      "smallest_p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "feasible": true,
+      "p": {
+       "exact": "7/33",
+       "value": 0.212121
+      },
+      "p_lower": {
+       "exact": "827/924",
+       "value": 0.895022
+      },
+      "p_upper": {
+       "exact": "7/66",
+       "value": 0.106061
+      }
+     },
+     {
+      "gene": "Pde6c",
+      "set": "cone_phototransduction",
+      "n": {
+       "case": 6,
+       "control": 6
+      },
+      "means": {
+       "case": 11.80639,
+       "control": 8.634834
+      },
+      "difference": 3.171557,
+      "lower": false,
+      "assignments": 924,
+      "smallest_p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "feasible": true,
+      "p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "p_lower": {
+       "exact": "1",
+       "value": 1.0
+      },
+      "p_upper": {
+       "exact": "1/924",
+       "value": 0.001082
+      }
+     },
+     {
+      "gene": "Opn1mw",
+      "set": "cone_phototransduction",
+      "n": {
+       "case": 6,
+       "control": 6
+      },
+      "means": {
+       "case": 11.594989,
+       "control": 11.656004
+      },
+      "difference": -0.061014,
+      "lower": true,
+      "assignments": 924,
+      "smallest_p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "feasible": true,
+      "p": {
+       "exact": "19/231",
+       "value": 0.082251
+      },
+      "p_lower": {
+       "exact": "19/462",
+       "value": 0.041126
+      },
+      "p_upper": {
+       "exact": "887/924",
+       "value": 0.959957
+      }
+     },
+     {
+      "gene": "Opn1sw",
+      "set": "cone_phototransduction",
+      "n": {
+       "case": 6,
+       "control": 6
+      },
+      "means": {
+       "case": 12.527936,
+       "control": 14.946117
+      },
+      "difference": -2.41818,
+      "lower": true,
+      "assignments": 924,
+      "smallest_p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "feasible": true,
+      "p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "p_lower": {
+       "exact": "1/924",
+       "value": 0.001082
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      }
+     },
+     {
+      "gene": "Guca1b",
+      "set": "cone_phototransduction",
+      "n": {
+       "case": 6,
+       "control": 6
+      },
+      "means": {
+       "case": 7.230832,
+       "control": 8.279681
+      },
+      "difference": -1.048849,
+      "lower": true,
+      "assignments": 924,
+      "smallest_p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "feasible": true,
+      "p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "p_lower": {
+       "exact": "1/924",
+       "value": 0.001082
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      }
+     },
+     {
+      "gene": "Arr3",
+      "set": "cone_identity",
+      "n": {
+       "case": 6,
+       "control": 6
+      },
+      "means": {
+       "case": 12.644541,
+       "control": 12.138668
+      },
+      "difference": 0.505873,
+      "lower": false,
+      "assignments": 924,
+      "smallest_p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "feasible": true,
+      "p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "p_lower": {
+       "exact": "1",
+       "value": 1.0
+      },
+      "p_upper": {
+       "exact": "1/924",
+       "value": 0.001082
+      }
+     },
+     {
+      "gene": "Rxrg",
+      "set": "cone_identity",
+      "n": {
+       "case": 6,
+       "control": 6
+      },
+      "means": {
+       "case": 6.198689,
+       "control": 6.539185
+      },
+      "difference": -0.340496,
+      "lower": true,
+      "assignments": 924,
+      "smallest_p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "feasible": true,
+      "p": {
+       "exact": "1/231",
+       "value": 0.004329
+      },
+      "p_lower": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "p_upper": {
+       "exact": "923/924",
+       "value": 0.998918
+      }
+     },
+     {
+      "gene": "Rho",
+      "set": "rod",
+      "n": {
+       "case": 6,
+       "control": 6
+      },
+      "means": {
+       "case": 6.40009,
+       "control": 9.177108
+      },
+      "difference": -2.777018,
+      "lower": true,
+      "assignments": 924,
+      "smallest_p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "feasible": true,
+      "p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "p_lower": {
+       "exact": "1/924",
+       "value": 0.001082
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      }
+     },
+     {
+      "gene": "Gnat1",
+      "set": "rod",
+      "n": {
+       "case": 6,
+       "control": 6
+      },
+      "means": {
+       "case": 3.342148,
+       "control": 8.560157
+      },
+      "difference": -5.218009,
+      "lower": true,
+      "assignments": 924,
+      "smallest_p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "feasible": true,
+      "p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "p_lower": {
+       "exact": "1/924",
+       "value": 0.001082
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      }
+     },
+     {
+      "gene": "Pde6b",
+      "set": "rod",
+      "n": {
+       "case": 6,
+       "control": 6
+      },
+      "means": {
+       "case": 3.352562,
+       "control": 7.218866
+      },
+      "difference": -3.866304,
+      "lower": true,
+      "assignments": 924,
+      "smallest_p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "feasible": true,
+      "p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "p_lower": {
+       "exact": "1/924",
+       "value": 0.001082
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      }
+     },
+     {
+      "gene": "Nrl",
+      "set": "rod",
+      "n": {
+       "case": 6,
+       "control": 6
+      },
+      "means": {
+       "case": 0.74135,
+       "control": 4.235883
+      },
+      "difference": -3.494533,
+      "lower": true,
+      "assignments": 924,
+      "smallest_p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "feasible": true,
+      "p": {
+       "exact": "1/462",
+       "value": 0.002165
+      },
+      "p_lower": {
+       "exact": "1/924",
+       "value": 0.001082
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      }
+     }
+    ],
+    "pairing": {
+     "case": {
+      "primary": {
+       "side": "case",
+       "animals": 3,
+       "pairings": 15,
+       "assignments": 84,
+       "smallest_p": {
+        "exact": "1/42",
+        "value": 0.02381
+       },
+       "p_min": {
+        "exact": "1/42",
+        "value": 0.02381
+       },
+       "p_max": {
+        "exact": "1/42",
+        "value": 0.02381
+       },
+       "below_alpha": 15,
+       "all_lower": true
+      },
+      "co_primary": {
+       "side": "case",
+       "animals": 3,
+       "pairings": 15,
+       "assignments": 84,
+       "smallest_p": {
+        "exact": "1/42",
+        "value": 0.02381
+       },
+       "p_min": {
+        "exact": "1/42",
+        "value": 0.02381
+       },
+       "p_max": {
+        "exact": "1/42",
+        "value": 0.02381
+       },
+       "below_alpha": 15,
+       "all_lower": true
+      }
+     },
+     "control": {
+      "primary": {
+       "side": "control",
+       "animals": 3,
+       "pairings": 15,
+       "assignments": 84,
+       "smallest_p": {
+        "exact": "1/42",
+        "value": 0.02381
+       },
+       "p_min": {
+        "exact": "1/42",
+        "value": 0.02381
+       },
+       "p_max": {
+        "exact": "1/21",
+        "value": 0.047619
+       },
+       "below_alpha": 15,
+       "all_lower": true
+      },
+      "co_primary": {
+       "side": "control",
+       "animals": 3,
+       "pairings": 15,
+       "assignments": 84,
+       "smallest_p": {
+        "exact": "1/42",
+        "value": 0.02381
+       },
+       "p_min": {
+        "exact": "1/42",
+        "value": 0.02381
+       },
+       "p_max": {
+        "exact": "1/42",
+        "value": 0.02381
+       },
+       "below_alpha": 15,
+       "all_lower": true
+      }
+     }
+    }
+   }
+  },
+  "RhoKO_P90_vs_C57BL6J_P35": {
+   "name": "RhoKO_P90_vs_C57BL6J_P35",
+   "kind": "descriptive",
+   "case": "RhoKO_P90",
+   "control": "C57BL6J_P35",
+   "retinas": [
+    {
+     "gsm": "GSM4911304",
+     "group": "RhoKO_P90",
+     "side": "case",
+     "title": "P90 Rho-/- control cones 1",
+     "label": "J-R1",
+     "well": "G05",
+     "assigned_counts": 4410111,
+     "genes_detected": 24227,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 10909,
+       "cpm": 2473.633884,
+       "level": 11.272999
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 924,
+       "cpm": 209.518536,
+       "level": 7.717803
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 2575,
+       "cpm": 583.88553,
+       "level": 9.19201
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 15460,
+       "cpm": 3505.580699,
+       "level": 11.775849
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 18774,
+       "cpm": 4257.035707,
+       "level": 12.055972
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 609,
+       "cpm": 138.091762,
+       "level": 7.119893
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 24093,
+       "cpm": 5463.127799,
+       "level": 12.415776
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 282,
+       "cpm": 63.943969,
+       "level": 6.021124
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 3,
+       "cpm": 0.680255,
+       "level": 0.74868
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 283,
+       "cpm": 64.17072,
+       "level": 6.026152
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 169,
+       "cpm": 38.321031,
+       "level": 5.297229
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 12,
+       "cpm": 2.72102,
+       "level": 1.895698
+      }
+     },
+     "primary": 9.855755,
+     "identity": 9.21845,
+     "co_primary": 0.637305,
+     "rod": 3.49194,
+     "rod_minus_identity": -5.72651
+    },
+    {
+     "gsm": "GSM4911305",
+     "group": "RhoKO_P90",
+     "side": "case",
+     "title": "P90 Rho-/- control cones 2",
+     "label": "J-R2",
+     "well": "G06",
+     "assigned_counts": 3537996,
+     "genes_detected": 23490,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 13893,
+       "cpm": 3926.799239,
+       "level": 11.939505
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 737,
+       "cpm": 208.310015,
+       "level": 7.709498
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 1808,
+       "cpm": 511.023755,
+       "level": 9.000067
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 17666,
+       "cpm": 4993.222152,
+       "level": 12.286044
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 21505,
+       "cpm": 6078.299693,
+       "level": 12.569689
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 737,
+       "cpm": 208.310015,
+       "level": 7.709498
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 26314,
+       "cpm": 7437.543739,
+       "level": 12.860804
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 306,
+       "cpm": 86.48964,
+       "level": 6.45104
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 13,
+       "cpm": 3.674396,
+       "level": 2.22478
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 281,
+       "cpm": 79.423493,
+       "level": 6.329545
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 163,
+       "cpm": 46.071279,
+       "level": 5.556775
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 0,
+       "cpm": 0.0,
+       "level": 0.0
+      }
+     },
+     "primary": 10.202384,
+     "identity": 9.655922,
+     "co_primary": 0.546461,
+     "rod": 3.527775,
+     "rod_minus_identity": -6.128147
+    },
+    {
+     "gsm": "GSM4911306",
+     "group": "RhoKO_P90",
+     "side": "case",
+     "title": "P90 Rho-/- control cones 3",
+     "label": "J-R3",
+     "well": "G07",
+     "assigned_counts": 4255674,
+     "genes_detected": 25745,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 6065,
+       "cpm": 1425.156156,
+       "level": 10.477916
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 833,
+       "cpm": 195.738677,
+       "level": 7.620137
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 4501,
+       "cpm": 1057.646803,
+       "level": 10.048006
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 11649,
+       "cpm": 2737.286738,
+       "level": 11.419058
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 10938,
+       "cpm": 2570.21567,
+       "level": 11.328235
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 456,
+       "cpm": 107.151065,
+       "level": 6.756904
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 13281,
+       "cpm": 3120.774759,
+       "level": 11.608151
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 170,
+       "cpm": 39.946669,
+       "level": 5.355674
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 1,
+       "cpm": 0.23498,
+       "level": 0.304488
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 246,
+       "cpm": 57.80518,
+       "level": 5.877871
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 100,
+       "cpm": 23.49804,
+       "level": 4.614594
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 5,
+       "cpm": 1.174902,
+       "level": 1.12095
+      }
+     },
+     "primary": 9.608376,
+     "identity": 8.481912,
+     "co_primary": 1.126463,
+     "rod": 2.979476,
+     "rod_minus_identity": -5.502436
+    },
+    {
+     "gsm": "GSM4911307",
+     "group": "RhoKO_P90",
+     "side": "case",
+     "title": "P90 Rho-/- control cones 4",
+     "label": "J-R4",
+     "well": "G08",
+     "assigned_counts": 4165391,
+     "genes_detected": 29826,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 10572,
+       "cpm": 2538.057052,
+       "level": 11.310077
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 1058,
+       "cpm": 253.997764,
+       "level": 7.994341
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 2481,
+       "cpm": 595.622356,
+       "level": 9.220674
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 16381,
+       "cpm": 3932.644018,
+       "level": 11.941651
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 10554,
+       "cpm": 2533.735729,
+       "level": 11.30762
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 604,
+       "cpm": 145.004395,
+       "level": 7.189868
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 21376,
+       "cpm": 5131.811155,
+       "level": 12.325533
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 245,
+       "cpm": 58.818008,
+       "level": 5.902508
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 12,
+       "cpm": 2.880882,
+       "level": 1.956385
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 712,
+       "cpm": 170.932333,
+       "level": 7.425697
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 168,
+       "cpm": 40.332348,
+       "level": 5.369199
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 27,
+       "cpm": 6.481985,
+       "level": 2.903421
+      }
+     },
+     "primary": 9.827372,
+     "identity": 9.114021,
+     "co_primary": 0.713351,
+     "rod": 4.413676,
+     "rod_minus_identity": -4.700345
+    },
+    {
+     "gsm": "GSM5144848",
+     "group": "C57BL6J_P35",
+     "side": "control",
+     "title": "P35 C57BL/6J control cones 1",
+     "label": "H1-R1",
+     "well": "D11",
+     "assigned_counts": 2437910,
+     "genes_detected": 21679,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 14848,
+       "cpm": 6090.462732,
+       "level": 12.572573
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 558,
+       "cpm": 228.884577,
+       "level": 7.844766
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 5725,
+       "cpm": 2348.322949,
+       "level": 11.198029
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 15460,
+       "cpm": 6341.49743,
+       "level": 12.630835
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 76020,
+       "cpm": 31182.44726,
+       "level": 14.928493
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 2076,
+       "cpm": 851.549073,
+       "level": 9.735639
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 19645,
+       "cpm": 8058.13176,
+       "level": 12.976409
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 291,
+       "cpm": 119.364538,
+       "level": 6.911267
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 19143,
+       "cpm": 7852.217678,
+       "level": 12.939068
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 7263,
+       "cpm": 2979.191192,
+       "level": 11.541189
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 3465,
+       "cpm": 1421.299392,
+       "level": 10.474009
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 436,
+       "cpm": 178.841713,
+       "level": 7.490584
+      }
+     },
+     "primary": 11.485056,
+     "identity": 9.943838,
+     "co_primary": 1.541218,
+     "rod": 10.611213,
+     "rod_minus_identity": 0.667375
+    },
+    {
+     "gsm": "GSM5144849",
+     "group": "C57BL6J_P35",
+     "side": "control",
+     "title": "P35 C57BL/6J control cones 2",
+     "label": "H1-R3",
+     "well": "E01",
+     "assigned_counts": 3444285,
+     "genes_detected": 24000,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 16917,
+       "cpm": 4911.614457,
+       "level": 12.262275
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 983,
+       "cpm": 285.400308,
+       "level": 8.161889
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 7222,
+       "cpm": 2096.806739,
+       "level": 11.034666
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 22331,
+       "cpm": 6483.493671,
+       "level": 12.662778
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 63091,
+       "cpm": 18317.589863,
+       "level": 14.161021
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 1384,
+       "cpm": 401.825052,
+       "level": 8.65401
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 23962,
+       "cpm": 6957.031721,
+       "level": 12.764464
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 296,
+       "cpm": 85.939462,
+       "level": 6.441939
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 1031,
+       "cpm": 299.336437,
+       "level": 8.230436
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 733,
+       "cpm": 212.816303,
+       "level": 7.740228
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 273,
+       "cpm": 79.261734,
+       "level": 6.32664
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 29,
+       "cpm": 8.419745,
+       "level": 3.235688
+      }
+     },
+     "primary": 11.156107,
+     "identity": 9.603201,
+     "co_primary": 1.552905,
+     "rod": 6.383248,
+     "rod_minus_identity": -3.219953
+    },
+    {
+     "gsm": "GSM5144850",
+     "group": "C57BL6J_P35",
+     "side": "control",
+     "title": "P35 C57BL/6J control cones 3",
+     "label": "H1-R4",
+     "well": "E02",
+     "assigned_counts": 3605375,
+     "genes_detected": 20688,
+     "excluded": [],
+     "genes": {
+      "Gnat2": {
+       "set": "cone_phototransduction",
+       "count": 29315,
+       "cpm": 8130.915647,
+       "level": 12.98938
+      },
+      "Cnga3": {
+       "set": "cone_phototransduction",
+       "count": 1228,
+       "cpm": 340.602573,
+       "level": 8.416175
+      },
+      "Pde6c": {
+       "set": "cone_phototransduction",
+       "count": 9715,
+       "cpm": 2694.587942,
+       "level": 11.396384
+      },
+      "Opn1mw": {
+       "set": "cone_phototransduction",
+       "count": 30717,
+       "cpm": 8519.779496,
+       "level": 13.05677
+      },
+      "Opn1sw": {
+       "set": "cone_phototransduction",
+       "count": 179710,
+       "cpm": 49845.023056,
+       "level": 15.605191
+      },
+      "Guca1b": {
+       "set": "cone_phototransduction",
+       "count": 2726,
+       "cpm": 756.093333,
+       "level": 9.564327
+      },
+      "Arr3": {
+       "set": "cone_identity",
+       "count": 39202,
+       "cpm": 10873.210138,
+       "level": 13.408623
+      },
+      "Rxrg": {
+       "set": "cone_identity",
+       "count": 606,
+       "cpm": 168.082377,
+       "level": 7.401582
+      },
+      "Rho": {
+       "set": "rod",
+       "count": 2452,
+       "cpm": 680.09569,
+       "level": 9.411714
+      },
+      "Gnat1": {
+       "set": "rod",
+       "count": 1738,
+       "cpm": 482.058038,
+       "level": 8.916053
+      },
+      "Pde6b": {
+       "set": "rod",
+       "count": 518,
+       "cpm": 143.674375,
+       "level": 7.176666
+      },
+      "Nrl": {
+       "set": "rod",
+       "count": 64,
+       "cpm": 17.751274,
+       "level": 4.228917
+      }
+     },
+     "primary": 11.838038,
+     "identity": 10.405103,
+     "co_primary": 1.432935,
+     "rod": 7.433337,
+     "rod_minus_identity": -2.971766
+    }
+   ],
+   "kept": {
+    "case": [
+     "GSM4911304",
+     "GSM4911305",
+     "GSM4911306",
+     "GSM4911307"
+    ],
+    "control": [
+     "GSM5144848",
+     "GSM5144849",
+     "GSM5144850"
+    ]
+   },
+   "estimated": true,
+   "scales": {
+    "primary": {
+     "n": {
+      "case": 4,
+      "control": 3
+     },
+     "means": {
+      "case": 9.873471,
+      "control": 11.493067
+     },
+     "difference": -1.619595,
+     "lower": true,
+     "assignments": 35,
+     "smallest_p": {
+      "exact": "2/35",
+      "value": 0.057143
+     },
+     "feasible": false,
+     "p": {
+      "exact": "2/35",
+      "value": 0.057143
+     },
+     "p_lower": {
+      "exact": "1/35",
+      "value": 0.028571
+     },
+     "p_upper": {
+      "exact": "1",
+      "value": 1.0
+     },
+     "interval": {
+      "level": 0.95,
+      "finite": false,
+      "estimate": -1.621495,
+      "low": null,
+      "high": null
+     },
+     "leave_one_out": [
+      {
+       "left_out": "GSM4911304",
+       "group": "case",
+       "difference": -1.61369
+      },
+      {
+       "left_out": "GSM4911305",
+       "group": "case",
+       "difference": -1.729233
+      },
+      {
+       "left_out": "GSM4911306",
+       "group": "case",
+       "difference": -1.53123
+      },
+      {
+       "left_out": "GSM4911307",
+       "group": "case",
+       "difference": -1.604229
+      },
+      {
+       "left_out": "GSM5144848",
+       "group": "control",
+       "difference": -1.623601
+      },
+      {
+       "left_out": "GSM5144849",
+       "group": "control",
+       "difference": -1.788075
+      },
+      {
+       "left_out": "GSM5144850",
+       "group": "control",
+       "difference": -1.44711
+      }
+     ],
+     "leave_one_out_all_lower": true,
+     "verdict": null,
+     "reasons": []
+    },
+    "co_primary": {
+     "n": {
+      "case": 4,
+      "control": 3
+     },
+     "means": {
+      "case": 0.755895,
+      "control": 1.509019
+     },
+     "difference": -0.753124,
+     "lower": true,
+     "assignments": 35,
+     "smallest_p": {
+      "exact": "2/35",
+      "value": 0.057143
+     },
+     "feasible": false,
+     "p": {
+      "exact": "2/35",
+      "value": 0.057143
+     },
+     "p_lower": {
+      "exact": "1/35",
+      "value": 0.028571
+     },
+     "p_upper": {
+      "exact": "1",
+      "value": 1.0
+     },
+     "interval": {
+      "level": 0.95,
+      "finite": false,
+      "estimate": -0.803689,
+      "low": null,
+      "high": null
+     },
+     "leave_one_out": [
+      {
+       "left_out": "GSM4911304",
+       "group": "case",
+       "difference": -0.713594
+      },
+      {
+       "left_out": "GSM4911305",
+       "group": "case",
+       "difference": -0.683313
+      },
+      {
+       "left_out": "GSM4911306",
+       "group": "case",
+       "difference": -0.876647
+      },
+      {
+       "left_out": "GSM4911307",
+       "group": "case",
+       "difference": -0.738943
+      },
+      {
+       "left_out": "GSM5144848",
+       "group": "control",
+       "difference": -0.737025
+      },
+      {
+       "left_out": "GSM5144849",
+       "group": "control",
+       "difference": -0.731181
+      },
+      {
+       "left_out": "GSM5144850",
+       "group": "control",
+       "difference": -0.791167
+      }
+     ],
+     "leave_one_out_all_lower": true,
+     "verdict": null,
+     "reasons": []
+    }
+   },
+   "quality": {
+    "identity": {
+     "n": {
+      "case": 4,
+      "control": 3
+     },
+     "means": {
+      "case": 9.117576,
+      "control": 9.984047
+     },
+     "difference": -0.866471,
+     "lower": true,
+     "assignments": 35,
+     "smallest_p": {
+      "exact": "2/35",
+      "value": 0.057143
+     },
+     "feasible": false,
+     "p": {
+      "exact": "4/35",
+      "value": 0.114286
+     },
+     "p_lower": {
+      "exact": "2/35",
+      "value": 0.057143
+     },
+     "p_upper": {
+      "exact": "34/35",
+      "value": 0.971429
+     }
+    },
+    "rod": {
+     "n": {
+      "case": 4,
+      "control": 3
+     },
+     "means": {
+      "case": 3.603217,
+      "control": 8.142599
+     },
+     "difference": -4.539383,
+     "lower": true,
+     "assignments": 35,
+     "smallest_p": {
+      "exact": "2/35",
+      "value": 0.057143
+     },
+     "feasible": false,
+     "p": {
+      "exact": "2/35",
+      "value": 0.057143
+     },
+     "p_lower": {
+      "exact": "1/35",
+      "value": 0.028571
+     },
+     "p_upper": {
+      "exact": "1",
+      "value": 1.0
+     }
+    },
+    "rod_minus_identity": {
+     "n": {
+      "case": 4,
+      "control": 3
+     },
+     "means": {
+      "case": -5.51436,
+      "control": -1.841448
+     },
+     "difference": -3.672912,
+     "lower": true,
+     "assignments": 35,
+     "smallest_p": {
+      "exact": "2/35",
+      "value": 0.057143
+     },
+     "feasible": false,
+     "p": {
+      "exact": "2/35",
+      "value": 0.057143
+     },
+     "p_lower": {
+      "exact": "1/35",
+      "value": 0.028571
+     },
+     "p_upper": {
+      "exact": "1",
+      "value": 1.0
+     }
+    }
+   },
+   "sensitivity": {
+    "all_retinas": {
+     "primary": {
+      "n": {
+       "case": 4,
+       "control": 3
+      },
+      "means": {
+       "case": 9.873471,
+       "control": 11.493067
+      },
+      "difference": -1.619595,
+      "lower": true,
+      "assignments": 35,
+      "smallest_p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "feasible": false,
+      "p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "p_lower": {
+       "exact": "1/35",
+       "value": 0.028571
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      },
+      "interval": {
+       "level": 0.95,
+       "finite": false,
+       "estimate": -1.621495,
+       "low": null,
+       "high": null
+      },
+      "leave_one_out": [
+       {
+        "left_out": "GSM4911304",
+        "group": "case",
+        "difference": -1.61369
+       },
+       {
+        "left_out": "GSM4911305",
+        "group": "case",
+        "difference": -1.729233
+       },
+       {
+        "left_out": "GSM4911306",
+        "group": "case",
+        "difference": -1.53123
+       },
+       {
+        "left_out": "GSM4911307",
+        "group": "case",
+        "difference": -1.604229
+       },
+       {
+        "left_out": "GSM5144848",
+        "group": "control",
+        "difference": -1.623601
+       },
+       {
+        "left_out": "GSM5144849",
+        "group": "control",
+        "difference": -1.788075
+       },
+       {
+        "left_out": "GSM5144850",
+        "group": "control",
+        "difference": -1.44711
+       }
+      ],
+      "leave_one_out_all_lower": true,
+      "verdict": null,
+      "reasons": []
+     },
+     "co_primary": {
+      "n": {
+       "case": 4,
+       "control": 3
+      },
+      "means": {
+       "case": 0.755895,
+       "control": 1.509019
+      },
+      "difference": -0.753124,
+      "lower": true,
+      "assignments": 35,
+      "smallest_p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "feasible": false,
+      "p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "p_lower": {
+       "exact": "1/35",
+       "value": 0.028571
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      },
+      "interval": {
+       "level": 0.95,
+       "finite": false,
+       "estimate": -0.803689,
+       "low": null,
+       "high": null
+      },
+      "leave_one_out": [
+       {
+        "left_out": "GSM4911304",
+        "group": "case",
+        "difference": -0.713594
+       },
+       {
+        "left_out": "GSM4911305",
+        "group": "case",
+        "difference": -0.683313
+       },
+       {
+        "left_out": "GSM4911306",
+        "group": "case",
+        "difference": -0.876647
+       },
+       {
+        "left_out": "GSM4911307",
+        "group": "case",
+        "difference": -0.738943
+       },
+       {
+        "left_out": "GSM5144848",
+        "group": "control",
+        "difference": -0.737025
+       },
+       {
+        "left_out": "GSM5144849",
+        "group": "control",
+        "difference": -0.731181
+       },
+       {
+        "left_out": "GSM5144850",
+        "group": "control",
+        "difference": -0.791167
+       }
+      ],
+      "leave_one_out_all_lower": true,
+      "verdict": null,
+      "reasons": []
+     }
+    },
+    "leave_one_gene_out": [
+     {
+      "left_out": "Gnat2",
+      "primary": {
+       "n": {
+        "case": 4,
+        "control": 3
+       },
+       "means": {
+        "case": 9.598141,
+        "control": 11.270065
+       },
+       "difference": -1.671924,
+       "lower": true,
+       "assignments": 35,
+       "smallest_p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "feasible": false,
+       "p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "p_lower": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "p_upper": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "verdict": null,
+       "reasons": []
+      },
+      "co_primary": {
+       "n": {
+        "case": 4,
+        "control": 3
+       },
+       "means": {
+        "case": 0.480565,
+        "control": 1.286018
+       },
+       "difference": -0.805453,
+       "lower": true,
+       "assignments": 35,
+       "smallest_p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "feasible": false,
+       "p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "p_lower": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "p_upper": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "verdict": null,
+       "reasons": []
+      }
+     },
+     {
+      "left_out": "Cnga3",
+      "primary": {
+       "n": {
+        "case": 4,
+        "control": 3
+       },
+       "means": {
+        "case": 10.296077,
+        "control": 12.163491
+       },
+       "difference": -1.867415,
+       "lower": true,
+       "assignments": 35,
+       "smallest_p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "feasible": false,
+       "p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "p_lower": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "p_upper": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "verdict": null,
+       "reasons": []
+      },
+      "co_primary": {
+       "n": {
+        "case": 4,
+        "control": 3
+       },
+       "means": {
+        "case": 1.178501,
+        "control": 2.179444
+       },
+       "difference": -1.000944,
+       "lower": true,
+       "assignments": 35,
+       "smallest_p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "feasible": false,
+       "p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "p_lower": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "p_upper": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "verdict": null,
+       "reasons": []
+      }
+     },
+     {
+      "left_out": "Pde6c",
+      "primary": {
+       "n": {
+        "case": 4,
+        "control": 3
+       },
+       "means": {
+        "case": 9.975128,
+        "control": 11.549741
+       },
+       "difference": -1.574614,
+       "lower": true,
+       "assignments": 35,
+       "smallest_p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "feasible": false,
+       "p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "p_lower": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "p_upper": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "verdict": null,
+       "reasons": []
+      },
+      "co_primary": {
+       "n": {
+        "case": 4,
+        "control": 3
+       },
+       "means": {
+        "case": 0.857552,
+        "control": 1.565694
+       },
+       "difference": -0.708143,
+       "lower": true,
+       "assignments": 35,
+       "smallest_p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "feasible": false,
+       "p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "p_lower": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "p_upper": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "verdict": null,
+       "reasons": []
+      }
+     },
+     {
+      "left_out": "Opn1mw",
+      "primary": {
+       "n": {
+        "case": 4,
+        "control": 3
+       },
+       "means": {
+        "case": 9.477036,
+        "control": 11.234988
+       },
+       "difference": -1.757952,
+       "lower": true,
+       "assignments": 35,
+       "smallest_p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "feasible": false,
+       "p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "p_lower": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "p_upper": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "verdict": null,
+       "reasons": []
+      },
+      "co_primary": {
+       "n": {
+        "case": 4,
+        "control": 3
+       },
+       "means": {
+        "case": 0.359459,
+        "control": 1.250941
+       },
+       "difference": -0.891481,
+       "lower": true,
+       "assignments": 35,
+       "smallest_p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "feasible": false,
+       "p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "p_lower": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "p_upper": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "verdict": null,
+       "reasons": []
+      }
+     },
+     {
+      "left_out": "Opn1sw",
+      "primary": {
+       "n": {
+        "case": 4,
+        "control": 3
+       },
+       "means": {
+        "case": 9.48509,
+        "control": 10.812033
+       },
+       "difference": -1.326943,
+       "lower": true,
+       "assignments": 35,
+       "smallest_p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "feasible": false,
+       "p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "p_lower": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "p_upper": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "verdict": null,
+       "reasons": []
+      },
+      "co_primary": {
+       "n": {
+        "case": 4,
+        "control": 3
+       },
+       "means": {
+        "case": 0.367514,
+        "control": 0.827986
+       },
+       "difference": -0.460472,
+       "lower": true,
+       "assignments": 35,
+       "smallest_p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "feasible": false,
+       "p": {
+        "exact": "4/35",
+        "value": 0.114286
+       },
+       "p_lower": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "p_upper": {
+        "exact": "34/35",
+        "value": 0.971429
+       },
+       "verdict": null,
+       "reasons": []
+      }
+     },
+     {
+      "left_out": "Guca1b",
+      "primary": {
+       "n": {
+        "case": 4,
+        "control": 3
+       },
+       "means": {
+        "case": 10.409358,
+        "control": 11.928082
+       },
+       "difference": -1.518724,
+       "lower": true,
+       "assignments": 35,
+       "smallest_p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "feasible": false,
+       "p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "p_lower": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "p_upper": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "verdict": null,
+       "reasons": []
+      },
+      "co_primary": {
+       "n": {
+        "case": 4,
+        "control": 3
+       },
+       "means": {
+        "case": 1.291781,
+        "control": 1.944034
+       },
+       "difference": -0.652253,
+       "lower": true,
+       "assignments": 35,
+       "smallest_p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "feasible": false,
+       "p": {
+        "exact": "2/35",
+        "value": 0.057143
+       },
+       "p_lower": {
+        "exact": "1/35",
+        "value": 0.028571
+       },
+       "p_upper": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "verdict": null,
+       "reasons": []
+      }
+     }
+    ],
+    "per_gene": [
+     {
+      "gene": "Gnat2",
+      "set": "cone_phototransduction",
+      "n": {
+       "case": 4,
+       "control": 3
+      },
+      "means": {
+       "case": 11.250125,
+       "control": 12.608076
+      },
+      "difference": -1.357951,
+      "lower": true,
+      "assignments": 35,
+      "smallest_p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "feasible": false,
+      "p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "p_lower": {
+       "exact": "1/35",
+       "value": 0.028571
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      }
+     },
+     {
+      "gene": "Cnga3",
+      "set": "cone_phototransduction",
+      "n": {
+       "case": 4,
+       "control": 3
+      },
+      "means": {
+       "case": 7.760445,
+       "control": 8.140943
+      },
+      "difference": -0.380499,
+      "lower": true,
+      "assignments": 35,
+      "smallest_p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "feasible": false,
+      "p": {
+       "exact": "4/35",
+       "value": 0.114286
+      },
+      "p_lower": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "p_upper": {
+       "exact": "34/35",
+       "value": 0.971429
+      }
+     },
+     {
+      "gene": "Pde6c",
+      "set": "cone_phototransduction",
+      "n": {
+       "case": 4,
+       "control": 3
+      },
+      "means": {
+       "case": 9.365189,
+       "control": 11.209693
+      },
+      "difference": -1.844504,
+      "lower": true,
+      "assignments": 35,
+      "smallest_p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "feasible": false,
+      "p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "p_lower": {
+       "exact": "1/35",
+       "value": 0.028571
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      }
+     },
+     {
+      "gene": "Opn1mw",
+      "set": "cone_phototransduction",
+      "n": {
+       "case": 4,
+       "control": 3
+      },
+      "means": {
+       "case": 11.85565,
+       "control": 12.783461
+      },
+      "difference": -0.927811,
+      "lower": true,
+      "assignments": 35,
+      "smallest_p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "feasible": false,
+      "p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "p_lower": {
+       "exact": "1/35",
+       "value": 0.028571
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      }
+     },
+     {
+      "gene": "Opn1sw",
+      "set": "cone_phototransduction",
+      "n": {
+       "case": 4,
+       "control": 3
+      },
+      "means": {
+       "case": 11.815379,
+       "control": 14.898235
+      },
+      "difference": -3.082856,
+      "lower": true,
+      "assignments": 35,
+      "smallest_p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "feasible": false,
+      "p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "p_lower": {
+       "exact": "1/35",
+       "value": 0.028571
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      }
+     },
+     {
+      "gene": "Guca1b",
+      "set": "cone_phototransduction",
+      "n": {
+       "case": 4,
+       "control": 3
+      },
+      "means": {
+       "case": 7.194041,
+       "control": 9.317992
+      },
+      "difference": -2.123951,
+      "lower": true,
+      "assignments": 35,
+      "smallest_p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "feasible": false,
+      "p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "p_lower": {
+       "exact": "1/35",
+       "value": 0.028571
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      }
+     },
+     {
+      "gene": "Arr3",
+      "set": "cone_identity",
+      "n": {
+       "case": 4,
+       "control": 3
+      },
+      "means": {
+       "case": 12.302566,
+       "control": 13.049832
+      },
+      "difference": -0.747266,
+      "lower": true,
+      "assignments": 35,
+      "smallest_p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "feasible": false,
+      "p": {
+       "exact": "4/35",
+       "value": 0.114286
+      },
+      "p_lower": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "p_upper": {
+       "exact": "34/35",
+       "value": 0.971429
+      }
+     },
+     {
+      "gene": "Rxrg",
+      "set": "cone_identity",
+      "n": {
+       "case": 4,
+       "control": 3
+      },
+      "means": {
+       "case": 5.932587,
+       "control": 6.918263
+      },
+      "difference": -0.985676,
+      "lower": true,
+      "assignments": 35,
+      "smallest_p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "feasible": false,
+      "p": {
+       "exact": "4/35",
+       "value": 0.114286
+      },
+      "p_lower": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "p_upper": {
+       "exact": "34/35",
+       "value": 0.971429
+      }
+     },
+     {
+      "gene": "Rho",
+      "set": "rod",
+      "n": {
+       "case": 4,
+       "control": 3
+      },
+      "means": {
+       "case": 1.308583,
+       "control": 10.193739
+      },
+      "difference": -8.885156,
+      "lower": true,
+      "assignments": 35,
+      "smallest_p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "feasible": false,
+      "p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "p_lower": {
+       "exact": "1/35",
+       "value": 0.028571
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      }
+     },
+     {
+      "gene": "Gnat1",
+      "set": "rod",
+      "n": {
+       "case": 4,
+       "control": 3
+      },
+      "means": {
+       "case": 6.414816,
+       "control": 9.399157
+      },
+      "difference": -2.98434,
+      "lower": true,
+      "assignments": 35,
+      "smallest_p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "feasible": false,
+      "p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "p_lower": {
+       "exact": "1/35",
+       "value": 0.028571
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      }
+     },
+     {
+      "gene": "Pde6b",
+      "set": "rod",
+      "n": {
+       "case": 4,
+       "control": 3
+      },
+      "means": {
+       "case": 5.20945,
+       "control": 7.992438
+      },
+      "difference": -2.782989,
+      "lower": true,
+      "assignments": 35,
+      "smallest_p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "feasible": false,
+      "p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "p_lower": {
+       "exact": "1/35",
+       "value": 0.028571
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      }
+     },
+     {
+      "gene": "Nrl",
+      "set": "rod",
+      "n": {
+       "case": 4,
+       "control": 3
+      },
+      "means": {
+       "case": 1.480017,
+       "control": 4.985063
+      },
+      "difference": -3.505045,
+      "lower": true,
+      "assignments": 35,
+      "smallest_p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "feasible": false,
+      "p": {
+       "exact": "2/35",
+       "value": 0.057143
+      },
+      "p_lower": {
+       "exact": "1/35",
+       "value": 0.028571
+      },
+      "p_upper": {
+       "exact": "1",
+       "value": 1.0
+      }
+     }
+    ],
+    "pairing": {
+     "case": {
+      "primary": {
+       "side": "case",
+       "animals": 2,
+       "pairings": 3,
+       "assignments": 10,
+       "smallest_p": {
+        "exact": "1/5",
+        "value": 0.2
+       },
+       "p_min": {
+        "exact": "1/5",
+        "value": 0.2
+       },
+       "p_max": {
+        "exact": "1/5",
+        "value": 0.2
+       },
+       "below_alpha": 0,
+       "all_lower": true
+      },
+      "co_primary": {
+       "side": "case",
+       "animals": 2,
+       "pairings": 3,
+       "assignments": 10,
+       "smallest_p": {
+        "exact": "1/5",
+        "value": 0.2
+       },
+       "p_min": {
+        "exact": "1/5",
+        "value": 0.2
+       },
+       "p_max": {
+        "exact": "1/5",
+        "value": 0.2
+       },
+       "below_alpha": 0,
+       "all_lower": true
+      }
+     },
+     "control": {
+      "primary": null,
+      "co_primary": null
+     }
+    }
+   }
+  }
+ },
+ "plan_sha256": "88c2c111a41b1856d362eb7addca858f3f212b5f1b9039cebca0eb77acd3add4",
+ "files": {
+  "GSM4911295": "0bdff5b37469abeddd259eec8888e49b663fbcb7f69896396acb7ad03c9caf18",
+  "GSM4911296": "8f9017217586a5618cfb0f38c8bd16447d7144e932daae06f5829a46f335168c",
+  "GSM4911297": "8ec5cc0ad71b8083cc3f3933db76702d210abc9105b080bb6cda66152f280815",
+  "GSM4911298": "d1669dacbf8d84fcdd46239a53c1de765a8afb3c5ad5a3b4b3b805826a7d0270",
+  "GSM4911299": "bd68683c02257ca8d5294af665d91a878b78eceba09701b156d03f9bc107df8a",
+  "GSM4911300": "f2f1654d82f17b19338af86a6800e416b0bb4476e0151cb9f80873d488abdf66",
+  "GSM4911304": "cf676b58e2cc38b2ba745aee7a77207a8650ced6112d8a6b3cd5570ddd7a8929",
+  "GSM4911305": "0cf4f6cf8f5467f17a01070c44541e3c449e98c7089e222daef99a630fa46952",
+  "GSM4911306": "17f3b4cf6e4fe2eaf0e6ed5e3f68e30cd0f37d157f0655417b54ded16e079380",
+  "GSM4911307": "8c97c955eed89a28cb1943ecd6a5cc14317b909d0a15f3f1d44c36e72f852889",
+  "GSM5144836": "1f1226def9d6407629b96c05f450b03e50c051243850294b70448976c8061847",
+  "GSM5144837": "f861ac90a96ce2b6c9b70961754ff6873a7a2b6171ef8b92ba855eb4aee3856e",
+  "GSM5144838": "10f021e7ec89cfa6182a373372893a0db68d789b90e6dcc0aec46a8f25641ec2",
+  "GSM5144839": "acc9aa7a96d27de5cb67c2decd63ad7a64da1a516e6f960bcbe09e70568f9db1",
+  "GSM5144840": "3fc90a05f9f48b0629bb3945fc044aa4aaa4b211358fcfd6e2a223da8d50ba47",
+  "GSM5144841": "ef59ec53b71688f45db8df2c91e0b507b1d4ee13b7698d0ef6b029f8446ca39c",
+  "GSM5144848": "716424388d28913773d93a5f49727ab24d7e628d210357d03f294f577f8465d8",
+  "GSM5144849": "0102da26766cfd73291504b88f6e373a02f28d23f7642da893476b56390a6a28",
+  "GSM5144850": "d9def8609118704497d849fa73ade92f72c571f0ab0ab870ef573e078ee1361b"
+ }
+}

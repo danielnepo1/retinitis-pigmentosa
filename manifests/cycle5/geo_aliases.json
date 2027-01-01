@@ -1,0 +1,2713 @@
+{
+ "GSE112507": {
+  "bioprojects": [
+   "PRJNA448011"
+  ],
+  "bytes": 8070,
+  "design": {
+   "attributes": {
+    "cell_type": [
+     "human ESC (CRX-GFP line)"
+    ],
+    "condition": [
+     "day 90 of retinal organoid differentiation"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ],
+   "samples": 96
+  },
+  "samples": 96,
+  "series": "GSE112507",
+  "sha256": "e96a7766a33f7f676212f06a768e7d6e979318b76c8dbbb41087942f27d29b06",
+  "sra_studies": [
+   "SRP136739"
+  ],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE121081": {
+  "bioprojects": [
+   "PRJNA495589"
+  ],
+  "bytes": 2860,
+  "design": {
+   "attributes": {
+    "cell_type": [
+     "CD11b+CD45+ cells"
+    ],
+    "genotype": [
+     "Arr1-/-"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "no light exposure",
+     "48 continuous hours of ~200 lux light exposure"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 2
+  },
+  "samples": 2,
+  "series": "GSE121081",
+  "sha256": "d1b38a00b8aa7e47cd3e3f2262b1397aea21554efa012ccc630ffdacd3850630",
+  "sra_studies": [
+   "SRP165228"
+  ],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE126783": {
+  "bioprojects": [
+   "PRJNA523252"
+  ],
+  "bytes": 2171,
+  "design": {
+   "attributes": {
+    "strain": [
+     "CB6F1. Cx3cr1-YFP"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 2
+  },
+  "samples": 2,
+  "series": "GSE126783",
+  "sha256": "2999348eddeca765383788118355e2cfc66eac0f70cdbe8ede5e281e23d3d989",
+  "sra_studies": [
+   "SRP186407"
+  ],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE132229": {
+  "bioprojects": [
+   "PRJNA546561"
+  ],
+  "bytes": 3614,
+  "design": {
+   "attributes": {
+    "age": [
+     "16 weeks",
+     "12 weeks",
+     "11 weeks"
+    ],
+    "genotype": [
+     "WT",
+     "AireKO"
+    ],
+    "sex": [
+     "Female"
+    ],
+    "strain": [
+     "C57BL6J"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 8
+  },
+  "samples": 8,
+  "series": "GSE132229",
+  "sha256": "85b0ed2a33a64f7f5e8ff6d877c773e7dd896e19461d357404ee0d595e9fe237",
+  "sra_studies": [
+   "SRP200499"
+  ],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE136880": {
+  "bioprojects": [
+   "PRJNA563908"
+  ],
+  "bytes": 4928,
+  "design": {
+   "attributes": {
+    "age": [
+     "1 month",
+     "3 month",
+     "6 month",
+     "7 month"
+    ],
+    "genotype/variation": [
+     "Wildtype",
+     "Spata7 mutant (Eblimit et al., 2015, PMID:25398945)"
+    ],
+    "sex": [
+     "Male"
+    ],
+    "strain": [
+     "C57BL6/J",
+     "Spata7 mutant (Eblimit et al., 2015, PMID:25398945)"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "library_sources": [
+    "genomic",
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 8
+  },
+  "samples": 8,
+  "series": "GSE136880",
+  "sha256": "853c8363d71e568709cc7a271be6b2fcce58917c94640d56b00df00778a5e95a",
+  "sra_studies": [
+   "SRP220355"
+  ],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE137537": {
+  "bioprojects": [
+   "PRJNA565928"
+  ],
+  "bytes": 2302,
+  "design": {
+   "attributes": {
+    "tissue": [
+     "Macula retina",
+     "Peripheral retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ],
+   "samples": 6
+  },
+  "samples": 6,
+  "series": "GSE137537",
+  "sha256": "ef5641843b5142e49d2978ecc6cb49b83041b3a174288135ea81356a6c09db58",
+  "sra_studies": [
+   "SRP222001"
+  ],
+  "sub_series": [],
+  "super_series": [
+   "GSE137847"
+  ]
+ },
+ "GSE141531": {
+  "bioprojects": [
+   "PRJNA593821"
+  ],
+  "bytes": 3973,
+  "design": {
+   "attributes": {
+    "developmental_stage": [
+     "mid-stage",
+     "late-stage"
+    ],
+    "genotype": [
+     "non-phenotype control",
+     "PDE6B mutation"
+    ],
+    "tissue": [
+     "iPSC-derived retinal organoids"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ],
+   "samples": 10
+  },
+  "samples": 10,
+  "series": "GSE141531",
+  "sha256": "9fd819080f53788085adcc42082c80cc2bf85950b0c9d62f69ec1f3979cfa762",
+  "sra_studies": [
+   "SRP234886"
+  ],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE147191": {
+  "bioprojects": [
+   "PRJNA613291"
+  ],
+  "bytes": 3684,
+  "design": {
+   "attributes": {
+    "developmental_stage": [
+     "Postnatal day 5 (P5)"
+    ],
+    "genotype": [
+     "WT",
+     "Fmr1-KO"
+    ],
+    "strain": [
+     "FVB.129P2-Pde6b+ Tyrc-ch/AntJ",
+     "FVB.129P2-Pde6b+ Tyrc-ch Fmr1tm1Cgr/J"
+    ],
+    "tissue": [
+     "Cortex"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 6
+  },
+  "samples": 6,
+  "series": "GSE147191",
+  "sha256": "057212fef287f8e4162fbe10cc8998d8bfd02cea0897e6ab5026227e1b4800b3",
+  "sra_studies": [
+   "SRP253277"
+  ],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE148077": {
+  "bioprojects": [
+   "PRJNA623011"
+  ],
+  "bytes": 4862,
+  "design": {
+   "attributes": {
+    "cell_type": [
+     "Peripheral retina cells depleted by anti-CD73  followed by anti-mouse IgG1 micro",
+     "Peripheral retina cells enriched with CD90 microbeads",
+     "Fovea retina cells"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ],
+   "samples": 19
+  },
+  "samples": 19,
+  "series": "GSE148077",
+  "sha256": "652318572d3e67c5fd1d982228cff7a3aebb84fca5a5aba59ccdc27a7e3c0c03",
+  "sra_studies": [
+   "SRP255195"
+  ],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE148300": {
+  "bioprojects": [
+   "PRJNA623855"
+  ],
+  "bytes": 3063,
+  "design": {
+   "attributes": {
+    "developmental_stage": [
+     "150-days old"
+    ],
+    "genotype": [
+     "wild_type",
+     "RP2_KO",
+     "RP2_R120X"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ],
+   "samples": 8
+  },
+  "samples": 8,
+  "series": "GSE148300",
+  "sha256": "a328a429e6ee54728add57a474b02e021c4a4d40d9874bbce9e860aeb7405d3a",
+  "sra_studies": [
+   "SRP255721"
+  ],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE161622": {
+  "bioprojects": [
+   "PRJNA678960"
+  ],
+  "bytes": 3196,
+  "design": {
+   "attributes": {
+    "age": [
+     "post natal day 21",
+     "post natal day 90"
+    ],
+    "cell_type": [
+     "retinal cones"
+    ],
+    "treatment": [
+     "Control",
+     "Txnip"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 17
+  },
+  "samples": 17,
+  "series": "GSE161622",
+  "sha256": "c072efa1fecc7c84f8d1685848a53b076aed9b98dab0589b496cecbc76d7e30a",
+  "sra_studies": [
+   "SRP292909"
+  ],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE168503": {
+  "bioprojects": [
+   "PRJNA707576"
+  ],
+  "bytes": 3157,
+  "design": {
+   "attributes": {
+    "age": [
+     "post natal day 21",
+     "post natal day 35"
+    ],
+    "strain": [
+     "BALBC (albino wt)",
+     "C57BL/6J (pigmented wt)"
+    ],
+    "tissue": [
+     "retinal cones"
+    ],
+    "treatment": [
+     "Control",
+     "AAV-Txnip"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 18
+  },
+  "samples": 18,
+  "series": "GSE168503",
+  "sha256": "6a1d5dd1374a4e88097caf572567d3368909a590e69274f5cb789d7bc799fdf5",
+  "sra_studies": [
+   "SRP309830"
+  ],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE169527": {
+  "bioprojects": [
+   "PRJNA716982"
+  ],
+  "bytes": 3766,
+  "design": {
+   "attributes": {
+    "genotype/variation": [
+     "wild type",
+     "rd10 B6.CXB1-Pde6brd10/Jrd10"
+    ],
+    "strain_background": [
+     "C57Bl/6J"
+    ],
+    "tissue": [
+     "retina at PN24"
+    ],
+    "treatment": [
+     "saline daily ip injection from PN9 till PN24",
+     "GSK daily ip injection from PN9 till PN24"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 11
+  },
+  "samples": 11,
+  "series": "GSE169527",
+  "sha256": "f5e2bc55596a8df50772364d00703656ba65d2a2d5f5c9f4bea0e54f43fb5d78",
+  "sra_studies": [
+   "SRP311963"
+  ],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE183206": {
+  "bioprojects": [
+   "PRJNA759613"
+  ],
+  "bytes": 2404,
+  "design": {
+   "attributes": {
+    "age": [
+     "Postnatal day 21"
+    ],
+    "genotype": [
+     "rd10",
+     "wild type"
+    ],
+    "strain": [
+     "Pde6b(rd10/rd10)",
+     "C57BL/6"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 4
+  },
+  "samples": 4,
+  "series": "GSE183206",
+  "sha256": "f9a45f303934d2ff603eda3a5de2ae84ad207ae09c0120b6da7b2a436393096a",
+  "sra_studies": [
+   "SRP335230"
+  ],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE184902": {
+  "bioprojects": [
+   "PRJNA767003"
+  ],
+  "bytes": 5518,
+  "design": {
+   "attributes": {
+    "genotype": [
+     "WT",
+     "AdipoR1-/-"
+    ],
+    "strain": [
+     "C57BL/6J"
+    ],
+    "tissue": [
+     "retina",
+     "retinal pigmented epithelium cells"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 22
+  },
+  "samples": 22,
+  "series": "GSE184902",
+  "sha256": "9d540c001290dab08d0a853d71b204529d7b03c27ea25272249e8da5c8058b08",
+  "sra_studies": [
+   "SRP339096"
+  ],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE186612": {
+  "bioprojects": [
+   "PRJNA774789"
+  ],
+  "bytes": 2238,
+  "design": {
+   "attributes": {
+    "age": [
+     "P30"
+    ],
+    "strain": [
+     "CD1"
+    ],
+    "tissue": [
+     "central retinas",
+     "peripheral retinas"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 5
+  },
+  "samples": 5,
+  "series": "GSE186612",
+  "sha256": "7da6c9dc60cb773e13bd25004e861c5f0930334f4ff0bcdb6d20a56ebd7352a3",
+  "sra_studies": [
+   "SRP343252"
+  ],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE195891": {
+  "bioprojects": [
+   "PRJNA802562"
+  ],
+  "bytes": 1966,
+  "design": {
+   "attributes": {
+    "age": [
+     "post natal 60 days",
+     "post natal 2 years"
+    ],
+    "cell_type": [
+     "retinal immune cells"
+    ],
+    "genotype": [
+     "WT",
+     "Rho-P23H/+"
+    ],
+    "strain": [
+     "C57BL/6"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 4
+  },
+  "samples": 4,
+  "series": "GSE195891",
+  "sha256": "db275a9e743f3817ed50524a3a2c21df6f42a2acdd7b7419c87ccb3ae6567197",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE197847": {
+  "bioprojects": [
+   "PRJNA812505"
+  ],
+  "bytes": 2806,
+  "design": {
+   "attributes": {
+    "age": [
+     "~270 days"
+    ],
+    "condition": [
+     "Cultured",
+     "Transplant"
+    ],
+    "tissue": [
+     "retinal organoid"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ],
+   "samples": 5
+  },
+  "samples": 5,
+  "series": "GSE197847",
+  "sha256": "2439e56cac7f350ca76c46f14e91a0f97c62807a041eea29bb45090d24b0fb87",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE203481": {
+  "bioprojects": [
+   "PRJNA840925"
+  ],
+  "bytes": 22440,
+  "design": {
+   "attributes": {
+    "age": [
+     "post natal day 2",
+     "post natal day 8",
+     "post natal day 21",
+     "post natal day 60",
+     "2 month old",
+     "E18",
+     "post natal day 30"
+    ],
+    "genotype": [
+     "Trb2Cre-het:Ai6",
+     "Trb2Cre-KO:Ai6",
+     "tgNrl:gfp",
+     "ThrbHAB:BirA",
+     "BirA",
+     "Trb2Cre-het:Sun1-gfp",
+     "Trb2Cre-KO:Sun1-gfp"
+    ],
+    "strain": [
+     "C57BL/6"
+    ],
+    "tissue": [
+     "inferior-cone",
+     "superior-cone",
+     "rod",
+     "retina",
+     "purified cones"
+    ]
+   },
+   "library_sources": [
+    "genomic",
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus"
+   ],
+   "samples": 438
+  },
+  "samples": 438,
+  "series": "GSE203481",
+  "sha256": "f98d47097d3552c62e5e2eb3f16c62fcea97fb5cfcfd94dd022ee1cde0d381d5",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE206529": {
+  "bioprojects": [
+   "PRJNA851279"
+  ],
+  "bytes": 5028,
+  "design": {
+   "attributes": {
+    "genotype": [
+     "Control",
+     "Asymptomatic",
+     "Symptomatic",
+     "Isogenic"
+    ],
+    "time": [
+     "D100",
+     "D130",
+     "NA"
+    ],
+    "tissue": [
+     "patient derived Retinal organoids",
+     "Retinal pigmented epithelium"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ],
+   "samples": 42
+  },
+  "samples": 42,
+  "series": "GSE206529",
+  "sha256": "58e454f8dcdc678357324253df61794e4a7ddcd062b3645d00e5c6c53d44cadc",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE211702": {
+  "bioprojects": [
+   "PRJNA871778"
+  ],
+  "bytes": 4275,
+  "design": {
+   "attributes": {
+    "cell_type": [
+     "CD45+ CD11b+"
+    ],
+    "genotype": [
+     "Arr1-/-"
+    ],
+    "sex": [
+     "Female"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "0 days light exposure",
+     "7 days light exposure",
+     "20 days light exposure"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 9
+  },
+  "samples": 9,
+  "series": "GSE211702",
+  "sha256": "7062f28173ec8ec1e5d42795eccdfc8e104e386bf6067c3387249925171762d0",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE212183": {
+  "bioprojects": [
+   "PRJNA874429"
+  ],
+  "bytes": 3058,
+  "design": {
+   "attributes": {
+    "age": [
+     "Postnatal day 11",
+     "Postnatal day 13",
+     "Postnatal day 17"
+    ],
+    "cell_type": [
+     "tissue"
+    ],
+    "strain": [
+     "Wide type",
+     "PDE6B"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 6
+  },
+  "samples": 6,
+  "series": "GSE212183",
+  "sha256": "5d4dd45cc3d2cebeb7063b77edb434edd322a6f9191cb2e9c44c55d66b457e80",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE220155": {
+  "bioprojects": [
+   "PRJNA908876"
+  ],
+  "bytes": 5898,
+  "design": {
+   "attributes": {
+    "region": [
+     "macula",
+     "peripheral"
+    ],
+    "tissue": [
+     "retinal pigment epithelium"
+    ]
+   },
+   "library_sources": [
+    "genomic single cell",
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ],
+   "samples": 16
+  },
+  "samples": 16,
+  "series": "GSE220155",
+  "sha256": "ffb75cba217dc93b8bff4c7265b5675ebf588c724e3acabf03a5f70304a3763a",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE234435": {
+  "bioprojects": [
+   "PRJNA981359"
+  ],
+  "bytes": 4357,
+  "design": {
+   "attributes": {
+    "age": [
+     "4 to 8 months old"
+    ],
+    "genotype": [
+     "P23H Positive",
+     "WT"
+    ],
+    "tissue": [
+     "Whole retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Danio rerio"
+   ],
+   "samples": 3
+  },
+  "samples": 3,
+  "series": "GSE234435",
+  "sha256": "0f21df0842db47d69db3567f0caeb055ea6f79fe04fefa3d7e5403b20742d13e",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE234661": {
+  "bioprojects": [
+   "PRJNA982720"
+  ],
+  "bytes": 3741,
+  "design": {
+   "attributes": {
+    "age": [
+     "4 to 8 months old"
+    ],
+    "genotype": [
+     "WT"
+    ],
+    "tissue": [
+     "Whole retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Danio rerio"
+   ],
+   "samples": 1
+  },
+  "samples": 1,
+  "series": "GSE234661",
+  "sha256": "ee8d3158d06217825469e05136291f8434e503cf5d3cd24ce6b4360ae43b1e97",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE234797": {
+  "bioprojects": [
+   "PRJNA983249"
+  ],
+  "bytes": 2994,
+  "design": {
+   "attributes": {
+    "age": [
+     "8 weeks"
+    ],
+    "agent": [
+     "Vehicle",
+     "Tamsulosin+metoprolol+bromocriptine"
+    ],
+    "genotype": [
+     "wildtype",
+     "Rd10"
+    ],
+    "strain": [
+     "C57BL/6J"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 3
+  },
+  "samples": 3,
+  "series": "GSE234797",
+  "sha256": "23d6ce28d909054007ea2e00834bf15403a4c84a436e4dafa61c32c0d95f3000",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": [
+   "GSE238218"
+  ]
+ },
+ "GSE238218": {
+  "bioprojects": [
+   "PRJNA998379"
+  ],
+  "bytes": 5847,
+  "design": {
+   "attributes": {
+    "age": [
+     "8 weeks"
+    ],
+    "agent": [
+     "Vehicle",
+     "Tamsulosin+metoprolol+bromocriptine"
+    ],
+    "cell_type": [
+     "Healthy",
+     "LCA disease",
+     "Mild disease",
+     "Strong disease"
+    ],
+    "condition": [
+     "Wild-type",
+     "Rpe65-/- vehicle",
+     "Rpe65-/- TMB",
+     "Rd10, dark-reared, P30",
+     "Rd10 vehicle, DR P0-P29 vivarium P29-P36",
+     "Rd10 TMB, DR P0-P29 vivarium P29-P36"
+    ],
+    "genotype": [
+     "wildtype",
+     "Rd10",
+     "C57BL/6J",
+     "Rpe65-/- (C57BL/6J background)",
+     "Rd10 (C57BL/6J background)"
+    ],
+    "strain": [
+     "C57BL/6J"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "Vehicle/base diet",
+     "TMB diet",
+     "Tamsulosin+metoprolol+bromocriptine diet"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic",
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 40
+  },
+  "samples": 40,
+  "series": "GSE238218",
+  "sha256": "060445ca33ec2405c6f6df89e8bc727a788d3cda12bb5d548441c3e2d29dd64a",
+  "sra_studies": [],
+  "sub_series": [
+   "GSE238216",
+   "GSE238217",
+   "GSE234797",
+   "GSE263877"
+  ],
+  "super_series": []
+ },
+ "GSE239347": {
+  "bioprojects": [
+   "PRJNA998873"
+  ],
+  "bytes": 5158,
+  "design": {
+   "attributes": {
+    "strain": [
+     "C57BL/6J",
+     "Abca4-/-Rdh8-/- (C57BL/6J)",
+     "Abca4PV/PVRdh8-/- (C57BL/6J)"
+    ],
+    "treatment": [
+     "Untreated, unbleached",
+     "Bleached and DMSO-treated",
+     "Bleached and Maraviroc-treated"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 27
+  },
+  "samples": 27,
+  "series": "GSE239347",
+  "sha256": "75a1846775771a292079552f26f56aa2018703e90b775389b5227112d1245155",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE240312": {
+  "bioprojects": [
+   "PRJNA1003125"
+  ],
+  "bytes": 3099,
+  "design": {
+   "attributes": {
+    "cell_type": [
+     "Rods"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 2
+  },
+  "samples": 2,
+  "series": "GSE240312",
+  "sha256": "ded498cced781e1a62de9437e8487552c19d9248dbce5086b981e31fd5cd6d80",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE243413": {
+  "bioprojects": [
+   "PRJNA1018454"
+  ],
+  "bytes": 4522,
+  "design": {
+   "attributes": {
+    "age": [
+     "Postnatal day 14",
+     "Postnatal day 180",
+     "Postnatal day 40",
+     "Postnatal day 90",
+     "Postnatal day 17",
+     "Postnatal week 8",
+     "Postnatal month 4"
+    ],
+    "gender": [
+     "Male"
+    ],
+    "genotype": [
+     "wild-type"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "No enrichment",
+     "CD73 enrichment",
+     "CD90.2 enrichment"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 22
+  },
+  "samples": 22,
+  "series": "GSE243413",
+  "sha256": "165234ff0475918e5af4830bc044e795869c050fb6935fa667ded506d440eefa",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE244595": {
+  "bioprojects": [
+   "PRJNA1023844"
+  ],
+  "bytes": 4663,
+  "design": {
+   "attributes": {
+    "genotype": [
+     "FVB.129P2-Pde6b + Tyr c-ch/AntJ"
+    ],
+    "sex": [
+     "Female",
+     "male"
+    ],
+    "tissue": [
+     "Pituitary"
+    ],
+    "treatment": [
+     "Control",
+     "High Fat Diet"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 12
+  },
+  "samples": 12,
+  "series": "GSE244595",
+  "sha256": "3ec1f7ebb60008eca676c07a09d0a04082d02c99ff83f92939ef367098546c3c",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE246169": {
+  "bioprojects": [
+   "PRJNA1031951"
+  ],
+  "bytes": 3809,
+  "design": {
+   "attributes": {
+    "age": [
+     "D59",
+     "D76"
+    ],
+    "cell_type": [
+     "MG culture"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "library_sources": [
+    "genomic single cell",
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ],
+   "samples": 15
+  },
+  "samples": 15,
+  "series": "GSE246169",
+  "sha256": "b0172dadaea759b23c152efbc8fb3f7b6adbc971aed72712a228d5136006a20c",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE254587": {
+  "bioprojects": [
+   "PRJNA1071096"
+  ],
+  "bytes": 3043,
+  "design": {
+   "attributes": {
+    "cell_type": [
+     "Retinal ganglion cells"
+    ],
+    "genotype": [
+     "Vglut2-Tdtomato-Ai9"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 11
+  },
+  "samples": 11,
+  "series": "GSE254587",
+  "sha256": "a5d299481d50164ffc9ecb27389a532d35a52e7d4076f4f8a590fd39c974a7d2",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE254669": {
+  "bioprojects": [
+   "PRJNA1071483"
+  ],
+  "bytes": 15238,
+  "design": {
+   "attributes": {
+    "age": [
+     "2 month",
+     "3 month",
+     "4 month",
+     "5 month",
+     "6 month",
+     "7 month",
+     "8 month",
+     "9 month",
+     "P14"
+    ],
+    "cell_type": [
+     "superior-cone",
+     "inferior-cone",
+     "inferior-retina",
+     "Superior-retina",
+     "inferior-RPE",
+     "Superior-RPE",
+     "superior_retina",
+     "inferior_retina"
+    ],
+    "genotype": [
+     "ctrl: Trb2Cre-het: Ai6",
+     "Mct8ko: Trb2Cre-het: Ai6",
+     "Mct8-/y",
+     "Tshr-/-",
+     "wt",
+     "Mct8 fl/null",
+     "Mct8 fl/null;Best1cre",
+     "Mct8 fl/y",
+     "Mct8 fl/y;Best1cre"
+    ],
+    "strain": [
+     "C57BL/6J",
+     "129S1/SvImJ"
+    ],
+    "tissue": [
+     "retina",
+     "RPE"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 254
+  },
+  "samples": 254,
+  "series": "GSE254669",
+  "sha256": "a8e564a1f36d0a2b2f17bae576179e2d118fa9169faae4467854ef37219b0b0f",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE255851": {
+  "bioprojects": [
+   "PRJNA1076855"
+  ],
+  "bytes": 3813,
+  "design": {
+   "attributes": {
+    "genotype": [
+     "RPE65-ERT2-Cre.miR-211fl.miR-204fl"
+    ],
+    "time": [
+     "6 months"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "Corn oil, P28",
+     "Tamoxifen, P28"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 9
+  },
+  "samples": 9,
+  "series": "GSE255851",
+  "sha256": "a6b26c4a8a428d844d60205daa5b2358d1176bc898c00efa42f8aa9ae7c669cc",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE256389": {
+  "bioprojects": [
+   "PRJNA1079322"
+  ],
+  "bytes": 3122,
+  "design": {
+   "attributes": {
+    "age": [
+     "3 months",
+     "8 months",
+     "12 months",
+     "24 months"
+    ],
+    "genotype": [
+     "C57BL/6J"
+    ],
+    "region": [
+     "inferior",
+     "superior"
+    ],
+    "sex": [
+     "male"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 8
+  },
+  "samples": 8,
+  "series": "GSE256389",
+  "sha256": "374e344b9681d6b7961a0ed1b9a285199ce1bf35143727da86422448be683fb0",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE261060": {
+  "bioprojects": [],
+  "bytes": 2329,
+  "design": {
+   "attributes": {
+    "age": [
+     "P15"
+    ],
+    "cell_type": [
+     "all retina cells"
+    ],
+    "genotype": [
+     "WT",
+     "RD1"
+    ],
+    "strain": [
+     "B6C3"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 4
+  },
+  "samples": 4,
+  "series": "GSE261060",
+  "sha256": "470719c0b231e9d02a8105be84432d6182fe3738b84fc1019bc2b239cba9d1e4",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE266377": {
+  "bioprojects": [
+   "PRJNA1106854"
+  ],
+  "bytes": 3221,
+  "design": {
+   "attributes": {
+    "age": [
+     "1-4\u2009months old"
+    ],
+    "strain": [
+     "C57BL/6J"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "intravitreal injection of cp-asiNRL",
+     "intravitreal injection of PBS"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 2
+  },
+  "samples": 2,
+  "series": "GSE266377",
+  "sha256": "ac95bbb33b1cf1b9d63329ce3428bd14761cf3213028b1b84aee9912c0f1dea9",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE268463": {
+  "bioprojects": [
+   "PRJNA1117415"
+  ],
+  "bytes": 3275,
+  "design": {
+   "attributes": {
+    "age": [
+     "3mo",
+     "12mo",
+     "24mo"
+    ],
+    "strain": [
+     "C57BL/6J (NNT mutation positive)"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 7
+  },
+  "samples": 7,
+  "series": "GSE268463",
+  "sha256": "b5a6453a938b31850e55720b0096c9190ee9e82619dc15d89a64f6916ad7af99",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE271751": {
+  "bioprojects": [
+   "PRJNA1133031"
+  ],
+  "bytes": 3446,
+  "design": {
+   "attributes": {
+    "genotype": [
+     "WT",
+     "RDH12-AD mutant"
+    ],
+    "tissue": [
+     "Organoid"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ],
+   "samples": 20
+  },
+  "samples": 20,
+  "series": "GSE271751",
+  "sha256": "49a931ebc194d604bd8b690ae166933f927bb3f1dfa84875af6778ae729a3af3",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE276468": {
+  "bioprojects": [
+   "PRJNA1157429"
+  ],
+  "bytes": 4782,
+  "design": {
+   "attributes": {
+    "genotype": [
+     "FVB.129P2-Pde6b + Tyr c-ch/AntJ; Leprtm1Rck (fl/fl)",
+     "FVB.129P2-Pde6b + Tyr c-ch/AntJ; Tg(Gh1-cre)bKnmn (+/-); Leprtm1Rck (fl/fl)"
+    ],
+    "tissue": [
+     "Pituitary"
+    ],
+    "treatment": [
+     "none",
+     "LEPR mutant"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 8
+  },
+  "samples": 8,
+  "series": "GSE276468",
+  "sha256": "563cab9e582ea59ae319155a1aa5a8f66c9496394483ef9c1cb6ae4c60e044df",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE277399": {
+  "bioprojects": [
+   "PRJNA1162105"
+  ],
+  "bytes": 3471,
+  "design": {
+   "attributes": {
+    "age": [
+     "3wk",
+     "6mth",
+     "12mth"
+    ],
+    "genotype": [
+     "WT (C57BL/6)",
+     "RS1emR209C"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 18
+  },
+  "samples": 18,
+  "series": "GSE277399",
+  "sha256": "917bc05d46de88c1dd01eddafa56b15f941ba4bf1f924a6a614af5839eec05b8",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE277403": {
+  "bioprojects": [],
+  "bytes": 2710,
+  "design": {
+   "attributes": {
+    "genotype": [
+     "WT (C57BL/6)",
+     "RS1emR209C"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 2
+  },
+  "samples": 2,
+  "series": "GSE277403",
+  "sha256": "ca032355c05dae38ecfe41026d744e405b3be3d6017f932c13f4b3c431073308",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE277406": {
+  "bioprojects": [],
+  "bytes": 3178,
+  "design": {
+   "attributes": {
+    "age": [
+     "3wk",
+     "6mth",
+     "12mth"
+    ],
+    "genotype": [
+     "WT (C57BL/6)",
+     "RS1emR209C"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 6
+  },
+  "samples": 6,
+  "series": "GSE277406",
+  "sha256": "9999de3937dc6fd1a9826a9a8ba8574a6ae9759807c7afa03750193fdca90977",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE279113": {
+  "bioprojects": [
+   "PRJNA1170898"
+  ],
+  "bytes": 3824,
+  "design": {
+   "attributes": {
+    "cell_type": [
+     "organoids derived from hPSCs"
+    ],
+    "genotype": [
+     "control",
+     "MECOM_KO"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ],
+   "samples": 6
+  },
+  "samples": 6,
+  "series": "GSE279113",
+  "sha256": "4f2c95357dad7ebad7836a286d861e566cf5fa1c28897fb121953e66be2bec23",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": [
+   "GSE243315"
+  ]
+ },
+ "GSE280177": {
+  "bioprojects": [
+   "PRJNA1177375"
+  ],
+  "bytes": 3623,
+  "design": {
+   "attributes": {
+    "tissue": [
+     "Brain section"
+    ]
+   },
+   "library_sources": [],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 12
+  },
+  "samples": 12,
+  "series": "GSE280177",
+  "sha256": "174d8baf2770e4962493d22cd3293d267625de2c212580c525c1d0bf4b2410de",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE281959": {
+  "bioprojects": [],
+  "bytes": 3176,
+  "design": {
+   "attributes": {
+    "age": [
+     "1 month",
+     "3 months",
+     "6 months"
+    ],
+    "genotype": [
+     "RhoP23H/+",
+     "wildtype"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 18
+  },
+  "samples": 18,
+  "series": "GSE281959",
+  "sha256": "9bc42b37d82a12eadd0d911ec440beff5cd94704a36573028e64620fca1336bf",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE283720": {
+  "bioprojects": [
+   "PRJNA1195088"
+  ],
+  "bytes": 3637,
+  "design": {
+   "attributes": {
+    "tissue": [
+     "Organoid"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ],
+   "samples": 24
+  },
+  "samples": 24,
+  "series": "GSE283720",
+  "sha256": "49858af32b03f8e21c866d60cea042e97681c08c9f74ba494a0c55b79c4ea136",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE284125": {
+  "bioprojects": [
+   "PRJNA1197399"
+  ],
+  "bytes": 3973,
+  "design": {
+   "attributes": {
+    "batch": [
+     "1",
+     "2"
+    ],
+    "cell_type": [
+     "Retinal pigment epithelium"
+    ],
+    "genotype": [
+     "WT"
+    ],
+    "tissue": [
+     "Retinal pigment epithelium"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 12
+  },
+  "samples": 12,
+  "series": "GSE284125",
+  "sha256": "4aaf53823ee6dd2edd19ebba23e7e3e40fcb31bcd4fd518dea760d38d2a57ed0",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE285564": {
+  "bioprojects": [
+   "PRJNA1204365"
+  ],
+  "bytes": 5962,
+  "design": {
+   "attributes": {
+    "batch": [
+     "Batch 1",
+     "Batch 2",
+     "Batch 3"
+    ],
+    "cell_type": [
+     "Myeloid cells",
+     "Retinal ganglion cells"
+    ],
+    "developmental_stage": [
+     "6 montths",
+     "6 months",
+     "35 days"
+    ],
+    "genotype": [
+     "Cx3cr1 wt/-; C57Bl6",
+     "Brn3b-tdTomato"
+    ],
+    "sex": [
+     "missing"
+    ],
+    "tissue": [
+     "Retina",
+     "Retinal organoids"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Homo sapiens",
+    "Mus musculus"
+   ],
+   "samples": 3
+  },
+  "samples": 3,
+  "series": "GSE285564",
+  "sha256": "9621963afa337c5b617b1a4a035f56faaa8796e22061d2ca6751662485b7b903",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE286529": {
+  "bioprojects": [
+   "PRJNA1209861"
+  ],
+  "bytes": 4005,
+  "design": {
+   "attributes": {
+    "genotype": [
+     "rd1",
+     "rd10"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 5
+  },
+  "samples": 5,
+  "series": "GSE286529",
+  "sha256": "d1d4f221acabf28374e93451c34a29738c09d9e6ecb3f80cf6e3824172902582",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE290239": {
+  "bioprojects": [],
+  "bytes": 2477,
+  "design": {
+   "attributes": {
+    "genotype": [
+     "cKO",
+     "WT"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "MNU injection"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 4
+  },
+  "samples": 4,
+  "series": "GSE290239",
+  "sha256": "7fdc7d0dad3d6df6681289a4d3c6a9e9ca649357fead581b7236567f6c75f5bb",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE290344": {
+  "bioprojects": [
+   "PRJNA1227516"
+  ],
+  "bytes": 3236,
+  "design": {
+   "attributes": {
+    "tissue": [
+     "Retinal organoid"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ],
+   "samples": 2
+  },
+  "samples": 2,
+  "series": "GSE290344",
+  "sha256": "ea8c736acb6b0067b32f4b1c589d2a2be001651b0362e4206f8fc6766885b641",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE290470": {
+  "bioprojects": [],
+  "bytes": 2975,
+  "design": {
+   "attributes": {
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "AAV2-Ctrl Ab",
+     "AAV2-aProx1 Ab",
+     "AAV2-Ctrl Ab + MNU",
+     "AAV2-aProx1 Ab + MNU"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 5
+  },
+  "samples": 5,
+  "series": "GSE290470",
+  "sha256": "8e7ed67ea5662b7982a43de177065cfd9440138e26a5938610dd5d58e579cf76",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE291654": {
+  "bioprojects": [
+   "PRJNA1234598"
+  ],
+  "bytes": 4046,
+  "design": {
+   "attributes": {
+    "genotype": [
+     "WT"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "control",
+     "light_damage"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 2
+  },
+  "samples": 2,
+  "series": "GSE291654",
+  "sha256": "e2e0b22966601a02226843ccac690a25ad83bbab52047023c6fe7e7c5008666e",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE291775": {
+  "bioprojects": [
+   "PRJNA1235223"
+  ],
+  "bytes": 3533,
+  "design": {
+   "attributes": {
+    "age": [
+     "1-4\u2009months old"
+    ],
+    "strain": [
+     "C57BL/6J"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "intravitreal injection of cp-asiRORB",
+     "intravitreal injection of cp-asiScramble"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 2
+  },
+  "samples": 2,
+  "series": "GSE291775",
+  "sha256": "3580626b260f227629dfb3b05d0bbbd6b1f98fedb3bc6b056b7219d6faca623b",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE291972": {
+  "bioprojects": [
+   "PRJNA1236275"
+  ],
+  "bytes": 2784,
+  "design": {
+   "attributes": {
+    "batch": [
+     "1"
+    ],
+    "genotype": [
+     "Gnat2-KO",
+     "P23H/Gnat2-KO"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 2
+  },
+  "samples": 2,
+  "series": "GSE291972",
+  "sha256": "558c363949b3b158faede655b32743b0e5a073a6f914582087dfbb3c83d453d2",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE296646": {
+  "bioprojects": [
+   "PRJNA1260435"
+  ],
+  "bytes": 3296,
+  "design": {
+   "attributes": {
+    "batch": [
+     "1"
+    ],
+    "genotype": [
+     "WT",
+     "rd10",
+     "P347S"
+    ],
+    "time_point": [
+     "P10",
+     "P18",
+     "P30",
+     "P60"
+    ],
+    "tissue": [
+     "Optic cup"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 13
+  },
+  "samples": 13,
+  "series": "GSE296646",
+  "sha256": "21f9a8b3a1217be53e6c2498966a10335519cce57709b46a847133e23616e238",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE301933": {
+  "bioprojects": [
+   "PRJNA1287752"
+  ],
+  "bytes": 2245,
+  "design": {
+   "attributes": {
+    "tissue": [
+     "eyeball"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 1
+  },
+  "samples": 1,
+  "series": "GSE301933",
+  "sha256": "4bb1e5b1a8b0d71ddcb921a18a49734856eea7398bd45ae66295143ce3360aa9",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE301934": {
+  "bioprojects": [
+   "PRJNA1287754"
+  ],
+  "bytes": 2204,
+  "design": {
+   "attributes": {
+    "cell_type": [
+     "CD11b+ microglia"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "PBS treated control",
+     "NaIO3 induced retinal degeneration mice"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 2
+  },
+  "samples": 2,
+  "series": "GSE301934",
+  "sha256": "04c00ce83000c02488824f9e662e09eed1a08904eb4d2c8a10a3a177c2997c65",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE302157": {
+  "bioprojects": [
+   "PRJNA1289094"
+  ],
+  "bytes": 2439,
+  "design": {
+   "attributes": {
+    "cell_type": [
+     "Microglia"
+    ],
+    "genotype": [
+     "Balb/c"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "N/A",
+     "MCMV infection",
+     "MCMV infection and PLX5622 7days at 2months"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 3
+  },
+  "samples": 3,
+  "series": "GSE302157",
+  "sha256": "78729a9e4fe6cdfa3773e453207b5278bbf6c3549061dad7ee81afb94f7c33cf",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE303947": {
+  "bioprojects": [
+   "PRJNA1298285"
+  ],
+  "bytes": 3113,
+  "design": {
+   "attributes": {
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "Wild-type",
+     "Rs1 Exon2 deletion"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 4
+  },
+  "samples": 4,
+  "series": "GSE303947",
+  "sha256": "160819246c8afa75bd306c612003afd5e25598962c918a856af9cde0b37ab43a",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE307031": {
+  "bioprojects": [
+   "PRJNA1314146"
+  ],
+  "bytes": 4643,
+  "design": {
+   "attributes": {
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "library_sources": [],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 6
+  },
+  "samples": 6,
+  "series": "GSE307031",
+  "sha256": "1a02500bd44e53c607426909ba09b75b6a0c275ba9f35be2fcdfa3b72a461cd5",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE307613": {
+  "bioprojects": [],
+  "bytes": 4510,
+  "design": {
+   "attributes": {
+    "genotype": [
+     "FVB.129P2-Pde6b + Tyr c-ch/AntJ"
+    ],
+    "tissue": [
+     "Pituitary"
+    ],
+    "treatment": [
+     "Control, vehicle-treated (sesame oil)",
+     "VCD-treated (4-vinylcyclohexene diepoxide)"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 4
+  },
+  "samples": 4,
+  "series": "GSE307613",
+  "sha256": "2e5e6bd1e673da966c3b962ed55b3264da856d851b0ef59ee3d88889c95e4ca0",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE307923": {
+  "bioprojects": [
+   "PRJNA1327834"
+  ],
+  "bytes": 3256,
+  "design": {
+   "attributes": {
+    "batch": [
+     "202404"
+    ],
+    "cell_type": [
+     "iPSC"
+    ],
+    "genotype": [
+     "WT",
+     "PRPF31 MUT"
+    ],
+    "tissue": [
+     "induced retinal organoid"
+    ],
+    "treatment": [
+     "Retinal organoid culture"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ],
+   "samples": 4
+  },
+  "samples": 4,
+  "series": "GSE307923",
+  "sha256": "25c916280126857b080767c53a566db655d013f884ef4c01f5609ba19bba22dd",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE314326": {
+  "bioprojects": [
+   "PRJNA1390720"
+  ],
+  "bytes": 4311,
+  "design": {
+   "attributes": {
+    "batch": [
+     "1",
+     "2"
+    ],
+    "genotype": [
+     "C57BL/6J WT"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "AAV2-CAG-Null",
+     "AAV2-CAG-m-IFNb-WPRE"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 16
+  },
+  "samples": 16,
+  "series": "GSE314326",
+  "sha256": "0c35d60f7e823146297c74e2dfac736f1278b89bc10346961b57806ff3dab2cc",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE322628": {
+  "bioprojects": [
+   "PRJNA1430759"
+  ],
+  "bytes": 3644,
+  "design": {
+   "attributes": {
+    "age": [
+     "12-20 weeks"
+    ],
+    "cell_type": [
+     "Muller Glia (FACS purified)"
+    ],
+    "genotype": [
+     "Glast-CreERT2; Rosa26-Ai65 (C57BL/6J)"
+    ],
+    "sex": [
+     "pooled male and female"
+    ],
+    "tissue": [
+     "Retina"
+    ],
+    "treatment": [
+     "ShH10-GFAP-mKate2",
+     "ShH10-GFAP-Yap5SA"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 5
+  },
+  "samples": 5,
+  "series": "GSE322628",
+  "sha256": "ce606aa9726bf70390071c77174283739bcb793f20c99ad6304f73b2eb5914ea",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE324526": {
+  "bioprojects": [
+   "PRJNA1435755"
+  ],
+  "bytes": 3087,
+  "design": {
+   "attributes": {
+    "cell_type": [
+     "CD45intCD11b+CD36+  microglia",
+     "CD45intCD11b+CD36-  microglia"
+    ],
+    "tissue": [
+     "isolated retinal cells"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 10
+  },
+  "samples": 10,
+  "series": "GSE324526",
+  "sha256": "5a4479b34a860281e0e692266ff4f9453806b1af58f495a49cecca2e97659459",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE324535": {
+  "bioprojects": [
+   "PRJNA1435759"
+  ],
+  "bytes": 3433,
+  "design": {
+   "attributes": {
+    "genotype": [
+     "C57BL/6J"
+    ],
+    "tissue": [
+     "eyeball"
+    ],
+    "treatment": [
+     "PBS/NaIO3"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 1
+  },
+  "samples": 1,
+  "series": "GSE324535",
+  "sha256": "8e94cdc5e7ae0dcec419ed9e0d7adb9a0b4ba4eb7c7af22c1d1ffc080770e7d9",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE327431": {
+  "bioprojects": [
+   "PRJNA1450703"
+  ],
+  "bytes": 5195,
+  "design": {
+   "attributes": {
+    "tissue": [
+     "Retinal organoid"
+    ],
+    "treatment": [
+     "DMSO",
+     "HAL"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ],
+   "samples": 15
+  },
+  "samples": 15,
+  "series": "GSE327431",
+  "sha256": "9930923f61752a17e751eafc20922c820e10558a0a1cd7b6f38267a9b6633b2b",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": [
+   "GSE327435"
+  ]
+ },
+ "GSE334684": {
+  "bioprojects": [
+   "PRJNA1476176"
+  ],
+  "bytes": 4500,
+  "design": {
+   "attributes": {
+    "age": [
+     "P12",
+     "P18"
+    ],
+    "genotype": [
+     "wild type",
+     "P23H heterozygote"
+    ],
+    "replicate": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 22
+  },
+  "samples": 22,
+  "series": "GSE334684",
+  "sha256": "74abc47821f7c30db06bd2a4148ce1de9d988070485c806a693d647130a495e6",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE337805": {
+  "bioprojects": [
+   "PRJNA1491116"
+  ],
+  "bytes": 4111,
+  "design": {
+   "attributes": {
+    "genotype": [
+     "WT",
+     "USH1C"
+    ],
+    "sex": [
+     "male"
+    ],
+    "time": [
+     "week 35"
+    ],
+    "tissue": [
+     "Retinal organoid"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic single cell"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ],
+   "samples": 7
+  },
+  "samples": 7,
+  "series": "GSE337805",
+  "sha256": "30b397ae75e021997a49f6d0cb3ad9c32da171fde7111235e1b23068129b803b",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE337998": {
+  "bioprojects": [
+   "PRJNA1492080"
+  ],
+  "bytes": 3030,
+  "design": {
+   "attributes": {
+    "batch": [
+     "animal 1",
+     "animal 2",
+     "animal 3",
+     "animal 4"
+    ],
+    "genotype": [
+     "rd1 (B6.C3-Pde6b^rd1 Hps4^le/J)"
+    ],
+    "tissue": [
+     "retina"
+    ],
+    "treatment": [
+     "intravitreal AAV-hChRmine-v1, 3.4 x 10^9 vg/eye; retina collected 1 month post-i",
+     "intravitreal AAV-GFP, 3.4 x 10^9 vg/eye; retina collected 1 month post-injection"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 8
+  },
+  "samples": 8,
+  "series": "GSE337998",
+  "sha256": "9fab2ac59bc4ac034fa5563cff8a39f072a7e2a3676d03da7d3e9520ffb35879",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE35386": {
+  "bioprojects": [
+   "PRJNA152627"
+  ],
+  "bytes": 17015308,
+  "design": {
+   "attributes": {
+    "developmental_stage": [
+     ">25 wks",
+     "8 wks",
+     "25 wks",
+     "P13",
+     "5w"
+    ],
+    "genotype/variation": [
+     "wildtype",
+     "Rhod-ko",
+     "RD1"
+    ],
+    "strain": [
+     "C57/BL6",
+     "FVB"
+    ],
+    "tissue": [
+     "retina"
+    ]
+   },
+   "library_sources": [],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 28
+  },
+  "samples": 28,
+  "series": "GSE35386",
+  "sha256": "8f64825f50b4bd89ffb448d0592afbdede9d1ec6761e9b842568a66c676fd375",
+  "sra_studies": [],
+  "sub_series": [],
+  "super_series": []
+ },
+ "GSE97534": {
+  "bioprojects": [
+   "PRJNA382182"
+  ],
+  "bytes": 5104,
+  "design": {
+   "attributes": {
+    "cell_type": [
+     "Cone photoreceptor"
+    ],
+    "developmental_stage": [
+     "P0",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "P8",
+     "P9",
+     "P10",
+     "P11"
+    ],
+    "sex": [
+     "mixed"
+    ],
+    "strain": [
+     "Chrnb4-GFP hetero"
+    ],
+    "tissue": [
+     "Retina"
+    ]
+   },
+   "library_sources": [
+    "transcriptomic"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ],
+   "samples": 39
+  },
+  "samples": 39,
+  "series": "GSE97534",
+  "sha256": "443ae6a88a910ba99e42bd1f759d920ef5eb888393b2c80cb420dc2be6266ac9",
+  "sra_studies": [
+   "SRP103749"
+  ],
+  "sub_series": [],
+  "super_series": [
+   "GSE97536"
+  ]
+ }
+}

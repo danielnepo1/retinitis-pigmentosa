@@ -1,0 +1,26 @@
+[
+ {
+  "id": "E-MTAB-16122",
+  "aliases": [],
+  "source": "https://link.springer.com/article/10.1186/s12974-026-03692-8",
+  "note": "Lead from a web inventory of 2026-12-30, read in search summaries only. Reported design: Pde6b rd10 at P16, P25 and P30 with a C57BL/6J control at P30, pooled animals. If confirmed there is no P21 pair and no one-mouse library. The repository record was not opened: the archive host is outside the network policy."
+ },
+ {
+  "id": "E-MTAB-12183",
+  "aliases": [],
+  "source": "https://www.omicsdi.org/dataset/biostudies-arrayexpress/E-MTAB-12183",
+  "note": "Lead from a web inventory of 2026-12-30, read in search summaries only. Reported design: Nr2e3 mutants, single-cell RNA-seq. It may be the study scanned as PRJEB56094. That link is not verified. No rd10 arm is reported."
+ },
+ {
+  "id": "PMID:41324324",
+  "aliases": [],
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12697692/",
+  "note": "Lead from a web inventory of 2026-12-30, read in search summaries only. Reported design: P23H on a Gnat2-null background at one month, four animals per group, controls Gnat2-null. No accession was located. Gnat2 is one of the six outcome genes and is absent by design, and no rd10 arm is reported. The PMID is in the Cycle 3 PubMed search record."
+ },
+ {
+  "id": "PMID:37440060",
+  "aliases": [],
+  "source": "https://pubmed.ncbi.nlm.nih.gov/37440060/",
+  "note": "Lead from a web inventory of 2026-12-30, read in search summaries only. Reported design: rd10, droplet single-cell RNA-seq of whole retina. No accession was located and the data may be a registered dataset used again. The PMID is in the Cycle 3 PubMed search record."
+ }
+]

@@ -1,0 +1,214 @@
+id,project,status,reasons,decided_by,assay,samples,models,note
+GSE3249,PRJNA92895,ELIGIBLE,,review,array,18,Rpe65,"Rpe65-/- and C57BL/6 at 2, 4 and 6 months, three replicates per group and age, Affymetrix Mouse Genome 430 2.0 (GPL1261). The record does not say how many animals a replicate holds."
+GSE94534,PRJNA371448,ELIGIBLE,,review,RNA-seq,6,rd10,"rd10 and C57Bl6/J at P30, three samples per group, whole retina. Each sample holds two retinas and the record does not say whether both come from one animal."
+GSE156533,PRJNA658272,ELIGIBLE,,review,RNA-seq,7,P23H,"Rho P23H/WT (4) and wild-type littermates (3) at P90, whole retina."
+GSE200621,PRJNA825553,ELIGIBLE,,review,RNA-seq,9,rd10,"rd10 with intravitreal saline at P14 and P21 against C57BL/6J without injection, at P28, three samples per group. The injection differs between the groups."
+GSE238216,PRJNA998380,ELIGIBLE,,review,RNA-seq,13,Rpe65,"Rpe65-/- on base diet (4) and C57BL/6J on base diet (4) at P64, one retina per mouse. The design text gives three control mice; the record and the table list four."
+GSE281959,PRJNA1186154,BLOCKED,HELD_FOR_OWNER,review,RNA-seq,18,P23H,"Rho P23H/+ and wild type at 1, 3 and 6 months, three samples per group and age. The series meets the criteria at 3 and 6 months. Cycle 3 kept its outcomes closed for a possible separate bulk study (manifests/discovery/eligibility.json, candidate GSE281959; docs/discovery/cycle3/HANDOFF.md:25). In this screen the count table was downloaded and hashed, and its column names and gene identifiers were read. No value was read."
+GSE327434,PRJNA1450705,EXCLUDED,CONTROL_AGE_NOT_STATED,review,RNA-seq,10,Cep290;P23H;rd10,"rd10 with DMSO (3) and wild type with DMSO (4). The preprint collects rd10 retinas at P36 (PMC13193134, line 96) and states no age for the wild-type group. The record has no age field."
+GSE17423,PRJNA118909,EXCLUDED,FEWER_THAN_3_PER_GROUP,rule,array,4,,
+GSE29752,PRJNA140961,EXCLUDED,FEWER_THAN_3_PER_GROUP,rule,RNA-seq,4,Tulp1,
+GSE61239,PRJNA260574,EXCLUDED,FEWER_THAN_3_PER_GROUP,rule,RNA-seq,3,RhoKO,
+GSE68470,PRJNA282802,EXCLUDED,FEWER_THAN_3_PER_GROUP,rule,RNA-seq,4,Rpe65;light_damage,
+GSE83984,PRJNA327748,EXCLUDED,FEWER_THAN_3_PER_GROUP,rule,array,4,,
+GSE86442,PRJNA341941,EXCLUDED,FEWER_THAN_3_PER_GROUP,rule,RNA-seq,4,Nr2e3,
+GSE102247,PRJNA397079,EXCLUDED,FEWER_THAN_3_PER_GROUP,rule,RNA-seq,4,,
+GSE169527,PRJNA716982,EXCLUDED,FEWER_THAN_3_PER_GROUP,review,RNA-seq,11,rd10,"rd10 with saline (3) against C57Bl/6J with saline (2) at PN24. Opened by D01 (docs/discovery/PROTOCOL.md:9), which bars its reuse as unseen data."
+GSE178928,PRJNA741503,EXCLUDED,FEWER_THAN_3_PER_GROUP,review,RNA-seq; Non-coding RNA profiling by high throughput sequencing,12,Prph2;rd1;rd10,"rd1, rd10 and Prph2 rd2 with three samples each and one wild-type sample per age."
+GSE197503,PRJNA810711,EXCLUDED,FEWER_THAN_3_PER_GROUP,rule,RNA-seq,5,,
+GSE239573,PRJNA999717,EXCLUDED,FEWER_THAN_3_PER_GROUP,rule,RNA-seq,2,light_damage,
+GSE253529,PRJNA1066215,EXCLUDED,FEWER_THAN_3_PER_GROUP,rule,array,2,,
+GSE269710,PRJNA1123285,EXCLUDED,FEWER_THAN_3_PER_GROUP,rule,RNA-seq,5,rd1,
+GSE269732,PRJNA1123573,EXCLUDED,FEWER_THAN_3_PER_GROUP,rule,RNA-seq,2,rd1,
+GSE270758,PRJNA1128127,EXCLUDED,FEWER_THAN_3_PER_GROUP,review,RNA-seq,8,rd10,"rd10 at P15, P18 and P21 and wild type at P15, two samples per group."
+GSE290933,PRJNA1231016,EXCLUDED,FEWER_THAN_3_PER_GROUP,rule,RNA-seq,4,rd10,
+GSE293123,PRJNA1242849,EXCLUDED,FEWER_THAN_3_PER_GROUP,rule,RNA-seq,5,P23H,
+GSE54164,PRJNA235343,EXCLUDED,MODEL_IS_NOT_RP,review,array,16,rd1,Gtf2ird1-null and wild-type retina.
+GSE80265,PRJNA318452,EXCLUDED,MODEL_IS_NOT_RP,review,array,13,light_damage,PGC-1 alpha knockout with light damage.
+GSE264349,PRJNA1102013,EXCLUDED,MODEL_IS_NOT_RP,review,RNA-seq,12,Aipl1,Pilrb1/2 knockout retina.
+GSE287734,PRJNA1214356,EXCLUDED,MODEL_IS_NOT_RP,review,RNA-seq,17,,Vhl and Hif1a conditional knockouts.
+GSE288096,PRJNA1216196,EXCLUDED,MODEL_IS_NOT_RP,review,RNA-seq,9,Nr2e3,Tet conditional knockout retina.
+GSE314562,PRJNA1391506,EXCLUDED,MODEL_IS_NOT_RP,review,RNA-seq,6,,Panky and Panky-like knockouts on Nrl-/-.
+GSE314807,PRJNA1392628,EXCLUDED,MODEL_IS_NOT_RP,review,array,6,rd10,Rev-erb alpha (Nr1d1) knockout retina.
+GSE38500,PRJNA168087,EXCLUDED,NOT_EXPRESSION,rule,Genome binding/occupancy profiling by high throughput sequencing,10,rd1,
+GSE55376,PRJNA239438,EXCLUDED,NOT_EXPRESSION,rule,Non-coding RNA profiling by high throughput sequencing,6,,
+GSE74268,PRJNA299611,EXCLUDED,NOT_EXPRESSION,rule,Genome binding/occupancy profiling by high throughput sequencing,35,,
+GSE74823,PRJNA301604,EXCLUDED,NOT_EXPRESSION,rule,Genome binding/occupancy profiling by high throughput sequencing,2,,
+GSE91029,PRJNA356712,EXCLUDED,NOT_EXPRESSION,rule,array,12,Nr2e3,
+GSE128579,PRJNA528206,EXCLUDED,NOT_EXPRESSION,rule,Other,6,P23H,
+GSE153053,PRJNA641357,EXCLUDED,NOT_EXPRESSION,rule,Non-coding RNA profiling by high throughput sequencing,23,P23H,
+GSE197509,PRJNA810720,EXCLUDED,NOT_EXPRESSION,rule,Methylation profiling by high throughput sequencing,12,,
+GSE240465,PRJNA1003849,EXCLUDED,NOT_EXPRESSION,rule,Genome binding/occupancy profiling by high throughput sequencing,3,,
+GSE288100,PRJNA1216191,EXCLUDED,NOT_EXPRESSION,rule,Methylation profiling by high throughput sequencing,12,Nr2e3,
+GSE301933,PRJNA1287752,EXCLUDED,NOT_EXPRESSION,rule,Other,1,NaIO3,
+GSE307031,PRJNA1314146,EXCLUDED,NOT_EXPRESSION,rule,Other,6,,
+GSE324535,PRJNA1435759,EXCLUDED,NOT_EXPRESSION,rule,Other,1,NaIO3,
+GSE325477,PRJNA1440255,EXCLUDED,NOT_EXPRESSION,rule,Genome binding/occupancy profiling by high throughput sequencing,17,,
+GSE342215,PRJNA1506710,EXCLUDED,NOT_EXPRESSION,rule,Other,2,Prph2,
+GSE345289,PRJNA1519892,EXCLUDED,NOT_EXPRESSION,rule,Other,2,,
+PRJDB10472,PRJDB10472,EXCLUDED,NOT_IN_GEO,rule,,,,"The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here."
+PRJDB12882,PRJDB12882,EXCLUDED,NOT_IN_GEO,rule,,,,"The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here."
+PRJDB15171,PRJDB15171,EXCLUDED,NOT_IN_GEO,rule,,,,"The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here."
+PRJDB15825,PRJDB15825,EXCLUDED,NOT_IN_GEO,rule,,,,"The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here."
+PRJDB38608,PRJDB38608,EXCLUDED,NOT_IN_GEO,rule,,,,"The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here."
+PRJDB39784,PRJDB39784,EXCLUDED,NOT_IN_GEO,rule,,,,"The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here."
+PRJNA291288,PRJNA291288,EXCLUDED,NOT_IN_GEO,rule,,,,"The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here."
+PRJNA310040,PRJNA310040,EXCLUDED,NOT_IN_GEO,rule,,,,"The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here."
+PRJNA343133,PRJNA343133,EXCLUDED,NOT_IN_GEO,rule,,,,"The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here."
+PRJNA358800,PRJNA358800,EXCLUDED,NOT_IN_GEO,rule,,,,"The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here."
+PRJNA417002,PRJNA417002,EXCLUDED,NOT_IN_GEO,rule,,,,"The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here."
+PRJNA606092,PRJNA606092,EXCLUDED,NOT_IN_GEO,rule,,,,"The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here."
+PRJNA1129541,PRJNA1129541,EXCLUDED,NOT_IN_GEO,rule,,,,"The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here."
+PRJNA1489721,PRJNA1489721,EXCLUDED,NOT_IN_GEO,rule,,,,"The catalogue record links no GEO series. A series submitted apart from its project would only be found by a GEO search, which is blocked here."
+GSE234435,PRJNA981359,EXCLUDED,NOT_MOUSE,rule,RNA-seq,0,P23H,
+GSE307923,PRJNA1327834,EXCLUDED,NOT_MOUSE,rule,RNA-seq,0,Prpf31,
+GSE337805,PRJNA1491116,EXCLUDED,NOT_MOUSE,rule,RNA-seq,0,Usher,
+GSE5338,PRJNA96359,EXCLUDED,NOT_WHOLE_RETINA,review,array,8,Nr2e3,GFP-purified photoreceptors.
+GSE22338,PRJNA127513,EXCLUDED,NOT_WHOLE_RETINA,review,array,12,rd1,Cones dissected from rd1 retinas.
+GSE33134,PRJNA149405,EXCLUDED,NOT_WHOLE_RETINA,review,array,31,Prph2,Flow-sorted rod photoreceptors.
+GSE43627,PRJNA186850,EXCLUDED,NOT_WHOLE_RETINA,review,array,18,rd1,Lateral septum of the brain.
+GSE53411,PRJNA231936,EXCLUDED,NOT_WHOLE_RETINA,review,array,12,Pde6a;Rpe65,Whole eye.
+GSE63810,PRJNA269130,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,6,,Whole eye.
+GSE77449,PRJNA310601,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,15,P23H,NIH3T3 cell lines.
+GSE84927,PRJNA335658,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,9,RhoKO,The rhodopsin knockout samples are whole eye; the wild-type samples are retina.
+GSE106298,PRJNA416250,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,15,Mertk,Pigment epithelium cells.
+GSE141601,PRJNA594036,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,6,rd1,Sorted cones of rd1.
+GSE145601,PRJNA607723,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,18,rd1,Retinal microglia of rd1.
+GSE161102,PRJNA675586,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,32,rd1;rd10,Pigment epithelium cells of rd1.
+GSE161103,PRJNA675587,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,14,rd1,Pigment epithelium cells of rd1.
+GSE161104,PRJNA675588,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,18,rd1,Pigment epithelium cells of rd1.
+GSE161105,PRJNA675589,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,10,,Pigment epithelium cells of CD1 mice.
+GSE161622,PRJNA678960,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,17,RhoKO;rd1,Sorted cones of rd1 and of Rho-/-.
+GSE168503,PRJNA707576,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,18,,Sorted cones of wild-type mice.
+GSE179754,PRJNA744905,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,15,P23H,Retinal explants.
+GSE183117,PRJNA759217,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,28,rd1,Flow-sorted Nrl-GFP cells.
+GSE192601,PRJNA792269,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,15,Mertk,Retinal microglia.
+GSE205070,PRJNA843677,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,30,Mertk,Macrophages and pigment epithelium.
+GSE214005,PRJNA883604,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,18,Mertk,Pigment epithelium.
+GSE256407,PRJNA1079361,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,6,Nr2e3;P23H;RhoKO;rd10,FACS-purified photoreceptors.
+GSE283089,PRJNA1191850,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,12,,Pigment epithelium.
+GSE298665,PRJNA1270835,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,15,Rpe65,Pigment epithelium.
+GSE305830,PRJNA1307978,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,7,,Eyeball.
+GSE312253,PRJNA1372729,EXCLUDED,NOT_WHOLE_RETINA,review,RNA-seq,12,Usher,Cochlea.
+GSE4756,PRJNA95565,EXCLUDED,NO_CONTROL_AT_SAME_AGE,review,array,8,Prph2,"Rds null retinas with and without a CNTF vector, by the series summary. No wild-type group and no design field per sample."
+GSE56473,PRJNA243383,EXCLUDED,NO_CONTROL_AT_SAME_AGE,review,RNA-seq,9,rd10,"rd10 (3) and wild type (3), whole retina. The paper samples rd10 at P61 and wild type at P48 (PMC4235044, line 84). The record gives no age per sample."
+GSE79398,PRJNA315697,EXCLUDED,NO_CONTROL_AT_SAME_AGE,review,array,6,rd1,Six rd1/rd1 retinas. No wild-type group.
+GSE198893,PRJNA817253,EXCLUDED,NO_CONTROL_AT_SAME_AGE,review,RNA-seq,7,P23H,Rho P23H/+ retinas after one of two guide RNA treatments. No wild-type group.
+GSE272674,PRJNA1137943,EXCLUDED,NO_CONTROL_AT_SAME_AGE,review,RNA-seq,18,P23H,Rho P23H/+ optic cups after one of two viral vectors. No wild-type group.
+GSE295538,PRJNA1255151,EXCLUDED,NO_CONTROL_AT_SAME_AGE,review,RNA-seq,26,Cep290;rd10,rd10 retinas with and without epigenetic drugs. No wild-type group.
+GSE309223,PRJNA1334369,EXCLUDED,NO_CONTROL_AT_SAME_AGE,review,RNA-seq,8,rd10,rd10 retinas after vesicles or PBS. No wild-type group.
+GSE337998,PRJNA1492080,EXCLUDED,NO_CONTROL_AT_SAME_AGE,review,RNA-seq,8,rd1,rd1 retinas after one of two viral vectors. No wild-type group.
+GSE216208,PRJNA892591,EXCLUDED,NO_PROCESSED_TABLE,review,RNA-seq,9,Prph2,"Rds with control vector (3) against wild type without injection (3). The only supplementary file is a workbook of 39 KB, too small for a table of all genes."
+GSE3634,PRJNA93749,EXCLUDED,NO_RP_MODEL_ARM,rule,array,30,,
+GSE7855,PRJNA99995,EXCLUDED,NO_RP_MODEL_ARM,review,array,32,rd1,"Sighted C3H mice: brain, eye and heart."
+GSE10535,PRJNA108947,EXCLUDED,NO_RP_MODEL_ARM,rule,array,6,,
+GSE13869,PRJNA110473,EXCLUDED,NO_RP_MODEL_ARM,rule,array,8,,
+GSE14366,PRJNA111405,EXCLUDED,NO_RP_MODEL_ARM,rule,array,24,light_damage,
+GSE18151,PRJNA119485,EXCLUDED,NO_RP_MODEL_ARM,rule,array,16,,
+GSE21237,PRJNA126507,EXCLUDED,NO_RP_MODEL_ARM,rule,array,23,,
+GSE21944,PRJNA127231,EXCLUDED,NO_RP_MODEL_ARM,rule,array,6,,
+GSE22317,PRJNA127547,EXCLUDED,NO_RP_MODEL_ARM,rule,array,12,,
+GSE23437,PRJNA131109,EXCLUDED,NO_RP_MODEL_ARM,rule,array,8,,
+GSE35396,PRJNA152703,EXCLUDED,NO_RP_MODEL_ARM,rule,array,24,,
+GSE38359,PRJNA168144,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,9,,
+GSE52348,PRJNA227465,EXCLUDED,NO_RP_MODEL_ARM,rule,array,8,,
+GSE55377,PRJNA239439,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,6,,
+GSE59201,PRJNA254760,EXCLUDED,NO_RP_MODEL_ARM,review,array,20,,Retinal development in Rho-eGFP mice. No degeneration model.
+GSE65506,PRJNA274250,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,30,,
+GSE71025,PRJNA290121,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,6,light_damage,
+GSE74181,PRJNA299271,EXCLUDED,NO_RP_MODEL_ARM,rule,array,46,,
+GSE74695,PRJNA301169,EXCLUDED,NO_RP_MODEL_ARM,rule,array,30,,
+GSE74822,PRJNA301605,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,6,,
+GSE79061,PRJNA314841,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,30,light_damage,
+GSE93674,PRJNA361513,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,12,,
+GSE95016,PRJNA375737,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,6,,
+GSE118664,PRJNA486374,EXCLUDED,NO_RP_MODEL_ARM,rule,array,10,light_damage,
+GSE131954,PRJNA545432,EXCLUDED,NO_RP_MODEL_ARM,review,RNA-seq,16,,Wild-type retina after spaceflight.
+GSE136360,PRJNA562293,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq; Genome binding/occupancy profiling by high throughput sequencing,30,,
+GSE138672,PRJNA576715,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,17,,
+GSE146176,PRJNA609651,EXCLUDED,NO_RP_MODEL_ARM,review,RNA-seq,10,light_damage,BALB/c retina after light damage.
+GSE153817,PRJNA644202,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq; Genome binding/occupancy profiling by high throughput sequencing,67,light_damage,
+GSE168129,PRJNA706189,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq; Genome binding/occupancy profiling by high throughput sequencing,14,,
+GSE171665,PRJNA720441,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,12,,
+GSE177039,PRJNA736942,EXCLUDED,NO_RP_MODEL_ARM,rule,array,8,,
+GSE178312,PRJNA738469,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,18,,
+GSE178653,PRJNA739908,EXCLUDED,NO_RP_MODEL_ARM,rule,array,9,,
+GSE180641,PRJNA749017,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,12,,
+GSE184815,PRJNA766600,EXCLUDED,NO_RP_MODEL_ARM,rule,array,8,,
+GSE184817,PRJNA766601,EXCLUDED,NO_RP_MODEL_ARM,rule,array,8,,
+GSE192458,PRJNA791604,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,6,,
+GSE193808,PRJNA798019,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,12,NaIO3,
+GSE197481,PRJNA810493,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,14,,
+GSE197500,PRJNA810714,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,6,,
+GSE197507,PRJNA810718,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,9,,
+GSE210492,PRJNA865781,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,93,,
+GSE211119,PRJNA869031,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,18,light_damage,
+GSE246802,PRJNA1034631,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,8,,
+GSE261021,PRJNA1084835,EXCLUDED,NO_RP_MODEL_ARM,review,RNA-seq,17,Rpe65,Wild-type eye after retinal detachment.
+GSE266332,PRJNA1106775,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,64,,
+GSE269514,PRJNA1122170,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,12,,
+GSE271791,PRJNA1133187,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,12,NaIO3,
+GSE272353,PRJNA1136503,EXCLUDED,NO_RP_MODEL_ARM,review,RNA-seq,201,,Ageing retina across inbred strains.
+GSE278881,PRJNA1169351,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,24,,
+GSE282222,PRJNA1187608,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,6,,
+GSE296005,PRJNA1257309,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,18,,
+GSE301932,PRJNA1287750,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,6,,
+GSE307930,PRJNA1327831,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,9,NaIO3,
+GSE308042,PRJNA1328629,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,6,,
+GSE309258,PRJNA1334826,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,8,,
+GSE315977,PRJNA1400053,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,18,light_damage,
+GSE345018,PRJNA1518201,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,10,,
+GSE345194,PRJNA1518998,EXCLUDED,NO_RP_MODEL_ARM,rule,RNA-seq,16,,
+GSE31990,PRJNA145161,EXCLUDED,PLATFORM_NOT_GENOME_WIDE,review,array,24,,"Rhodopsin P347S and normal mice at 1 to 4 months, three per group and age, on the Glyco v4 GeneChip (GPL11098, 1246 probe sets for glycobiology genes)."
+GSE72550,PRJNA294311,EXCLUDED,RESERVED,reserve mark,,,,Not fetched and not opened.
+GSE152474,PRJNA639510,EXCLUDED,RESERVED,reserve mark,,,,Not fetched and not opened.
+GSE355465,PRJNA1565336,EXCLUDED,RESERVED,reserve mark,,,,Not fetched and not opened.
+E-MTAB-12183,,EXCLUDED,RESERVED,reserve mark,,,,Not fetched and not opened.
+E-MTAB-16122,,EXCLUDED,RESERVED,reserve mark,,,,Not fetched and not opened.
+PRJNA605144,PRJNA605144,EXCLUDED,RESERVED,reserve mark,,,,Not fetched and not opened.
+PRJNA605145,PRJNA605145,EXCLUDED,RESERVED,reserve mark,,,,Not fetched and not opened.
+PRJNA1192307,PRJNA1192307,EXCLUDED,RESERVED,reserve mark,,,,Not fetched and not opened.
+PMID:37440060,,EXCLUDED,RESERVED,reserve mark,,,,Not fetched and not opened.
+PMID:41324324,,EXCLUDED,RESERVED,reserve mark,,,,Not fetched and not opened.
+GSE35386,PRJNA152627,EXCLUDED,SINGLE_CELL,rule,array,28,RhoKO;rd1,
+GSE121081,PRJNA495589,EXCLUDED,SINGLE_CELL,rule,RNA-seq,2,,
+GSE126783,PRJNA523252,EXCLUDED,SINGLE_CELL,rule,RNA-seq,2,light_damage,
+GSE136880,PRJNA563908,EXCLUDED,SINGLE_CELL,rule,RNA-seq; Genome binding/occupancy profiling by high throughput sequencing,8,,
+GSE148676,PRJNA625324,EXCLUDED,SINGLE_CELL,rule,RNA-seq,20,Mertk,
+GSE183206,PRJNA759613,EXCLUDED,SINGLE_CELL,rule,RNA-seq,4,rd10,
+GSE183572,PRJNA761340,EXCLUDED,SINGLE_CELL,rule,RNA-seq,2,Rpe65,
+GSE184902,PRJNA767003,EXCLUDED,SINGLE_CELL,rule,RNA-seq,22,,
+GSE195891,PRJNA802562,EXCLUDED,SINGLE_CELL,rule,RNA-seq,4,NaIO3;P23H,
+GSE211702,PRJNA871778,EXCLUDED,SINGLE_CELL,rule,RNA-seq,9,,
+GSE212183,PRJNA874429,EXCLUDED,SINGLE_CELL,rule,RNA-seq,6,rd1,
+GSE220625,PRJNA910551,EXCLUDED,SINGLE_CELL,rule,RNA-seq,6,,
+GSE234797,PRJNA983249,EXCLUDED,SINGLE_CELL,rule,RNA-seq,3,rd10,
+GSE238218,PRJNA998379,EXCLUDED,SINGLE_CELL,rule,RNA-seq,40,Crb1;Rpe65;rd10,
+GSE239347,PRJNA998873,EXCLUDED,SINGLE_CELL,rule,RNA-seq,27,light_damage,
+GSE240312,PRJNA1003125,EXCLUDED,SINGLE_CELL,rule,RNA-seq,2,rd1,
+GSE255851,PRJNA1076855,EXCLUDED,SINGLE_CELL,rule,RNA-seq,9,Rpe65,
+GSE261060,,EXCLUDED,SINGLE_CELL,rule,RNA-seq,4,rd1,
+GSE263877,PRJNA1099665,EXCLUDED,SINGLE_CELL,rule,RNA-seq,3,Rpe65,
+GSE266377,PRJNA1106854,EXCLUDED,SINGLE_CELL,rule,RNA-seq,2,P23H,
+GSE277399,PRJNA1162105,EXCLUDED,SINGLE_CELL,rule,RNA-seq,18,,
+GSE284125,PRJNA1197399,EXCLUDED,SINGLE_CELL,rule,RNA-seq,12,light_damage,
+GSE286529,PRJNA1209861,EXCLUDED,SINGLE_CELL,rule,RNA-seq,5,rd1;rd10,
+GSE288098,PRJNA1216193,EXCLUDED,SINGLE_CELL,rule,RNA-seq,2,Nr2e3,
+GSE291654,PRJNA1234598,EXCLUDED,SINGLE_CELL,rule,RNA-seq,2,light_damage,
+GSE291775,PRJNA1235223,EXCLUDED,SINGLE_CELL,rule,RNA-seq,2,P23H;rd10,
+GSE291972,PRJNA1236275,EXCLUDED,SINGLE_CELL,rule,RNA-seq,2,P23H,
+GSE294049,PRJNA1247953,EXCLUDED,SINGLE_CELL,rule,RNA-seq,4,Rpgr,
+GSE296646,PRJNA1260435,EXCLUDED,SINGLE_CELL,rule,RNA-seq,13,rd1;rd10,
+GSE301934,PRJNA1287754,EXCLUDED,SINGLE_CELL,rule,RNA-seq,2,NaIO3,
+GSE302157,PRJNA1289094,EXCLUDED,SINGLE_CELL,rule,RNA-seq,3,,
+GSE303947,PRJNA1298285,EXCLUDED,SINGLE_CELL,rule,RNA-seq,4,,
+GSE307302,PRJNA1315172,EXCLUDED,SINGLE_CELL,rule,RNA-seq,6,rd10,
+GSE324526,PRJNA1435755,EXCLUDED,SINGLE_CELL,rule,RNA-seq,10,NaIO3,
+GSE325478,PRJNA1440256,EXCLUDED,SINGLE_CELL,rule,RNA-seq,18,,
+GSE41821,PRJNA178665,EXCLUDED,STAGE_NOT_DOCUMENTED,review,array,32,rd1,"rd1 and wild type at P2 to P8, four per group. No source read reports lower cone transcripts in rd1 at these ages."
+GSE62020,PRJNA262966,EXCLUDED,STAGE_NOT_DOCUMENTED,review,array,54,rd1,"rd1 and C3H wild type from PN5 to PN35, with three per group only at PN7, PN8, PN9, PN11 and PN13. No source read reports lower cone transcripts in rd1 at these ages."
+GSE238217,PRJNA998385,EXCLUDED,STAGE_NOT_DOCUMENTED,review,RNA-seq,24,Crb1;rd10,"rd10 reared in darkness to P29 and then in light to P37 (8 on base diet), with C57BL/6J at P37 (4), one retina per mouse. Dark rearing shifts the course of rd10, so the P21 source does not transfer. A second rd10 group stayed in darkness to P28 and has no control of that age."
+GSE239456,PRJNA999329,EXCLUDED,STAGE_NOT_DOCUMENTED,review,RNA-seq,48,Crb1,"Crb1 knockout, Crb1 Crb2 double knockout and wild type at E15.5, E17.5 and P1."
+GSE304732,PRJNA1302420,EXCLUDED,STAGE_NOT_DOCUMENTED,review,RNA-seq,7,light_damage,"Rho M39R/M39R (3) and wild type (4), untreated. No source read reports cone transcripts for this model."
+GSE313062,PRJNA1378206,EXCLUDED,STAGE_NOT_DOCUMENTED,review,RNA-seq,9,,"Human RHO L125R and P347L knock-in and wild type at 3 weeks, three per group. No source read reports cone transcripts for these models at this age."
+GSE334684,PRJNA1476176,EXCLUDED,STAGE_NOT_DOCUMENTED,review,RNA-seq,22,P23H;rd10,"Rho P23H heterozygotes and wild type at P12 and P18, before postnatal week 7 of the stage source. Opened by D01 (docs/discovery/PROTOCOL.md:10), which bars its reuse as unseen data."

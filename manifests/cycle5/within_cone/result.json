@@ -1,0 +1,341 @@
+{
+ "id": "C5-WITHIN/1",
+ "cells": {
+  "1": {
+   "total": 10158,
+   "qc": 9605,
+   "candidate": 539,
+   "retained": 83,
+   "single": 456
+  },
+  "2": {
+   "total": 7633,
+   "qc": 6990,
+   "candidate": 276,
+   "retained": 32,
+   "single": 244
+  },
+  "3": {
+   "total": 10214,
+   "qc": 9672,
+   "candidate": 125,
+   "retained": 35,
+   "single": 90
+  },
+  "4": {
+   "total": 7259,
+   "qc": 6873,
+   "candidate": 47,
+   "retained": 8,
+   "single": 39
+  }
+ },
+ "shares": {
+  "1": {
+   "candidate_of_qc": 0.0561,
+   "retained": 0.154,
+   "single": 0.846
+  },
+  "2": {
+   "candidate_of_qc": 0.0395,
+   "retained": 0.1159,
+   "single": 0.8841
+  },
+  "3": {
+   "candidate_of_qc": 0.0129,
+   "retained": 0.28,
+   "single": 0.72
+  },
+  "4": {
+   "candidate_of_qc": 0.0068,
+   "retained": 0.1702,
+   "single": 0.8298
+  }
+ },
+ "scores": {
+  "outcome_primary": {
+   "retained": {
+    "1": 5.27,
+    "2": 5.1764,
+    "3": 5.7753,
+    "4": null
+   },
+   "single": {
+    "1": 4.0716,
+    "2": 4.1401,
+    "3": 5.5912,
+    "4": 5.1566
+   }
+  },
+  "outcome_cone_specific": {
+   "retained": {
+    "1": 4.9294,
+    "2": 4.7021,
+    "3": 5.3768,
+    "4": null
+   },
+   "single": {
+    "1": 3.0878,
+    "2": 3.3037,
+    "3": 5.059,
+    "4": 4.5053
+   }
+  },
+  "outcome_rod_shared": {
+   "retained": {
+    "1": 3.8948,
+    "2": 3.918,
+    "3": 4.571,
+    "4": null
+   },
+   "single": {
+    "1": 3.1239,
+    "2": 3.1644,
+    "3": 4.1123,
+    "4": 4.0031
+   }
+  },
+  "ambient_control": {
+   "retained": {
+    "1": 0.8769,
+    "2": 0.4144,
+    "3": 0.7188,
+    "4": null
+   },
+   "single": {
+    "1": 1.1873,
+    "2": 0.7574,
+    "3": 0.9413,
+    "4": 0.9942
+   }
+  }
+ },
+ "genes": {
+  "Cnga1": {
+   "retained": {
+    "1": 0.139,
+    "2": 0.1393,
+    "3": 0.2205,
+    "4": null
+   },
+   "single": {
+    "1": 0.3798,
+    "2": 0.2869,
+    "3": 0.4566,
+    "4": 0.4098
+   }
+  },
+  "Gnat1": {
+   "retained": {
+    "1": 0.4954,
+    "2": 0.205,
+    "3": 0.3807,
+    "4": null
+   },
+   "single": {
+    "1": 0.8296,
+    "2": 0.4214,
+    "3": 0.5014,
+    "4": 0.5176
+   }
+  },
+  "Gnat2": {
+   "retained": {
+    "1": 3.072,
+    "2": 3.28,
+    "3": 3.8586,
+    "4": null
+   },
+   "single": {
+    "1": 1.8559,
+    "2": 2.0192,
+    "3": 3.4447,
+    "4": 3.0796
+   }
+  },
+  "Guca1b": {
+   "retained": {
+    "1": 0.5004,
+    "2": 0.4635,
+    "3": 0.7325,
+    "4": null
+   },
+   "single": {
+    "1": 0.5291,
+    "2": 0.443,
+    "3": 0.974,
+    "4": 0.7153
+   }
+  },
+  "Opn1mw": {
+   "retained": {
+    "1": 3.3916,
+    "2": 2.9985,
+    "3": 4.4369,
+    "4": null
+   },
+   "single": {
+    "1": 2.1338,
+    "2": 2.2383,
+    "3": 3.0846,
+    "4": 2.8543
+   }
+  },
+  "Opn1sw": {
+   "retained": {
+    "1": 3.0111,
+    "2": 2.8539,
+    "3": 2.1632,
+    "4": null
+   },
+   "single": {
+    "1": 1.6415,
+    "2": 1.9663,
+    "3": 3.4685,
+    "4": 3.0211
+   }
+  },
+  "Pdc": {
+   "retained": {
+    "1": 3.1973,
+    "2": 3.3485,
+    "3": 3.9384,
+    "4": null
+   },
+   "single": {
+    "1": 2.4817,
+    "2": 2.5989,
+    "3": 3.3475,
+    "4": 3.2596
+   }
+  },
+  "Pde6a": {
+   "retained": {
+    "1": 0.4202,
+    "2": 0.1599,
+    "3": 0.181,
+    "4": null
+   },
+   "single": {
+    "1": 0.4491,
+    "2": 0.2249,
+    "3": 0.3315,
+    "4": 0.3348
+   }
+  },
+  "Pde6g": {
+   "retained": {
+    "1": 3.1153,
+    "2": 2.9353,
+    "3": 3.7628,
+    "4": null
+   },
+   "single": {
+    "1": 2.1708,
+    "2": 2.2771,
+    "3": 3.2808,
+    "4": 3.241
+   }
+  }
+ },
+ "comparisons": {
+  "outcome_primary": {
+   "retained": {
+    "estimated": false
+   },
+   "single": {
+    "estimated": true,
+    "rd10": [
+     4.0716,
+     4.1401
+    ],
+    "WT": [
+     5.5912,
+     5.1566
+    ],
+    "difference": -1.268,
+    "lower": true,
+    "higher": false,
+    "p": "1/3"
+   }
+  },
+  "outcome_cone_specific": {
+   "retained": {
+    "estimated": false
+   },
+   "single": {
+    "estimated": true,
+    "rd10": [
+     3.0878,
+     3.3037
+    ],
+    "WT": [
+     5.059,
+     4.5053
+    ],
+    "difference": -1.5864,
+    "lower": true,
+    "higher": false,
+    "p": "1/3"
+   }
+  },
+  "outcome_rod_shared": {
+   "retained": {
+    "estimated": false
+   },
+   "single": {
+    "estimated": true,
+    "rd10": [
+     3.1239,
+     3.1644
+    ],
+    "WT": [
+     4.1123,
+     4.0031
+    ],
+    "difference": -0.9135,
+    "lower": true,
+    "higher": false,
+    "p": "1/3"
+   }
+  },
+  "ambient_control": {
+   "retained": {
+    "estimated": false
+   },
+   "single": {
+    "estimated": true,
+    "rd10": [
+     1.1873,
+     0.7574
+    ],
+    "WT": [
+     0.9413,
+     0.9942
+    ],
+    "difference": 0.0046,
+    "lower": false,
+    "higher": false,
+    "p": "1"
+   }
+  }
+ },
+ "decomposition": {
+  "outcome_primary": {
+   "estimated": false
+  },
+  "outcome_cone_specific": {
+   "estimated": false
+  },
+  "outcome_rod_shared": {
+   "estimated": false
+  },
+  "ambient_control": {
+   "estimated": false
+  }
+ },
+ "ambient_flag": null,
+ "verdict": "INFEASIBLE",
+ "plan_sha256": "674ee2769f9e0d6edd17cb0f4ce676b550649ce4d97393b631521298d58fd227",
+ "matrix_sha256": "daa8700921db912300a378596ad7e452913243ea55e62c693debdeae3d927e51"
+}

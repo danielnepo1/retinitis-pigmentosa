@@ -1,0 +1,147 @@
+{
+ "id": "RC5/1-RECEIPT",
+ "kind": "Execution receipt of the interim close-out of Cycle 5. It records what was run. It validates no biological claim.",
+ "written_utc": "2026-12-31T03:57Z",
+ "repository": {
+  "branch": "claude/admiring-davinci-cptgct",
+  "main_at_close": "730716b9b718291b3ce838ece1e13016a5fb07c9",
+  "developed_on": "ef3f024914a1be2d05f178d29aae2537ac903b08",
+  "pull_requests_read": {
+   "17": "af86e3fbf2859adb67833fe53552e8fbb0a326e8",
+   "21": "ecb75d876bb203de792184f12d3e5ede2722ebdc"
+  }
+ },
+ "environment": {
+  "python": "3.12.13",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "cores": 4,
+  "note": "Local virtual environment. Not the reference container named in ENGLISH_EDITION.md."
+ },
+ "inventory": {
+  "path": "manifests/cycle5/cycle5.sha256",
+  "files": 29,
+  "sha256": "380f4f285f22379eee47777c5904db0323b3d46d4033c5fbc75f91b604cf57b1"
+ },
+ "checks_on_this_tree": [
+  {
+   "command": "RETINA_M1_ROOT=<checkout of PR 21> python -m unittest discover -s tests/cycle5",
+   "result": "Ran 178 tests in 69.812s, OK, exit 0"
+  },
+  {
+   "command": "python -m retina_english verify",
+   "result": "{\"status\": \"PASS\", \"tables\": 235, \"rows\": 164533}"
+  },
+  {
+   "command": "python .claude/tools/retina_claims.py",
+   "result": "59 of 59 claims match"
+  },
+  {
+   "command": "sha256sum -c manifests/cycle5/cycle5.sha256",
+   "result": "see the commit that adds this file"
+  }
+ ],
+ "checks_not_run_on_this_tree": [
+  "the other existing test suites",
+  "any check in the reference container",
+  "the sealed run of C5-STRESS/1"
+ ],
+ "stress_battery": {
+  "id": "C5-STRESS/1",
+  "grade": "F1",
+  "sealed_seed": 20261231,
+  "sealed_run": "not executed",
+  "sealed_specification": "not written",
+  "development": {
+   "11": {
+    "spec_sha256": "d8e010c93efe424d654944ae89724520032f2704345c8fc0252e0530101e563f",
+    "sealed": false,
+    "predictions": {
+     "HB1": "HELD",
+     "HB2": "HELD",
+     "HB3": "FAILED",
+     "HB4": "HELD",
+     "HB5": "HELD",
+     "HB6": "HELD",
+     "HB7": "HELD",
+     "HB8": "HELD",
+     "HB9": "HELD",
+     "HB10": "HELD",
+     "HB11": "HELD",
+     "HB12": "HELD"
+    },
+    "m1": {
+     "commit": "ecb75d876bb203de792184f12d3e5ede2722ebdc",
+     "ran": true
+    }
+   },
+   "12": {
+    "spec_sha256": "185a9e4b0823ddb92fb08ac40e0266957fc27c64d74df6372f8072b01b82022a",
+    "sealed": false,
+    "predictions": {
+     "HB1": "HELD",
+     "HB2": "HELD",
+     "HB3": "FAILED",
+     "HB4": "HELD",
+     "HB5": "HELD",
+     "HB6": "HELD",
+     "HB7": "HELD",
+     "HB8": "HELD",
+     "HB9": "HELD",
+     "HB10": "HELD",
+     "HB11": "HELD",
+     "HB12": "HELD"
+    },
+    "m1": {
+     "commit": "ecb75d876bb203de792184f12d3e5ede2722ebdc",
+     "ran": true
+    }
+   }
+  },
+  "discarded": "A third development run, seed 13, was interrupted at close and its partial output was not kept."
+ },
+ "cohort_table": {
+  "BLOCKED_BY_DATA": 8,
+  "DEVELOPMENT_ONLY": 10,
+  "INELIGIBLE": 123
+ },
+ "sources": [
+  "SRA metadata, public parquet export, 46115196 rows read",
+  "GEO series records for the series already named in this repository",
+  "GitHub API, pull request list, read 2026-12-31",
+  "PMC open-access text of PMC8639781, PMC9006580, PMC12837672, PMC13470456, PMC13627695"
+ ],
+ "agents": {
+  "note": "Roles and number of runs. Model identifiers are kept out of the repository.",
+  "runs": {
+   "locator": 5,
+   "extractor": 10,
+   "access steward": 1,
+   "literature sentinel": 1
+  },
+  "independent_review": "not run"
+ },
+ "blocks": [
+  {
+   "what": "P23H execution audit",
+   "status": "BLOCKED_BY_ACCESS",
+   "why": "No execution receipt in any ref of this repository. Private inputs were not accessed."
+  },
+  {
+   "what": "Full text of PMID 21224384",
+   "status": "NOT_OBTAINED",
+   "why": "Not in the open-access bucket that was reachable."
+  },
+  {
+   "what": "G6",
+   "status": "BLOCKED",
+   "why": "No eligible reserve cohort identified in the documented searches."
+  }
+ ],
+ "unchanged_states": {
+  "G4": "BLOCKED",
+  "G6": "BLOCKED",
+  "D02": "BLOCKED",
+  "D03": "F2"
+ }
+}
