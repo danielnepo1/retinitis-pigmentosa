@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import sys
+from pathlib import Path
 
 from . import DATA, ID, ROOT, audit, custody
 
@@ -26,7 +27,13 @@ def _digest():
 def step(name, args):
     """Run one step. A missing input is reported as BLOCKED with the argument that would unblock it."""
     from . import atlas, explorer, models, novelty, panels, products, report, signals, strategy
-    need = lambda: args.inputs or (_ for _ in ()).throw(FileNotFoundError("--inputs <folder of pinned inputs> was not given (python -m retina_cycle6 fetch <folder>)"))
+    def need():
+        if not args.inputs:
+            raise FileNotFoundError("--inputs <folder of pinned inputs> was not given (python -m retina_cycle6 fetch <folder>)")
+        folder = Path(args.inputs).resolve()
+        if folder == ROOT or ROOT in folder.parents:
+            raise FileNotFoundError("--inputs must be a folder outside the repository: external inputs are never read from, or written into, the protected tree")
+        return str(folder)
     if name == "audit":
         return audit.run(need(), args.matrix)
     if name == "panels":
@@ -121,7 +128,7 @@ def main(argv=None):
     elif args.command == "run":
         out = coordinate(args)
     elif args.command == "report":
-        out = dict(report=step("report", args), products=step("products", args), explorer=step("explorer", args))
+        out = dict(products=step("products", args), report=step("report", args), explorer=step("explorer", args))
     else:
         try:
             out = step(args.command, args)

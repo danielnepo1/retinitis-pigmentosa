@@ -108,7 +108,8 @@ def data():
 
 def build():
     payload = json.dumps(data(), sort_keys=True, ensure_ascii=False).replace("</", "<\\/")
-    page = open(TEMPLATE, encoding="utf-8").read()
+    from pathlib import Path
+    page = Path(TEMPLATE).read_text(encoding="utf-8")
     assert page.count("/*DATA*/") == 1
     TARGET.parent.mkdir(parents=True, exist_ok=True)
     TARGET.write_text(page.replace("/*DATA*/", payload), encoding="utf-8")

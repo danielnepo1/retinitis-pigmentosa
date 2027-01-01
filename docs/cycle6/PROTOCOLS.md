@@ -29,3 +29,10 @@ field of its result file and listed in `AUDIT.md`. In all three the record was r
 
 C6-INFLUENCE/1 fixes its families in the plan: Holm over the 10 tests of the five declared panels on two scales, and Holm
 over the 12 single genes. Other numbers of that plan are descriptive and carry no claim of significance.
+
+## Pages and product files without a plan of their own
+
+The products inventory, the Explorer, the internal draft and the closing pages compute nothing new. They read stored results and are rebuilt by
+`python -m retina_cycle6 report`. The window rule in `retina_cycle6/atlas.py` (`window_status`) restates the recovery rule of `C6-ATLAS-1.json` as a
+function for tests; it was added after the result and changes no stored value.
+

@@ -1,0 +1,179 @@
+{
+ "browser": {
+  "screenshots": "taken in the session's scratch folder; not kept in the repository",
+  "summary": "mobile390: 10 views opened, 0 console errors, 0 requests outside the file, widest horizontal overflow 0 px, arrow and End keys move between views, a filter and a source panel opened, the four presets of the mixture bench each give an observed mean of 36, Restore returns the example: true; desktop: 10 views opened, 0 console errors, 0 requests outside the file, widest horizontal overflow 0 px, arrow and End keys move between views, a filter and a source panel opened, the four presets of the mixture bench each give an observed mean of 36, Restore returns the example: true"
+ },
+ "environment": {
+  "browser": "headless Chromium through Playwright, for the Explorer only",
+  "libc": "glibc 2.39",
+  "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+  "python": "CPython 3.12.3 (the reference environment names 3.12.14)",
+  "settings": "virtual environment and RETINA_HOME outside the repository; PYTHONDONTWRITEBYTECODE=1"
+ },
+ "id": "RC6/1 verification",
+ "independent_audit": "PENDING",
+ "kind": "volatile record of one run; the reproducible results are the other files of manifests/cycle6",
+ "notes": [
+  "The Cycle 6 suite and verifier were run before this file was written and again after it; both passed both times.",
+  "The other suites were run once on this branch during block 6; they do not read Cycle 6 files.",
+  "retina_cycle5 has no verify command; its suite is the check."
+ ],
+ "replay": "`python -m retina_cycle6 run --profile offline-minimal` was run twice in a row. Both runs passed every step and reported no stored file changed (sha256 of every file under manifests/cycle6 and docs/cycle6 before and after). The same is checked, with every socket refused, by `tests/cycle6/test_product.py`.",
+ "revision": "working tree on top of 475817c, committed as the commit that adds this file",
+ "runs": [
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "verify",
+   "name": "retina_english",
+   "tail": "{\"status\": \"PASS\", \"tables\": 235, \"rows\": 164533}"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "verify",
+   "name": "retina_lab",
+   "tail": "Historical Lab \u00b7 PASS \u00b7 A/B/C \u00b7 identical hashes Current Lab \u00b7 PASS \u00b7 identical trajectories and reanalyses \u00b7 distinct code IDs"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "verify",
+   "name": "retina_matrix",
+   "tail": "}, { \"key\": \"progression\", \"status\": \"PASS\", \"sha256\": \"0b0cf6a4f251bb8b7327db2fd8111d0296b31ba23e275d9010c721a2b3cf2a05\" } ] }"
+  },
+  {
+   "class": "PRE-EXISTING: fails on main in this environment as well (baseline of block 1)",
+   "exit": "1",
+   "kind": "verify",
+   "name": "retina_origins",
+   "tail": "g Replay\") File \"/home/user/retinitis-pigmentosa/retina_matrix/validation.py\", line 28, in check raise ValueError(reason) ValueError: Diverging Replay"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "verify",
+   "name": "retina_discovery",
+   "tail": "conflicts\": [], \"follow_ups\": 6, \"history\": 10, \"scope\": \"aggregate only\", \"status\": \"PASS\", \"study\": \"D01\", \"topics\": 40, \"verdict\": \"REFUTED\" }"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "verify",
+   "name": "retina_cycle6",
+   "tail": "inst origin/main\", \"detail\": \"\", \"status\": \"PASS\" } ], \"clinical_n\": 0, \"status\": \"PASS\" }"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "suite",
+   "name": "campaigns",
+   "tail": "---------------------------------------------------------------------- Ran 37 tests in 10.910s OK"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "suite",
+   "name": "consultation",
+   "tail": "---------------------------------------------------------------------- Ran 9 tests in 0.597s OK"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "suite",
+   "name": "cycle4",
+   "tail": "---------------------------------------------------------------------- Ran 26 tests in 2.083s OK"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "suite",
+   "name": "cycle5",
+   "tail": "---------------------------------------------------------------------- Ran 419 tests in 69.319s OK (skipped=3)"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "suite",
+   "name": "cycle6",
+   "tail": "-------------------------------- Ran 238 tests in 15.852s OK"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "suite",
+   "name": "discovery",
+   "tail": "---------------------------------------------------------------------- Ran 76 tests in 1.444s OK"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "suite",
+   "name": "english",
+   "tail": "---------------------------------------------------------------------- Ran 9 tests in 1.605s OK"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "suite",
+   "name": "lab",
+   "tail": "---------------------------------------------------------------------- Ran 31 tests in 1.047s OK"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "suite",
+   "name": "matrix",
+   "tail": "---------------------------------------------------------------------- Ran 102 tests in 16.728s OK (skipped=6)"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "suite",
+   "name": "observatory",
+   "tail": "---------------------------------------------------------------------- Ran 27 tests in 0.368s OK"
+  },
+  {
+   "class": "PRE-EXISTING: one error, the same replay check as the verifier",
+   "exit": "1",
+   "kind": "suite",
+   "name": "origins",
+   "tail": "---------------------------------------------------------------------- Ran 21 tests in 0.895s FAILED (errors=1)"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "suite",
+   "name": "phase4",
+   "tail": "---------------------------------------------------------------------- Ran 33 tests in 0.475s OK"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "suite",
+   "name": "phase5",
+   "tail": "---------------------------------------------------------------------- Ran 24 tests in 0.158s OK"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "suite",
+   "name": "phase5_ext",
+   "tail": "---------------------------------------------------------------------- Ran 33 tests in 0.092s OK"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "tool",
+   "name": "retina_claims",
+   "tail": "MATCH counts_with_results stated=41 recomputed=41 data/counts.json 59 of 59 claims match"
+  },
+  {
+   "class": "PASS",
+   "exit": "0",
+   "kind": "tool",
+   "name": "verify_phase2",
+   "tail": "OK \u00b7 26,169 PMIDs, 341 NCTs, 184 genes, 2,837 tests, external control, network, dashboard and links."
+  }
+ ]
+}

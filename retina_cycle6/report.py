@@ -390,6 +390,12 @@ def write():
         strategy_pages()
     if (RESULTS / "C6-ATLAS-1.json").is_file():
         atlas_page()
+    if (RESULTS / "C6-PANEL-1.json").is_file() and (RESULTS / "C6-MODELS-1.json").is_file():
+        from . import manuscript
+        manuscript.write()
+    if (DATA / "cycle6_products.json").is_file() and (RESULTS / "C6-ATLAS-1.json").is_file():
+        from . import final
+        final.write()
     return sorted(p.name for p in DOCS.glob("*.md"))
 
 

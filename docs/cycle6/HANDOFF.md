@@ -92,17 +92,27 @@ institutional repositories and Dryad were not searched; the scan of Cycle 5 was 
 
 To repeat: `python -c "from retina_cycle6 import atlas, report; atlas.run(); report.write()"` (offline, a few seconds).
 
+## Done (block 6, product layer)
+
+| Item | Where |
+|---|---|
+| Command line with profiles and product selection | `retina_cycle6/__main__.py` |
+| Products inventory and coverage table | `manifests/cycle6/cycle6_products.json`, `manifests/cycle6/coverage.csv` |
+| Cone State Explorer (local, one file) | `docs/cycle6/explorer/index.html`, built by `retina_cycle6/explorer.py` |
+| Internal draft, proposal B, with its validator | `INTERNAL_DRAFT.md`, `retina_cycle6/manuscript.py` |
+| Final report, plain-language page, negative results, verification | `FINAL_REPORT.md`, `PLAIN_LANGUAGE.md`, `NEGATIVE_RESULTS.md`, `VERIFICATION.md` |
+| Gates | `retina_cycle6/gates.py` |
+
+To repeat offline: `python -m retina_cycle6 run --profile offline-minimal`.
+
 ## Open
 
-In the owner's order of priority:
-
-1. (done)
-2. (done: O10 search, matrix and sheets; the internal draft is in item 5)
-3. (done: fronts 6D and 6E)
-4. (done: front 6C)
-5. NEXT, item below.
-5. Command line (`inventory`, `panels`, `atlas`, `simulate`, `prioritize`, `report`, `run`), `cycle6_products.json`, the local
-   Cone State Explorer, the INTERNAL DRAFT manuscript, the remaining pages, tests T01 to T27, the final report.
+1. An independent audit by a party that did not write the code (gate C6-9 is BLOCKED on this).
+2. Critical reading of `INTERNAL_DRAFT.md` by a person. Nothing was submitted or sent.
+3. The next analysis in the queue: the Cycle 5 scan repeated with the design keys it did not read (M10), under a new plan written first.
+4. The access request for the per-library matrices of the rd10 single-cell series: drafted in `manifests/cycle6/strategy/paths.json`, not sent; sending is the owner's decision.
+5. Visual review of the Explorer by a person, on a phone and with a screen reader.
+6. The draft pull request stays a draft. Merging is the owner's decision.
 
 ## Errors and deviations on record
 

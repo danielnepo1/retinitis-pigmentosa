@@ -301,9 +301,7 @@
    "evidence_class": "literature search; adds no evidence grade",
    "id": "O10",
    "limitation": "Embase, Scopus, Web of Science, patents and conference abstracts were not searched.",
-   "missing_files": [
-    "docs/cycle6/INTERNAL_DRAFT.md"
-   ],
+   "missing_files": [],
    "next_action": "critical reading of proposal B by a person",
    "output_files": [
     "manifests/cycle6/products/O10/novelty_matrix.csv",

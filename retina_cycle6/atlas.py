@@ -519,3 +519,14 @@ def run():
         clinical_n=CLINICAL_N)
     write_json(RESULTS / "C6-ATLAS-1.json", result)
     return result
+
+
+def window_status(worsening_in_unit, later_improvement, sustained=False, same_unit=True):
+    """The recovery rule of the plan on four facts. Residual function, a lost follow-up or one isolated gain estimate no window and no limit."""
+    if not same_unit:
+        return "WINDOW_NOT_ESTIMABLE", "the earlier and the later measure are not from the same unit"
+    if not worsening_in_unit:
+        return "WINDOW_NOT_ESTIMABLE", "no earlier worsening measured in the unit: a later value alone is residual function or one gain, not recovery"
+    if not later_improvement:
+        return "WINDOW_NOT_ESTIMABLE", "no later improvement measured in the unit: the follow-up ends, which is not a limit of irreversibility"
+    return ("CANDIDATE_WINDOW_SUSTAINED" if sustained else "CANDIDATE_WINDOW_ONE_OBSERVATION"), "limits of observation only; not a biological threshold of irreversibility"

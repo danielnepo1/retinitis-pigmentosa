@@ -136,6 +136,17 @@ None of these is a statement about patients, about function or about treatment.
   measurement, not evidence that recovery is impossible. No line reaches R1 on the reversibility scale.
 - The plan said in advance that these levels were expected to be empty; they are.
 
+## What block 6 delivered (product layer)
+
+- Command line: `python -m retina_cycle6` with `panels`, `atlas`, `simulate`, `prioritize`, `search`, `report`, `products`, `explorer` and `run`
+  (profiles `offline-minimal`, `audit`, `public`; or `--products O03,O05`). Without network and without inputs the default profile passes and
+  leaves every stored file byte for byte as it was. A command that lacks its inputs answers `BLOCKED` and names the argument.
+- `manifests/cycle6/cycle6_products.json`: one entry per product, observed and simulated rows counted apart; `coverage.csv` is the table of gate C6-10.
+- `explorer/index.html`: the local Cone State Explorer, one file, no network. Ten views, keyboard navigation, 390 px, an F1 mixture bench kept apart.
+- `INTERNAL_DRAFT.md`: an internal draft for article proposal B. Every number of its Results is read from a stored file. Not submitted anywhere.
+- `FINAL_REPORT.md` (questions 01 to 12), `PLAIN_LANGUAGE.md`, `NEGATIVE_RESULTS.md`, `VERIFICATION.md`.
+- The cycle is not complete in full: an independent audit is pending, and four products are PARTIAL with the blocked part named in `FINAL_REPORT.md`.
+
 ## States of the analyses
 
 Three separate fields: the operational state, the evidence class, and the scientific verdict in the token of its protocol.
@@ -165,23 +176,23 @@ Three separate fields: the operational state, the evidence class, and the scient
 
 ## Gates
 
-A gate records whether a technical requirement was met. A PASS leaves the scientific question where it was.
+A gate records whether a technical requirement was met. A PASS leaves the scientific question where it was. The table is kept in
+`retina_cycle6/gates.py`; the Explorer and `FINAL_REPORT.md` read the same table.
 
-| Gate | Status at this checkpoint | Reason and evidence |
+| Gate | Status | Reason and evidence |
 |---|---|---|
-| C6-0 Base and scope | PASS, with two recorded deviations | Base is main `e32ead1`. Rules read. `BASELINE.md`. Protected folders unchanged (`python -m retina_cycle6 verify`). Deviations: CPython 3.12.3 in place of 3.12.14; `retina_origins verify` already fails on main in this environment |
-| C6-1 Custody | PASS | `manifests/cycle6/exposure_register.json` written before the first fetch; 13 reserved identifiers and aliases; `tests/cycle6/test_custody.py` |
-| C6-2 Contracts | PASS for the eleven plans of blocks 1 to 5; NOT_RUN for block 6 | `PROTOCOLS.md`; digests in `manifests/cycle6/cycle6.sha256` |
-| C6-3 Audit | PASS, with three targets BLOCKED | `AUDIT.md`. Blocked: P23H execution and Mueller (access), CONE-M1/1 and the sealed seed (custody) |
-| C6-4 Robustness, code on synthetic tables (F1) | PASS | `tests/cycle6/test_panels.py`: steps of known size, a blocked contrast, no gene in both sets of a reading |
-| C6-4 Robustness, execution on the open data (F2) | PASS, with one level BLOCKED | `PANEL_SENSITIVITY.md`, `SIGNALS.md`, `SORTED_CONES_REVIEW.md`. Historical results kept; reading B computed from values by sample; the functional level of O01 is blocked for lack of a paired light response |
-| C6-5 Atlas | PASS | `EVIDENCE_ATLAS.md`; 93 lines with eight relation types, the state matrix, the pairs never measured together, events with censoring, edges by level, recovery windows and profile sheets that flag composite sources; `tests/cycle6/test_atlas.py`. Sex, region and uncertainty were not extracted by Cycle 5 and are marked UNKNOWN |
-| C6-6 Models | PASS | `CAUSAL_MODELS.md`, `SIMULATION_REPORT.md`; generator and evaluator are separate modules; new seeds; worst scenario reported for each rule; `tests/cycle6/test_models.py` |
-| C6-7 Strategy | PASS, with the atlas tables not read | `PRIORITIES.md`, `COHORT_ELIGIBILITY.md`, `ACCESS_GAPS.md`: ten path sheets, two queues, three contracts with their smallest missing set, access inventory, one conditional decision for each hypothesis; `tests/cycle6/test_strategy.py`. Not done: expression tables of the human atlas (hosts outside the network policy), so marker specificity is NOT_COMPUTED |
-| C6-8 Product | NOT_RUN | block 6; only `verify`, `inventory`, `fetch` and `audit` exist in the command line |
-| C6-9 Final review | NOT_RUN | an independent audit has not happened and is pending |
-| C6-10 Coverage of the deliverables | NOT_RUN | Delivered: O01 and O02 (descriptive level), O04, O06 (descriptive matrix; clustering not run by the criterion of the plan), O07, O08 (coverage, correlations with the network unavailable, register of reuse), O09 (two tables), O03 (events, edges, graph), O05 (windows, all not estimable), and of O10 the matrix and the sheets. Not delivered: the Explorer and the internal draft |
-| C6-11 Scientific communication | PARTIAL: PASS for the recorded search, NOT_RUN for the draft | `NOVELTY.md`; 21 recorded queries; no row carries a label of originality; `tests/cycle6/test_novelty.py` |
+| C6-0 Base and scope | PASS | Two recorded deviations: CPython 3.12.3 in place of 3.12.14, and `retina_origins verify` already fails on main in this environment. `BASELINE.md` |
+| C6-1 Custody | PASS | Exposure register written before the first fetch; 13 reserved identifiers and aliases refused by code. `EXPOSURE_REGISTER.md` |
+| C6-2 Contracts | PASS | Eleven plans, each written before its analysis; post hoc items are marked as such. `PROTOCOLS.md` |
+| C6-3 Audit | PASS | 1498 of 1505 recorded values recomputed and matching, 0 mismatches. Three targets BLOCKED: P23H execution and the Mueller report (access), CONE-M1/1 and the sealed seed (custody). `AUDIT.md` |
+| C6-4 Robustness | PASS | F1 code checks pass. On the open data (F2) the functional level of O01 is BLOCKED: no light response in the same unit as the RNA. `PANEL_SENSITIVITY.md` |
+| C6-5 Atlas | PASS | 93 lines, eight relation types, events with censoring, recovery windows. Sex, region and uncertainty were not extracted by Cycle 5 and are UNKNOWN. `EVIDENCE_ATLAS.md` |
+| C6-6 Models | PASS | Generator and evaluator are separate modules; new seeds; the worst scenario of each rule is reported. `SIMULATION_REPORT.md` |
+| C6-7 Strategy | PASS | Ten path sheets, two queues, three contracts, access inventory. The expression tables of the human atlas were not read. `PRIORITIES.md` |
+| C6-8 Product | PASS | Command line with profiles; Explorer opened in a headless browser at 390 px and at desktop width with no console error. Visual review by a person is pending. `VERIFICATION.md` |
+| C6-9 Final review | BLOCKED | Protected inventory unchanged, tests and deterministic replay done by the same author. An independent audit has not happened and is pending. `VERIFICATION.md` |
+| C6-10 Coverage of the deliverables | PASS | The ten products are accounted for: 6 VERIFIED and 4 PARTIAL, each partial one with its blocked component named. No blocked computation changes state by this gate. `FINAL_REPORT.md` |
+| C6-11 Scientific communication | PASS | Recorded search, matrix, five sheets and one internal draft that passes the validator. Not released as ready: critical reading by a person is pending. `NOVELTY.md` |
 
 ## How to run
 
