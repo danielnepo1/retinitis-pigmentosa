@@ -20,6 +20,9 @@ Grade: Descriptive. Author statements keep the status they have in C5-MEASURES/3
 State axes can coexist; no sequence is imposed. Lines by axis: cell body integrity 8, design (no state) 38, identity 2, native cone current 1, outer segment 5, post-synaptic response 3, relative expression 8, stress 1, tissue, not cone-specific 27.
 Axes with no observed line in any model: absolute abundance, behaviour, device support, final fate, metabolism, native cone current, post-synaptic response, protein activity.
 
+These counts describe the sources of this atlas only. The Observatory audit of an earlier cycle (`docs/discovery/observatory/audit/Evidence.csv`, 40 rows) was checked for shared
+sources and is not merged; its row RESIDUAL (PMID 36977418) records light responses of degenerating rd10 cones. Merging it needs a new plan.
+
 Sources: 7 papers. Also in the source index of the Observatory: 35413909.
 Also confirmed in PubMed by C6-NOVELTY/1: 27551484, 35413909, 41595581. Each paper and each deposited series counts once. A press report, a preprint and the final article are one origin, and a second analysis of a series is not a replication.
 
@@ -49,11 +52,11 @@ proof that animals, laboratory and data are separate, and none was found. Studie
 
 The reuse of the rd10 single-cell series by another analysis is recorded at `docs/discovery/observatory/REVIEW.md:165`.
 
-## What was never measured together
+## What is not found measured together
 
 For each model and each pair of cone axes, the closest documented link between two observed lines:
 CROSS_STUDY 1, NEVER_MEASURED 80, SAME_COHORT 1, UNKNOWN 8 (of 90 pairs).
-Pairs measured in the same animal or the same cell: 0.
+Pairs documented as measured in the same animal or the same cell: 0.
 
 | Model | Axis | Axis | Closest link | Basis |
 |---|---|---|---|---|
@@ -68,7 +71,7 @@ Pairs measured in the same animal or the same cell: 0.
 | rd10 | outer segment | relative expression | UNKNOWN | closest link between any two observed lines of the two axes |
 | rd10 | stress | relative expression | CROSS_STUDY | closest link between any two observed lines of the two axes |
 
-Every other pair is `NEVER_MEASURED`: at least one of the two axes has no observed line in that model
+Every other pair carries the token `NEVER_MEASURED`: at least one of the two axes has no observed line in that model among the sources read. The token does not say that nobody measured it
 (`manifests/cycle6/products/atlas/never_measured_together.csv`; cells by state, model, stage and scale in `state_matrix.csv`).
 
 ## Situations
@@ -184,7 +187,7 @@ Full tables: `manifests/cycle6/products/O03/events.csv`, `temporal_edges.csv`, `
 | PRPF31_organoid_AAV | none | no cone-specific result; the authors state that lost cells are not recovered | spiking of ganglion cells under pulsed light, not extracted | NO_LINE_OF_RECOVERY | WINDOW_NOT_ESTIMABLE | the state of photoreceptors before delivery: reversal and prevention cannot be told apart |
 
 A recovery needs an earlier worsening and a later improvement in the stated unit. Without the earlier measure the line is described as residual function, observed gain or preservation. Without suitable data the window is WINDOW_NOT_ESTIMABLE and the missing link is named. A limit of observation, a candidate window and a biological threshold of irreversibility are kept apart.
-No model has a line of recovery, so no first or last stage with recovery exists and every window is `WINDOW_NOT_ESTIMABLE`.
+No model has a line of recovery among the sources read, so no first or last stage with recovery can be stated and every window is `WINDOW_NOT_ESTIMABLE`.
 This is absence of follow-up or of measurement. It is not evidence that recovery is impossible.
 
 | Kind | What it would need | Lines in the atlas |

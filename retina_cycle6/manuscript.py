@@ -95,7 +95,7 @@ Evidence grades: F2 (retrospective reanalysis of data collected by others) for t
 
 ## Abstract
 
-Whole-retina RNA from degenerating retinas mixes a change of cell composition with a change of expression per cell. A common correction divides cone
+Whole-retina RNA from degenerating retinas can mix a change of cell composition with a change of expression per cell. A common correction divides cone
 transcripts by cone identity genes. We asked how much such a corrected reading depends on the choice of the reference genes and of the outcome panel.
 In {f['contrasts']} contrasts from public whole-retina series, the change between two corrected readings came mostly from the reference in {f['reference_dominant']} of {f['contrasts']} contrasts.
 The two identity genes disagreed in {f['discordant']} of {f['reference_contexts']} contexts. In sorted cones, the sign of a six-gene panel depended on the genes kept:
@@ -150,7 +150,7 @@ reference cannot separate fewer cones from cones that express less. In sorted co
 an opsin and Pde6c pull in opposite directions. The sign is stable to the choice of retinas, so the instability comes from the panel, not from one outlying animal.
 
 The lower Gnat2 RNA is the most repeatable signal. It is a difference of RNA between groups. It says nothing about the amount or activity of the protein, and no context
-links it to a measured response to light. The rise of Pde6c appears where the two groups are different strains, and two wild-type groups of different strain differ by a
+links it to a measured response to light. The rise of Pde6c appears where the two groups are different strains, and two wild-type groups of different strain and age differ by a
 comparable amount; it should not be described as compensation on these data.
 
 The simulation makes the same point from the other side: the rule cannot tell a global change from a change of composition when both give the same table. This is a property

@@ -76,7 +76,7 @@
    },
    "evidence_class": "descriptive; author statements not reanalysed",
    "id": "O03",
-   "limitation": "Every event is cross-sectional; first detection is not biological onset.",
+   "limitation": "Every event is cross-sectional; first detection is not biological onset. Evidence rows of earlier cycles are not merged.",
    "missing_files": [],
    "next_action": "a series that follows identified cones (path 06)",
    "output_files": [
@@ -220,7 +220,7 @@
    "source": "none for the pairs; the seven papers of C5-MEASURES/3 for the frame",
    "technical_state": "VERIFIED",
    "test": "tests/cycle6/test_models.py",
-   "verdict": "every pair is indistinguishable in the observed data; 10 of 15 hypothesis pairs are distinguishable under stated assumptions"
+   "verdict": "in the observed data every pair is indistinguishable; in the toy model (F1) 10 of 15 hypothesis pairs separate under stated assumptions"
   },
   {
    "allowed_inputs": "the pinned sorted-cone tables; the open-access text of the atlas article; GEO titles",

@@ -18,7 +18,7 @@ THREE = {  # for each product: what was observed, what was inferred, what was no
     "O03": ("In rd10, a change of cone RNA and of the inner segment is reported at day 21, when the density of labelled cones is called comparable.",
             "An order of first detections between different animals. Not an order inside one cone, and not a cause.", "Any unit followed over time."),
     "O04": ("Nothing observed: synthetic tables in arbitrary units.", "A mean can fall by 57.14 per cent with no cell changing; each reading rule has a scenario that defeats it.", "Not applicable: F1."),
-    "O05": ("No line of recovery in any model.", "Nothing: every window is WINDOW_NOT_ESTIMABLE.", "An earlier worsening and a later improvement measured in the same unit."),
+    "O05": ("No line of recovery in any model of this atlas.", "Nothing: every window is WINDOW_NOT_ESTIMABLE.", "An earlier worsening and a later improvement measured in the same unit."),
     "O06": ("18 profile rows; only structure is measured directly in any row.", "No grouping was computed: the criterion of the plan was not met.", "Rows with three directly measured axes."),
     "O07": ("None of the seven published sources gives a cone count and a cone response from the same unit.",
             "Survival-only and response-only changes give the same output in the toy model; 10 of 15 hypothesis pairs separate only under stated assumptions.",
@@ -34,8 +34,9 @@ LIMITS = [
     "F1 is synthetic and says nothing new about biology. F2 is a retrospective reading of data collected by others. Nothing here is F3 or F4.",
     "RNA is not protein activity, and neither is a light response. A thicker retina is not a retina that sees.",
     "Author statements were read, not reanalysed. Project numbers sit in separate rows.",
-    "No spatial information exists in these data. The gap is shown; nothing is interpolated and no retina is drawn.",
+    "No spatial information was extracted from these sources. The gap is shown; nothing is interpolated and no retina is drawn.",
     "Animal ages are not converted to human time.",
+    "The atlas reads seven papers and six project rows. Evidence rows recorded by earlier cycles (for example light responses of degenerating rd10 cones, PMID 36977418) are not merged into it.",
 ]
 
 
@@ -68,7 +69,7 @@ def data():
                f"In sorted rd1 cones the sign of the panel depends on the genes kept: {below} of {subsets} gene subsets are below zero and the rest are not."),
         dict(q="Which observations are missing?",
              a=f"{strategy['hypothesis_table']['states']['INSUFFICIENT_DATA']} of {strategy['hypothesis_table']['rows']} hypothesis-by-context cells have no source. "
-               f"Pairs of cone measures taken in the same animal or cell: {atlas['matrix']['pairs_in_the_same_animal_or_cell']}. No context has a cone light response in the unit of its RNA."),
+               f"Pairs of cone measures documented in the same animal or cell: {atlas['matrix']['pairs_in_the_same_animal_or_cell']} (for {atlas['matrix']['closest_link'].get('UNKNOWN', 0)} pairs the link is not stated). No context has a cone light response in the unit of its RNA."),
         dict(q="Is there direct evidence of reversibility?",
              a=f"No. {atlas['windows']['rows']} models, {atlas['windows']['recovery_lines']} lines of recovery; every window is WINDOW_NOT_ESTIMABLE. "
                "This is absence of measurement, not evidence that recovery is impossible."),

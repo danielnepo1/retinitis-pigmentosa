@@ -16,10 +16,11 @@
  "notes": [
   "The Cycle 6 suite and verifier were run before this file was written and again after it; both passed both times.",
   "The other suites were run once on this branch during block 6; they do not read Cycle 6 files.",
-  "retina_cycle5 has no verify command; its suite is the check."
+  "retina_cycle5 has no verify command; its suite is the check.",
+  "Second reading: two separate read-only agents of the same system (a number checker and a wording reviewer) read the closing pages. They are not an independent audit. They reported one factual error (a whole-retina response assigned to the wrong mouse model), one unmerged earlier record (PMID 36977418) and wording that read 'not found' as 'absent'; all were corrected before this file was written. The number checker recomputed about 100 numbers and reported no other mismatch."
  ],
  "replay": "`python -m retina_cycle6 run --profile offline-minimal` was run twice in a row. Both runs passed every step and reported no stored file changed (sha256 of every file under manifests/cycle6 and docs/cycle6 before and after). The same is checked, with every socket refused, by `tests/cycle6/test_product.py`.",
- "revision": "working tree on top of 475817c, committed as the commit that adds this file",
+ "revision": "working tree on top of d2c3817, committed as the commit that updates this file",
  "runs": [
   {
    "class": "PASS",

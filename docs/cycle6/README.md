@@ -125,8 +125,8 @@ None of these is a statement about patients, about function or about treatment.
 - The atlas has 93 lines: the 87 statements of seven papers and 6 numbers computed here.
   29 lines carry an observed result; the rest are design lines, statements that something was not
   measured, or fields not extracted. A measured zero, "not measured", "unknown" and "not applicable" are four different values.
-- Of 90 pairs of cone axes by model, 80 were never both measured, and 0 were measured
-  in the same animal or cell. No pair of lines is verified as independent; the author statement on the rd10 single-cell data and the
+- Of 90 pairs of cone axes by model, 80 have an axis with no observed line among the sources read, and 0 are documented
+  in the same animal or cell (for 8 the link is not stated). No pair of lines is verified as independent; the author statement on the rd10 single-cell data and the
   project's own reading of it are one origin (the same four libraries).
 - Order of events (O03): 37 pairs of events, 4 with a readable order and 33 indeterminate. The 4 ordered
   pairs are all in rd10 and all between different animals (3 between studies, 1 between age groups of one study):
@@ -146,6 +146,7 @@ None of these is a statement about patients, about function or about treatment.
 - `INTERNAL_DRAFT.md`: an internal draft for article proposal B. Every number of its Results is read from a stored file. Not submitted anywhere.
 - `FINAL_REPORT.md` (questions 01 to 12), `PLAIN_LANGUAGE.md`, `NEGATIVE_RESULTS.md`, `VERIFICATION.md`.
 - The cycle is not complete in full: an independent audit is pending, and four products are PARTIAL with the blocked part named in `FINAL_REPORT.md`.
+- Known gap of the atlas: the 40 evidence rows of the Observatory audit of an earlier cycle are not merged. One records light responses of degenerating rd10 cones (PMID 36977418).
 
 ## States of the analyses
 

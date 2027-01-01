@@ -1,7 +1,7 @@
 product,implementation,test_F1,execution_on_real_data,scientific_support,gap
 O01,PARTIAL,yes: synthetic example kept apart,yes: 80 rows from open data or published lines,a difference of RNA between groups; no link to function,functional level: BLOCKED: no light response in the same unit as the RNA
 O02,VERIFIED,yes: association that disappears when groups are separated,yes: 108 rows from open data or published lines,rival explanations not excluded,"Genotype, strain and series are one column of the design."
-O03,VERIFIED,yes: invented events for the edge rule,yes: 64 rows from open data or published lines,order between different animals only,Every event is cross-sectional; first detection is not biological onset.
+O03,VERIFIED,yes: invented events for the edge rule,yes: 64 rows from open data or published lines,order between different animals only,Every event is cross-sectional; first detection is not biological onset. Evidence rows of earlier cycles are not merged.
 O04,VERIFIED,yes: the product itself,not applicable: synthetic by design,none claimed: F1,"Synthetic. It tests the reading, not biology."
 O05,VERIFIED,yes: invented lines for the scale,yes: 5 rows from open data or published lines,none: no recovery line,"Absence of follow-up or of measurement, not evidence that recovery is impossible."
 O06,PARTIAL,yes: incomplete matrix stays descriptive,yes: 18 rows from open data or published lines,descriptive,"clustering: NOT_RUN: no row has three directly measured axes, the criterion of the plan"

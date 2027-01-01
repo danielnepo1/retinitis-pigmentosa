@@ -1109,6 +1109,9 @@ Grade: {r['grade']}
 State axes can coexist; no sequence is imposed. Lines by axis: {', '.join(f'{k} {v}' for k, v in sorted(o['by_state_axis'].items()))}.
 Axes with no observed line in any model: {', '.join(o['axes_without_any_observed_line'])}.
 
+These counts describe the sources of this atlas only. The Observatory audit of an earlier cycle (`docs/discovery/observatory/audit/Evidence.csv`, 40 rows) was checked for shared
+sources and is not merged; its row RESIDUAL (PMID 36977418) records light responses of degenerating rd10 cones. Merging it needs a new plan.
+
 Sources: {len(r['overlap']['sources_of_the_claims'])} papers. Also in the source index of the Observatory: {', '.join(r['overlap']['also_in_the_observatory_index']) or 'none'}.
 Also confirmed in PubMed by C6-NOVELTY/1: {', '.join(r['overlap']['also_confirmed_in_c6_novelty']) or 'none'}. {r['overlap']['counting_rule']}
 
@@ -1123,15 +1126,15 @@ proof that animals, laboratory and data are separate, and none was found. Studie
 
 The reuse of the rd10 single-cell series by another analysis is recorded at `{r['overlap']['reuse_note']}`.
 
-## What was never measured together
+## What is not found measured together
 
 For each model and each pair of cone axes, the closest documented link between two observed lines:
 {', '.join(f'{k} {v}' for k, v in sorted(r['matrix']['closest_link'].items()))} (of {r['matrix']['pairs']} pairs).
-Pairs measured in the same animal or the same cell: {r['matrix']['pairs_in_the_same_animal_or_cell']}.
+Pairs documented as measured in the same animal or the same cell: {r['matrix']['pairs_in_the_same_animal_or_cell']}.
 
 {table(['Model', 'Axis', 'Axis', 'Closest link', 'Basis'], [[p['model'], p['axis_a'], p['axis_b'], p['closest_link'], p['basis']] for p in pairs if p['closest_link'] != 'NEVER_MEASURED'])}
 
-Every other pair is `NEVER_MEASURED`: at least one of the two axes has no observed line in that model
+Every other pair carries the token `NEVER_MEASURED`: at least one of the two axes has no observed line in that model among the sources read. The token does not say that nobody measured it
 (`manifests/cycle6/products/atlas/never_measured_together.csv`; cells by state, model, stage and scale in `state_matrix.csv`).
 
 ## Situations
@@ -1178,7 +1181,7 @@ Full tables: `manifests/cycle6/products/O03/events.csv`, `temporal_edges.csv`, `
        [[w['model'], w['ages_with_a_cone_observation'], w['last_observation_of_viability'], w['function'], w['recovery_observed'], w['window'], w['missing_link']] for w in wins])}
 
 {plan['recovery']}
-No model has a line of recovery, so no first or last stage with recovery exists and every window is `WINDOW_NOT_ESTIMABLE`.
+No model has a line of recovery among the sources read, so no first or last stage with recovery can be stated and every window is `WINDOW_NOT_ESTIMABLE`.
 This is absence of follow-up or of measurement. It is not evidence that recovery is impossible.
 
 {table(['Kind', 'What it would need', 'Lines in the atlas'], [[k['kind'], k['needs'], k['lines_in_the_atlas']] for k in r['recovery_kinds']['kinds']])}

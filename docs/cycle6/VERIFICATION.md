@@ -12,7 +12,7 @@ Who ran it: the same party that wrote the code, knowing the results. This is an 
 
 ## Commands and results
 
-Revision checked: `working tree on top of 475817c, committed as the commit that adds this file`. Each row is one command run from the repository root.
+Revision checked: `working tree on top of d2c3817, committed as the commit that updates this file`. Each row is one command run from the repository root.
 
 | Kind | Name | Exit | Last lines of the output | Reading |
 |---|---|---|---|---|

@@ -107,6 +107,8 @@ To repeat offline: `python -m retina_cycle6 run --profile offline-minimal`.
 
 ## Open
 
+0. Merge the 40 evidence rows of `docs/discovery/observatory/audit/Evidence.csv` into the atlas under a new plan (`C6-ATLAS-2`), written first.
+   Row RESIDUAL (PMID 36977418) records light responses of degenerating rd10 cones; the atlas of this cycle does not hold it.
 1. An independent audit by a party that did not write the code (gate C6-9 is BLOCKED on this).
 2. Critical reading of `INTERNAL_DRAFT.md` by a person. Nothing was submitted or sent.
 3. The next analysis in the queue: the Cycle 5 scan repeated with the design keys it did not read (M10), under a new plan written first.

@@ -12,11 +12,12 @@ from .gates import GATES
 VERIFICATION = DATA / "verification.json"
 NOT_COMPLETE = [
     "An independent audit has not happened. Every check in this cycle was run by the party that wrote the code and knew the results.",
-    "O01: the functional level is blocked. No open dataset holds a cone light response in the unit of its RNA.",
+    "O01: the functional level is blocked. No dataset read in this cycle holds a cone light response in the unit of its RNA.",
     "O06: clustering was not run. No row has three directly measured axes, the criterion of the plan.",
     "O08: the expression tables of the human atlas were not read (hosts outside the network policy); 0 cells and 0 donors were examined.",
     "O10: the draft has not been read critically by a person. The search did not cover Embase, Scopus, Web of Science, patents or conference abstracts.",
-    "Audit: three targets stay blocked (P23H execution and the Mueller report by access; CONE-M1/1 and the sealed seed by custody).",
+    "Audit: three targets stay blocked (the P23H execution and the Mueller report by access; CONE-M1/1 with its sealed seed by custody).",
+    "Atlas: the 40 evidence rows of the Observatory audit of an earlier cycle (`docs/discovery/observatory/audit/Evidence.csv`) were not merged. One of them (row RESIDUAL, PMID 36977418) records light responses of degenerating rd10 cones, so 'no observed line' for an axis refers to the sources of this atlas only.",
     "Explorer: flows ran in a headless browser; a visual review by a person is pending.",
 ]
 
@@ -69,19 +70,20 @@ def answers(c):
         ("03", "Does the sorted-cone result depend on opsins, genetic background, selection or composition?",
          f"Demonstrated by arithmetic: the sign of the six-gene panel depends on the genes kept ({f['below']} of {f['subsets']} subsets below zero; opsin-dependent: {str(tokens['OPSIN_DEPENDENT']).lower()}; "
          f"mixed directions: {str(tokens['MIXED_DIRECTIONS']).lower()}) and does not depend on which retinas are kept ({f['one_retina_up']} of {f['one_retina']} single removals at or above zero). "
-         f"Pde6c differs by {f['d_pde6c']} and Opn1sw by {f['d_opn1sw']}. Not separable: genotype, strain and series change together, and two wild-type groups of different strain differ in Pde6c by {f['wt_pde6c']} "
+         f"Pde6c differs by {f['d_pde6c']} and Opn1sw by {f['d_opn1sw']}. Not separable: genotype, strain and series change together, and two wild-type groups of different strain and age differ in Pde6c by {f['wt_pde6c']} "
          f"(the rd1 difference is {f['yard_pde6c']}; for Gnat2 it is {f['yard_gnat2']}). Only compatible with the data, not shown: an effect of the rd1 genotype on Gnat2, a shift of the share of S and M cones, and compensation by Pde6c."),
         ("04", "Which opposite explanations give the same data, and which measurement separates them?",
          f"In the synthetic frame a proportional change in every cell and a pure change of composition give the same tables; the rule calls both ARTIFACT ({f['twin_a']} and {f['twin_b']} tables, F1). "
          "Losing half of the cones and halving the response of each cone give the same summed signal (F1). "
-         f"Of {c['pairs']} pairs of hypotheses, {c['separable']} separate under stated assumptions and {c['inconclusive']} stay inconclusive; in the open data every pair is {', '.join(c['open_data'])}. "
+         f"In the toy model (F1), of {c['pairs']} pairs of hypotheses {c['separable']} separate under stated assumptions and {c['inconclusive']} stay inconclusive. In the open data (F2) every pair is {', '.join(c['open_data'])}. "
          f"Measurements on the frontier: {'; '.join(name(k) for k in frontier)}. Each separates pairs only under the assumptions written in `CAUSAL_MODELS.md`."),
         ("05", "Is there evidence of functional recovery in the same cell, only residual function, or only association between studies?",
          f"None of recovery. The atlas holds {a['windows']['recovery_lines']} lines of recovery in {a['windows']['rows']} models and no unit followed over time. What exists is residual function without a cone-isolated measure "
-         "(a whole-retina flash response in the P23H mouse that is present up to 3 weeks and abolished in older mice, ROS-06), and one paper named by its title as reporting functional cones in advanced degeneration "
-         "(PMID 36977418), whose content was not extracted. Model, region and interval of a recovery: none can be stated."),
+         "(a whole-retina flash response in the rd10 mouse that rises up to 3 weeks and is abolished in older mice, the next age examined being 5 weeks; ROS-06), and a record of an earlier cycle of this repository: some degenerating rd10 cones retained light responses at an advanced stage "
+         "(PMID 36977418; `docs/discovery/observatory/audit/Evidence.csv`, row RESIDUAL: cells pooled, number of mice unresolved, selected recordable cones, no longitudinal recovery rate). "
+         "That row was not re-read in this cycle and is not merged into the atlas. It is residual function, not recovery. Model, region and interval of a recovery: none can be stated."),
         ("06", "Which hypotheses lost strength, which gained limited support, and which stay blocked?",
-         f"Lost strength as a description: compensation by Pde6c (higher in {f['pde6c_higher']} and lower in {f['pde6c_lower']} of {f['pde6c_total']} contexts; the large rise sits inside the wild-type range between strains). D01 stays REFUTED. "
+         f"Lost strength as a description: compensation by Pde6c (higher in {f['pde6c_higher']} and lower in {f['pde6c_lower']} of {f['pde6c_total']} contexts; the large rise sits inside the range between two wild-type groups of different strain and age). D01 stays REFUTED. "
          f"Limited support, by dominance inside one context: {'; '.join(s['hypothesis_table']['strict_rankings'])}. {s['hypothesis_table']['states']['INSUFFICIENT_DATA']} of {s['hypothesis_table']['rows']} cells have no source at all. "
          "Blocked: D02, G4 and G6, whose contracts are unchanged. What would change each state is in the column `observation_that_would_invert` of `hypothesis_evidence.csv`; for G4 it is the per-library matrices of the rd10 single-cell series."),
         ("07", "What is the next analysis with permitted data, the most useful access request, and the most informative collaboration?",
@@ -89,7 +91,7 @@ def answers(c):
          f"({name('M1')}); a draft of the request is in `manifests/cycle6/strategy/paths.json` and was not sent. Most informative collaboration: {name('M3')}, first when separation is weighted double."),
         ("08", "What did Cycle 6 add beyond the publications and Cycle 5?",
          f"An audit by separate code ({f['match']} of {f['audited']} values matching, {f['mismatch']} mismatches, {f['not_recomputed']} not recomputable); the split of the Cycle 5 reading into a reference step and a panel step; "
-         "the sorted-cone sign traced to single genes with a wild-type yardstick; a benchmark where each reading rule meets the scenario that defeats it; an atlas that shows which cone measures were never taken together; and a recorded literature search. "
+         "the sorted-cone sign traced to single genes with a wild-type yardstick; a benchmark where each reading rule meets the scenario that defeats it; an atlas that shows which cone measures are not found together in the sources read; and a recorded literature search. "
          f"Negative results: no contrast survives, no step passes correction, no coexpression edge, no recovery window, 0 eligible cohorts in the Cycle 5 screen (whose recall on known cohorts is {s['screen']['recall']}). "
          "Infeasible or blocked: C5-WITHIN/1, clustering of profiles, the functional level, G4, D02, G6. Limits of the search: PubMed and Europe PMC only; no result is a statement of originality."),
         ("09", "Is there a signature linked to measured function, or only a difference of RNA between groups? Does PDE6C have independent support for a compensatory association?",
@@ -114,15 +116,15 @@ def contributions(c):
     f, label = c["f"], lambda key: c["notes"][key]["label"]
     return [
         ["Reference step and panel step of a marker-adjusted reading", "`manifests/cycle6/results/C6-PANEL-1.json`", f"reference step larger in {f['reference_dominant']} of {f['contrasts']} contrasts",
-         "one contrast where the panel step is the larger", "with an independent count of cones, readings A and B would agree", f"new in this repository; search label {label('N02')}"],
+         "one contrast where the panel step is the larger", "with an independent count of cones, readings A and B would agree", f"added to this repository in this cycle; search label {label('N02')}"],
         ["Sorted-cone sign traced to single genes, with a wild-type yardstick", "`manifests/cycle6/results/C6-INFLUENCE-1.json`", f"{f['below']} of {f['subsets']} gene subsets below zero",
-         "the sign is stable when retinas are removed, so one animal does not explain it", "wild-type cones of the mutant's strain would show whether the Pde6c difference is strain", f"new in this repository; search label {label('N03')}"],
+         "the sign is stable when retinas are removed, so one animal does not explain it", "wild-type cones of the mutant's strain would show whether the Pde6c difference is strain", f"added to this repository in this cycle; search label {label('N03')}"],
         ["Lower Gnat2 RNA across contexts", "`manifests/cycle6/results/C6-SIGNALS-1.json`", f"lower in {f['gnat2_lower']} of {f['gnat2_total']} contexts", "two contexts where it is higher",
-         "a cone response that is normal in the same unit would cut the link to function", f"reproduces published single-cell work (PMID 35413909); search label {label('N01')}"],
+         "a cone response that is normal in the same unit would cut the link to function", f"agrees with published single-cell work (PMID 35413909); the rd10 single-cell context is that paper's own data and is not a replication; search label {label('N01')}"],
         ["A reading rule cannot tell a global change from a change of composition", "`manifests/cycle6/results/C6-MODELS-1.json`", f"ARTIFACT in {f['twin_a']} and {f['twin_b']} tables of the twin scenarios (F1)",
          "with subtype profiles the pair separates, except for a change of capture", "not applicable: a property of the rule on synthetic tables", f"F1 only; search label {label('N08')}"],
-        ["No two cone measures in one animal among the sources read; order of events rebuilt between animals", "`manifests/cycle6/results/C6-ATLAS-1.json`", "0 pairs in the same animal or cell; 4 ordered pairs, all between animals",
-         "a paper outside the seven may hold paired data (PMID 36977418 was not extracted)", "extracting that paper would add a line with structure and function in one source", f"new in this repository; search label {label('N06')}"],
+        ["No two cone measures in one animal among the sources read; order of events rebuilt between animals", "`manifests/cycle6/results/C6-ATLAS-1.json`", "0 pairs documented in the same animal or cell; 4 ordered pairs, all between animals",
+         "the Observatory audit of an earlier cycle holds a row for PMID 36977418 (light responses of degenerating rd10 cones) that this atlas did not merge", "merging that row adds a cone response line for rd10; whether it pairs with structure in one unit is not known", f"added to this repository in this cycle; search label {label('N06')}"],
     ]
 
 
@@ -143,7 +145,7 @@ Three things are kept apart.
 
 - Implementation: the ten products exist and are accounted for ({sum(e['technical_state'] == 'VERIFIED' for e in c['items'])} VERIFIED, {sum(e['technical_state'] == 'PARTIAL' for e in c['items'])} PARTIAL, each partial one with its blocked part named). The command line, the products file and the local Explorer work offline.
 - Audit: an internal check by separate code reproduced {c['f']['match']} of {c['f']['audited']} recorded values with {c['f']['mismatch']} mismatches. It is not an independent review; that is pending.
-- The biological question: not solved. The open data do not tell a cone that is alive and silent from a cone that is gone, or a change of expression from a change of composition. The cycle shows why, and which measurement would tell them apart.
+- The biological question: not solved. The open data do not tell a cone that is alive and silent from a cone that is gone, or a change of expression from a change of composition. The cycle shows why, and which measurements would separate them under stated assumptions (shown on synthetic tables, F1).
 
 The cycle is not complete in full. Still owed or blocked:
 
@@ -191,10 +193,11 @@ Details, environment and what each failure means: `VERIFICATION.md`.
 - Cited papers were read at the extent recorded in the search log; their data were not reanalysed unless a project row says so.
 - The reserved and held datasets were not opened, so nothing is known about them.
 - The English text was not compared with a Portuguese original.
+- The evidence rows of the Observatory audit of an earlier cycle were not merged into the atlas, and the negative registers and Origins were not crossed line by line.
 
 ## Next concrete action
 
-Repeat the Cycle 5 scan reading the design keys it skipped (M10). Depends on: public archive metadata only, under a new plan written first. Stop condition: if the scan again returns no cohort with paired measures,
+First, merge the evidence rows of the Observatory audit into the atlas under a new plan written first (one of them bears on residual cone function). Then repeat the Cycle 5 scan reading the design keys it skipped (M10). Depends on: public archive metadata only, under a new plan written first. Stop condition: if the scan again returns no cohort with paired measures,
 record it and move to the access request for the per-library matrices of the rd10 single-cell series, which needs the owner's decision to send.
 """
     (DOCS / "FINAL_REPORT.md").write_text(page, encoding="utf-8")
@@ -218,15 +221,16 @@ Keeping a cone alive and keeping its ability to answer to light are two differen
 | The cone is alive | function preserved | alive but silent: the case where recovery would be conceivable |
 | The cone is gone | not possible | loss |
 
-A count of cells says which row. Only a measure of the light response says which column. In the data read here, no animal has both.
+A count of cells says which row. Only a measure of the light response says which column. In the data read here, no animal is documented with both.
 
 ## 1. What we learned from existing data
 
-- One cone gene (Gnat2, part of the chain that turns light into a signal) has lower RNA in {f['gnat2_lower']} of {f['gnat2_total']} comparisons. RNA is the message, not the working protein. Nobody measured the light response of the same cones, so this does not show that they see less.
+- One cone gene (Gnat2, part of the chain that turns light into a signal) has lower RNA in {f['gnat2_lower']} of {f['gnat2_total']} comparisons. RNA is the message, not the working protein. None of the data read here holds the light response of the same cones, so this does not show that they see less.
 - A common correction for "fewer cells" depends heavily on which genes are used as the yardstick: in {f['reference_dominant']} of {f['contrasts']} comparisons most of the change came from the yardstick itself.
-- A gene sometimes described as compensating (Pde6c) goes up mainly when the two groups of mice are different strains. Two healthy strains differ by a similar amount. It should not be called compensation on these data.
-- Across seven papers, no pair of cone measures was taken in the same animal ({a['matrix']['pairs_in_the_same_animal_or_cell']} of {a['matrix']['pairs']} possible pairs). The order of events was pieced together from different animals.
+- A gene sometimes described as compensating (Pde6c) goes up mainly when the two groups of mice are different strains. Two healthy groups of different strain and age differ by a similar amount. It should not be called compensation on these data.
+- Across the seven papers and this project's own readings (six models), no pair of cone measures is documented in the same animal ({a['matrix']['pairs_in_the_same_animal_or_cell']} of {a['matrix']['pairs']} possible pairs; for {a['matrix']['closest_link'].get('UNKNOWN', 0)} the link between the two measures is not stated). The order of events was pieced together from different animals.
 - No study among those read shows a cone that stopped answering and then answered again. Recovery windows: none can be estimated. This is a gap in measurement, not proof that recovery is impossible.
+- An earlier cycle of this repository recorded one paper (PMID 36977418, not re-read here) in which some badly damaged cones of the rd10 mouse still answered to light. That is residual function, not recovery, and it is not yet merged into the atlas.
 
 ## 2. What could be shown only in the simulator
 
@@ -238,7 +242,7 @@ The simulator tests the reasoning. It adds no biological evidence.
 
 ## 3. What still needs paired data, formal access or a physical experiment
 
-- The light response and the RNA of the same cones. This is the measurement that would link the gene signal to function.
+- The light response and the RNA of the same cones. This is the measurement that would test whether the gene signal is linked to function.
 - A count of cones and a cone-specific response in the same animals over time. This is what a recovery window needs.
 - Healthy cones from the same strain as the mutant mice, to tell strain from disease.
 - The separate files of each mouse in one public dataset; the deposit holds only the merged file. A request is drafted and was not sent.
@@ -246,8 +250,8 @@ The simulator tests the reasoning. It adds no biological evidence.
 
 ## What is new and what is not
 
-- Reproduces published work: lower cone phototransduction RNA in the rd10 mouse.
-- New only inside this repository: the split of the correction into two steps, the gene-by-gene trace in sorted cones, the atlas of what was never measured together.
+- Agrees with published work: lower cone phototransduction RNA in the rd10 mouse. One of our readings uses that paper's own data, so it is not a replication.
+- Added to this repository in this cycle (no statement about the literature): the split of the correction into two steps, the gene-by-gene trace in sorted cones, the atlas of what is not found measured together in the papers read.
 - Could be a contribution, not yet judged: the methodological point about the yardstick (article proposal B, an internal draft). Nearby published work exists.
 - Prior work not verified: two items have the label UNKNOWN after a limited search. That label means "not found in PubMed and Europe PMC", nothing more.
 
