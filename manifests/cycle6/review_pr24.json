@@ -1,0 +1,132 @@
+{
+ "any_merged_verdict_changes": false,
+ "comments": 11,
+ "entries": [
+  {
+   "comment": 5114912073,
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "evidence": "manifests/cycle6/results/C6-REFIT-1A.json",
+   "found": "An exact p changes in 9 of 14 readings. Verdicts under the refit: main {'ARTIFACT': 4, 'INDETERMINATE': 3, 'SURVIVES': 0}, identity-only {'ARTIFACT': 1, 'INDETERMINATE': 6, 'SURVIVES': 0}. With the refit a design of 3 against 3 can give 1/20, because the refitted statistic is not symmetric.",
+   "identifier": "C6-REFIT/1 part A",
+   "merged_verdict_changes": false,
+   "what": "The control means, the gene states and the indices are computed again for every assignment (R1), and a label-free reference is reported beside it (R2).",
+   "where": "retina_cycle5/artifact.py:308"
+  },
+  {
+   "comment": 5114912099,
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "evidence": "manifests/cycle6/results/C6-REFIT-1B.json",
+   "found": "Status PARTIAL: 121 of 160 cohorts. Recorded rows reproduced exactly: 484 of 484. Of 217 tests, p changes in 98 and the verdict of the test in 0. Readings of the battery that change: 0.",
+   "identifier": "C6-REFIT/1 part B",
+   "merged_verdict_changes": false,
+   "what": "The wild-type references and the bounds are fitted again for every assignment, on the development seeds 11 and 12 (F1).",
+   "where": "retina_cycle5/states.py:131"
+  },
+  {
+   "comment": 5114912089,
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "evidence": "manifests/cycle6/battery_seal_addendum.json",
+   "found": "The two development runs were sealed without battery.py and that cannot be repaired afterwards. The battery of main gives their recorded rows again (part B above). The sealed seed was not run.",
+   "identifier": "C6-SEAL/1",
+   "merged_verdict_changes": false,
+   "what": "An addendum pins battery.py and the digest of its rule tables beside the five files of the seal. A sealed run is valid only if retina_cycle6.review.check_battery_seal passes when it starts.",
+   "where": "retina_cycle5/battery.py:248"
+  },
+  {
+   "comment": 5114912112,
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "evidence": "manifests/cycle6/results/C6-REPLAY-1.json",
+   "found": "result.json is reproduced byte for byte. The frozen page docs/cycle5/ARTIFACT.md has 530 lines and the generated one 457: a plain replay would have replaced the page and dropped what was added after the run.",
+   "identifier": "C6-REPLAY/1",
+   "merged_verdict_changes": false,
+   "what": "retina_cycle6.review.guarded_replay runs the module with its outputs in a temporary folder, compares the bytes and raises on a difference. It never writes into a frozen folder.",
+   "where": "retina_cycle5/artifact.py:583"
+  },
+  {
+   "comment": 5114912178,
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "evidence": "manifests/cycle6/results/C6-REPLAY-1.json",
+   "found": "docs/cycle5/WITHIN_CONE.md: same bytes; manifests/cycle5/within_cone/result.json: same bytes",
+   "identifier": "C6-REPLAY/1",
+   "merged_verdict_changes": false,
+   "what": "The same guard, for the within-cone module.",
+   "where": "retina_cycle5/within_cone.py:244"
+  },
+  {
+   "comment": 5114912167,
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "evidence": "tests/cycle6/test_audit.py",
+   "found": "No library of the recorded run is near zero, so no recorded value depends on it.",
+   "identifier": "C6-AUDIT/1",
+   "merged_verdict_changes": false,
+   "what": "retina_cycle6.sorted_audit.describe gives LIBRARY_BELOW_MINIMUM and no level for a library with a total of zero. A test shows the old function raising ZeroDivisionError on the same input.",
+   "where": "retina_cycle5/sorted_cones.py:87"
+  },
+  {
+   "comment": 5114912198,
+   "disposition": "CLARIFIED",
+   "evidence": "manifests/cycle6/results/C6-INFLUENCE-1.json",
+   "found": "Both groups merged into three supposed mice each: 225 pairings, 20 assignments, smallest p 1/10. All 225 pairings give p = 1/10 and none is below 1/20. The sentence 'the pairing reading bounds this' holds for one group at a time only. If each mouse gave both retinas in both groups, the registered rule would read INDETERMINATE (P_NOT_BELOW_ALPHA). The animal of each retina is not reported, so this is not decided.",
+   "identifier": "C6-INFLUENCE/1 (both_groups_paired)",
+   "merged_verdict_changes": false,
+   "verdict_note": "LOWER stays as recorded. Its dependence on the unit is now stated.",
+   "what": "The recorded pairing merges the retinas of one group at a time. Both groups merged at once were not checked.",
+   "where": "manifests/cycle5/sorted/plan.json:815; docs/cycle5/SORTED_CONES.md:308"
+  },
+  {
+   "comment": 5114912121,
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "evidence": "tests/cycle6/test_review.py",
+   "found": "For levels [4, 1], shares [1, 0] and target 2 the old function raises ZeroDivisionError; the new one answers that selection alone cannot reach the target. For shares above zero both agree.",
+   "identifier": "C6-REVIEW/1",
+   "merged_verdict_changes": false,
+   "what": "retina_cycle6.review.selection_loss leaves out states without cells and merges equal levels.",
+   "where": "retina_cycle5/controls.py:116"
+  },
+  {
+   "comment": 5114912143,
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "evidence": "manifests/cycle6/cohort_eligibility_models.csv",
+   "found": "55 of 141 frozen cells hold the text of a Python set, 47 of them with two or more members, whose order is not fixed between runs. The class of a row tests membership and does not depend on the order.",
+   "identifier": "C6-REVIEW/1",
+   "merged_verdict_changes": false,
+   "what": "The models column is written again in a fixed order in manifests/cycle6/cohort_eligibility_models.csv. The frozen table is not edited.",
+   "where": "retina_cycle5/eligibility.py:74"
+  },
+  {
+   "comment": 5114912153,
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "evidence": "manifests/cycle6/results/C6-DEPTH-1.json",
+   "found": "480 readings: the flag changes in 0.",
+   "identifier": "C6-DEPTH/1",
+   "merged_verdict_changes": false,
+   "what": "The depth flag is computed again from the depth without the outcome genes, on the development cohorts (F1).",
+   "where": "retina_cycle5/methods.py:124"
+  },
+  {
+   "comment": 5114912210,
+   "disposition": "CLARIFIED",
+   "evidence": "docs/cycle6/REVIEW_PR24.md",
+   "found": "Those two routes need a measurement of capture by state, which no count of cell bodies gives.",
+   "identifier": "C6-REVIEW/1",
+   "merged_verdict_changes": false,
+   "what": "The claim is restricted. A count of cone cell bodies made without RNA can refute selection by survival: the account in which the low-Gnat2 cones are the ones left alive. It cannot refute selection at recovery or at identification, where cells that are alive are lost in dissociation or are not called cones.",
+   "where": "retina_cycle5/states.py:14"
+  },
+  {
+   "comment": null,
+   "disposition": "FIXED_IN_PLACE",
+   "evidence": "docs/cycle5/README.md",
+   "found": "The approval of pull request 24 at d594c053 is the owner's statement. The audit record is not in the repository.",
+   "identifier": "owner's adjustment E",
+   "merged_verdict_changes": false,
+   "what": "The two status lines of gates RC5-7 and RC5-8 now say that they are the interim close-out and what came after.",
+   "where": "docs/cycle5/README.md:53-54"
+  }
+ ],
+ "handled": 11,
+ "id": "C6-REVIEW/1",
+ "pending": [],
+ "rule": "Frozen plans, results and modules are not edited. Each correction lives in retina_cycle6 under its own identifier.",
+ "source": "copilot-pull-request-reviewer on pull request 24, read on 2027-01-01 after the merge"
+}

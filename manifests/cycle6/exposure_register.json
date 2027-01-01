@@ -1,0 +1,532 @@
+{
+ "ambiguous_tokens": [],
+ "entries": [
+  {
+   "aliases": [],
+   "cls": "CUSTODIAN_RESERVE",
+   "id": "C4-G6-v1 reserve cohort",
+   "pins": [],
+   "sources": [
+    "manifests/discovery/cycle4/g6_protocol.json",
+    "manifests/cycle5/reserve_protection.json"
+   ],
+   "why": "The first eligible entry of the custodian's register, which is sealed outside the repository. No cohort is named, so any untreated rd10 against wild type single-cell cohort at P21 that this repository has not yet opened is treated as reserved."
+  },
+  {
+   "aliases": [
+    "PRJNA716982",
+    "SRP311963"
+   ],
+   "by": "D01",
+   "cls": "EXPOSED_EARLIER_NOT_PINNED",
+   "id": "GSE169527",
+   "pins": [],
+   "sources": [
+    "manifests/discovery/prediction.json",
+    "manifests/discovery/cycle3/cohorts.json"
+   ],
+   "why": "The training input of D01. Not read again in Cycle 6."
+  },
+  {
+   "aliases": [
+    "PRJNA840925"
+   ],
+   "by": "Cycle 3",
+   "cls": "EXPOSED_EARLIER_NOT_PINNED",
+   "id": "GSE203481",
+   "pins": [],
+   "sources": [
+    "manifests/discovery/prediction.json",
+    "manifests/discovery/cycle3/cohorts.json"
+   ],
+   "why": "A preliminary contrast was supplied in Cycle 3. Not read again."
+  },
+  {
+   "aliases": [
+    "PRJNA1476176"
+   ],
+   "by": "D01",
+   "cls": "EXPOSED_EARLIER_NOT_PINNED",
+   "id": "GSE334684",
+   "pins": [],
+   "sources": [
+    "manifests/discovery/prediction.json",
+    "manifests/discovery/cycle3/cohorts.json"
+   ],
+   "why": "The test target of D01. Not read again in Cycle 6."
+  },
+  {
+   "aliases": [
+    "PRJNA759613"
+   ],
+   "by": "D03, C5-WITHIN/1, C5-ARTIFACT/1 (reference)",
+   "cls": "EXPOSED_MATRIX",
+   "id": "GSE183206",
+   "pins": [
+    {
+     "bytes": 67524013,
+     "name": "GSE183206_aggr_filtered_counts_matrix.h5",
+     "sha256": "daa8700921db912300a378596ad7e452913243ea55e62c693debdeae3d927e51",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183206/suppl/GSE183206_aggr_filtered_counts_matrix.h5"
+    },
+    {
+     "bytes": 2289,
+     "name": "GSE183206_series_matrix.txt.gz",
+     "sha256": "7f3b150b9bf90a0dd3c9967b688588050abfc7e43dd0f5117c7c8644a0dd206b",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183206/matrix/GSE183206_series_matrix.txt.gz"
+    }
+   ],
+   "sources": [
+    "manifests/discovery/d03_sources.json"
+   ],
+   "why": "Aggregated filtered single-cell matrix of four mice, opened by D03 and read again by the recorded runs of Cycle 5. A published re-analysis of the same mice adds no animal."
+  },
+  {
+   "aliases": [],
+   "by": "C5-ARTIFACT/1",
+   "cls": "EXPOSED_RESULTS",
+   "id": "GSE156533",
+   "pins": [
+    {
+     "bytes": 8182362,
+     "name": "GSE156533_All_genes_FPKMS_organized_by_expression_level.xlsx",
+     "sha256": "5a7a878095bc47cdc30fcbcd4468843a600bfbcbb9db0b29c35ba30d64f16ea7",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE156nnn/GSE156533/suppl/GSE156533_All_genes_FPKMS_organized_by_expression_level.xlsx"
+    }
+   ],
+   "sources": [
+    "manifests/cycle5/artifact/plan.json",
+    "manifests/cycle5/artifact/result.json"
+   ],
+   "why": "Processed whole-retina table read by the recorded run of C5-ARTIFACT/1."
+  },
+  {
+   "aliases": [
+    "GSM4911295",
+    "GSM4911296",
+    "GSM4911297",
+    "GSM4911298",
+    "GSM4911299",
+    "GSM4911300",
+    "GSM4911304",
+    "GSM4911305",
+    "GSM4911306",
+    "GSM4911307",
+    "PRJNA678960",
+    "SRP292909"
+   ],
+   "by": "C5-SORTED/1",
+   "cls": "EXPOSED_RESULTS",
+   "id": "GSE161622",
+   "pins": [
+    {
+     "bytes": 3731486,
+     "name": "GSM4911295_featureCounts_S064_A2-1-F04_p5mDups.txt.gz",
+     "sha256": "0bdff5b37469abeddd259eec8888e49b663fbcb7f69896396acb7ad03c9caf18",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4911nnn/GSM4911295/suppl/GSM4911295_featureCounts_S064_A2-1-F04_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3733304,
+     "name": "GSM4911296_featureCounts_S065_A2-2-F05_p5mDups.txt.gz",
+     "sha256": "8f9017217586a5618cfb0f38c8bd16447d7144e932daae06f5829a46f335168c",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4911nnn/GSM4911296/suppl/GSM4911296_featureCounts_S065_A2-2-F05_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3734368,
+     "name": "GSM4911297_featureCounts_S066_A2-3-F06_p5mDups.txt.gz",
+     "sha256": "8ec5cc0ad71b8083cc3f3933db76702d210abc9105b080bb6cda66152f280815",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4911nnn/GSM4911297/suppl/GSM4911297_featureCounts_S066_A2-3-F06_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3742126,
+     "name": "GSM4911298_featureCounts_S067_A2-4-F07_p5mDups.txt.gz",
+     "sha256": "d1669dacbf8d84fcdd46239a53c1de765a8afb3c5ad5a3b4b3b805826a7d0270",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4911nnn/GSM4911298/suppl/GSM4911298_featureCounts_S067_A2-4-F07_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3741694,
+     "name": "GSM4911299_featureCounts_S068_A2-5-F08_p5mDups.txt.gz",
+     "sha256": "bd68683c02257ca8d5294af665d91a878b78eceba09701b156d03f9bc107df8a",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4911nnn/GSM4911299/suppl/GSM4911299_featureCounts_S068_A2-5-F08_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3744155,
+     "name": "GSM4911300_featureCounts_S069_A2-6-F09_p5mDups.txt.gz",
+     "sha256": "f2f1654d82f17b19338af86a6800e416b0bb4476e0151cb9f80873d488abdf66",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4911nnn/GSM4911300/suppl/GSM4911300_featureCounts_S069_A2-6-F09_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3740633,
+     "name": "GSM4911304_featureCounts_S077_J-R1-G05_p5mDups.txt.gz",
+     "sha256": "cf676b58e2cc38b2ba745aee7a77207a8650ced6112d8a6b3cd5570ddd7a8929",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4911nnn/GSM4911304/suppl/GSM4911304_featureCounts_S077_J-R1-G05_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3739364,
+     "name": "GSM4911305_featureCounts_S078_J-R2-G06_p5mDups.txt.gz",
+     "sha256": "0cf4f6cf8f5467f17a01070c44541e3c449e98c7089e222daef99a630fa46952",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4911nnn/GSM4911305/suppl/GSM4911305_featureCounts_S078_J-R2-G06_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3740963,
+     "name": "GSM4911306_featureCounts_S079_J-R3-G07_p5mDups.txt.gz",
+     "sha256": "17f3b4cf6e4fe2eaf0e6ed5e3f68e30cd0f37d157f0655417b54ded16e079380",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4911nnn/GSM4911306/suppl/GSM4911306_featureCounts_S079_J-R3-G07_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3745810,
+     "name": "GSM4911307_featureCounts_S080_J-R4-G08_p5mDups.txt.gz",
+     "sha256": "8c97c955eed89a28cb1943ecd6a5cc14317b909d0a15f3f1d44c36e72f852889",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4911nnn/GSM4911307/suppl/GSM4911307_featureCounts_S080_J-R4-G08_p5mDups.txt.gz"
+    }
+   ],
+   "sources": [
+    "manifests/cycle5/sorted/plan.json",
+    "manifests/cycle5/sorted/result.json"
+   ],
+   "why": "10 per-sample count files of control samples read by the recorded run of C5-SORTED/1. The other samples of the series (treated eyes) were not read and stay unread."
+  },
+  {
+   "aliases": [
+    "GSM5144836",
+    "GSM5144837",
+    "GSM5144838",
+    "GSM5144839",
+    "GSM5144840",
+    "GSM5144841",
+    "GSM5144848",
+    "GSM5144849",
+    "GSM5144850",
+    "PRJNA707576",
+    "SRP309830"
+   ],
+   "by": "C5-SORTED/1",
+   "cls": "EXPOSED_RESULTS",
+   "id": "GSE168503",
+   "pins": [
+    {
+     "bytes": 3731988,
+     "name": "GSM5144836_featureCounts_cones_S076_C-R1-G04_p5mDups.txt.gz",
+     "sha256": "1f1226def9d6407629b96c05f450b03e50c051243850294b70448976c8061847",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5144nnn/GSM5144836/suppl/GSM5144836_featureCounts_cones_S076_C-R1-G04_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3735278,
+     "name": "GSM5144837_featureCounts_cones_S077_C-R2-G05_p5mDups.txt.gz",
+     "sha256": "f861ac90a96ce2b6c9b70961754ff6873a7a2b6171ef8b92ba855eb4aee3856e",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5144nnn/GSM5144837/suppl/GSM5144837_featureCounts_cones_S077_C-R2-G05_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3733676,
+     "name": "GSM5144838_featureCounts_cones_S078_C-R3-G06_p5mDups.txt.gz",
+     "sha256": "10f021e7ec89cfa6182a373372893a0db68d789b90e6dcc0aec46a8f25641ec2",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5144nnn/GSM5144838/suppl/GSM5144838_featureCounts_cones_S078_C-R3-G06_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3742573,
+     "name": "GSM5144839_featureCounts_cones_S079_C-R4-G07_p5mDups.txt.gz",
+     "sha256": "acc9aa7a96d27de5cb67c2decd63ad7a64da1a516e6f960bcbe09e70568f9db1",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5144nnn/GSM5144839/suppl/GSM5144839_featureCounts_cones_S079_C-R4-G07_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3744288,
+     "name": "GSM5144840_featureCounts_cones_S080_C-R5-G08_p5mDups.txt.gz",
+     "sha256": "3fc90a05f9f48b0629bb3945fc044aa4aaa4b211358fcfd6e2a223da8d50ba47",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5144nnn/GSM5144840/suppl/GSM5144840_featureCounts_cones_S080_C-R5-G08_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3741374,
+     "name": "GSM5144841_featureCounts_cones_S081_C-R6-G09_p5mDups.txt.gz",
+     "sha256": "ef59ec53b71688f45db8df2c91e0b507b1d4ee13b7698d0ef6b029f8446ca39c",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5144nnn/GSM5144841/suppl/GSM5144841_featureCounts_cones_S081_C-R6-G09_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3736047,
+     "name": "GSM5144848_featureCounts_sawyer_S047_H1-R1-D11_p5mDups.txt.gz",
+     "sha256": "716424388d28913773d93a5f49727ab24d7e628d210357d03f294f577f8465d8",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5144nnn/GSM5144848/suppl/GSM5144848_featureCounts_sawyer_S047_H1-R1-D11_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3737554,
+     "name": "GSM5144849_featureCounts_sawyer_S049_H1-R3-E01_p5mDups.txt.gz",
+     "sha256": "0102da26766cfd73291504b88f6e373a02f28d23f7642da893476b56390a6a28",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5144nnn/GSM5144849/suppl/GSM5144849_featureCounts_sawyer_S049_H1-R3-E01_p5mDups.txt.gz"
+    },
+    {
+     "bytes": 3735780,
+     "name": "GSM5144850_featureCounts_sawyer_S050_H1-R4-E02_p5mDups.txt.gz",
+     "sha256": "d9def8609118704497d849fa73ade92f72c571f0ab0ab870ef573e078ee1361b",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5144nnn/GSM5144850/suppl/GSM5144850_featureCounts_sawyer_S050_H1-R4-E02_p5mDups.txt.gz"
+    }
+   ],
+   "sources": [
+    "manifests/cycle5/sorted/plan.json",
+    "manifests/cycle5/sorted/result.json"
+   ],
+   "why": "9 per-sample count files of control samples read by the recorded run of C5-SORTED/1. The other samples of the series (treated eyes) were not read and stay unread."
+  },
+  {
+   "aliases": [],
+   "by": "C5-ARTIFACT/1",
+   "cls": "EXPOSED_RESULTS",
+   "id": "GSE200621",
+   "pins": [
+    {
+     "bytes": 2250754,
+     "name": "GSE200621_all.genes.expression.annot.xls.gz",
+     "sha256": "e74db870ead9dfc7884a7e9da2d0998401ae6efea3f8fe894cfcae40c06d11bc",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200621/suppl/GSE200621_all.genes.expression.annot.xls.gz"
+    }
+   ],
+   "sources": [
+    "manifests/cycle5/artifact/plan.json",
+    "manifests/cycle5/artifact/result.json"
+   ],
+   "why": "Processed whole-retina table read by the recorded run of C5-ARTIFACT/1."
+  },
+  {
+   "aliases": [],
+   "by": "C5-ARTIFACT/1",
+   "cls": "EXPOSED_RESULTS",
+   "id": "GSE238216",
+   "pins": [
+    {
+     "bytes": 8260255,
+     "name": "GSE238216_RPE65-KO_All_nuclear_plus_TOP5000expression_readcounttables.xlsx",
+     "sha256": "1ec513e1d55fa870ee84fd69f09a2c9b41d2dfaae68b269ab4b46bd5fa8a6df8",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE238nnn/GSE238216/suppl/GSE238216_RPE65-KO_All_nuclear_plus_TOP5000expression_readcounttables.xlsx"
+    }
+   ],
+   "sources": [
+    "manifests/cycle5/artifact/plan.json",
+    "manifests/cycle5/artifact/result.json"
+   ],
+   "why": "Processed whole-retina table read by the recorded run of C5-ARTIFACT/1."
+  },
+  {
+   "aliases": [],
+   "by": "C5-ARTIFACT/1",
+   "cls": "EXPOSED_RESULTS",
+   "id": "GSE3249",
+   "pins": [
+    {
+     "bytes": 3420957,
+     "name": "GSE3249_series_matrix.txt.gz",
+     "sha256": "71ea56f280917461729ea185c8ba00c6a060e0ca2f40674889d911d2c26703ce",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE3nnn/GSE3249/matrix/GSE3249_series_matrix.txt.gz"
+    }
+   ],
+   "sources": [
+    "manifests/cycle5/artifact/plan.json",
+    "manifests/cycle5/artifact/result.json"
+   ],
+   "why": "Processed whole-retina table read by the recorded run of C5-ARTIFACT/1."
+  },
+  {
+   "aliases": [],
+   "by": "C5-ARTIFACT/1",
+   "cls": "EXPOSED_RESULTS",
+   "id": "GSE94534",
+   "pins": [
+    {
+     "bytes": 247185,
+     "name": "GSE94534_HTSeq-WT-Rd10_Counts-Retina.txt.gz",
+     "sha256": "4237d876bceeb577ab2c439a10e1dfe6394e5a4bfbb5eaef31d04799c5a58cad",
+     "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE94nnn/GSE94534/suppl/GSE94534_HTSeq-WT-Rd10_Counts-Retina.txt.gz"
+    }
+   ],
+   "sources": [
+    "manifests/cycle5/artifact/plan.json",
+    "manifests/cycle5/artifact/result.json"
+   ],
+   "why": "Processed whole-retina table read by the recorded run of C5-ARTIFACT/1."
+  },
+  {
+   "aliases": [
+    "PRJNA1186154"
+   ],
+   "cls": "HELD_FOR_OWNER",
+   "id": "GSE281959",
+   "pins": [],
+   "pins_never_fetched": [
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE281nnn/GSE281959/suppl/GSE281959_rsem_count.txt.gz"
+   ],
+   "sources": [
+    "manifests/cycle5/artifact/plan.json (datasets, held: true)",
+    "manifests/discovery/cycle3/cohorts.json"
+   ],
+   "why": "Registered in C5-ARTIFACT/1 with pinned table and contrasts. Its header and gene identifiers were read, no value was. Held for the owner's decision because Cycle 3 kept its outcomes closed."
+  },
+  {
+   "aliases": [],
+   "cls": "LEAD_NOT_SCREENED",
+   "id": "E-MTAB-12183",
+   "pins": [],
+   "sources": [
+    "manifests/cycle5/leads.json",
+    "manifests/cycle5/COHORT_ELIGIBILITY.csv"
+   ],
+   "why": "A lead read in search summaries only. Its repository record was not opened and it is not screened."
+  },
+  {
+   "aliases": [],
+   "cls": "LEAD_NOT_SCREENED",
+   "id": "E-MTAB-16122",
+   "pins": [],
+   "sources": [
+    "manifests/cycle5/leads.json",
+    "manifests/cycle5/COHORT_ELIGIBILITY.csv"
+   ],
+   "why": "A lead read in search summaries only. Its repository record was not opened and it is not screened."
+  },
+  {
+   "aliases": [],
+   "cls": "LEFT_UNOPENED_FOR_M1_SELECTION",
+   "id": "PRJNA1192307",
+   "pins": [],
+   "sources": [
+    "manifests/cycle5/COHORT_ELIGIBILITY.csv"
+   ],
+   "why": "Left unopened for the registered selection of protocol M1 (pull request 21)."
+  },
+  {
+   "aliases": [],
+   "cls": "LEFT_UNOPENED_FOR_M1_SELECTION",
+   "id": "PRJNA294311",
+   "pins": [],
+   "sources": [
+    "manifests/cycle5/COHORT_ELIGIBILITY.csv"
+   ],
+   "why": "Left unopened for the registered selection of protocol M1 (pull request 21)."
+  },
+  {
+   "aliases": [],
+   "cls": "LEFT_UNOPENED_FOR_M1_SELECTION",
+   "id": "PRJNA605144",
+   "pins": [],
+   "sources": [
+    "manifests/cycle5/COHORT_ELIGIBILITY.csv"
+   ],
+   "why": "Left unopened for the registered selection of protocol M1 (pull request 21)."
+  },
+  {
+   "aliases": [],
+   "cls": "LEFT_UNOPENED_FOR_M1_SELECTION",
+   "id": "PRJNA605145",
+   "pins": [],
+   "sources": [
+    "manifests/cycle5/COHORT_ELIGIBILITY.csv"
+   ],
+   "why": "Left unopened for the registered selection of protocol M1 (pull request 21)."
+  },
+  {
+   "aliases": [],
+   "cls": "LEFT_UNOPENED_FOR_M1_SELECTION",
+   "id": "PRJNA639510",
+   "pins": [],
+   "sources": [
+    "manifests/cycle5/COHORT_ELIGIBILITY.csv"
+   ],
+   "why": "Left unopened for the registered selection of protocol M1 (pull request 21)."
+  },
+  {
+   "aliases": [],
+   "cls": "PRIVATE",
+   "id": "PRJNA707351",
+   "pins": [],
+   "sources": [
+    "docs/muller_repurposing/PROTOCOL-v1.0.md",
+    "docs/cycle5/README.md (gate RC5-1)"
+   ],
+   "why": "Raw and processed files are private, shared by the original authors. Earlier cycles recorded a structural inventory and the Mueller report; the P23H protocol of pull request 17 has no execution receipt here. Nothing of this project is fetched or opened in Cycle 6."
+  },
+  {
+   "aliases": [
+    "GSE355465",
+    "SRP758127"
+   ],
+   "cls": "RESERVED_PENDING_OWNER_DECISION",
+   "id": "PRJNA1565336",
+   "pins": [],
+   "sources": [
+    "manifests/cycle5/COHORT_ELIGIBILITY.csv",
+    "manifests/cycle5/reserve_protection.json",
+    "manifests/cycle5/sra_design_scan.json"
+   ],
+   "why": "The one project that the Cycle 5 screen by metadata held for the owner. It may serve G6, so it is not opened."
+  },
+  {
+   "aliases": [],
+   "cls": "SEALED",
+   "id": "C5-STRESS/1 sealed seed",
+   "pins": [],
+   "sources": [
+    "docs/cycle5/STRESS_DEVELOPMENT.md"
+   ],
+   "why": "Only the development seeds of the stress battery are released. The sealed seed is not run."
+  },
+  {
+   "aliases": [],
+   "cls": "SEALED",
+   "id": "CONE-M1/1 sealed material",
+   "pins": [],
+   "sources": [
+    "manifests/cycle5/m1_register.json",
+    "manifests/cycle5/reserve_protection.json"
+   ],
+   "why": "The registered search, the selection and the sealed seed of protocol M1 (pull request 21) are not run."
+  }
+ ],
+ "exposed_tokens": [
+  "GSE156533",
+  "GSE161622",
+  "GSE168503",
+  "GSE183206",
+  "GSE200621",
+  "GSE238216",
+  "GSE3249",
+  "GSE94534",
+  "GSM4911295",
+  "GSM4911296",
+  "GSM4911297",
+  "GSM4911298",
+  "GSM4911299",
+  "GSM4911300",
+  "GSM4911304",
+  "GSM4911305",
+  "GSM4911306",
+  "GSM4911307",
+  "GSM5144836",
+  "GSM5144837",
+  "GSM5144838",
+  "GSM5144839",
+  "GSM5144840",
+  "GSM5144841",
+  "GSM5144848",
+  "GSM5144849",
+  "GSM5144850",
+  "PRJNA678960",
+  "PRJNA707576",
+  "PRJNA759613",
+  "SRP292909",
+  "SRP309830"
+ ],
+ "id": "C6-EXPOSURE/1",
+ "reserved_tokens": [
+  "E-MTAB-12183",
+  "E-MTAB-16122",
+  "GSE281959",
+  "GSE355465",
+  "PRJNA1186154",
+  "PRJNA1192307",
+  "PRJNA1565336",
+  "PRJNA294311",
+  "PRJNA605144",
+  "PRJNA605145",
+  "PRJNA639510",
+  "PRJNA707351",
+  "SRP758127"
+ ],
+ "rule": "Reserved tokens are refused on every route. A table of results is read only from a pin listed here.",
+ "written_before": "any fetch or read of Cycle 6"
+}

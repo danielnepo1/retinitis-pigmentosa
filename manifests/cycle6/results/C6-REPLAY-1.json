@@ -1,0 +1,36 @@
+{
+ "artifact": {
+  "docs/cycle5/ARTIFACT.md": {
+   "frozen_lines": 530,
+   "frozen_sha256": "86bc7bd0075d6bf3d3d11e3414ab738b97804001e0d421c18bd997d563cca432",
+   "replayed_lines": 457,
+   "same_bytes": false
+  },
+  "manifests/cycle5/artifact/result.json": {
+   "frozen_lines": 3284,
+   "frozen_sha256": "26a278a01f312d92f1b94725260100cc3f569a4fd1f4544f9a263fde454dfe4e",
+   "replayed_lines": 3284,
+   "same_bytes": true
+  }
+ },
+ "files_that_a_plain_replay_would_have_changed": [
+  "docs/cycle5/ARTIFACT.md"
+ ],
+ "id": "C6-REPLAY/1",
+ "reading": "The result files are reproduced byte for byte by the recorded code. A page that differs was extended after its run: the unguarded main() of the module would have replaced it with the shorter generated page.",
+ "rule": "A replay through retina_cycle6.review compares and refuses. It never writes into a frozen folder.",
+ "within_cone": {
+  "docs/cycle5/WITHIN_CONE.md": {
+   "frozen_lines": 108,
+   "frozen_sha256": "e179daf94c4deaf0814766d31fef9da48bedb6f68afd2eb7150e90a118a75e1c",
+   "replayed_lines": 108,
+   "same_bytes": true
+  },
+  "manifests/cycle5/within_cone/result.json": {
+   "frozen_lines": 341,
+   "frozen_sha256": "93e01c64f39f804854663cdaedf56fe57c4d532559b0f97e7aed5a8e5b414608",
+   "replayed_lines": 341,
+   "same_bytes": true
+  }
+ }
+}

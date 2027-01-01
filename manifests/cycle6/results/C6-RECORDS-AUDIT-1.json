@@ -1,0 +1,340 @@
+{
+ "C5-WITHIN/1": {
+  "minimum": 20,
+  "reading": "More cells of the same animal add no unit: with two animals in each group no result can go below 1/3, whatever the number of cells.",
+  "retained": {
+   "1": 83,
+   "2": 32,
+   "3": 35,
+   "4": 8
+  },
+  "tally": {
+   "INDETERMINATE_BY_ROUNDING": 0,
+   "MATCH": 9,
+   "MATCH_WITHIN_ROUNDING": 0,
+   "MISMATCH": 0,
+   "NOT_RECOMPUTED": 0
+  }
+ },
+ "D01": {
+  "error": 2.015421,
+  "not_recomputed": "The values by library are computed in memory from external inputs and are not stored: the prediction and the observation themselves are not recomputed (level C).",
+  "observed": -0.275911,
+  "prediction": -2.291332,
+  "reference_error": 0.275911,
+  "tally": {
+   "INDETERMINATE_BY_ROUNDING": 0,
+   "MATCH": 4,
+   "MATCH_WITHIN_ROUNDING": 0,
+   "MISMATCH": 0,
+   "NOT_RECOMPUTED": 0
+  }
+ },
+ "D03-E4": {
+  "every_selection_has_S_below_zero": true,
+  "every_selection_has_S_w_below_zero_for_every_w": true,
+  "libraries": 4,
+  "mice": 4,
+  "reading": "Eight overlapping selections of the same four mice are not eight replicates. A relative RNA contrast is not an activity of GNAT2.",
+  "selections": [
+   {
+    "C": -0.079286,
+    "C_minus_P": 0.14635,
+    "G": -1.118769,
+    "G_minus_C": -1.039483,
+    "G_minus_P": -0.893133,
+    "P": -0.225637,
+    "S": -0.966308,
+    "S_w_below_zero_for_every_w": true,
+    "S_w_range": [
+     -1.039483,
+     -0.893133
+    ],
+    "cells_WT": 163,
+    "cells_rd10": 533,
+    "selection": "shared cone calls only",
+    "w_at_zero": null
+   },
+   {
+    "C": -0.471387,
+    "C_minus_P": 0.131652,
+    "G": -1.468075,
+    "G_minus_C": -0.996688,
+    "G_minus_P": -0.865036,
+    "P": -0.603039,
+    "S": -0.930862,
+    "S_w_below_zero_for_every_w": true,
+    "S_w_range": [
+     -0.996688,
+     -0.865036
+    ],
+    "cells_WT": 259,
+    "cells_rd10": 1023,
+    "selection": "unassigned",
+    "w_at_zero": null
+   },
+   {
+    "C": -0.434407,
+    "C_minus_P": -0.109238,
+    "G": -1.232631,
+    "G_minus_C": -0.798224,
+    "G_minus_P": -0.907462,
+    "P": -0.325169,
+    "S": -0.852843,
+    "S_w_below_zero_for_every_w": true,
+    "S_w_range": [
+     -0.907462,
+     -0.798224
+    ],
+    "cells_WT": 222,
+    "cells_rd10": 758,
+    "selection": "mixed",
+    "w_at_zero": null
+   },
+   {
+    "C": -0.250933,
+    "C_minus_P": 0.148435,
+    "G": -1.288851,
+    "G_minus_C": -1.037918,
+    "G_minus_P": -0.889483,
+    "P": -0.399368,
+    "S": -0.9637,
+    "S_w_below_zero_for_every_w": true,
+    "S_w_range": [
+     -1.037918,
+     -0.889483
+    ],
+    "cells_WT": 212,
+    "cells_rd10": 799,
+    "selection": "rod",
+    "w_at_zero": null
+   },
+   {
+    "C": -0.696224,
+    "C_minus_P": -0.118978,
+    "G": -1.464479,
+    "G_minus_C": -0.768256,
+    "G_minus_P": -0.887233,
+    "P": -0.577246,
+    "S": -0.827744,
+    "S_w_below_zero_for_every_w": true,
+    "S_w_range": [
+     -0.887233,
+     -0.768256
+    ],
+    "cells_WT": 318,
+    "cells_rd10": 1248,
+    "selection": "unassigned+mixed",
+    "w_at_zero": null
+   },
+   {
+    "C": -0.479658,
+    "C_minus_P": 0.134194,
+    "G": -1.47921,
+    "G_minus_C": -0.999553,
+    "G_minus_P": -0.865359,
+    "P": -0.613851,
+    "S": -0.932456,
+    "S_w_below_zero_for_every_w": true,
+    "S_w_range": [
+     -0.999553,
+     -0.865359
+    ],
+    "cells_WT": 308,
+    "cells_rd10": 1289,
+    "selection": "unassigned+rod",
+    "w_at_zero": null
+   },
+   {
+    "C": -0.532876,
+    "C_minus_P": -0.107277,
+    "G": -1.331161,
+    "G_minus_C": -0.798285,
+    "G_minus_P": -0.905563,
+    "P": -0.425598,
+    "S": -0.851924,
+    "S_w_below_zero_for_every_w": true,
+    "S_w_range": [
+     -0.905563,
+     -0.798285
+    ],
+    "cells_WT": 271,
+    "cells_rd10": 1024,
+    "selection": "mixed+rod",
+    "w_at_zero": null
+   },
+   {
+    "C": -0.707357,
+    "C_minus_P": -0.116779,
+    "G": -1.478044,
+    "G_minus_C": -0.770688,
+    "G_minus_P": -0.887467,
+    "P": -0.590577,
+    "S": -0.829077,
+    "S_w_below_zero_for_every_w": true,
+    "S_w_range": [
+     -0.887467,
+     -0.770688
+    ],
+    "cells_WT": 367,
+    "cells_rd10": 1514,
+    "selection": "unassigned+mixed+rod",
+    "w_at_zero": null
+   }
+  ],
+  "tally": {
+   "INDETERMINATE_BY_ROUNDING": 0,
+   "MATCH": 48,
+   "MATCH_WITHIN_ROUNDING": 0,
+   "MISMATCH": 0,
+   "NOT_RECOMPUTED": 0
+  }
+ },
+ "Mueller": {
+  "level": "D",
+  "reading": "The report reads HTTP 404 from the Drugs@FDA interface as no approved registration and gives no query result for EMA or ANVISA in its body. That statement is not verified here.",
+  "status": "BLOCKED_BY_ACCESS",
+  "tally": {
+   "INDETERMINATE_BY_ROUNDING": 0,
+   "MATCH": 0,
+   "MATCH_WITHIN_ROUNDING": 0,
+   "MISMATCH": 0,
+   "NOT_RECOMPUTED": 6
+  }
+ },
+ "PRJNA707351 P23H": {
+  "attainable": {
+   "by litter, eight animals": "1/15",
+   "by litter, without Het_5": "1/9",
+   "unstratified, eight animals": "1/35",
+   "unstratified, without Het_5": "2/35"
+  },
+  "reading": "With the litters as strata the smallest p is 1/15 (1/9 without Het_5): the design cannot reach 1/20.",
+  "status": "BLOCKED_BY_ACCESS",
+  "tally": {
+   "INDETERMINATE_BY_ROUNDING": 0,
+   "MATCH": 12,
+   "MATCH_WITHIN_ROUNDING": 0,
+   "MISMATCH": 0,
+   "NOT_RECOMPUTED": 1
+  }
+ },
+ "id": "C6-AUDIT/1",
+ "knew_the_results": true,
+ "name": "internal computational check, not an independent review",
+ "rows": [
+  {
+   "audit_code": "retina_cycle6/records_audit.py",
+   "classification": "NOT_RECOMPUTED",
+   "difference": null,
+   "inputs": "docs/cycle5/README.md (section 2); docs/muller_repurposing/PROTOCOL-v1.0.md (litters)",
+   "level": "D",
+   "note": "No execution receipt is in the repository and the inputs are private. Nothing of this project was opened.",
+   "origin_code": "pull request 17 (not on main)",
+   "quantity": "execution of the registered analysis",
+   "recomputed": null,
+   "recorded": "BLOCKED_BY_ACCESS",
+   "target": "PRJNA707351 P23H",
+   "tolerance": "equal",
+   "unit": ""
+  },
+  {
+   "audit": "retina_cycle6/records_audit.py",
+   "classification": "NOT_RECOMPUTED",
+   "difference": null,
+   "inputs": "docs/muller_repurposing/REPORT-v1.0.md",
+   "level": "D",
+   "note": "Documentary reading. The inputs are private and no machine-readable result is on main.",
+   "origin": "not in the repository",
+   "quantity": "animals",
+   "recomputed": "present in the report",
+   "recorded": "8",
+   "target": "Mueller repurposing (PR 22)",
+   "tolerance": "documentary",
+   "unit": ""
+  },
+  {
+   "audit": "retina_cycle6/records_audit.py",
+   "classification": "NOT_RECOMPUTED",
+   "difference": null,
+   "inputs": "docs/muller_repurposing/REPORT-v1.0.md",
+   "level": "D",
+   "note": "Documentary reading. The inputs are private and no machine-readable result is on main.",
+   "origin": "not in the repository",
+   "quantity": "cells of the main analysis",
+   "recomputed": "present in the report",
+   "recorded": "608",
+   "target": "Mueller repurposing (PR 22)",
+   "tolerance": "documentary",
+   "unit": ""
+  },
+  {
+   "audit": "retina_cycle6/records_audit.py",
+   "classification": "NOT_RECOMPUTED",
+   "difference": null,
+   "inputs": "docs/muller_repurposing/REPORT-v1.0.md",
+   "level": "D",
+   "note": "Documentary reading. The inputs are private and no machine-readable result is on main.",
+   "origin": "not in the repository",
+   "quantity": "depth variation",
+   "recomputed": "present in the report",
+   "recorded": "10.51",
+   "target": "Mueller repurposing (PR 22)",
+   "tolerance": "documentary",
+   "unit": ""
+  },
+  {
+   "audit": "retina_cycle6/records_audit.py",
+   "classification": "NOT_RECOMPUTED",
+   "difference": null,
+   "inputs": "docs/muller_repurposing/REPORT-v1.0.md",
+   "level": "D",
+   "note": "Documentary reading. The inputs are private and no machine-readable result is on main.",
+   "origin": "not in the repository",
+   "quantity": "residual correlation",
+   "recomputed": "present in the report",
+   "recorded": "0.7857",
+   "target": "Mueller repurposing (PR 22)",
+   "tolerance": "documentary",
+   "unit": ""
+  },
+  {
+   "audit": "retina_cycle6/records_audit.py",
+   "classification": "NOT_RECOMPUTED",
+   "difference": null,
+   "inputs": "docs/muller_repurposing/REPORT-v1.0.md",
+   "level": "D",
+   "note": "Documentary reading. The inputs are private and no machine-readable result is on main.",
+   "origin": "not in the repository",
+   "quantity": "verdict",
+   "recomputed": "present in the report",
+   "recorded": "INDETERMINATE",
+   "target": "Mueller repurposing (PR 22)",
+   "tolerance": "documentary",
+   "unit": ""
+  },
+  {
+   "audit": "retina_cycle6/records_audit.py",
+   "classification": "NOT_RECOMPUTED",
+   "difference": null,
+   "inputs": "docs/muller_repurposing/REPORT-v1.0.md",
+   "level": "D",
+   "note": "Documentary reading. The inputs are private and no machine-readable result is on main.",
+   "origin": "not in the repository",
+   "quantity": "approved candidates after the regulatory filter",
+   "recomputed": "present in the report",
+   "recorded": "Viable approved candidates: 0",
+   "target": "Mueller repurposing (PR 22)",
+   "tolerance": "documentary",
+   "unit": ""
+  }
+ ],
+ "rows_compared": 80,
+ "tally": {
+  "INDETERMINATE_BY_ROUNDING": 0,
+  "MATCH": 73,
+  "MATCH_WITHIN_ROUNDING": 0,
+  "MISMATCH": 0,
+  "NOT_RECOMPUTED": 7
+ }
+}

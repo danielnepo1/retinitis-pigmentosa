@@ -1,0 +1,24 @@
+{
+ "addendum_to": "C5-STRESS/1",
+ "code_sha256": {
+  "battery.py": "6a6120845e1117ad21c954a92cb3c38d92d13188e24b97a2658adaeb4767731e",
+  "controls.py": "d314a0f6f83d3476efec8162c4aba5614cae9a83631d9953c847a5528749a558",
+  "methods.py": "191c215267e6dfd0254c74cf1c5ff22576f70ea71e538ec89f65c8ac23fc0a85",
+  "permutation.py": "8c4fbc78f92d38298ca512198fba4544ed823f876c3e292dda5f1bd29ec0ad62",
+  "simulate.py": "a4374aaa10d53e813dfdd0ee69e60d93ce4f8eb8c77c47dca0a63725b329b994",
+  "states.py": "2943ec32104c7d93e77bbd68763bd2a0e4243089623559c1ba5fcf4349ddb7ed"
+ },
+ "id": "C6-SEAL/1",
+ "in_the_cycle5_inventory": {
+  "battery.py": true,
+  "controls.py": true,
+  "methods.py": true,
+  "permutation.py": true,
+  "simulate.py": true,
+  "states.py": true
+ },
+ "limit": "The two development runs were sealed without battery.py. That cannot be repaired afterwards. What can be shown is that the battery module of main gives their recorded rows again (C6-REFIT/1, part B).",
+ "rule": "A run on the sealed seed is valid only if the six files and the rule tables give these digests when it starts. The seal written by retina_cycle5.battery.specification holds five files and not battery.py, which holds the ideal readings, the scoring and the predictions.",
+ "rule_tables_sha256": "4957ae75be1022778151307a1196faa725e9a6a29fcd64cf5ff5e21d8baeb1dc",
+ "sealed_seed_run": false
+}

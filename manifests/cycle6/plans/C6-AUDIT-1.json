@@ -1,0 +1,45 @@
+{
+ "id": "C6-AUDIT/1",
+ "grade": "Internal computational check of recorded results. It produces no evidence of its own: each recomputed value keeps the grade of the record it checks (F1 or F2).",
+ "written": "2027-01-01 (UTC), before any recomputation of Cycle 6 was run",
+ "status": "Plan. Append-only: a later change takes a new identifier and is labelled post hoc.",
+ "question": "Does each recorded result of D01, D03-E4, C5-WITHIN/1, C5-ARTIFACT/1 and C5-SORTED/1 follow from its inputs by the rule of its own plan, when the arithmetic is written again from the plan?",
+ "auditor": {
+  "who": "The same agent that wrote the Cycle 5 modules, in a later session.",
+  "knew_the_results": true,
+  "what_was_known": "The recorded verdicts and the approximate headline values are quoted in the owner's mandate and in the frozen records: they were in view when this plan was written.",
+  "name_of_the_check": "Internal computational check by a second implementation. It is not an independent review. An independent review needs a separate reviewer with its own provenance."
+ },
+ "implementation": {
+  "rule": "The audit modules of retina_cycle6 do not import the function they check. retina_cycle6.exact is written from the text of the plans. Where an audit also calls the original code to compare, that call is named.",
+  "parsers": "Files are parsed again by code written for the audit, except the xlsx and series-matrix readers, which the audit also writes again."
+ },
+ "levels": {
+  "A": "Reprocessing from the original input files, each checked against its pinned size and sha256.",
+  "B": "Recalculation from tables by unit (animal, retina, library) that a frozen record holds.",
+  "C": "A check of aggregates: the recorded summary numbers are combined again.",
+  "D": "Documentary reading only."
+ },
+ "targets": [
+  {"id": "D01", "level_planned": "C", "why_not_higher": "The values by library are recomputed in memory from external inputs and are not stored in the repository.", "checks": ["absolute error of the prediction = |observed - predicted|", "absolute error of the zero prediction = |observed|", "gain over zero = error of zero - error of the prediction", "the verdict token is REFUTED and is limited to the tested comparison"]},
+  {"id": "D03-E4", "level_planned": "C", "inputs": "manifests/discovery/cycle3/subsets.json, rows[].cone.genes and rows[].cone.S; docs/discovery/observatory/audit/replay/analysis.json, mixed_edges", "checks": ["S = G - (C + P)/2 for each of the eight selections", "G - C, G - P and C - P for each selection", "rod panel contrast minus the mean of G, C and P, where the record holds the rod value", "S(w) = w(G - C) + (1 - w)(G - P) for w from 0 to 1: its two ends, its sign over the whole range and the w at which it would cross zero", "the four pairs with and without mixed calls, all other categories fixed: the sign of C - P before and after"], "not_a_replication": "The eight selections overlap and come from the same four mice. Agreement among them is not eight replicates, and a relative RNA contrast is not an activity of GNAT2."},
+  {"id": "C5-WITHIN/1", "level_planned": "B, and A for the counts of cells when the pinned matrix can be fetched", "checks": ["cells per animal in the stratum with both identity markers against the registered minimum of 20", "the verdict token INFEASIBLE follows from the registered rule and no decomposition is estimated", "two against two gives 6 assignments and a smallest symmetric two-sided p of 1/3: more cells of the same animal add no unit"]},
+  {"id": "C5-ARTIFACT/1", "level_planned": "A", "inputs": "The five open tables pinned in manifests/cycle5/artifact/plan.json. The held series is never fetched.", "checks": ["P, C and A for each animal column, as log2 of the arithmetic mean over genes of the value relative to the wild-type mean", "the three differences of means and the 21 exact two-sided p (seven contrasts, three indices), by the absolute-value rule that the record used", "the threshold max(1/20, smallest p of the design), the fraction remaining and the verdict of each contrast", "the identity-only sensitivity", "the post hoc sensitivity with the threshold fixed at 1/20", "which quantities stay fixed under permutation (see C6-REFIT/1)"]},
+  {"id": "C5-SORTED/1", "level_planned": "A", "inputs": "The 19 per-sample count files pinned in manifests/cycle5/sorted/plan.json.", "checks": ["total, detected genes and the count of each of the twelve genes, for each file", "level = log2(count x 1,000,000 / total + 1), the five scores of each retina and the exclusions", "difference of means, the 924 assignments, the exact two-sided p by the doubling rule, on both scales", "the set of shifts not rejected at 1/20, found by direct search", "the twelve leave-one-retina-out estimates per scale and the verdict on each scale", "the per-gene differences, the leave-one-gene-out readings and the descriptive contrast"]}
+ ],
+ "tolerance": {
+  "fixed_before_reading": true,
+  "exact": "Counts, hashes, exact fractions, numbers of assignments, verdict tokens, reasons and labels must be equal.",
+  "rounded": "A recorded value stored with six decimals matches when it equals the recomputed value rounded to six decimals, or differs from it by at most 1e-6 in absolute value (one unit of the last stored place, which allows for a different order of floating-point additions).",
+  "printed": "A value printed with d decimals in a page matches when the recomputed value rounds to it.",
+  "not_widened": "A tolerance is never widened after a comparison. A difference beyond it is a MISMATCH and is reported with the smallest example.",
+  "ties": "The recorded test of C5-ARTIFACT/1 calls two statistics equal when they differ by less than 1e-12. The audit uses rational arithmetic on the same floating-point inputs. Every assignment whose statistic lies within 1e-9 of the observed one without being equal is listed: if there is one, p is reported under both treatments and the comparison is INDETERMINATE_BY_ROUNDING when they differ."
+ },
+ "classification": ["MATCH", "MATCH_WITHIN_ROUNDING", "MISMATCH", "INDETERMINATE_BY_ROUNDING", "NOT_RECOMPUTED (with the reason and the level reached)"],
+ "decision": "The audit changes no verdict. A MISMATCH is reported beside the frozen value, which stays as recorded, and the disputed value is not used as correct by a later module.",
+ "stop": "An input whose bytes do not match its pin stops the check that depends on it.",
+ "limits": [
+  "Agreement between two implementations by one author shows that the rule was applied as written. It does not show that the rule is the right one.",
+  "A recomputation at level C cannot detect an error made before the aggregate was stored."
+ ]
+}

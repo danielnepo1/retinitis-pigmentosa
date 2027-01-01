@@ -1,0 +1,2011 @@
+{
+ "any_verdict_changes_under_pooled_reference": false,
+ "any_verdict_changes_under_refit": false,
+ "array_scale_sensitivity": {
+  "contrasts": [
+   {
+    "contrast": "Rpe65-/- vs wild type at 2 months",
+    "dataset": "GSE3249",
+    "format_note": {
+     "both_rules_agree": false,
+     "largest_of_all_rows": 116.38994,
+     "largest_of_listed_probe_sets": 5.048644,
+     "read_as_log2": true,
+     "scale_rule": "listed"
+    },
+    "identity_only": {
+     "R0_recorded": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.263856,
+       "C": -0.610292,
+       "P": -0.874149
+      },
+      "p": {
+       "A": {
+        "exact": "3/10",
+        "value": 0.3
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R1_refit": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.263856,
+       "C": -0.610292,
+       "P": -0.874149
+      },
+      "p": {
+       "A": {
+        "exact": "3/10",
+        "value": 0.3
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R2_pooled": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.271673,
+       "C": -0.677595,
+       "P": -0.949269
+      },
+      "p": {
+       "A": {
+        "exact": "3/10",
+        "value": 0.3
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     }
+    },
+    "main": {
+     "R0_recorded": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.018761,
+       "C": -0.804354,
+       "P": -0.823115
+      },
+      "p": {
+       "A": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R1_refit": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.018761,
+       "C": -0.804354,
+       "P": -0.823115
+      },
+      "p": {
+       "A": {
+        "exact": "19/20",
+        "value": 0.95
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R2_pooled": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.067551,
+       "C": -0.851979,
+       "P": -0.91953
+      },
+      "p": {
+       "A": {
+        "exact": "1/2",
+        "value": 0.5
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     }
+    }
+   },
+   {
+    "contrast": "Rpe65-/- vs wild type at 4 months",
+    "dataset": "GSE3249",
+    "format_note": {
+     "both_rules_agree": false,
+     "largest_of_all_rows": 116.38994,
+     "largest_of_listed_probe_sets": 5.048644,
+     "read_as_log2": true,
+     "scale_rule": "listed"
+    },
+    "identity_only": {
+     "R0_recorded": {
+      "basis": "partial",
+      "delta": {
+       "A": -0.38326,
+       "C": -0.506511,
+       "P": -0.889771
+      },
+      "p": {
+       "A": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "INDETERMINATE"
+     },
+     "R1_refit": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.38326,
+       "C": -0.506511,
+       "P": -0.889771
+      },
+      "p": {
+       "A": {
+        "exact": "7/20",
+        "value": 0.35
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R2_pooled": {
+      "basis": "partial",
+      "delta": {
+       "A": -0.446292,
+       "C": -0.555711,
+       "P": -1.002003
+      },
+      "p": {
+       "A": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "INDETERMINATE"
+     }
+    },
+    "main": {
+     "R0_recorded": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.0755,
+       "C": -0.756679,
+       "P": -0.832178
+      },
+      "p": {
+       "A": {
+        "exact": "9/10",
+        "value": 0.9
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R1_refit": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.0755,
+       "C": -0.756679,
+       "P": -0.832178
+      },
+      "p": {
+       "A": {
+        "exact": "19/20",
+        "value": 0.95
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R2_pooled": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.172024,
+       "C": -0.801796,
+       "P": -0.973821
+      },
+      "p": {
+       "A": {
+        "exact": "9/10",
+        "value": 0.9
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     }
+    }
+   },
+   {
+    "contrast": "Rpe65-/- vs wild type at 6 months",
+    "dataset": "GSE3249",
+    "format_note": {
+     "both_rules_agree": false,
+     "largest_of_all_rows": 116.38994,
+     "largest_of_listed_probe_sets": 5.048644,
+     "read_as_log2": true,
+     "scale_rule": "listed"
+    },
+    "identity_only": {
+     "R0_recorded": {
+      "basis": "partial",
+      "delta": {
+       "A": -0.309624,
+       "C": -0.477078,
+       "P": -0.786702
+      },
+      "p": {
+       "A": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "INDETERMINATE"
+     },
+     "R1_refit": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.309624,
+       "C": -0.477078,
+       "P": -0.786702
+      },
+      "p": {
+       "A": {
+        "exact": "3/20",
+        "value": 0.15
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R2_pooled": {
+      "basis": "partial",
+      "delta": {
+       "A": -0.396216,
+       "C": -0.514865,
+       "P": -0.911081
+      },
+      "p": {
+       "A": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "INDETERMINATE"
+     }
+    },
+    "main": {
+     "R0_recorded": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.005179,
+       "C": -0.71626,
+       "P": -0.72144
+      },
+      "p": {
+       "A": {
+        "exact": "9/10",
+        "value": 0.9
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R1_refit": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.005179,
+       "C": -0.71626,
+       "P": -0.72144
+      },
+      "p": {
+       "A": {
+        "exact": "1",
+        "value": 1.0
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     },
+     "R2_pooled": {
+      "basis": "explained",
+      "delta": {
+       "A": -0.127141,
+       "C": -0.753593,
+       "P": -0.880734
+      },
+      "p": {
+       "A": {
+        "exact": "3/10",
+        "value": 0.3
+       },
+       "C": {
+        "exact": "1/10",
+        "value": 0.1
+       },
+       "P": {
+        "exact": "1/10",
+        "value": 0.1
+       }
+      },
+      "verdict": "ARTIFACT"
+     }
+    }
+   }
+  ],
+  "what": "GSE3249 read as log2, which is what the format rule gives when the largest value is taken over the listed probe sets only (5.05) and not over every row of the matrix (116.39). The record took every row and read the values as linear. Post hoc sensitivity of the audit."
+ },
+ "contrasts": [
+  {
+   "R0_recorded_basis": "explained",
+   "R0_recorded_delta": {
+    "A": 0.021469,
+    "C": -1.112262,
+    "P": -1.090794
+   },
+   "R0_recorded_fraction_remaining": -0.019682,
+   "R0_recorded_p": {
+    "A": {
+     "exact": "4/5",
+     "value": 0.8
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R0_recorded_verdict": "ARTIFACT",
+   "R1_refit_basis": "explained",
+   "R1_refit_delta": {
+    "A": 0.021469,
+    "C": -1.112262,
+    "P": -1.090794
+   },
+   "R1_refit_fraction_remaining": -0.019682,
+   "R1_refit_p": {
+    "A": {
+     "exact": "17/20",
+     "value": 0.85
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R1_refit_verdict": "ARTIFACT",
+   "R2_pooled_basis": "explained",
+   "R2_pooled_delta": {
+    "A": 0.021166,
+    "C": -1.21529,
+    "P": -1.194124
+   },
+   "R2_pooled_fraction_remaining": -0.017725,
+   "R2_pooled_p": {
+    "A": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R2_pooled_verdict": "ARTIFACT",
+   "assignments_with_other_gene_states": 0,
+   "basis_changes_under_refit": false,
+   "contrast": "Rpe65-/- vs wild type at 2 months",
+   "dataset": "GSE3249",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "p_changes_under_refit": {
+    "A": true,
+    "C": false,
+    "P": false
+   },
+   "reading": "main",
+   "recorded_basis": "explained",
+   "recorded_verdict": "ARTIFACT",
+   "threshold": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "threshold_1_20": {
+    "R0_recorded": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R1_refit": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R2_pooled": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    }
+   },
+   "verdict_changes_under_pooled_reference": false,
+   "verdict_changes_under_refit": false
+  },
+  {
+   "R0_recorded_basis": "explained",
+   "R0_recorded_delta": {
+    "A": -0.314718,
+    "C": -0.858385,
+    "P": -1.173103
+   },
+   "R0_recorded_fraction_remaining": 0.268278,
+   "R0_recorded_p": {
+    "A": {
+     "exact": "2/5",
+     "value": 0.4
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R0_recorded_verdict": "ARTIFACT",
+   "R1_refit_basis": "explained",
+   "R1_refit_delta": {
+    "A": -0.314718,
+    "C": -0.858385,
+    "P": -1.173103
+   },
+   "R1_refit_fraction_remaining": 0.268278,
+   "R1_refit_p": {
+    "A": {
+     "exact": "3/10",
+     "value": 0.3
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R1_refit_verdict": "ARTIFACT",
+   "R2_pooled_basis": "explained",
+   "R2_pooled_delta": {
+    "A": -0.246663,
+    "C": -1.010472,
+    "P": -1.257135
+   },
+   "R2_pooled_fraction_remaining": 0.19621,
+   "R2_pooled_p": {
+    "A": {
+     "exact": "2/5",
+     "value": 0.4
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R2_pooled_verdict": "ARTIFACT",
+   "assignments_with_other_gene_states": 0,
+   "basis_changes_under_refit": false,
+   "contrast": "Rpe65-/- vs wild type at 2 months",
+   "dataset": "GSE3249",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "p_changes_under_refit": {
+    "A": true,
+    "C": false,
+    "P": false
+   },
+   "reading": "identity_only",
+   "recorded_basis": "explained",
+   "recorded_verdict": "ARTIFACT",
+   "threshold": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "threshold_1_20": {
+    "R0_recorded": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R1_refit": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R2_pooled": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    }
+   },
+   "verdict_changes_under_pooled_reference": false,
+   "verdict_changes_under_refit": false
+  },
+  {
+   "R0_recorded_basis": "explained",
+   "R0_recorded_delta": {
+    "A": 0.071585,
+    "C": -1.053599,
+    "P": -0.982014
+   },
+   "R0_recorded_fraction_remaining": -0.072896,
+   "R0_recorded_p": {
+    "A": {
+     "exact": "9/10",
+     "value": 0.9
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R0_recorded_verdict": "ARTIFACT",
+   "R1_refit_basis": "explained",
+   "R1_refit_delta": {
+    "A": 0.071585,
+    "C": -1.053599,
+    "P": -0.982014
+   },
+   "R1_refit_fraction_remaining": -0.072896,
+   "R1_refit_p": {
+    "A": {
+     "exact": "4/5",
+     "value": 0.8
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R1_refit_verdict": "ARTIFACT",
+   "R2_pooled_basis": "explained",
+   "R2_pooled_delta": {
+    "A": -0.071279,
+    "C": -1.136482,
+    "P": -1.207761
+   },
+   "R2_pooled_fraction_remaining": 0.059018,
+   "R2_pooled_p": {
+    "A": {
+     "exact": "7/10",
+     "value": 0.7
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R2_pooled_verdict": "ARTIFACT",
+   "assignments_with_other_gene_states": 0,
+   "basis_changes_under_refit": false,
+   "contrast": "Rpe65-/- vs wild type at 4 months",
+   "dataset": "GSE3249",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "p_changes_under_refit": {
+    "A": true,
+    "C": false,
+    "P": false
+   },
+   "reading": "main",
+   "recorded_basis": "explained",
+   "recorded_verdict": "ARTIFACT",
+   "threshold": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "threshold_1_20": {
+    "R0_recorded": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R1_refit": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R2_pooled": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    }
+   },
+   "verdict_changes_under_pooled_reference": false,
+   "verdict_changes_under_refit": false
+  },
+  {
+   "R0_recorded_basis": "partial",
+   "R0_recorded_delta": {
+    "A": -0.447667,
+    "C": -0.66459,
+    "P": -1.112257
+   },
+   "R0_recorded_fraction_remaining": 0.402485,
+   "R0_recorded_p": {
+    "A": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R0_recorded_verdict": "INDETERMINATE",
+   "R1_refit_basis": "partial",
+   "R1_refit_delta": {
+    "A": -0.447667,
+    "C": -0.66459,
+    "P": -1.112257
+   },
+   "R1_refit_fraction_remaining": 0.402485,
+   "R1_refit_p": {
+    "A": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R1_refit_verdict": "INDETERMINATE",
+   "R2_pooled_basis": "partial",
+   "R2_pooled_delta": {
+    "A": -0.569001,
+    "C": -0.731866,
+    "P": -1.300867
+   },
+   "R2_pooled_fraction_remaining": 0.437401,
+   "R2_pooled_p": {
+    "A": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R2_pooled_verdict": "INDETERMINATE",
+   "assignments_with_other_gene_states": 0,
+   "basis_changes_under_refit": false,
+   "contrast": "Rpe65-/- vs wild type at 4 months",
+   "dataset": "GSE3249",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "p_changes_under_refit": {
+    "A": false,
+    "C": false,
+    "P": false
+   },
+   "reading": "identity_only",
+   "recorded_basis": "partial",
+   "recorded_verdict": "INDETERMINATE",
+   "threshold": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "threshold_1_20": {
+    "R0_recorded": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R1_refit": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R2_pooled": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    }
+   },
+   "verdict_changes_under_pooled_reference": false,
+   "verdict_changes_under_refit": false
+  },
+  {
+   "R0_recorded_basis": "explained",
+   "R0_recorded_delta": {
+    "A": 0.173193,
+    "C": -1.146168,
+    "P": -0.972975
+   },
+   "R0_recorded_fraction_remaining": -0.178004,
+   "R0_recorded_p": {
+    "A": {
+     "exact": "3/10",
+     "value": 0.3
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R0_recorded_verdict": "ARTIFACT",
+   "R1_refit_basis": "explained",
+   "R1_refit_delta": {
+    "A": 0.173193,
+    "C": -1.146168,
+    "P": -0.972975
+   },
+   "R1_refit_fraction_remaining": -0.178004,
+   "R1_refit_p": {
+    "A": {
+     "exact": "3/10",
+     "value": 0.3
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R1_refit_verdict": "ARTIFACT",
+   "R2_pooled_basis": "explained",
+   "R2_pooled_delta": {
+    "A": 0.055788,
+    "C": -1.256728,
+    "P": -1.20094
+   },
+   "R2_pooled_fraction_remaining": -0.046454,
+   "R2_pooled_p": {
+    "A": {
+     "exact": "4/5",
+     "value": 0.8
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R2_pooled_verdict": "ARTIFACT",
+   "assignments_with_other_gene_states": 0,
+   "basis_changes_under_refit": false,
+   "contrast": "Rpe65-/- vs wild type at 6 months",
+   "dataset": "GSE3249",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "p_changes_under_refit": {
+    "A": false,
+    "C": false,
+    "P": false
+   },
+   "reading": "main",
+   "recorded_basis": "explained",
+   "recorded_verdict": "ARTIFACT",
+   "threshold": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "threshold_1_20": {
+    "R0_recorded": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R1_refit": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R2_pooled": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    }
+   },
+   "verdict_changes_under_pooled_reference": false,
+   "verdict_changes_under_refit": false
+  },
+  {
+   "R0_recorded_basis": "partial",
+   "R0_recorded_delta": {
+    "A": -0.442786,
+    "C": -0.696286,
+    "P": -1.139072
+   },
+   "R0_recorded_fraction_remaining": 0.388725,
+   "R0_recorded_p": {
+    "A": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R0_recorded_verdict": "INDETERMINATE",
+   "R1_refit_basis": "partial",
+   "R1_refit_delta": {
+    "A": -0.442786,
+    "C": -0.696286,
+    "P": -1.139072
+   },
+   "R1_refit_fraction_remaining": 0.388725,
+   "R1_refit_p": {
+    "A": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R1_refit_verdict": "INDETERMINATE",
+   "R2_pooled_basis": "partial",
+   "R2_pooled_delta": {
+    "A": -0.554282,
+    "C": -0.785572,
+    "P": -1.339854
+   },
+   "R2_pooled_fraction_remaining": 0.413688,
+   "R2_pooled_p": {
+    "A": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R2_pooled_verdict": "INDETERMINATE",
+   "assignments_with_other_gene_states": 0,
+   "basis_changes_under_refit": false,
+   "contrast": "Rpe65-/- vs wild type at 6 months",
+   "dataset": "GSE3249",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "p_changes_under_refit": {
+    "A": false,
+    "C": false,
+    "P": false
+   },
+   "reading": "identity_only",
+   "recorded_basis": "partial",
+   "recorded_verdict": "INDETERMINATE",
+   "threshold": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "threshold_1_20": {
+    "R0_recorded": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R1_refit": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R2_pooled": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    }
+   },
+   "verdict_changes_under_pooled_reference": false,
+   "verdict_changes_under_refit": false
+  },
+  {
+   "R0_recorded_basis": "not_down",
+   "R0_recorded_delta": {
+    "A": -0.248465,
+    "C": 0.805829,
+    "P": 0.557364
+   },
+   "R0_recorded_fraction_remaining": null,
+   "R0_recorded_p": {
+    "A": {
+     "exact": "3/10",
+     "value": 0.3
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R0_recorded_verdict": "INDETERMINATE",
+   "R1_refit_basis": "not_down",
+   "R1_refit_delta": {
+    "A": -0.248465,
+    "C": 0.805829,
+    "P": 0.557364
+   },
+   "R1_refit_fraction_remaining": null,
+   "R1_refit_p": {
+    "A": {
+     "exact": "1/4",
+     "value": 0.25
+    },
+    "C": {
+     "exact": "1/20",
+     "value": 0.05
+    },
+    "P": {
+     "exact": "1/20",
+     "value": 0.05
+    }
+   },
+   "R1_refit_verdict": "INDETERMINATE",
+   "R2_pooled_basis": "not_down",
+   "R2_pooled_delta": {
+    "A": -0.122077,
+    "C": 0.642125,
+    "P": 0.520048
+   },
+   "R2_pooled_fraction_remaining": null,
+   "R2_pooled_p": {
+    "A": {
+     "exact": "3/5",
+     "value": 0.6
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R2_pooled_verdict": "INDETERMINATE",
+   "assignments_with_other_gene_states": 0,
+   "basis_changes_under_refit": false,
+   "contrast": "rd10 vs wild type at P30",
+   "dataset": "GSE94534",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "p_changes_under_refit": {
+    "A": true,
+    "C": true,
+    "P": true
+   },
+   "reading": "main",
+   "recorded_basis": "not_down",
+   "recorded_verdict": "INDETERMINATE",
+   "threshold": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "threshold_1_20": {
+    "R0_recorded": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R1_refit": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R2_pooled": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    }
+   },
+   "verdict_changes_under_pooled_reference": false,
+   "verdict_changes_under_refit": false
+  },
+  {
+   "R0_recorded_basis": "not_down",
+   "R0_recorded_delta": {
+    "A": -0.599665,
+    "C": 1.123074,
+    "P": 0.523408
+   },
+   "R0_recorded_fraction_remaining": null,
+   "R0_recorded_p": {
+    "A": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R0_recorded_verdict": "INDETERMINATE",
+   "R1_refit_basis": "not_down",
+   "R1_refit_delta": {
+    "A": -0.599665,
+    "C": 1.123074,
+    "P": 0.523408
+   },
+   "R1_refit_fraction_remaining": null,
+   "R1_refit_p": {
+    "A": {
+     "exact": "1/20",
+     "value": 0.05
+    },
+    "C": {
+     "exact": "1/20",
+     "value": 0.05
+    },
+    "P": {
+     "exact": "1/20",
+     "value": 0.05
+    }
+   },
+   "R1_refit_verdict": "INDETERMINATE",
+   "R2_pooled_basis": "not_down",
+   "R2_pooled_delta": {
+    "A": -0.426454,
+    "C": 0.914502,
+    "P": 0.488049
+   },
+   "R2_pooled_fraction_remaining": null,
+   "R2_pooled_p": {
+    "A": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "C": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R2_pooled_verdict": "INDETERMINATE",
+   "assignments_with_other_gene_states": 0,
+   "basis_changes_under_refit": false,
+   "contrast": "rd10 vs wild type at P30",
+   "dataset": "GSE94534",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "p_changes_under_refit": {
+    "A": true,
+    "C": true,
+    "P": true
+   },
+   "reading": "identity_only",
+   "recorded_basis": "not_down",
+   "recorded_verdict": "INDETERMINATE",
+   "threshold": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "threshold_1_20": {
+    "R0_recorded": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R1_refit": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R2_pooled": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    }
+   },
+   "verdict_changes_under_pooled_reference": false,
+   "verdict_changes_under_refit": false
+  },
+  {
+   "R0_recorded_basis": "not_down",
+   "R0_recorded_delta": {
+    "A": -0.020856,
+    "C": 0.396903,
+    "P": 0.376047
+   },
+   "R0_recorded_fraction_remaining": null,
+   "R0_recorded_p": {
+    "A": {
+     "exact": "6/7",
+     "value": 0.857143
+    },
+    "C": {
+     "exact": "6/35",
+     "value": 0.171429
+    },
+    "P": {
+     "exact": "3/35",
+     "value": 0.085714
+    }
+   },
+   "R0_recorded_verdict": "INDETERMINATE",
+   "R1_refit_basis": "not_down",
+   "R1_refit_delta": {
+    "A": -0.020856,
+    "C": 0.396903,
+    "P": 0.376047
+   },
+   "R1_refit_fraction_remaining": null,
+   "R1_refit_p": {
+    "A": {
+     "exact": "32/35",
+     "value": 0.914286
+    },
+    "C": {
+     "exact": "1/7",
+     "value": 0.142857
+    },
+    "P": {
+     "exact": "3/35",
+     "value": 0.085714
+    }
+   },
+   "R1_refit_verdict": "INDETERMINATE",
+   "R2_pooled_basis": "not_down",
+   "R2_pooled_delta": {
+    "A": -0.007502,
+    "C": 0.379216,
+    "P": 0.371714
+   },
+   "R2_pooled_fraction_remaining": null,
+   "R2_pooled_p": {
+    "A": {
+     "exact": "34/35",
+     "value": 0.971429
+    },
+    "C": {
+     "exact": "6/35",
+     "value": 0.171429
+    },
+    "P": {
+     "exact": "3/35",
+     "value": 0.085714
+    }
+   },
+   "R2_pooled_verdict": "INDETERMINATE",
+   "assignments_with_other_gene_states": 0,
+   "basis_changes_under_refit": false,
+   "contrast": "Rho P23H/WT vs wild-type littermates at P90",
+   "dataset": "GSE156533",
+   "n": {
+    "case": 4,
+    "control": 3
+   },
+   "p_changes_under_refit": {
+    "A": true,
+    "C": true,
+    "P": false
+   },
+   "reading": "main",
+   "recorded_basis": "not_down",
+   "recorded_verdict": "INDETERMINATE",
+   "threshold": {
+    "exact": "1/20",
+    "value": 0.05
+   },
+   "threshold_1_20": {
+    "R0_recorded": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R1_refit": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R2_pooled": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    }
+   },
+   "verdict_changes_under_pooled_reference": false,
+   "verdict_changes_under_refit": false
+  },
+  {
+   "R0_recorded_basis": "not_down",
+   "R0_recorded_delta": {
+    "A": -0.186468,
+    "C": 0.535635,
+    "P": 0.349167
+   },
+   "R0_recorded_fraction_remaining": null,
+   "R0_recorded_p": {
+    "A": {
+     "exact": "1/7",
+     "value": 0.142857
+    },
+    "C": {
+     "exact": "3/35",
+     "value": 0.085714
+    },
+    "P": {
+     "exact": "3/35",
+     "value": 0.085714
+    }
+   },
+   "R0_recorded_verdict": "INDETERMINATE",
+   "R1_refit_basis": "not_down",
+   "R1_refit_delta": {
+    "A": -0.186468,
+    "C": 0.535635,
+    "P": 0.349167
+   },
+   "R1_refit_fraction_remaining": null,
+   "R1_refit_p": {
+    "A": {
+     "exact": "1/7",
+     "value": 0.142857
+    },
+    "C": {
+     "exact": "3/35",
+     "value": 0.085714
+    },
+    "P": {
+     "exact": "3/35",
+     "value": 0.085714
+    }
+   },
+   "R1_refit_verdict": "INDETERMINATE",
+   "R2_pooled_basis": "not_down",
+   "R2_pooled_delta": {
+    "A": -0.176696,
+    "C": 0.520798,
+    "P": 0.344102
+   },
+   "R2_pooled_fraction_remaining": null,
+   "R2_pooled_p": {
+    "A": {
+     "exact": "1/7",
+     "value": 0.142857
+    },
+    "C": {
+     "exact": "3/35",
+     "value": 0.085714
+    },
+    "P": {
+     "exact": "3/35",
+     "value": 0.085714
+    }
+   },
+   "R2_pooled_verdict": "INDETERMINATE",
+   "assignments_with_other_gene_states": 0,
+   "basis_changes_under_refit": false,
+   "contrast": "Rho P23H/WT vs wild-type littermates at P90",
+   "dataset": "GSE156533",
+   "n": {
+    "case": 4,
+    "control": 3
+   },
+   "p_changes_under_refit": {
+    "A": false,
+    "C": false,
+    "P": false
+   },
+   "reading": "identity_only",
+   "recorded_basis": "not_down",
+   "recorded_verdict": "INDETERMINATE",
+   "threshold": {
+    "exact": "1/20",
+    "value": 0.05
+   },
+   "threshold_1_20": {
+    "R0_recorded": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R1_refit": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R2_pooled": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    }
+   },
+   "verdict_changes_under_pooled_reference": false,
+   "verdict_changes_under_refit": false
+  },
+  {
+   "R0_recorded_basis": "not_down",
+   "R0_recorded_delta": {
+    "A": 0.248724,
+    "C": 0.033423,
+    "P": 0.282147
+   },
+   "R0_recorded_fraction_remaining": null,
+   "R0_recorded_p": {
+    "A": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "C": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R0_recorded_verdict": "INDETERMINATE",
+   "R1_refit_basis": "not_down",
+   "R1_refit_delta": {
+    "A": 0.248724,
+    "C": 0.033423,
+    "P": 0.282147
+   },
+   "R1_refit_fraction_remaining": null,
+   "R1_refit_p": {
+    "A": {
+     "exact": "1/20",
+     "value": 0.05
+    },
+    "C": {
+     "exact": "19/20",
+     "value": 0.95
+    },
+    "P": {
+     "exact": "1/20",
+     "value": 0.05
+    }
+   },
+   "R1_refit_verdict": "INDETERMINATE",
+   "R2_pooled_basis": "not_down",
+   "R2_pooled_delta": {
+    "A": 0.230664,
+    "C": -0.001267,
+    "P": 0.229397
+   },
+   "R2_pooled_fraction_remaining": null,
+   "R2_pooled_p": {
+    "A": {
+     "exact": "1/10",
+     "value": 0.1
+    },
+    "C": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R2_pooled_verdict": "INDETERMINATE",
+   "assignments_with_other_gene_states": 0,
+   "basis_changes_under_refit": false,
+   "contrast": "rd10 with saline vs wild type at P28",
+   "dataset": "GSE200621",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "p_changes_under_refit": {
+    "A": true,
+    "C": true,
+    "P": true
+   },
+   "reading": "main",
+   "recorded_basis": "not_down",
+   "recorded_verdict": "INDETERMINATE",
+   "threshold": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "threshold_1_20": {
+    "R0_recorded": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R1_refit": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R2_pooled": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    }
+   },
+   "verdict_changes_under_pooled_reference": false,
+   "verdict_changes_under_refit": false
+  },
+  {
+   "R0_recorded_basis": "not_down",
+   "R0_recorded_delta": {
+    "A": 0.187715,
+    "C": 0.040044,
+    "P": 0.227759
+   },
+   "R0_recorded_fraction_remaining": null,
+   "R0_recorded_p": {
+    "A": {
+     "exact": "1/5",
+     "value": 0.2
+    },
+    "C": {
+     "exact": "4/5",
+     "value": 0.8
+    },
+    "P": {
+     "exact": "1/10",
+     "value": 0.1
+    }
+   },
+   "R0_recorded_verdict": "INDETERMINATE",
+   "R1_refit_basis": "not_down",
+   "R1_refit_delta": {
+    "A": 0.187715,
+    "C": 0.040044,
+    "P": 0.227759
+   },
+   "R1_refit_fraction_remaining": null,
+   "R1_refit_p": {
+    "A": {
+     "exact": "3/10",
+     "value": 0.3
+    },
+    "C": {
+     "exact": "17/20",
+     "value": 0.85
+    },
+    "P": {
+     "exact": "1/20",
+     "value": 0.05
+    }
+   },
+   "R1_refit_verdict": "INDETERMINATE",
+   "R2_pooled_basis": "not_down",
+   "R2_pooled_delta": {
+    "A": 0.198651,
+    "C": -0.018861,
+    "P": 0.17979
+   },
+   "R2_pooled_fraction_remaining": null,
+   "R2_pooled_p": {
+    "A": {
+     "exact": "3/10",
+     "value": 0.3
+    },
+    "C": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "P": {
+     "exact": "1/5",
+     "value": 0.2
+    }
+   },
+   "R2_pooled_verdict": "INDETERMINATE",
+   "assignments_with_other_gene_states": 0,
+   "basis_changes_under_refit": false,
+   "contrast": "rd10 with saline vs wild type at P28",
+   "dataset": "GSE200621",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "p_changes_under_refit": {
+    "A": true,
+    "C": true,
+    "P": true
+   },
+   "reading": "identity_only",
+   "recorded_basis": "not_down",
+   "recorded_verdict": "INDETERMINATE",
+   "threshold": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "threshold_1_20": {
+    "R0_recorded": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R1_refit": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    },
+    "R2_pooled": {
+     "basis": "not_down",
+     "verdict": "INDETERMINATE"
+    }
+   },
+   "verdict_changes_under_pooled_reference": false,
+   "verdict_changes_under_refit": false
+  },
+  {
+   "R0_recorded_basis": "explained",
+   "R0_recorded_delta": {
+    "A": -0.16017,
+    "C": -1.701485,
+    "P": -1.861655
+   },
+   "R0_recorded_fraction_remaining": 0.086036,
+   "R0_recorded_p": {
+    "A": {
+     "exact": "6/35",
+     "value": 0.171429
+    },
+    "C": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "P": {
+     "exact": "1/35",
+     "value": 0.028571
+    }
+   },
+   "R0_recorded_verdict": "ARTIFACT",
+   "R1_refit_basis": "explained",
+   "R1_refit_delta": {
+    "A": -0.16017,
+    "C": -1.701485,
+    "P": -1.861655
+   },
+   "R1_refit_fraction_remaining": 0.086036,
+   "R1_refit_p": {
+    "A": {
+     "exact": "1/7",
+     "value": 0.142857
+    },
+    "C": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "P": {
+     "exact": "1/35",
+     "value": 0.028571
+    }
+   },
+   "R1_refit_verdict": "ARTIFACT",
+   "R2_pooled_basis": "explained",
+   "R2_pooled_delta": {
+    "A": -0.051635,
+    "C": -1.965849,
+    "P": -2.017484
+   },
+   "R2_pooled_fraction_remaining": 0.025594,
+   "R2_pooled_p": {
+    "A": {
+     "exact": "23/35",
+     "value": 0.657143
+    },
+    "C": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "P": {
+     "exact": "1/35",
+     "value": 0.028571
+    }
+   },
+   "R2_pooled_verdict": "ARTIFACT",
+   "assignments_with_other_gene_states": 0,
+   "basis_changes_under_refit": false,
+   "contrast": "Rpe65-/- vs wild type at P64, base diet",
+   "dataset": "GSE238216",
+   "n": {
+    "case": 4,
+    "control": 4
+   },
+   "p_changes_under_refit": {
+    "A": true,
+    "C": false,
+    "P": false
+   },
+   "reading": "main",
+   "recorded_basis": "explained",
+   "recorded_verdict": "ARTIFACT",
+   "threshold": {
+    "exact": "1/20",
+    "value": 0.05
+   },
+   "threshold_1_20": {
+    "R0_recorded": {
+     "basis": "explained",
+     "verdict": "ARTIFACT"
+    },
+    "R1_refit": {
+     "basis": "explained",
+     "verdict": "ARTIFACT"
+    },
+    "R2_pooled": {
+     "basis": "explained",
+     "verdict": "ARTIFACT"
+    }
+   },
+   "verdict_changes_under_pooled_reference": false,
+   "verdict_changes_under_refit": false
+  },
+  {
+   "R0_recorded_basis": "partial",
+   "R0_recorded_delta": {
+    "A": -1.000758,
+    "C": -1.042561,
+    "P": -2.043319
+   },
+   "R0_recorded_fraction_remaining": 0.489771,
+   "R0_recorded_p": {
+    "A": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "C": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "P": {
+     "exact": "1/35",
+     "value": 0.028571
+    }
+   },
+   "R0_recorded_verdict": "INDETERMINATE",
+   "R1_refit_basis": "partial",
+   "R1_refit_delta": {
+    "A": -1.000758,
+    "C": -1.042561,
+    "P": -2.043319
+   },
+   "R1_refit_fraction_remaining": 0.489771,
+   "R1_refit_p": {
+    "A": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "C": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "P": {
+     "exact": "1/35",
+     "value": 0.028571
+    }
+   },
+   "R1_refit_verdict": "INDETERMINATE",
+   "R2_pooled_basis": "partial",
+   "R2_pooled_delta": {
+    "A": -0.957106,
+    "C": -1.244796,
+    "P": -2.201901
+   },
+   "R2_pooled_fraction_remaining": 0.434672,
+   "R2_pooled_p": {
+    "A": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "C": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "P": {
+     "exact": "1/35",
+     "value": 0.028571
+    }
+   },
+   "R2_pooled_verdict": "INDETERMINATE",
+   "assignments_with_other_gene_states": 0,
+   "basis_changes_under_refit": false,
+   "contrast": "Rpe65-/- vs wild type at P64, base diet",
+   "dataset": "GSE238216",
+   "n": {
+    "case": 4,
+    "control": 4
+   },
+   "p_changes_under_refit": {
+    "A": false,
+    "C": false,
+    "P": false
+   },
+   "reading": "identity_only",
+   "recorded_basis": "partial",
+   "recorded_verdict": "INDETERMINATE",
+   "threshold": {
+    "exact": "1/20",
+    "value": 0.05
+   },
+   "threshold_1_20": {
+    "R0_recorded": {
+     "basis": "partial",
+     "verdict": "INDETERMINATE"
+    },
+    "R1_refit": {
+     "basis": "partial",
+     "verdict": "INDETERMINATE"
+    },
+    "R2_pooled": {
+     "basis": "partial",
+     "verdict": "INDETERMINATE"
+    }
+   },
+   "verdict_changes_under_pooled_reference": false,
+   "verdict_changes_under_refit": false
+  }
+ ],
+ "grade": "F2, exploratory correction",
+ "id": "C6-REFIT/1",
+ "part": "A",
+ "reading": "R1 is the exact permutation test of the registered procedure. R0 is what the record computed. The recorded verdicts stay as recorded; a difference is a correction under this identifier.",
+ "summary": {
+  "identity_only": {
+   "R0_recorded": {
+    "ARTIFACT": 1,
+    "INDETERMINATE": 6,
+    "SURVIVES": 0
+   },
+   "R1_refit": {
+    "ARTIFACT": 1,
+    "INDETERMINATE": 6,
+    "SURVIVES": 0
+   },
+   "R2_pooled": {
+    "ARTIFACT": 1,
+    "INDETERMINATE": 6,
+    "SURVIVES": 0
+   },
+   "recorded": {
+    "ARTIFACT": 1,
+    "INDETERMINATE": 6,
+    "SURVIVES": 0
+   },
+   "threshold_1_20": {
+    "R0_recorded": {
+     "ARTIFACT": 0,
+     "INDETERMINATE": 7,
+     "SURVIVES": 0
+    },
+    "R1_refit": {
+     "ARTIFACT": 0,
+     "INDETERMINATE": 7,
+     "SURVIVES": 0
+    },
+    "R2_pooled": {
+     "ARTIFACT": 0,
+     "INDETERMINATE": 7,
+     "SURVIVES": 0
+    }
+   }
+  },
+  "main": {
+   "R0_recorded": {
+    "ARTIFACT": 4,
+    "INDETERMINATE": 3,
+    "SURVIVES": 0
+   },
+   "R1_refit": {
+    "ARTIFACT": 4,
+    "INDETERMINATE": 3,
+    "SURVIVES": 0
+   },
+   "R2_pooled": {
+    "ARTIFACT": 4,
+    "INDETERMINATE": 3,
+    "SURVIVES": 0
+   },
+   "recorded": {
+    "ARTIFACT": 4,
+    "INDETERMINATE": 3,
+    "SURVIVES": 0
+   },
+   "threshold_1_20": {
+    "R0_recorded": {
+     "ARTIFACT": 1,
+     "INDETERMINATE": 6,
+     "SURVIVES": 0
+    },
+    "R1_refit": {
+     "ARTIFACT": 1,
+     "INDETERMINATE": 6,
+     "SURVIVES": 0
+    },
+    "R2_pooled": {
+     "ARTIFACT": 1,
+     "INDETERMINATE": 6,
+     "SURVIVES": 0
+    }
+   }
+  }
+ },
+ "target": "C5-ARTIFACT/1"
+}

@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "cause": "All in GSE3249. The audit took the largest value over the listed probe sets (5.05) and read the array as log2; the record took it over every row (116.39) and read it as linear, as its own note says. The plan text allows both readings. The audit now follows the record's reading and keeps the other as a sensitivity in C6-REFIT/1.",
+   "mismatches": 74,
+   "run": 1
+  },
+  {
+   "mismatches": "see tally",
+   "run": 2
+  }
+ ],
+ "format_notes": {
+  "GSE3249": {
+   "both_rules_agree": false,
+   "largest_of_all_rows": 116.38994,
+   "largest_of_listed_probe_sets": 5.048644,
+   "read_as_log2": false,
+   "scale_rule": "all_rows"
+  }
+ },
+ "grade": "F2 (of the record checked)",
+ "held": [
+  {
+   "dataset": "GSE281959",
+   "held": true,
+   "read": "nothing: held for the owner, refused by custody"
+  }
+ ],
+ "id": "C6-AUDIT/1",
+ "knew_the_results": true,
+ "level": "A",
+ "name": "internal computational check, not an independent review",
+ "rows": [],
+ "rows_compared": 344,
+ "tally": {
+  "INDETERMINATE_BY_ROUNDING": 0,
+  "MATCH": 344,
+  "MATCH_WITHIN_ROUNDING": 0,
+  "MISMATCH": 0,
+  "NOT_RECOMPUTED": 0
+ },
+ "target": "C5-ARTIFACT/1"
+}

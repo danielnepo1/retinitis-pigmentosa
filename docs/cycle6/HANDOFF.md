@@ -1,0 +1,66 @@
+# Handoff checkpoint of Cycle 6
+
+Written so that the work can continue if a session ends. Updated at every block.
+
+## Revisions
+
+- Base: main `e32ead1dfcc3a9ce2dbb59551c2a397111240dea` (merge of pull request 24; head of that pull request `d594c053`).
+- Branch of Cycle 6: `claude/cycle6-audit-1798785207`, one draft pull request.
+- Not touched: pull requests 16, 17, 21 and 25.
+
+## Decisions that are fixed
+
+- Frozen plans, results and modules of earlier cycles are not edited. `manifests/cycle5/cycle5.sha256` and the four other
+  inventories of Cycle 5 pin them. Corrections live in `retina_cycle6` under their own identifiers.
+- `docs/cycle5/README.md` was edited in place, at the owner's request, on the two gate lines RC5-7 and RC5-8 only.
+- Inputs are fetched only through `retina_cycle6.custody`, into a folder outside the repository, and only when pinned.
+- Every analysis of this cycle on exposed data is F2 exploratory. No novelty is claimed without a recorded search.
+- The audit is an internal computational check. An independent review is pending.
+
+## Done (block 1, front 6A)
+
+| Item | Evidence |
+|---|---|
+| Baseline on main | `BASELINE.md` |
+| Exposure register and reserve guard | `manifests/cycle6/exposure_register.json`, `tests/cycle6/test_custody.py` |
+| Audit of C5-SORTED/1, C5-ARTIFACT/1, D01, D03-E4, C5-WITHIN/1, P23H design, Mueller report | `AUDIT.md`, `manifests/cycle6/results/audit_table.csv` |
+| Influence analysis of the sorted-cone result | `SORTED_CONES_REVIEW.md` |
+| Eleven review comments of pull request 24 | `REVIEW_PR24.md`, `manifests/cycle6/review_pr24.json` |
+
+## Open
+
+In the owner's order of priority:
+
+1. Front 6B: C6-PANEL/1 (readings A, B, C of the bulk panel), O01 `signature_candidates.csv`, O02 `compensation_evidence.csv`.
+   Note for O02: the rise of Pde6c in sorted rd1 cones lies within the difference between two wild-type groups.
+2. O10: novelty matrix from recorded searches (NCBI E-utilities, Europe PMC), five article sheets.
+3. Front 6D and 6E: O04 bias benchmark, O06 mechanism profiles, O07 identifiability, O08 public reference coverage,
+   O09 priorities, ten strategic paths, access gaps.
+4. Front 6C: atlas of the 87 claims of C5-MEASURES, O03 temporal edges, O05 recovery windows.
+5. Command line (`inventory`, `panels`, `atlas`, `simulate`, `prioritize`, `report`, `run`), `cycle6_products.json`, the local
+   Cone State Explorer, the INTERNAL DRAFT manuscript, the remaining pages, tests T01 to T27, the final report.
+
+## Errors and deviations on record
+
+- CPython 3.12.3 was used; the reference is 3.12.14.
+- `retina_origins verify` fails on main in this environment (`ValueError: Diverging Replay`); not investigated, not masked.
+- Three failed runs of the audit code, each kept in the `attempts` field of its result.
+- C6-REFIT/1 part B is long (about 45 seconds per cohort, 160 cohorts). Its result file says how many cohorts are in.
+
+## How to resume
+
+```sh
+export PYTHONDONTWRITEBYTECODE=1 RETINA_HOME="$(mktemp -d)" RETINA_C6_WORK="$(mktemp -d)"
+python -m retina_cycle6 fetch "$RETINA_HOME/inputs"
+python -m retina_cycle6 audit --inputs "$RETINA_HOME/inputs" \
+  --matrix "$RETINA_HOME/inputs/GSE183206/GSE183206_aggr_filtered_counts_matrix.h5"
+python -m retina_cycle6.states_refit 4        # part B of the refit; finished cohorts are reused
+python -m retina_cycle6 inventory && python -m retina_cycle6 verify
+```
+
+## Data that must not be opened
+
+GSE281959 (alias PRJNA1186154); PRJNA1565336 (aliases GSE355465, SRP758127); the private files of PRJNA707351; the cohorts
+left unopened for the selection of M1 (PRJNA1192307, PRJNA294311, PRJNA605144, PRJNA605145, PRJNA639510); the leads
+E-MTAB-16122 and E-MTAB-12183; the sealed material of CONE-M1/1; the sealed seed of C5-STRESS/1; the reserve cohort of
+C4-G6-v1. `retina_cycle6.custody.check` refuses each of these identifiers on every route. No individual human record is used.
