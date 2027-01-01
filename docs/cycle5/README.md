@@ -4,13 +4,18 @@ The owner closed this cycle on 2026-12-31 before its campaigns were finished. Th
 what exists, what was run and what was not done. It does not replace the deliverables it lists
 as missing.
 
-**Grade.** Everything computed by `retina_cycle5` is F1: exact arithmetic or seeded simulation,
-`clinical_n = 0`. The cohort table reads public metadata only. No count, matrix or outcome of any
-cohort was opened in this cycle. G4, G6 and D02 stay blocked and D03 stays F2.
+**Grade.** The controls, the tests and the battery of `retina_cycle5` are F1: exact arithmetic or
+seeded simulation, `clinical_n = 0`. The cohort table reads public metadata only, and no count,
+matrix or outcome was opened for it. Two readings added after the close are F2, exploratory, on
+public tables collected by others: `C5-WITHIN/1` and `C5-ARTIFACT/1` (section 5). No reserved or
+private cohort was opened. G4, G6 and D02 stay blocked and D03 stays F2.
 
 **Not a discovery.** Nothing on this page is a biological finding. It gives no evidence for or
 against a reversible state of cone dysfunction. The simulated results describe how methods behave
-on libraries whose truth is known. They say nothing new about a retina.
+on libraries whose truth is known. They say nothing new about a retina. The two readings of
+public data are retrospective. One was infeasible. The other found no fall of cone
+phototransduction transcripts beyond the fall of cone markers, which for the Rpe65-/- arrays is
+what their authors wrote in 2006.
 
 ## What is in the tree
 
@@ -28,7 +33,8 @@ on libraries whose truth is known. They say nothing new about a retina.
 | `retina_cycle5/measures.py` | Checks and renders the table of published cone measures | Method |
 | `manifests/cycle5/measures/`, `docs/cycle5/CONE_MEASURES.md` | 87 statements about cones from seven open-access papers, with their own hash inventory | Published statements |
 | `retina_cycle5/within_cone.py`, `manifests/cycle5/within_cone/`, `docs/cycle5/WITHIN_CONE.md` | One fixed reading of the public matrix GSE183206: plan, result and page | F2, exploratory |
-| `tests/cycle5/` | 231 tests | — |
+| `retina_cycle5/artifact_screen.py`, `artifact.py`, `artifact_page.py`, `manifests/cycle5/artifact/`, `docs/cycle5/ARTIFACT.md` | `C5-ARTIFACT/1`: screen of public bulk series, plan and marker reference fixed before the run, result, notes and page | F2, exploratory |
+| `tests/cycle5/` | 330 tests | — |
 
 ## Gates
 
@@ -37,11 +43,11 @@ on libraries whose truth is known. They say nothing new about a retina.
 | RC5-0 Inventory reconciled | INDETERMINATE | Section 6 below | No separate inventory document. The baseline replay predates the last two commits of `main`. |
 | RC5-1 P23H receipt audited, or the block documented | BLOCKED | Section 2. No execution receipt of the P23H analysis exists in any ref of this repository. Private inputs were not accessed. | Receipt checks, input hashes in the authorized environment, the recount in the eligible subset |
 | RC5-2 PR #21 method under separate adversarial tests | INDETERMINATE | Section 4 and `STRESS_DEVELOPMENT.md`: two development seeds, 16 scenarios, 5 replicates each | The sealed run. Prediction HB3 failed on both development seeds. |
-| RC5-3 Cohorts by metadata, reserve not spent | PASS, with limits | Section 3. 141 rows, 0 eligible, 0 outcomes opened, one project held for the owner | The registered search of PR #21 was not run. Four leads are unread. |
+| RC5-3 Cohorts by metadata, reserve not spent | PASS, with limits | Section 3. 141 rows, 0 eligible, 0 outcomes opened by that screen, one project held for the owner. `C5-ARTIFACT/1` (section 5) later read the processed bulk tables of four rows classed INELIGIBLE, none with a reserve mark | The registered search of PR #21 was not run. Four leads are unread. |
 | RC5-4 RNA, structure, abundance and function kept apart | INDETERMINATE | Section 5 and `CONE_MEASURES.md`: 87 rows from seven open-access papers, each quote checked on its line of the PMC text | The linkage graph. Sources beyond these seven. One paper is blocked. Gap G1 narrowed by one cross-study step and stays open: no animal has both measures. |
 | RC5-5 Reversibility hypotheses with falsifiers | FAIL, not delivered | — | The whole document |
 | RC5-6 Visualization validated, if implemented | Not applicable | Not implemented | — |
-| RC5-7 Existing tests, new tests and hashes | INDETERMINATE | 231 new tests pass. `manifests/cycle5/cycle5.sha256` verifies. On this tree, `python3 -m retina_english verify` returns PASS and `.claude/tools/retina_claims.py` matches 59 of 59 claims. | Replay of the other existing suites, and of all of them in the reference container |
+| RC5-7 Existing tests, new tests and hashes | INDETERMINATE | 330 tests of `tests/cycle5` pass. `manifests/cycle5/cycle5.sha256` verifies. On this tree, `python3 -m retina_english verify` returns PASS and `.claude/tools/retina_claims.py` matches 59 of 59 claims. | Replay of the other existing suites, and of all of them in the reference container |
 | RC5-8 Independent audit and final report | FAIL, not delivered | — | Independent reimplementation, reviewers, final report |
 
 ## 1. The mandatory control: a mixture that looks like a selective deficit
@@ -253,6 +259,59 @@ identity strata and a part due to their mix. The other two records are a paper a
 table of measures (PMID 34799683) and one that was not read (PMID 11095744). Two queries cannot
 show that nobody did it, and this analysis produced no such split either.
 
+### Does the fall of cone transcripts in bulk retina outlast the fall of cone markers? (`C5-ARTIFACT/1`, exploratory F2)
+
+The stress record shows that a change of cone fraction alone passes `g6` in 8 of 10 development
+runs and `m1` in 10 of 10 (`STRESS_DEVELOPMENT.md`, scenario `S02_latent_mixture`). This study
+asks whether that matters in published tables of whole retina. The numbers are in
+[`ARTIFACT.md`](ARTIFACT.md).
+
+- **Screen** (`6139e25`). 213 records were screened through the BioProject catalogue: 5 eligible,
+  207 excluded with a reason each, and GSE281959 held for the owner. GEO's own search and
+  ArrayExpress were refused by the session proxy, which
+  [`screen.json`](../../manifests/cycle5/artifact/screen.json) records as a block. The ten
+  accessions with a reserve mark were excluded unopened.
+- **Pre-registration** (`42b3fe8`). The plan, the marker reference, the code and its tests were
+  committed before any outcome was read, and they are byte for byte the same today
+  (`manifests/cycle5/artifact/artifact.sha256`, first eight lines). The reference comes from the
+  two wild-type animals of GSE183206 (301 cone cells). For each sample the cone phototransduction
+  index P is divided by the index C of the owner's cone markers (Arr3, Rxrg, Gnat2, Pde6h), both
+  relative to the control mean: A = P − C in log2. The tests are exact permutation tests with the
+  sample as the unit, and the verdict rule was fixed: ARTIFACT, SURVIVES or INDETERMINATE.
+- **Result.** Seven contrasts in five series: 4 ARTIFACT, 0 SURVIVES, 3 INDETERMINATE. There was
+  no deviation from the plan, and a second run reproduced `result.json` byte for byte.
+
+| Series | Model and age | Samples, model and control | Verdict by the fixed rule |
+|---|---|---|---|
+| GSE3249 (array) | Rpe65-/- at 2, 4 and 6 months | 3 and 3 at each age | ARTIFACT at all three ages |
+| GSE238216 | Rpe65-/- at P64 | 4 and 4 | ARTIFACT, not stable when one marker is left out |
+| GSE94534 | rd10 at P30 | 3 and 3 | INDETERMINATE, `not_down` |
+| GSE200621 | rd10 with saline at P28 | 3 and 3 | INDETERMINATE, `not_down` |
+| GSE156533 | Rho P23H/WT at P90 | 4 and 3 | INDETERMINATE, `not_down` |
+| GSE281959 | Rho P23H/+ at 3 and 6 months | not read | HELD for the owner |
+
+What the result says and what it does not say:
+
+- In Rpe65-/- retina the cone phototransduction transcripts fall, and the cone markers fall by
+  about as much. The fall does not outlast the markers. For GSE3249 this agrees with the paper
+  of the series, which reads the fall as an early loss of cones (PMID 17012256).
+- The verdict does not count cones. Three of the four markers are genes of the cone cascade, and
+  bulk tissue cannot tell fewer cones from cones whose whole cone programme is lower. With Arr3
+  and Rxrg alone as markers, three of the four contrasts keep a separated residual of less than
+  half of the fall (INDETERMINATE, `partial`). With Rxrg left out the residual has the opposite
+  sign.
+- In rd10 and in P23H the cone outcome is not lower per million than in controls: the loss of
+  rods raises the share of every transcript that remains. There the rule stops at `not_down`,
+  and the adjusted index has no consistent sign (the two rd10 series disagree).
+- No contrast supports a fall inside surviving cones, and none excludes it. D02 stays BLOCKED.
+
+Novelty. Adjusting cone transcripts for the loss of cones was reported before (PMID 32842706,
+with a cone reporter in Rho-/- mice), and so was the reading of the Rpe65-/- arrays as a loss of
+cones (PMID 17012256). Whether this form across several public series was published is unknown.
+According to PubMed, three searches returned 43 records, 40 of them distinct. Titles and parts
+of the abstracts were read, and no full text. The queries and the closest records, with their
+DOIs, are in [`ARTIFACT.md`](ARTIFACT.md). No claim of novelty is made.
+
 ## 6. Inventory at close
 
 - Branch `claude/admiring-davinci-cptgct`, on `main` at `730716b9b718291b3ce838ece1e13016a5fb07c9`.
@@ -278,12 +337,16 @@ show that nobody did it, and this analysis produced no such split either.
 - The replay of the existing suites in the reference container after this change.
 - A command-line entry point for `retina_cycle5`.
 - The full text of Sakami et al. 2011 (PMID 21224384) was not obtained.
+- For `C5-ARTIFACT/1`: the held series GSE281959, a second reader for the screen, cone counts
+  from the animals that gave the RNA, and any other scale for the three tables where the cone
+  outcome was not down. The last would be a new question and needs its own plan first.
 
 ## 8. Reproduce
 
 ```sh
 export PYTHONDONTWRITEBYTECODE=1
 sha256sum -c manifests/cycle5/cycle5.sha256 manifests/cycle5/measures/measures.sha256
+sha256sum -c manifests/cycle5/within_cone/within_cone.sha256 manifests/cycle5/artifact/artifact.sha256
 python3 -m unittest discover -s tests/cycle5
 python3 -c "from retina_cycle5 import controls; print(controls.mixture_control())"
 python3 -c "from retina_cycle5 import eligibility; print(eligibility.build()[1]['counts'])"
@@ -300,6 +363,14 @@ from retina_cycle5 import battery
 out = Path('/tmp/c5-dev-11')
 battery.write_specification(out, 11)
 battery.run(out, m1_root='PATH/TO/PR21', workers=4)"
+```
+
+`C5-ARTIFACT/1` reads public tables that are not in the tree. Their URLs, sizes and sha256 are
+in `manifests/cycle5/artifact/plan.json`. With each table at `FOLDER/<series>/<file name>`:
+
+```sh
+python3 -m retina_cycle5.artifact FOLDER      # checks the pins, rewrites result.json
+python3 -m retina_cycle5.artifact_page        # writes docs/cycle5/ARTIFACT.md with the notes
 ```
 
 ## Resumo em português (pt-BR)
@@ -328,3 +399,17 @@ um animal selvagem. A separação entre mudança dentro dos cones e mudança de 
 estimada, e a hipótese não foi apoiada nem contrariada. Não foram entregues o grafo
 de ligação, as hipóteses de reversibilidade, o explorador e a auditoria independente. G4, G6 e
 D02 seguem bloqueados e D03 segue F2.
+
+Na janela seguinte entrou o estudo `C5-ARTIFACT/1` (F2 exploratório, com plano, referência,
+código e testes gravados antes de abrir qualquer desfecho). A triagem leu 213 registros públicos:
+5 séries de retina inteira elegíveis, 207 excluídas com motivo e 1 retida para o dono
+(GSE281959). Em Rpe65-/- (duas séries, quatro contrastes) os transcritos de fototransdução de
+cone caem e os marcadores de cone caem na mesma medida: veredito `ARTIFACT` (artefato) nos
+quatro, em acordo com o que os autores da série GSE3249 já haviam escrito em 2006 (perda precoce
+de cones). Em rd10 e em P23H os transcritos de cone não estão mais baixos por milhão, porque a
+perda de bastonetes aumenta a fração de tudo o que resta: veredito `INDETERMINATE`
+(indeterminado) nos três. Nenhum contraste sustenta uma queda dentro dos cones sobreviventes, e
+nenhum a exclui. Tecido inteiro não distingue menos cones de cones com menos transcritos, e três
+dos quatro marcadores são genes da própria cascata do cone. Nada disso é achado novo: o ajuste e
+a leitura dos arrays Rpe65-/- já estavam publicados, e a novidade desta forma entre séries é
+desconhecida. D02 segue bloqueado.

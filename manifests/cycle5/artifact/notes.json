@@ -1,0 +1,111 @@
+{
+ "id": "C5-ARTIFACT/1",
+ "written": "2027-01-01",
+ "status": "Written after the run at commit 42b3fe8. Not part of the pre-registration. Numbers quoted under reading are copied from result.json and a test compares them with the page.",
+ "deviations": [],
+ "after_the_run": [
+  {
+   "about": "Scale of GSE3249",
+   "text": "The series record gives the processing as \"CGOS Acquisition, RMA normalization\". The values of the pinned series matrix are not log2 intensities. Over 45,101 probe sets and 18 samples the minimum is 0.01, the median 0.832 and the maximum 116.39. The median of a probe set over the 18 samples is 1 to within 0.000001 for 24,504 probe sets and is never above 1.0000002. No value is below 0.01 and 1,482 values equal 0.01. That is the shape of a scaling per probe set with a floor, which the record does not describe. The format rule of the plan (log2 when the maximum is at most 32, else linear) read the values as linear, as written before they were seen. Each index divides a gene by its own control mean, so for a gene with one probe set a scale per probe set cancels. For a gene with several probe sets the plan takes their plain mean, which after such a scaling weighs each probe set equally. No value of a probe set used sits at the floor. The probe sets of one gene agree in sign for Arr3, Pde6h and Opn1sw at all three ages. The two probe sets of Slc24a2 disagree in sign at 4 and 6 months, and one of them (1453885_at) is weak. Nothing was changed after seeing this."
+  },
+  {
+   "about": "Paper of GSE3249",
+   "text": "The plan and the series matrix name PubMed record 17012256 as the publication of the series. The third novelty search returned the same record, so the authors' own reading of these arrays is quoted under Novelty."
+  },
+  {
+   "about": "Cohort table of this cycle",
+   "text": "Four of the five series read here are rows of manifests/cycle5/COHORT_ELIGIBILITY.csv under their BioProject numbers (PRJNA371448, PRJNA658272, PRJNA825553, PRJNA998380), and GSE238216 is also an alias of its row GSE238218. That table classes all of them INELIGIBLE and none carries a reserve mark. Its column outcomes_opened says no for them, which was true when the table was written. Their processed bulk tables have now been read. The table is a frozen record and was not edited."
+  },
+  {
+   "about": "Custody",
+   "text": "The plan, the reference, the analysis module and its tests are byte for byte as committed in 42b3fe8: the first eight lines of manifests/cycle5/artifact/artifact.sha256 did not change. The overview and this section are written by a separate module added after the run, retina_cycle5/artifact_page.py, which computes no index and no verdict. A second run of the analysis on the pinned tables gave result.json byte for byte (sha256 26a278a01f312d92f1b94725260100cc3f569a4fd1f4544f9a263fde454dfe4e)."
+  }
+ ],
+ "reading": [
+  "Rpe65-/- (GSE3249 at 2, 4 and 6 months; GSE238216 at P64). The cone outcome fell, and the four cone markers fell by about as much: Δ A lies between -0.160 and +0.173 where Δ P lies between -0.973 and -1.862, and A is not separated in any of the four. The rule gives ARTIFACT in all four contrasts. For these tables the answer to the question of the study is no: the fall of cone phototransduction transcripts does not outlast the fall of the cone markers.",
+  "What ARTIFACT does not say. Arr3, Gnat2 and Pde6h are themselves genes of the cone cascade. A table of whole retina cannot tell fewer cones from the same cones with their whole cone programme turned down. The verdict says that the outcome set adds no fall beyond the markers. It does not count cones.",
+  "The sign of the residual depends on Rxrg. Rxrg moved far less than the other three markers in all four contrasts (Overview). With Rxrg left out, A is positive and separated in all four: the outcome fell less than Arr3, Gnat2 and Pde6h. With the two identity markers alone (Arr3, Rxrg), A is negative in all four and separated in three, which the rule calls INDETERMINATE, partial. Whether Rxrg counts cones in whole retina is not settled here: the reference holds 85 Rxrg counts, 71 of them in cones, and no series has cone counts from the same animals.",
+  "GSE238216 is the weakest of the four. It is the one contrast that is not stable when one marker is left out (without Arr3 or without Pde6h it becomes INDETERMINATE, partial), and its NNLS residual is negative and separated while A is not.",
+  "rd10 (GSE94534 at P30, GSE200621 at P28) and Rho P23H/WT (GSE156533 at P90). The cone outcome was not lower per million than in controls, so the rule stops at INDETERMINATE, not_down. Rod markers fell in all three and the cone markers rose against them (rod controls in the per-contrast tables). This is the effect the plan lists among its limits: scaling by the column total raises every surviving gene when rods die. In these tables the loss of rods therefore works against a fall of cone transcripts per million. The stress record had a change of cone fraction imitating one.",
+  "The markers did not move together where rods are lost. In GSE94534 Arr3 rose by +1.636 and Gnat2 by +0.143. The marker index is then an average of genes that disagree, and it is no clean count of cones in these tables either.",
+  "No consistent residual where the outcome was not down. The rule does not grade A there. For the record, with four markers the two rd10 series give Δ A of opposite sign (-0.248 and +0.249) and the P23H series gives -0.021. The groups of GSE200621 also differ by an intravitreal injection.",
+  "No contrast is SURVIVES. Nothing here supports a fall of cone phototransduction transcripts inside surviving cones, and nothing here excludes one. D02 stays BLOCKED, G4 and G6 stay as they were, D03 stays F2."
+ ],
+ "novelty": {
+  "labels": [
+   {
+    "label": "reported before",
+    "claim": "Adjusting cone transcripts for the loss of cones. Hassall 2020 normalised PCR to a cone reporter in Rho-/- mice for that purpose."
+   },
+   {
+    "label": "reported before",
+    "claim": "Reading the fall of cone phototransduction genes in Rpe65-/- whole retina as a loss of cones. The paper of GSE3249 says so (Cottet 2006), and Znoiko 2005 reports the fall together with cone loss."
+   },
+   {
+    "label": "unknown",
+    "claim": "A per-animal ratio of cone outcome genes to cone markers, with exact permutation tests, across public whole-retina tables of several models. None of the 40 records read does this."
+   }
+  ],
+  "why": "Three searches cannot show that something was never published, so the third label is unknown and not new. No claim of novelty is made for any part of this study.",
+  "searches": [
+   {
+    "query": "retina AND (deconvolution OR \"cell type composition\" OR \"cellular composition\" OR \"cell composition\") AND (degeneration OR \"retinitis pigmentosa\") AND (bulk OR microarray OR \"RNA-seq\" OR transcriptome)",
+    "matched": 11,
+    "returned": 11
+   },
+   {
+    "query": "cone AND (opsin OR phototransduction) AND (mRNA OR transcript OR expression) AND (\"cone number\" OR \"cone loss\" OR \"cone density\" OR \"number of cones\") AND (normalized OR \"per cone\" OR adjusted) AND (Rpe65 OR rd10 OR rd1 OR P23H OR \"retinitis pigmentosa\")",
+    "matched": 27,
+    "returned": 20
+   },
+   {
+    "query": "Rpe65 AND cone AND (opsin OR phototransduction) AND (mRNA OR transcript OR \"gene expression\") AND (downregulation OR \"down-regulation\" OR decreased OR reduced)",
+    "matched": 12,
+    "returned": 12
+   }
+  ],
+  "records": "According to PubMed: 43 records returned, 40 unique (three appear in two searches). The second search matched 27 and returned 20, so seven matched records were not seen, and PubMed reported that it could not search two of its phrases as written (\"number of cones\", \"per cone\"). Read for each of the 40: the title, the opening of the abstract, and the first abstract sentences (up to five) that match a list of terms about normalisation, cone number, composition and transcripts. Twelve abstracts were read whole. No full text was read. The 11 records of the first search are about macular degeneration and choroidal neovascularisation (6), a deconvolution method (2), glaucoma, myopia and FGF21 deficiency (1 each). None adjusts cone transcripts in a model of retinitis pigmentosa. The closest records:",
+  "closest": [
+   {
+    "pmid": "32842706",
+    "doi": "10.3390/ijms21176055",
+    "citation": "Hassall et al., Int J Mol Sci 2020",
+    "says": "Rho-/- mouse. \"To account for gene expression changes attributed to loss of cone photoreceptor cells, we normalized PCR in the remaining number of cones to a cone cell reporter (OPN1-GFP).\" A fall of Crx \"preceded a significant downregulation in cone opsin transcripts that coincided with declining cone function\". One model, PCR, a reporter in place of marker transcripts."
+   },
+   {
+    "pmid": "17012256",
+    "doi": "10.1096/fj.06-6211com",
+    "citation": "Cottet et al., FASEB J 2006",
+    "says": "The paper of GSE3249: arrays of Rpe65-/- retina at 2, 4 and 6 months. \"Cone-specific phototransduction genes are strongly decreased, reflecting early loss of cones.\" The ARTIFACT verdict on these arrays agrees with the authors' reading."
+   },
+   {
+    "pmid": "15790918",
+    "doi": "10.1167/iovs.04-0653",
+    "citation": "Znoiko et al., Invest Ophthalmol Vis Sci 2005",
+    "says": "Rpe65-/- mouse. Cone opsin and cone transducin alpha mRNA decreased while rhodopsin mRNA did not, with \"significant cone loss in both the central and ventral retina between 2 and 3 weeks of age\". In the authors' words, \"the expression of cone-specific genes is downregulated and is accompanied by cone degeneration at early ages\"."
+   },
+   {
+    "pmid": "18400900",
+    "doi": "10.1523/JNEUROSCI.0317-08.2008",
+    "citation": "Zhang et al., J Neurosci 2008; a correction was published in J Neurosci 2008;28(45):11741",
+    "says": "Lrat-/- and Rpe65-/- retina at postnatal day 15, before the onset of ventral and central cone degeneration. Protein of cone transducin alpha and of cone PDE6 alpha-prime was reduced, \"whereas their transcript levels were unchanged, suggesting posttranslational degradation\"."
+   },
+   {
+    "pmid": "20398652",
+    "doi": "10.1016/j.exer.2010.03.020",
+    "citation": "Sato et al., Exp Eye Res 2010",
+    "says": "Rpe65-/- mouse. \"expression of M-opsin mRNA in Rpe65(-/-) mice did not differ significantly from that in wild-type mice at 3 and 5 weeks\", while M-opsin protein was not observed. A report of no fall of one cone transcript in this model at those ages."
+   }
+  ]
+ },
+ "not_checked": [
+  "Cone counts. No series in the screen has cone counts from the animals that gave the RNA, so no marker was tested as a count of cones.",
+  "GSE281959. It is held in the plan and was not read.",
+  "Another scale for the three not_down tables, for example cone transcripts per transcript of cells other than rods. That question was not pre-registered and was not opened.",
+  "The screen had one reader. GEO's own search and ArrayExpress could not be reached from this environment (manifests/cycle5/artifact/screen.json, blocks), so series outside the BioProject catalogue route were not seen.",
+  "Full texts of the 40 PubMed records, and the seven records that the second search matched and did not return.",
+  "Probe-set annotation of the array beyond the platform table that the plan pins. Cnga3 has no probe set on it, so the array outcome set has six genes.",
+  "How many animals one sample holds in GSE3249 and GSE94534. The records do not say.",
+  "An independent review, a second analyst and a rerun in the reference container."
+ ]
+}
