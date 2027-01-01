@@ -1,0 +1,1154 @@
+{
+ "confirmed_on": "2027-01-01",
+ "id": "C6-NOVELTY/1",
+ "records": {
+  "11983868": {
+   "date": "2002 May 14",
+   "doi": "10.1073/pnas.102102699",
+   "first_author": "Ambroise C",
+   "flagged": [],
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmcid": "PMC124442",
+   "pmid": "11983868",
+   "title": "Selection bias in gene extraction on the basis of microarray gene-expression data.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2002"
+  },
+  "17111372": {
+   "date": "2007 Jan 10",
+   "doi": "10.1002/cne.21144",
+   "first_author": "Gargini C",
+   "flagged": [],
+   "journal": "J Comp Neurol",
+   "pmcid": "PMC2590657",
+   "pmid": "17111372",
+   "title": "Retinal organization in the retinal degeneration 10 (rd10) mutant mouse: a morphological and ERG study.",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2007"
+  },
+  "20576849": {
+   "date": "2010 Jul 23",
+   "doi": "10.1126/science.1190897",
+   "first_author": "Busskamp V",
+   "flagged": [],
+   "journal": "Science",
+   "pmcid": null,
+   "pmid": "20576849",
+   "title": "Genetic reactivation of cone photoreceptors restores visual responses in retinitis pigmentosa.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "year": "2010"
+  },
+  "21122474": {
+   "date": "2010 Nov",
+   "doi": null,
+   "first_author": "Stieger K",
+   "flagged": [],
+   "journal": "Discov Med",
+   "pmcid": null,
+   "pmid": "21122474",
+   "title": "Gene therapy for vision loss -- recent developments.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "year": "2010"
+  },
+  "23063618": {
+   "date": "2013 Jan 21",
+   "doi": "10.1016/j.jtbi.2012.09.034",
+   "first_author": "Camacho ET",
+   "flagged": [],
+   "journal": "J Theor Biol",
+   "pmcid": null,
+   "pmid": "23063618",
+   "title": "Tracing the progression of retinitis pigmentosa via photoreceptor interactions.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "year": "2013"
+  },
+  "23255724": {
+   "date": "2013 Mar",
+   "doi": "10.1152/jn.00786.2012",
+   "first_author": "Atkinson CL",
+   "flagged": [],
+   "journal": "J Neurophysiol",
+   "pmcid": null,
+   "pmid": "23255724",
+   "title": "Functional integrity and modification of retinal dopaminergic neurons in the rd1 mutant mouse: roles of melanopsin and GABA.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2013"
+  },
+  "23864662": {
+   "date": "2013 Jul 17",
+   "doi": "10.1523/JNEUROSCI.1536-13.2013",
+   "first_author": "Deng WT",
+   "flagged": [],
+   "journal": "J Neurosci",
+   "pmcid": "PMC3713718",
+   "pmid": "23864662",
+   "title": "Cone phosphodiesterase-6\u03b1' restores rod function and confers distinct physiological properties in the rod phosphodiesterase-6\u03b2-deficient rd10 mouse.",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2013"
+  },
+  "24257901": {
+   "date": "2014 Feb",
+   "doi": "10.1007/s11538-013-9919-1",
+   "first_author": "Camacho ET",
+   "flagged": [],
+   "journal": "Bull Math Biol",
+   "pmcid": null,
+   "pmid": "24257901",
+   "title": "Optimal control in the treatment of retinitis pigmentosa.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2014"
+  },
+  "24413151": {
+   "date": "2014 May",
+   "doi": "10.1038/cdd.2013.191",
+   "first_author": "Viringipurampeer IA",
+   "flagged": [],
+   "journal": "Cell Death Differ",
+   "pmcid": "PMC3978298",
+   "pmid": "24413151",
+   "title": "Rip3 knockdown rescues photoreceptor cell death in blind pde6c zebrafish.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2014"
+  },
+  "24904271": {
+   "date": "2014",
+   "doi": "10.3389/fnmol.2014.00044",
+   "first_author": "Molday LL",
+   "flagged": [],
+   "journal": "Front Mol Neurosci",
+   "pmcid": "PMC4033307",
+   "pmid": "24904271",
+   "title": "Insights into the role of RD3 in guanylate cyclase trafficking, photoreceptor degeneration, and Leber congenital amaurosis.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "year": "2014"
+  },
+  "25739440": {
+   "date": "2015 Apr 17",
+   "doi": "10.1074/jbc.M114.611921",
+   "first_author": "Brennenstuhl C",
+   "flagged": [],
+   "journal": "J Biol Chem",
+   "pmcid": "PMC4400339",
+   "pmid": "25739440",
+   "title": "Targeted ablation of the Pde6h gene in mice reveals cross-species differences in cone and rod phototransduction protein isoform inventory.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2015"
+  },
+  "25957687": {
+   "date": "2015 May 7",
+   "doi": "10.1016/j.cell.2015.03.023",
+   "first_author": "A\u00eft-Ali N",
+   "flagged": [],
+   "journal": "Cell",
+   "pmcid": null,
+   "pmid": "25957687",
+   "title": "Rod-derived cone viability factor promotes cone survival by stimulating aerobic glycolysis.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2015"
+  },
+  "26085644": {
+   "date": "2015 Jun 17",
+   "doi": "10.1523/JNEUROSCI.3563-14.2015",
+   "first_author": "Majumder A",
+   "flagged": [],
+   "journal": "J Neurosci",
+   "pmcid": "PMC4469743",
+   "pmid": "26085644",
+   "title": "Exchange of Cone for Rod Phosphodiesterase 6 Catalytic Subunits in Rod Photoreceptors Mimics in Part Features of Light Adaptation.",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "year": "2015"
+  },
+  "26968922": {
+   "date": "2016 Apr",
+   "doi": "10.1016/j.mehy.2016.02.014",
+   "first_author": "Baumgartner WA",
+   "flagged": [],
+   "journal": "Med Hypotheses",
+   "pmcid": null,
+   "pmid": "26968922",
+   "title": "Accounting for disagreements on average cone loss rates in retinitis pigmentosa with a new kinetic model: Its relevance for clinical trials.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2016"
+  },
+  "27050517": {
+   "date": "2016 Apr 12",
+   "doi": "10.1016/j.celrep.2016.03.022",
+   "first_author": "Wang W",
+   "flagged": [],
+   "journal": "Cell Rep",
+   "pmcid": "PMC4833509",
+   "pmid": "27050517",
+   "title": "Two-Step Reactivation of Dormant Cones in Retinitis Pigmentosa.",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2016"
+  },
+  "27519951": {
+   "date": "2016 Nov 7",
+   "doi": "10.1016/j.jtbi.2016.08.001",
+   "first_author": "Camacho ET",
+   "flagged": [],
+   "journal": "J Theor Biol",
+   "pmcid": "PMC5217295",
+   "pmid": "27519951",
+   "title": "Quantifying the metabolic contribution to photoreceptor death in retinitis pigmentosa via a mathematical model.",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "year": "2016"
+  },
+  "27551484": {
+   "date": "2015",
+   "doi": "10.1038/cddiscovery.2015.58",
+   "first_author": "Murakami Y",
+   "flagged": [],
+   "journal": "Cell Death Discov",
+   "pmcid": "PMC4979449",
+   "pmid": "27551484",
+   "title": "Necrotic enlargement of cone photoreceptor cells and the release of high-mobility group box-1 in retinitis pigmentosa.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2015"
+  },
+  "28712537": {
+   "date": "2017 Aug 26",
+   "doi": "10.1016/S0140-6736(17)31868-8",
+   "first_author": "Russell S",
+   "flagged": [],
+   "journal": "Lancet",
+   "pmcid": "PMC5726391",
+   "pmid": "28712537",
+   "title": "Efficacy and safety of voretigene neparvovec (AAV2-hRPE65v2) in patients with RPE65-mediated inherited retinal dystrophy: a randomised, controlled, open-label, phase 3 trial.",
+   "types": [
+    "Clinical Trial, Phase III",
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "year": "2017"
+  },
+  "29625838": {
+   "date": "2018 Aug",
+   "doi": "10.1016/j.ophtha.2018.01.036",
+   "first_author": "Hull JT",
+   "flagged": [],
+   "journal": "Ophthalmology",
+   "pmcid": null,
+   "pmid": "29625838",
+   "title": "Suppression of Melatonin Secretion in Totally Visually Blind People by Ocular Exposure to White Light: Clinical Characteristics.",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2018"
+  },
+  "29782487": {
+   "date": "2018 May",
+   "doi": "10.1371/journal.pcbi.1006142",
+   "first_author": "Rouillard AD",
+   "flagged": [],
+   "journal": "PLoS Comput Biol",
+   "pmcid": "PMC5983857",
+   "pmid": "29782487",
+   "title": "Systematic interrogation of diverse Omic data reveals interpretable, robust, and generalizable transcriptomic features of clinically successful therapeutic targets.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2018"
+  },
+  "30038560": {
+   "date": "2018",
+   "doi": "10.3389/fnmol.2018.00233",
+   "first_author": "Deng WT",
+   "flagged": [],
+   "journal": "Front Mol Neurosci",
+   "pmcid": "PMC6046437",
+   "pmid": "30038560",
+   "title": "Cone Phosphodiesterase-6\u03b3' Subunit Augments Cone PDE6 Holoenzyme Assembly and Stability in a Mouse Model Lacking Both Rod and Cone PDE6 Catalytic Subunits.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2018"
+  },
+  "31654038": {
+   "date": "2020 Apr",
+   "doi": "10.1038/s41431-019-0531-1",
+   "first_author": "Azizzadeh Pormehr L",
+   "flagged": [],
+   "journal": "Eur J Hum Genet",
+   "pmcid": "PMC7080750",
+   "pmid": "31654038",
+   "title": "PRPF31 reduction causes mis-splicing of the phototransduction genes in human organotypic retinal culture.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2020"
+  },
+  "31947650": {
+   "date": "2020 Jan 14",
+   "doi": "10.3390/ijms21020522",
+   "first_author": "Kamar S",
+   "flagged": [],
+   "journal": "Int J Mol Sci",
+   "pmcid": "PMC7014344",
+   "pmid": "31947650",
+   "title": "Degenerated Cones in Cultured Human Retinas Can Successfully Be Optogenetically Reactivated.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2020"
+  },
+  "32290105": {
+   "date": "2020 Apr 10",
+   "doi": "10.3390/cells9040931",
+   "first_author": "Collin GB",
+   "flagged": [],
+   "journal": "Cells",
+   "pmcid": "PMC7227028",
+   "pmid": "32290105",
+   "title": "Mouse Models of Inherited Retinal Degeneration with Photoreceptor Cell Loss.",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "year": "2020"
+  },
+  "33077892": {
+   "date": "2021 Mar",
+   "doi": "10.1038/s41436-020-01003-x",
+   "first_author": "Bertrand RE",
+   "flagged": [],
+   "journal": "Genet Med",
+   "pmcid": "PMC7936949",
+   "pmid": "33077892",
+   "title": "Ceramide synthase TLCD3B is a novel gene associated with human recessive retinal dystrophy.",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2021"
+  },
+  "33445564": {
+   "date": "2021 Jan 12",
+   "doi": "10.3390/medicina57010064",
+   "first_author": "Abbouda A",
+   "flagged": [],
+   "journal": "Medicina (Kaunas)",
+   "pmcid": "PMC7826687",
+   "pmid": "33445564",
+   "title": "Update on Gene Therapy Clinical Trials for Choroideremia and Potential Experimental Therapies.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "year": "2021"
+  },
+  "33847261": {
+   "date": "2021 Apr 13",
+   "doi": "10.7554/eLife.66240",
+   "first_author": "Xue Y",
+   "flagged": [],
+   "journal": "Elife",
+   "pmcid": "PMC8081528",
+   "pmid": "33847261",
+   "title": "AAV-Txnip prolongs cone survival and vision in mouse models of retinitis pigmentosa.",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2021"
+  },
+  "34055398": {
+   "date": "2021",
+   "doi": "10.1155/2021/6678364",
+   "first_author": "Ribeiro F",
+   "flagged": [],
+   "journal": "J Ophthalmol",
+   "pmcid": "PMC8149232",
+   "pmid": "34055398",
+   "title": "Off-Label Use of 0.19\u2009mg Fluocinolone Acetonide Intravitreal Implant: A Systematic Review.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "year": "2021"
+  },
+  "34687673": {
+   "date": "2022 Feb 7",
+   "doi": "10.1016/j.jtbi.2021.110938",
+   "first_author": "Roberts PA",
+   "flagged": [],
+   "journal": "J Theor Biol",
+   "pmcid": null,
+   "pmid": "34687673",
+   "title": "Mathematical models of retinitis pigmentosa: The trophic factor hypothesis.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2022"
+  },
+  "35070660": {
+   "date": "2021 Oct-Dec",
+   "doi": "10.4103/tjo.tjo_46_21",
+   "first_author": "Kaplan HJ",
+   "flagged": [],
+   "journal": "Taiwan J Ophthalmol",
+   "pmcid": "PMC8757513",
+   "pmid": "35070660",
+   "title": "Metabolic rescue of cone photoreceptors in retinitis pigmentosa.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "year": "2021"
+  },
+  "35147831": {
+   "date": "2022 Aug",
+   "doi": "10.1007/s10792-022-02238-0",
+   "first_author": "Xu W",
+   "flagged": [],
+   "journal": "Int Ophthalmol",
+   "pmcid": null,
+   "pmid": "35147831",
+   "title": "Integrative RNA-seq and ATAC-seq analyses of phosphodiesterase 6 mutation-induced retinitis pigmentosa.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2022"
+  },
+  "35223853": {
+   "date": "2022",
+   "doi": "10.3389/fcell.2022.829536",
+   "first_author": "Sun C",
+   "flagged": [],
+   "journal": "Front Cell Dev Biol",
+   "pmcid": "PMC8864151",
+   "pmid": "35223853",
+   "title": "Essential Functions of MLL1 and MLL2 in Retinal Development and Cone Cell Maintenance.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2022"
+  },
+  "35401812": {
+   "date": "2022",
+   "doi": "10.7150/thno.67954",
+   "first_author": "He J",
+   "flagged": [],
+   "journal": "Theranostics",
+   "pmcid": "PMC8965480",
+   "pmid": "35401812",
+   "title": "Disease-associated microglial activation prevents photoreceptor degeneration by suppressing the accumulation of cell debris and neutrophils in degenerating rat retinas.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2022"
+  },
+  "35413909": {
+   "date": "2022 Apr 12",
+   "doi": "10.1186/s12915-022-01280-9",
+   "first_author": "Karademir D",
+   "flagged": [],
+   "journal": "BMC Biol",
+   "pmcid": "PMC9006580",
+   "pmid": "35413909",
+   "title": "Single-cell RNA sequencing of the retina in a model of retinitis pigmentosa reveals early responses to degeneration in rods and cones.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2022"
+  },
+  "35585866": {
+   "date": "2022",
+   "doi": "10.3389/fnagi.2022.765966",
+   "first_author": "Roberts PA",
+   "flagged": [],
+   "journal": "Front Aging Neurosci",
+   "pmcid": "PMC9108254",
+   "pmid": "35585866",
+   "title": "Inverse Problem Reveals Conditions for Characteristic Retinal Degeneration Patterns in Retinitis Pigmentosa Under the Trophic Factor Hypothesis.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2022"
+  },
+  "35626712": {
+   "date": "2022 May 18",
+   "doi": "10.3390/cells11101675",
+   "first_author": "Mazur-Micha\u0142ek I",
+   "flagged": [],
+   "journal": "Cells",
+   "pmcid": "PMC9139483",
+   "pmid": "35626712",
+   "title": "Identification of the Transcriptional Biomarkers Panel Linked to Pathological Remodelling of the Eye Tissues in Various HD Mouse Models.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2022"
+  },
+  "36293024": {
+   "date": "2022 Oct 12",
+   "doi": "10.3390/ijms232012170",
+   "first_author": "Chen Y",
+   "flagged": [],
+   "journal": "Int J Mol Sci",
+   "pmcid": "PMC9603353",
+   "pmid": "36293024",
+   "title": "Single-Cell Transcriptomic Profiling in Inherited Retinal Degeneration Reveals Distinct Metabolic Pathways in Rod and Cone Photoreceptors.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2022"
+  },
+  "36320315": {
+   "date": "2022 Mar",
+   "doi": "10.1016/j.ajps.2022.02.001",
+   "first_author": "Lohia A",
+   "flagged": [],
+   "journal": "Asian J Pharm Sci",
+   "pmcid": "PMC9614410",
+   "pmid": "36320315",
+   "title": "Delivery strategies for CRISPR/Cas genome editing tool for retinal dystrophies: challenges and opportunities.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "year": "2022"
+  },
+  "36499371": {
+   "date": "2022 Nov 30",
+   "doi": "10.3390/ijms232315041",
+   "first_author": "Sakai D",
+   "flagged": [],
+   "journal": "Int J Mol Sci",
+   "pmcid": "PMC9735806",
+   "pmid": "36499371",
+   "title": "Optogenetic Therapy for Visual Restoration.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "year": "2022"
+  },
+  "36977418": {
+   "date": "2023 Apr 24",
+   "doi": "10.1016/j.cub.2023.03.007",
+   "first_author": "Ellis EM",
+   "flagged": [],
+   "journal": "Curr Biol",
+   "pmcid": "PMC10133175",
+   "pmid": "36977418",
+   "title": "Cones and cone pathways remain functional in advanced retinal degeneration.",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "year": "2023"
+  },
+  "37099020": {
+   "date": "2023 Apr 3",
+   "doi": "10.1167/iovs.64.4.32",
+   "first_author": "Wang JH",
+   "flagged": [],
+   "journal": "Invest Ophthalmol Vis Sci",
+   "pmcid": "PMC10148661",
+   "pmid": "37099020",
+   "title": "Retinal Aging Transcriptome and Cellular Landscape in Association With the Progression of Age-Related Macular Degeneration.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2023"
+  },
+  "37108642": {
+   "date": "2023 Apr 19",
+   "doi": "10.3390/ijms24087481",
+   "first_author": "Nguyen XT",
+   "flagged": [],
+   "journal": "Int J Mol Sci",
+   "pmcid": "PMC10139437",
+   "pmid": "37108642",
+   "title": "Retinitis Pigmentosa: Current Clinical Management and Emerging Therapies.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "year": "2023"
+  },
+  "37123408": {
+   "date": "2023",
+   "doi": "10.3389/fcell.2023.1177711",
+   "first_author": "Sarici K",
+   "flagged": [],
+   "journal": "Front Cell Dev Biol",
+   "pmcid": "PMC10135873",
+   "pmid": "37123408",
+   "title": "The double-edged sword of inflammation in inherited retinal degenerations: Clinical and preclinical evidence for mechanistically and prognostically impactful but treatable complications.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2023"
+  },
+  "37398429": {
+   "date": "2023 Jun 17",
+   "doi": "10.1101/2023.06.16.544770",
+   "first_author": "Voigt AP",
+   "flagged": [],
+   "journal": "bioRxiv",
+   "pmcid": "PMC10312719",
+   "pmid": "37398429",
+   "title": "GENE EXPRESSION WITHIN A HUMAN CHOROIDAL NEOVASCULAR MEMBRANE USING SPATIAL TRANSCRIPTOMICS.",
+   "types": [
+    "Preprint",
+    "Journal Article"
+   ],
+   "year": "2023"
+  },
+  "37440055": {
+   "date": "2023",
+   "doi": "10.1007/978-3-031-27681-1_50",
+   "first_author": "Brunet AA",
+   "flagged": [],
+   "journal": "Adv Exp Med Biol",
+   "pmcid": null,
+   "pmid": "37440055",
+   "title": "Compensatory Cone-Mediated Mechanisms in Inherited Retinal Degeneration Mouse Models: A Functional and Gene Expression Analysis.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2023"
+  },
+  "37596046": {
+   "date": "2023 Sep",
+   "doi": "10.1523/ENEURO.0058-23.2023",
+   "first_author": "Ma H",
+   "flagged": [],
+   "journal": "eNeuro",
+   "pmcid": "PMC10481642",
+   "pmid": "37596046",
+   "title": "Excessive Thyroid Hormone Signaling Induces Photoreceptor Degeneration in Mice.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "year": "2023"
+  },
+  "37601102": {
+   "date": "2023",
+   "doi": "10.3389/fcell.2023.1224078",
+   "first_author": "Miller AL",
+   "flagged": [],
+   "journal": "Front Cell Dev Biol",
+   "pmcid": "PMC10436478",
+   "pmid": "37601102",
+   "title": "The role of epigenetic changes in the pathology and treatment of inherited retinal diseases.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "year": "2023"
+  },
+  "37734866": {
+   "date": "2024 Aug 1",
+   "doi": "10.1101/cshperspect.a041660",
+   "first_author": "Busskamp V",
+   "flagged": [],
+   "journal": "Cold Spring Harb Perspect Med",
+   "pmcid": "PMC11293536",
+   "pmid": "37734866",
+   "title": "Optogenetic Vision Restoration.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "year": "2024"
+  },
+  "37873318": {
+   "date": "2023 Nov 11",
+   "doi": "10.1101/2023.10.10.561733",
+   "first_author": "Guo S",
+   "flagged": [],
+   "journal": "bioRxiv",
+   "pmcid": "PMC10592762",
+   "pmid": "37873318",
+   "title": "DeMixSC: a deconvolution framework that uses single-cell sequencing plus a small benchmark dataset for improved analysis of cell-type ratios in complex tissue samples.",
+   "types": [
+    "Preprint",
+    "Journal Article"
+   ],
+   "year": "2023"
+  },
+  "37878301": {
+   "date": "2023 Oct 3",
+   "doi": "10.1167/iovs.64.13.40",
+   "first_author": "Voigt AP",
+   "flagged": [],
+   "journal": "Invest Ophthalmol Vis Sci",
+   "pmcid": "PMC10615143",
+   "pmid": "37878301",
+   "title": "Gene Expression Within a Human Choroidal Neovascular Membrane Using Spatial Transcriptomics.",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2023"
+  },
+  "38417110": {
+   "date": "2024 Apr 15",
+   "doi": "10.1093/stcltm/szae005",
+   "first_author": "Klymenko V",
+   "flagged": [],
+   "journal": "Stem Cells Transl Med",
+   "pmcid": "PMC11016853",
+   "pmid": "38417110",
+   "title": "Recent Progress in Photoreceptor Cell-Based Therapy for Degenerative Retinal Disease.",
+   "types": [
+    "Review",
+    "Journal Article"
+   ],
+   "year": "2024"
+  },
+  "38993872": {
+   "date": "2023",
+   "doi": "10.3389/frtra.2023.1130086",
+   "first_author": "Beaver D",
+   "flagged": [],
+   "journal": "Front Transplant",
+   "pmcid": "PMC11235385",
+   "pmid": "38993872",
+   "title": "A treatment within sight: challenges in the development of stem cell-derived photoreceptor therapies for retinal degenerative diseases.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "year": "2023"
+  },
+  "39055259": {
+   "date": "2024",
+   "doi": "10.3389/fgene.2024.1409016",
+   "first_author": "Hu H",
+   "flagged": [],
+   "journal": "Front Genet",
+   "pmcid": "PMC11269129",
+   "pmid": "39055259",
+   "title": "Cross-species single-cell landscapes identify the pathogenic gene characteristics of inherited retinal diseases.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2024"
+  },
+  "39932789": {
+   "date": "2025 Feb 12",
+   "doi": "10.1172/JCI185796",
+   "first_author": "Caruso SM",
+   "flagged": [],
+   "journal": "J Clin Invest",
+   "pmcid": "PMC11957697",
+   "pmid": "39932789",
+   "title": "Ablating VHL in rod photoreceptors modulates RPE glycolysis and improves preclinical model of retinitis pigmentosa.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2025"
+  },
+  "40157442": {
+   "date": "2025 Aug",
+   "doi": "10.1016/j.ajo.2025.03.039",
+   "first_author": "Duncan JL",
+   "flagged": [],
+   "journal": "Am J Ophthalmol",
+   "pmcid": "PMC13102249",
+   "pmid": "40157442",
+   "title": "Characterization of Visual Field Loss Over 4 Years in the Rate of Progression in USH2A-Related Retinal Degeneration (RUSH2A) Study.",
+   "types": [
+    "Journal Article",
+    "Observational Study",
+    "Multicenter Study",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2025"
+  },
+  "40171489": {
+   "date": "2025 Apr 18",
+   "doi": "10.1016/j.isci.2025.112106",
+   "first_author": "Simon CJ",
+   "flagged": [],
+   "journal": "iScience",
+   "pmcid": "PMC11960651",
+   "pmid": "40171489",
+   "title": "Reactivating the phototransduction cascade with a mutation agnostic gene therapy preserves vision in rod-cone dystrophies.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2025"
+  },
+  "40397675": {
+   "date": "2025 May 27",
+   "doi": "10.1073/pnas.2500446122",
+   "first_author": "Murphy DP",
+   "flagged": [],
+   "journal": "Proc Natl Acad Sci U S A",
+   "pmcid": "PMC12130857",
+   "pmid": "40397675",
+   "title": "Mechanisms of photoreceptor protection upon targeting the Nrl-Nr2e3 pathway.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2025"
+  },
+  "40758714": {
+   "date": "2025 Aug",
+   "doi": "10.1371/journal.pbio.3003332",
+   "first_author": "Hern\u00e1ndez-N\u00fa\u00f1ez I",
+   "flagged": [],
+   "journal": "PLoS Biol",
+   "pmcid": "PMC12407554",
+   "pmid": "40758714",
+   "title": "Active DNA demethylation upstream of rod-photoreceptor fate determination is required for retinal development.",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "year": "2025"
+  },
+  "41010033": {
+   "date": "2025 Sep 16",
+   "doi": "10.3390/genes16091088",
+   "first_author": "Nguyen L",
+   "flagged": [],
+   "journal": "Genes (Basel)",
+   "pmcid": "PMC12470181",
+   "pmid": "41010033",
+   "title": "Single-Cell Transcriptomics in Inherited Retinal Dystrophies: Current Findings and Emerging Perspectives.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "year": "2025"
+  },
+  "41304743": {
+   "date": "2025 Oct 30",
+   "doi": "10.3390/pharmaceutics17111405",
+   "first_author": "Zhang H",
+   "flagged": [],
+   "journal": "Pharmaceutics",
+   "pmcid": "PMC12655462",
+   "pmid": "41304743",
+   "title": "Base and Prime Editing for Inherited Retinal Diseases: Delivery Platforms, Safety, Efficacy, and Translational Perspectives.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "year": "2025"
+  },
+  "41324324": {
+   "date": "2025 Dec 1",
+   "doi": "10.1167/iovs.66.15.4",
+   "first_author": "Roihuvuo E",
+   "flagged": [],
+   "journal": "Invest Ophthalmol Vis Sci",
+   "pmcid": "PMC12697692",
+   "pmid": "41324324",
+   "title": "Presynaptic Changes in Mouse Rod Photoreceptors During Early Retinitis Pigmentosa.",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "year": "2025"
+  },
+  "41578023": {
+   "date": "2026 Feb",
+   "doi": "10.1038/s41588-025-02454-1",
+   "first_author": "Li J",
+   "flagged": [],
+   "journal": "Nat Genet",
+   "pmcid": "PMC13050529",
+   "pmid": "41578023",
+   "title": "Single-cell atlas of the transcriptome and chromatin accessibility in the human retina.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2026"
+  },
+  "41595581": {
+   "date": "2025 Dec 24",
+   "doi": "10.3390/biomedicines14010045",
+   "first_author": "Bellapianta A",
+   "flagged": [],
+   "journal": "Biomedicines",
+   "pmcid": "PMC12837672",
+   "pmid": "41595581",
+   "title": "Single-Cell Transcriptomics on PRPF31-Mutated Retinal Organoids Reveal Early M\u00fcller Glial Activation and Progressive Photoreceptor Degeneration.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2025"
+  },
+  "41626423": {
+   "date": "2026 Feb",
+   "doi": "10.1016/j.xops.2025.101010",
+   "first_author": "Rodriguez-Martinez AC",
+   "flagged": [],
+   "journal": "Ophthalmol Sci",
+   "pmcid": "PMC12859255",
+   "pmid": "41626423",
+   "title": "Novel Genotype-Phenotype Correlations in CRB1-Retinopathies: Insights from Isoforms and Protein Domains Linked to Disease Severity.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2026"
+  },
+  "41649260": {
+   "date": "2026 Feb 6",
+   "doi": "10.7554/eLife.108485",
+   "first_author": "Weir K",
+   "flagged": [],
+   "journal": "Elife",
+   "pmcid": "PMC12880807",
+   "pmid": "41649260",
+   "title": "Heterochronic transcription factor expression drives cone-dominant retina development in 13-lined ground squirrels.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2026"
+  },
+  "41690604": {
+   "date": "2026 Apr",
+   "doi": "10.1016/j.nbd.2026.107295",
+   "first_author": "Zhang W",
+   "flagged": [],
+   "journal": "Neurobiol Dis",
+   "pmcid": null,
+   "pmid": "41690604",
+   "title": "Temporal modulation of microglial repopulation attenuates retinal degeneration in retinitis pigmentosa.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2026"
+  },
+  "41701365": {
+   "date": "2026 Apr",
+   "doi": "10.1007/s00347-026-02399-8",
+   "first_author": "Guzman G",
+   "flagged": [],
+   "journal": "Ophthalmologie",
+   "pmcid": null,
+   "pmid": "41701365",
+   "title": "[Optogenetic reactivation of dormant cone photoreceptors].",
+   "types": [
+    "English Abstract",
+    "Journal Article"
+   ],
+   "year": "2026"
+  },
+  "41769936": {
+   "date": "2026 Mar 2",
+   "doi": "10.1167/iovs.67.3.2",
+   "first_author": "Cl\u00e9rin E",
+   "flagged": [],
+   "journal": "Invest Ophthalmol Vis Sci",
+   "pmcid": "PMC12967120",
+   "pmid": "41769936",
+   "title": "Combined Expression of hRdCVF and hRdCVFL Through AAV-Mediated Delivery for the Treatment of Retinitis Pigmentosa.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "year": "2026"
+  },
+  "41776166": {
+   "date": "2026 Mar 3",
+   "doi": "10.1038/s41419-026-08510-w",
+   "first_author": "Mantero G",
+   "flagged": [],
+   "journal": "Cell Death Dis",
+   "pmcid": "PMC13039545",
+   "pmid": "41776166",
+   "title": "Phagocytosis by retinal pigment epithelium and microglia does not affect vision restoration by P3HT nanoparticles in Retinitis pigmentosa.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2026"
+  },
+  "42052818": {
+   "date": "2026 Apr 27",
+   "doi": "10.31083/FBL47702",
+   "first_author": "Zhao TT",
+   "flagged": [],
+   "journal": "Front Biosci (Landmark Ed)",
+   "pmcid": null,
+   "pmid": "42052818",
+   "title": "Effect of Endogenous FGF21 Deficiency on the Inflammatory Microenvironment of the Retina.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2026"
+  },
+  "42449957": {
+   "date": "2026 Jun 24",
+   "doi": "10.3390/ijms27135683",
+   "first_author": "Siqueira RC",
+   "flagged": [],
+   "journal": "Int J Mol Sci",
+   "pmcid": "PMC13361460",
+   "pmid": "42449957",
+   "title": "Molecular Mechanisms of Photobiomodulation in Retinal Diseases: Cytochrome c Oxidase, Mitochondrial Bioenergetics and Cytoprotective Signalling.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "year": "2026"
+  },
+  "42842903": {
+   "date": "2026 Oct 8",
+   "doi": "10.1056/NEJMoa2602215",
+   "first_author": "Sahel JA",
+   "flagged": [],
+   "journal": "N Engl J Med",
+   "pmcid": null,
+   "pmid": "42842903",
+   "title": "Optogenetic Therapy for Restoring Aspects of Visual Function.",
+   "types": [
+    "Clinical Trial, Phase I",
+    "Journal Article",
+    "Multicenter Study",
+    "Video-Audio Media"
+   ],
+   "year": "2026"
+  },
+  "42853007": {
+   "date": "2026 Oct 1",
+   "doi": "10.1167/iovs.67.12.20",
+   "first_author": "Matamoros JA",
+   "flagged": [],
+   "journal": "Invest Ophthalmol Vis Sci",
+   "pmcid": "PMC13674677",
+   "pmid": "42853007",
+   "title": "Spontaneous Achromatopsia-Like Phenotype in Albino Swiss CD-1 Mice: Retinocortical Dysfunction, Neurovascular Remodeling, and Glial Activation.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2026"
+  },
+  "42986169": {
+   "date": "2026 Nov 2",
+   "doi": "10.1167/tvst.15.11.7",
+   "first_author": "Miller AK",
+   "flagged": [],
+   "journal": "Transl Vis Sci Technol",
+   "pmcid": "PMC13760284",
+   "pmid": "42986169",
+   "title": "Static Perimetry-OCT Topographical Overlay Findings in the RUSH2A Study.",
+   "types": [
+    "Journal Article"
+   ],
+   "year": "2026"
+  },
+  "43037734": {
+   "date": "2026 Nov 16",
+   "doi": "10.1007/s00335-026-10292-7",
+   "first_author": "Daghini E",
+   "flagged": [],
+   "journal": "Mamm Genome",
+   "pmcid": "PMC13774033",
+   "pmid": "43037734",
+   "title": "Taurine metabolism: a potential target for neuroprotection in age-related neurodegenerative diseases.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "year": "2026"
+  },
+  "43078822": {
+   "date": "2026 Nov 25",
+   "doi": "10.1038/s41392-026-03087-4",
+   "first_author": "Xie S",
+   "flagged": [],
+   "journal": "Signal Transduct Target Ther",
+   "pmcid": "PMC13796966",
+   "pmid": "43078822",
+   "title": "Diabetic retinopathy: epidemiology, risk factors, mechanisms, clinical features, diagnosis and management.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "year": "2026"
+  }
+ },
+ "source": "NCBI E-utilities esummary",
+ "start": [
+  "35413909",
+  "33847261",
+  "27551484",
+  "36977418",
+  "25957687",
+  "39932789",
+  "41769936",
+  "41578023",
+  "40157442",
+  "42986169",
+  "42842903",
+  "28712537"
+ ],
+ "start_confirmed": true
+}

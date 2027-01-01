@@ -47,6 +47,24 @@ no F4. `clinical_n = 0`. Nothing here is clinical guidance.
 
 None of these is a statement about patients, about function or about treatment.
 
+## What block 3 found
+
+`NOVELTY.md` records a search for prior work on each candidate contribution: 21 queries in PubMed and Europe PMC on
+2027-01-01, the twelve starting records confirmed, and the nearest studies read to a stated extent.
+
+- The fall of Gnat2 in rd10 cones is reported in the publication of the single-cell data (Karademir 2022, PMID 35413909).
+  Cycle 6 cannot present it as its own observation. What the recorded searches did not find is the contrast of Gnat2
+  against Cnga3 and Pde6c.
+- A rise of cone genes in rd1 retina is published and was discussed as compensation (Brunet 2023, PMID 37440055, abstract
+  only). The reading of Cycle 6 for Pde6c in sorted cones goes the other way and rests on a strain comparison.
+- That surviving cones can lose and keep light responses is established (Ellis 2023, PMID 36977418). Proposal C can only be
+  a synthesis.
+- For the split of the bulk readings into a reference step and a panel step, for the dependence of the sorted-cone sign on
+  Opn1sw, and for an atlas of temporal links, the recorded searches found no publication. Originality stays uncertain: this
+  is a statement about 21 queries in two services.
+- Of the five working questions, A is kept as a worked example of B, C as a section of D, and B is the one selected for the
+  internal draft.
+
 ## States of the analyses
 
 Three separate fields: the operational state, the evidence class, and the scientific verdict in the token of its protocol.
@@ -68,6 +86,7 @@ Three separate fields: the operational state, the evidence class, and the scient
 | C6-SIGNALS/1 (O01, O02), descriptive level | VERIFIED | F2 exploratory, descriptive | no verdict by plan |
 | C6-SIGNALS/1, functional level | BLOCKED (`BLOCKED_NO_PAIRED_FUNCTION`) | none | not run |
 | C6-DEPTH/1 | VERIFIED | F1 | 0 of 480 flags change |
+| C6-NOVELTY/1 (O10, search and sheets) | VERIFIED for the search; the internal draft is PLANNED | literature search; adds no evidence grade | labels: 4 `CLOSE_PRIOR_WORK`, 2 `UNKNOWN`, 1 `PRIOR_WORK_FOUND`, 1 `METHOD_KNOWN` |
 | D02, G4, G6, Chen S02, OCT-980 | unchanged | as recorded | historical states preserved; not touched |
 
 ## Gates
@@ -78,7 +97,7 @@ A gate records whether a technical requirement was met. A PASS leaves the scient
 |---|---|---|
 | C6-0 Base and scope | PASS, with two recorded deviations | Base is main `e32ead1`. Rules read. `BASELINE.md`. Protected folders unchanged (`python -m retina_cycle6 verify`). Deviations: CPython 3.12.3 in place of 3.12.14; `retina_origins verify` already fails on main in this environment |
 | C6-1 Custody | PASS | `manifests/cycle6/exposure_register.json` written before the first fetch; 13 reserved identifiers and aliases; `tests/cycle6/test_custody.py` |
-| C6-2 Contracts | PASS for the six plans of blocks 1 and 2; NOT_RUN for later blocks | `PROTOCOLS.md`; digests in `manifests/cycle6/cycle6.sha256` |
+| C6-2 Contracts | PASS for the eight plans of blocks 1 to 3; NOT_RUN for later blocks | `PROTOCOLS.md`; digests in `manifests/cycle6/cycle6.sha256` |
 | C6-3 Audit | PASS, with three targets BLOCKED | `AUDIT.md`. Blocked: P23H execution and Mueller (access), CONE-M1/1 and the sealed seed (custody) |
 | C6-4 Robustness, code on synthetic tables (F1) | PASS | `tests/cycle6/test_panels.py`: steps of known size, a blocked contrast, no gene in both sets of a reading |
 | C6-4 Robustness, execution on the open data (F2) | PASS, with one level BLOCKED | `PANEL_SENSITIVITY.md`, `SIGNALS.md`, `SORTED_CONES_REVIEW.md`. Historical results kept; reading B computed from values by sample; the functional level of O01 is blocked for lack of a paired light response |
@@ -87,8 +106,8 @@ A gate records whether a technical requirement was met. A PASS leaves the scient
 | C6-7 Strategy | NOT_RUN | block 4 |
 | C6-8 Product | NOT_RUN | block 6; only `verify`, `inventory`, `fetch` and `audit` exist in the command line |
 | C6-9 Final review | NOT_RUN | an independent audit has not happened and is pending |
-| C6-10 Coverage of the deliverables | NOT_RUN | O01 and O02 are delivered at the descriptive level; O03 to O10 are not |
-| C6-11 Scientific communication | NOT_RUN | no novelty claim is made; the novelty matrix (O10) is block 3 |
+| C6-10 Coverage of the deliverables | NOT_RUN | O01 and O02 are delivered at the descriptive level; of O10 the novelty matrix and the five sheets are delivered and the internal draft is not; O03 to O09 are not |
+| C6-11 Scientific communication | PARTIAL: PASS for the recorded search, NOT_RUN for the draft | `NOVELTY.md`; 21 recorded queries; no row carries a label of originality; `tests/cycle6/test_novelty.py` |
 
 ## How to run
 

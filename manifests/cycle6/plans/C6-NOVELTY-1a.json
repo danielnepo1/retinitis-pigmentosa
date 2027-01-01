@@ -1,0 +1,11 @@
+{
+ "id": "C6-NOVELTY/1a",
+ "addendum_to": "C6-NOVELTY/1",
+ "written": "2027-01-01, after the hit lists of the 18 planned queries were read and before any abstract was read",
+ "grade": "Literature search. Post hoc addition to the plan: the first queries for N05 and N08 returned little that was on the subject.",
+ "why": "The planned PubMed query of N05 mixed several phrases and returned unrelated records. The planned query of N08 returned one record. Three narrower queries are added. They are reported beside the planned ones, not instead of them.",
+ "claims": {
+  "N05": {"pubmed": ["\"dormant cone*\"[tiab]", "cone*[tiab] AND reactivat*[tiab] AND \"retinitis pigmentosa\"[tiab]"], "europe_pmc": []},
+  "N08": {"pubmed": ["\"selection bias\"[ti] AND \"gene extraction\"[ti]"], "europe_pmc": []}
+ }
+}

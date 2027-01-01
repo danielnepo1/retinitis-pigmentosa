@@ -1,0 +1,61 @@
+{
+ "id": "C6-NOVELTY/1",
+ "title": "Recorded search for prior work on the candidate contributions of Cycle 6 (O10)",
+ "written": "2027-01-01, before any query of this plan was sent",
+ "grade": "Literature search. It adds no evidence grade to any result.",
+ "question": "For each candidate contribution: has the same comparison been published, has a close one, or did the recorded searches find neither?",
+ "rule": "A search that finds nothing leaves novelty unknown. No result is called novel, first or unprecedented. The label of the C5-SORTED/1 addendum stays unknown.",
+ "sources": {
+  "pubmed": "NCBI E-utilities esearch and esummary, database pubmed, sorted by relevance, no date filter, title and abstract fields as written in each query.",
+  "europe_pmc": "Europe PMC REST search, which covers the full text of open-access articles and the abstracts of the rest, sorted by relevance.",
+  "full_text": "For the nearest studies with an open-access copy: the text file of the PMC open-access set, searched for the gene names and terms of the claim."
+ },
+ "period": "All years up to the date of the search.",
+ "recorded_for_each_query": ["exact query", "source", "date", "filters", "number of hits", "the first eight records with PMID, title, journal, year and DOI"],
+ "reading": {
+  "TITLE": "title only",
+  "ABSTRACT": "title and abstract",
+  "FULL_TEXT_TERMS": "the open-access full text was searched for the terms of the claim and the sentences around them were read",
+  "rule": "The extent of reading is recorded for every study that enters a comparison. A study read by title only cannot support the label PRIOR_WORK_FOUND."
+ },
+ "labels": {
+  "PRIOR_WORK_FOUND": "a publication makes the same comparison on the same kind of data",
+  "CLOSE_PRIOR_WORK": "a publication asks the same question with other data or another method, or analyses the same data for another question",
+  "METHOD_KNOWN": "the contribution applies an established method; it is not a candidate for originality",
+  "UNKNOWN": "the recorded searches found no such publication; originality stays uncertain"
+ },
+ "start": "The twelve PMIDs named by the owner, each confirmed against PubMed before use.",
+ "custody": "Every query and URL passes retina_cycle6.custody.check. No reserved accession is searched. No dataset is opened by this plan.",
+ "what_is_stored": "Bibliographic facts (PMID, title, journal, year, DOI), counts and short notes written for this project. No abstract and no full text is copied into the repository.",
+ "claims": {
+  "N01": {"proposal": "A", "claim": "In cones of an RP model, Gnat2 RNA is lower relative to Cnga3 and Pde6c, across several rules for selecting the cone cells.",
+   "pubmed": ["(Gnat2[tiab] OR \"cone transducin\"[tiab]) AND (rd10[tiab] OR rd1[tiab] OR \"retinitis pigmentosa\"[tiab]) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"single-cell\"[tiab])",
+              "cone[tiab] AND phototransduction[tiab] AND (downregulat*[tiab] OR reduced[tiab]) AND (rd10[tiab] OR rd1[tiab]) AND (\"single-cell\"[tiab] OR \"single cell\"[tiab])"],
+   "europe_pmc": ["\"Gnat2\" AND \"Cnga3\" AND \"Pde6c\" AND (rd10 OR rd1) AND \"single-cell\""]},
+  "N02": {"proposal": "B", "claim": "In whole-retina RNA of degeneration models, the conclusion about cone genes depends on the reference genes; the change between two readings can be split into a reference step and a panel step.",
+   "pubmed": ["retina[tiab] AND (degeneration[tiab] OR \"retinitis pigmentosa\"[tiab]) AND (\"cell composition\"[tiab] OR \"cellular composition\"[tiab] OR deconvolution[tiab]) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab])",
+              "(retina[tiab] OR retinal[tiab]) AND (\"bulk RNA\"[tiab] OR \"whole retina\"[tiab]) AND normali*[tiab] AND (\"photoreceptor loss\"[tiab] OR \"cell loss\"[tiab] OR \"cell type proportion*\"[tiab] OR \"cell-type proportion*\"[tiab])"],
+   "europe_pmc": ["\"Arr3\" AND \"Rxrg\" AND \"Gnat2\" AND \"Pde6h\" AND retina AND (deconvolution OR \"cell composition\") AND degeneration"]},
+  "N03": {"proposal": "A and B", "claim": "In physically sorted cones of rd1 against wild type, the sign of a cone phototransduction score depends on Opn1sw and on the choice of genes, and genotype is confounded with strain.",
+   "pubmed": ["cone*[tiab] AND (sorted[tiab] OR FACS[tiab] OR \"flow cytometry\"[tiab]) AND (rd1[tiab] OR rd10[tiab] OR \"retinitis pigmentosa\"[tiab]) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])",
+              "(Opn1sw[tiab] OR \"S-opsin\"[tiab] OR \"S opsin\"[tiab]) AND (strain*[tiab] OR \"genetic background\"[tiab]) AND (mouse[tiab] OR mice[tiab]) AND cone*[tiab] AND (BALB*[tiab] OR FVB[tiab] OR \"C57BL/6\"[tiab])"],
+   "europe_pmc": ["\"H2BGFP\" AND cones AND rd1 AND \"BALB/c\" AND \"RNA-seq\" AND sorted"]},
+  "N04": {"proposal": "A (O02)", "claim": "Pde6c RNA is higher in sorted rd1 cones than in BALB/c cones, and this is not evidence of compensation because two wild-type strains differ as much.",
+   "pubmed": ["(Pde6c[tiab] OR PDE6C[tiab] OR \"cone phosphodiesterase\"[tiab]) AND (rd1[tiab] OR rd10[tiab] OR Pde6b[tiab]) AND (compensat*[tiab] OR upregulat*[tiab] OR rescue*[tiab])"],
+   "europe_pmc": ["\"Pde6c\" AND (upregulated OR upregulation OR compensation) AND rd1 AND cones AND \"BALB/c\""]},
+  "N05": {"proposal": "C", "claim": "Cone survival and native cone light responses dissociate in retinal degeneration.",
+   "pubmed": ["cone*[tiab] AND (dormant[tiab] OR \"non-functional\"[tiab] OR \"remain functional\"[tiab] OR \"light responses\"[tiab]) AND (\"retinitis pigmentosa\"[tiab] OR \"retinal degeneration\"[tiab]) AND surviv*[tiab]"],
+   "europe_pmc": ["\"dormant cones\" AND \"retinitis pigmentosa\""]},
+  "N06": {"proposal": "D", "claim": "An evidence atlas of cone states and recovery in RP models, with the quality of temporal links and of recovery windows.",
+   "pubmed": ["cone*[tiab] AND \"retinitis pigmentosa\"[tiab] AND (reactivat*[tiab] OR \"functional recovery\"[tiab] OR \"therapeutic window\"[tiab]) AND (review[pt] OR \"systematic review\"[pt] OR \"meta-analysis\"[pt])"],
+   "europe_pmc": ["cone AND \"retinitis pigmentosa\" AND \"therapeutic window\" AND (\"systematic review\" OR \"evidence map\" OR \"evidence atlas\")"]},
+  "N07": {"proposal": "E", "claim": "Several mechanisms of secondary cone degeneration give the same observations; a statement of which measurements would tell them apart.",
+   "pubmed": ["(\"secondary cone\"[tiab] OR \"cone degeneration\"[tiab] OR \"cone death\"[tiab]) AND \"retinitis pigmentosa\"[tiab] AND (identifiab*[tiab] OR \"mathematical model*\"[tiab] OR \"competing hypotheses\"[tiab])"],
+   "europe_pmc": ["\"secondary cone degeneration\" AND (identifiability OR \"non-identifiable\" OR \"mathematical model\")"]},
+  "N08": {"proposal": "method", "claim": "A permutation p is computed with every label-dependent step (reference, gene selection, normalisation) repeated for each assignment.",
+   "pubmed": ["\"permutation test*\"[tiab] AND (normali*[tiab] OR \"feature selection\"[tiab] OR \"gene selection\"[tiab]) AND (\"each permutation\"[tiab] OR \"within each permutation\"[tiab] OR \"re-estimat*\"[tiab] OR \"selection bias\"[tiab])"],
+   "europe_pmc": []}
+ },
+ "stop": "A network refusal by the proxy is recorded as BLOCKED_BY_NETWORK for that query; no other source is tried for it.",
+ "clinical_n": 0
+}

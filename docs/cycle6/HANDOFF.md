@@ -36,6 +36,18 @@ Written so that the work can continue if a session ends. Updated at every block.
 | O02 compensation evidence and rival explanations | `SIGNALS.md`, `manifests/cycle6/products/O02/` |
 | C6-REFIT/1 part B, all 160 development cohorts | `manifests/cycle6/results/C6-REFIT-1B.json` |
 
+## Done (block 3, O10 search)
+
+| Item | Where |
+|---|---|
+| Plan and post hoc addendum | `manifests/cycle6/plans/C6-NOVELTY-1.json`, `C6-NOVELTY-1a.json` |
+| Search log, confirmed records, reading notes, matrix | `manifests/cycle6/products/O10/` |
+| Five article sheets, grouping and choice (B selected) | `manifests/cycle6/products/O10/article_sheets.json`, `NOVELTY.md` |
+| Validator and tests (T26) | `retina_cycle6/novelty.py`, `tests/cycle6/test_novelty.py` |
+
+Not done in block 3: the internal draft manuscript (it belongs to block 6 and must cite `NOVELTY.md`).
+To repeat the search offline from the cache: `RETINA_C6_WORK=<folder with C6-NOVELTY> python -c "from retina_cycle6 import novelty; novelty.search('<date>', offline=True)"`.
+
 ## Open
 
 In the owner's order of priority:

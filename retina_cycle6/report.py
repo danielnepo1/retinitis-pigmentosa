@@ -382,6 +382,8 @@ def write():
         panel_page()
     if (RESULTS / "C6-SIGNALS-1.json").is_file():
         signals_page()
+    if (DATA / "products" / "O10" / "novelty_matrix.csv").is_file():
+        novelty_page()
     return sorted(p.name for p in DOCS.glob("*.md"))
 
 
@@ -588,3 +590,87 @@ a better light response or to survival. A correlation across the two groups pool
 entirely from the difference between the group means.
 """
     (DOCS / "SIGNALS.md").write_text(page, encoding="utf-8")
+
+
+def novelty_page():
+    folder = DATA / "products" / "O10"
+    log, records, notes = _load("search_log.json", folder), _load("records.json", folder)["records"], _load("nearest_studies.json", folder)
+    sheets, plan = _load("article_sheets.json", folder), json.loads((DATA / "plans" / "C6-NOVELTY-1.json").read_text(encoding="utf-8"))
+    cite = lambda pmid: f"{records[str(pmid)]['first_author']} {records[str(pmid)]['year']}, {records[str(pmid)]['journal']}, PMID {pmid}" + \
+        (f", doi:{records[str(pmid)]['doi']}" if records[str(pmid)]["doi"] else "")
+    flagged = [p for p, r in records.items() if r["flagged"]]
+    page = f"""# C6-NOVELTY/1: recorded search for prior work (O10)
+
+Searched on {log['date']}. Queries: {log['queries']}, answered: {log['done']}. Plan: `manifests/cycle6/plans/C6-NOVELTY-1.json`, written before
+the first query; three narrower queries were added after the first hit lists were read (`C6-NOVELTY-1a.json`) and are marked.
+Matrix, one row per query: `manifests/cycle6/products/O10/novelty_matrix.csv`. Exact queries and the first eight records of
+each: `search_log.json`. Confirmed records ({len(records)}): `records.json`. Reading notes: `nearest_studies.json`.
+
+{plan['rule']}
+
+## Sources and limits
+
+- PubMed through NCBI E-utilities (title and abstract fields as written in each query) and Europe PMC (full text of
+  open-access articles, abstracts of the rest). Sorted by relevance; the first eight records of each query were kept.
+- For the nearest studies with an open-access copy, the full text was searched for the terms of the claim and the sentences
+  around them were read. Other studies were read by abstract or by title, as stated for each.
+- Not searched: Embase, Scopus, Web of Science, preprint servers directly, patents, conference abstracts, and any language
+  other than what the two services index. A query is a few phrases; a different phrasing could find other work.
+- The twelve PMIDs named by the owner were each confirmed against PubMed: {fx(_load('records.json', folder)['start_confirmed'])}.
+- Records flagged as retracted, corrected or of concern among those confirmed: {', '.join(flagged) or 'none flagged in the PubMed record types'}.
+- No dataset was opened by this search and no reserved accession was used as a query.
+
+## The twelve starting records, as confirmed
+
+{table(["PMID", "First author", "Year", "Journal", "DOI", "Title", "Retraction or correction flag in the record"],
+       [[r["pmid"], r["first_author"], r["year"], r["journal"], r["doi"], r["title"], r["flagged"]] for r in __import__("retina_cycle6.novelty", fromlist=["x"]).start_table()])}
+
+Each identifier matched one record. Corrections that PubMed links from a record without a publication type were not looked for.
+The two RUSH2A records and the three trial records are clinical publications: they are cited as context only and no
+individual record of theirs was opened.
+
+## Result by candidate contribution
+
+{table(["Row", "Proposal", "Candidate contribution", "Queries", "Hits (each query)", "Label"],
+       [[key, claim["proposal"], claim["claim"], sum(e["id"] == key for e in log["log"]),
+         ", ".join(str(e["hits"]) for e in log["log"] if e["id"] == key), notes["claims"][key]["label"]] for key, claim in plan["claims"].items()])}
+
+Labels: `PRIOR_WORK_FOUND` (a publication makes the same comparison on the same kind of data), `CLOSE_PRIOR_WORK` (the same
+question with other data or another method, or the same data for another question), `METHOD_KNOWN`, `UNKNOWN` (the recorded
+searches found no such publication; originality stays uncertain). No row carries a label of originality, by design.
+
+"""
+    for key, note in notes["claims"].items():
+        page += f"### {key}: {note['label']}\n\n{plan['claims'][key]['claim']}\n\n{note['comparison']}\n\n"
+        page += table(["Study", "Read", "Note"], [[cite(s["pmid"]), s["reading_extent"], s["note"]] for s in note["studies"]]) + "\n\n"
+    page += f"""## What this means for the results of this cycle
+
+- The fall of Gnat2 in rd10 cones is in the publication of the data. Cycle 6 cannot present it as its own observation.
+- A rise of cone genes in rd1 retina is published and was discussed as compensation. The reading of Cycle 6 goes the other
+  way for Pde6c in sorted cones, and rests on a strain comparison that the published study may or may not have had.
+- That surviving cones can lose and keep light responses is established. Proposal C can only be a synthesis.
+- For the decomposition of the bulk readings, for the dependence of the sorted-cone sign on Opn1sw, and for an atlas of
+  temporal links, the recorded searches found no publication. That is a statement about these searches.
+
+## Five working questions
+
+{sheets['status']} {sheets['rule']}
+
+"""
+    for s in sheets["sheets"]:
+        page += f"### {s['id']}. {s['title']}\n\nKind: {s['type']}. Evidence grade of its results: {s['grade']}. Decision: {s['decision']}\n\n"
+        page += table(["Field", "Content"], [
+            ["Question", s["question"]], ["Nearest studies", "; ".join(cite(p) for p in s["nearest_studies"])], ["Shared data", s["shared_data"]],
+            ["Analysis already published", s["already_published"]], ["Specific difference of Cycle 6", s["difference_of_cycle6"]],
+            ["Favourable finding", s["favourable_finding"]], ["Negative result", s["negative_result"]], ["Largest threat to the reading", s["biggest_threat"]],
+            ["Main figure", s["main_figure"]], ["Pending dependency", s["pending_dependency"]], ["Feasibility", s["feasibility"]],
+            ["Numbers, each with its file", "<br>".join(f"{n['statement']} (`{n['source']}`)" for n in s["numbers"]) or "none yet"],
+            ["Rows of the novelty matrix", ", ".join(s["novelty_rows"])]]) + "\n\n"
+    g = sheets["grouping"]
+    page += f"""## Grouping and choice
+
+{g['overlap']} Not as papers of their own: {', '.join(g['not_as_papers_of_their_own'])}. Selected for the internal draft: {g['selected']}.
+
+{g['why']}
+"""
+    (DOCS / "NOVELTY.md").write_text(page, encoding="utf-8")

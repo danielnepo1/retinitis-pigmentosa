@@ -1,0 +1,653 @@
+{
+ "date": "2027-01-01",
+ "done": 21,
+ "id": "C6-NOVELTY/1",
+ "log": [
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 5,
+   "id": "N01",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "41324324",
+    "31654038",
+    "35147831",
+    "35626712",
+    "39055259"
+   ],
+   "proposal": "A",
+   "query": "(Gnat2[tiab] OR \"cone transducin\"[tiab]) AND (rd10[tiab] OR rd1[tiab] OR \"retinitis pigmentosa\"[tiab]) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"single-cell\"[tiab])",
+   "source": "pubmed",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 0,
+   "id": "N01",
+   "period": "All years up to the date of the search.",
+   "pmids": [],
+   "proposal": "A",
+   "query": "cone[tiab] AND phototransduction[tiab] AND (downregulat*[tiab] OR reduced[tiab]) AND (rd10[tiab] OR rd1[tiab]) AND (\"single-cell\"[tiab] OR \"single cell\"[tiab])",
+   "source": "pubmed",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 7,
+   "id": "N01",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "40171489",
+    "41010033",
+    "37601102",
+    "36293024",
+    "25739440",
+    "36320315",
+    "32290105"
+   ],
+   "proposal": "A",
+   "query": "\"Gnat2\" AND \"Cnga3\" AND \"Pde6c\" AND (rd10 OR rd1) AND \"single-cell\"",
+   "records": [
+    {
+     "doi": "10.1016/j.isci.2025.112106",
+     "journal": "iScience",
+     "pmcid": "PMC11960651",
+     "pmid": "40171489",
+     "source": "MED",
+     "title": "Reactivating the phototransduction cascade with a mutation agnostic gene therapy preserves vision in rod-cone dystrophies.",
+     "year": "2025"
+    },
+    {
+     "doi": "10.3390/genes16091088",
+     "journal": "Genes (Basel)",
+     "pmcid": "PMC12470181",
+     "pmid": "41010033",
+     "source": "MED",
+     "title": "Single-Cell Transcriptomics in Inherited Retinal Dystrophies: Current Findings and Emerging Perspectives.",
+     "year": "2025"
+    },
+    {
+     "doi": "10.3389/fcell.2023.1224078",
+     "journal": "Front Cell Dev Biol",
+     "pmcid": "PMC10436478",
+     "pmid": "37601102",
+     "source": "MED",
+     "title": "The role of epigenetic changes in the pathology and treatment of inherited retinal diseases.",
+     "year": "2023"
+    },
+    {
+     "doi": "10.3390/ijms232012170",
+     "journal": "Int J Mol Sci",
+     "pmcid": "PMC9603353",
+     "pmid": "36293024",
+     "source": "MED",
+     "title": "Single-Cell Transcriptomic Profiling in Inherited Retinal Degeneration Reveals Distinct Metabolic Pathways in Rod and Cone Photoreceptors.",
+     "year": "2022"
+    },
+    {
+     "doi": "10.1074/jbc.m114.611921",
+     "journal": "J Biol Chem",
+     "pmcid": "PMC4400339",
+     "pmid": "25739440",
+     "source": "MED",
+     "title": "Targeted ablation of the Pde6h gene in mice reveals cross-species differences in cone and rod phototransduction protein isoform inventory.",
+     "year": "2015"
+    },
+    {
+     "doi": "10.1016/j.ajps.2022.02.001",
+     "journal": "Asian J Pharm Sci",
+     "pmcid": "PMC9614410",
+     "pmid": "36320315",
+     "source": "MED",
+     "title": "Delivery strategies for CRISPR/Cas genome editing tool for retinal dystrophies: challenges and opportunities.",
+     "year": "2022"
+    },
+    {
+     "doi": "10.3390/cells9040931",
+     "journal": "Cells",
+     "pmcid": "PMC7227028",
+     "pmid": "32290105",
+     "source": "MED",
+     "title": "Mouse Models of Inherited Retinal Degeneration with Photoreceptor Cell Loss.",
+     "year": "2020"
+    }
+   ],
+   "source": "europe_pmc",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 5,
+   "id": "N02",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "37398429",
+    "37878301",
+    "42052818",
+    "37099020",
+    "37873318"
+   ],
+   "proposal": "B",
+   "query": "retina[tiab] AND (degeneration[tiab] OR \"retinitis pigmentosa\"[tiab]) AND (\"cell composition\"[tiab] OR \"cellular composition\"[tiab] OR deconvolution[tiab]) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab])",
+   "source": "pubmed",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 0,
+   "id": "N02",
+   "period": "All years up to the date of the search.",
+   "pmids": [],
+   "proposal": "B",
+   "query": "(retina[tiab] OR retinal[tiab]) AND (\"bulk RNA\"[tiab] OR \"whole retina\"[tiab]) AND normali*[tiab] AND (\"photoreceptor loss\"[tiab] OR \"cell loss\"[tiab] OR \"cell type proportion*\"[tiab] OR \"cell-type proportion*\"[tiab])",
+   "source": "pubmed",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 4,
+   "id": "N02",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "41649260",
+    "41595581",
+    "40758714",
+    "35223853"
+   ],
+   "proposal": "B",
+   "query": "\"Arr3\" AND \"Rxrg\" AND \"Gnat2\" AND \"Pde6h\" AND retina AND (deconvolution OR \"cell composition\") AND degeneration",
+   "records": [
+    {
+     "doi": "10.7554/elife.108485",
+     "journal": "Elife",
+     "pmcid": "PMC12880807",
+     "pmid": "41649260",
+     "source": "MED",
+     "title": "Heterochronic transcription factor expression drives cone-dominant retina development in 13-lined ground squirrels.",
+     "year": "2026"
+    },
+    {
+     "doi": "10.3390/biomedicines14010045",
+     "journal": "Biomedicines",
+     "pmcid": "PMC12837672",
+     "pmid": "41595581",
+     "source": "MED",
+     "title": "Single-Cell Transcriptomics on <i>PRPF31</i>-Mutated Retinal Organoids Reveal Early M\u00fcller Glial Activation and Progressive Photoreceptor Degeneration.",
+     "year": "2025"
+    },
+    {
+     "doi": "10.1371/journal.pbio.3003332",
+     "journal": "PLoS Biol",
+     "pmcid": "PMC12407554",
+     "pmid": "40758714",
+     "source": "MED",
+     "title": "Active DNA demethylation upstream of rod-photoreceptor fate determination is required for retinal development.",
+     "year": "2025"
+    },
+    {
+     "doi": "10.3389/fcell.2022.829536",
+     "journal": "Front Cell Dev Biol",
+     "pmcid": "PMC8864151",
+     "pmid": "35223853",
+     "source": "MED",
+     "title": "Essential Functions of MLL1 and MLL2 in Retinal Development and Cone Cell Maintenance.",
+     "year": "2022"
+    }
+   ],
+   "source": "europe_pmc",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 1,
+   "id": "N03",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "35401812"
+   ],
+   "proposal": "A and B",
+   "query": "cone*[tiab] AND (sorted[tiab] OR FACS[tiab] OR \"flow cytometry\"[tiab]) AND (rd1[tiab] OR rd10[tiab] OR \"retinitis pigmentosa\"[tiab]) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])",
+   "source": "pubmed",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 0,
+   "id": "N03",
+   "period": "All years up to the date of the search.",
+   "pmids": [],
+   "proposal": "A and B",
+   "query": "(Opn1sw[tiab] OR \"S-opsin\"[tiab] OR \"S opsin\"[tiab]) AND (strain*[tiab] OR \"genetic background\"[tiab]) AND (mouse[tiab] OR mice[tiab]) AND cone*[tiab] AND (BALB*[tiab] OR FVB[tiab] OR \"C57BL/6\"[tiab])",
+   "source": "pubmed",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 1,
+   "id": "N03",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "33847261"
+   ],
+   "proposal": "A and B",
+   "query": "\"H2BGFP\" AND cones AND rd1 AND \"BALB/c\" AND \"RNA-seq\" AND sorted",
+   "records": [
+    {
+     "doi": "10.7554/elife.66240",
+     "journal": "Elife",
+     "pmcid": "PMC8081528",
+     "pmid": "33847261",
+     "source": "MED",
+     "title": "AAV-Txnip prolongs cone survival and vision in mouse models of retinitis pigmentosa.",
+     "year": "2021"
+    }
+   ],
+   "source": "europe_pmc",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 6,
+   "id": "N04",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "40397675",
+    "24413151",
+    "23864662",
+    "26085644",
+    "37440055",
+    "30038560"
+   ],
+   "proposal": "A (O02)",
+   "query": "(Pde6c[tiab] OR PDE6C[tiab] OR \"cone phosphodiesterase\"[tiab]) AND (rd1[tiab] OR rd10[tiab] OR Pde6b[tiab]) AND (compensat*[tiab] OR upregulat*[tiab] OR rescue*[tiab])",
+   "source": "pubmed",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 1,
+   "id": "N04",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "42853007"
+   ],
+   "proposal": "A (O02)",
+   "query": "\"Pde6c\" AND (upregulated OR upregulation OR compensation) AND rd1 AND cones AND \"BALB/c\"",
+   "records": [
+    {
+     "doi": "10.1167/iovs.67.12.20",
+     "journal": "Invest Ophthalmol Vis Sci",
+     "pmcid": "PMC13674677",
+     "pmid": "42853007",
+     "source": "MED",
+     "title": "Spontaneous Achromatopsia-Like Phenotype in Albino Swiss CD-1 Mice: Retinocortical Dysfunction, Neurovascular Remodeling, and Glial Activation.",
+     "year": "2026"
+    }
+   ],
+   "source": "europe_pmc",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 7,
+   "id": "N05",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "37596046",
+    "33077892",
+    "29625838",
+    "17111372",
+    "35223853",
+    "23255724",
+    "24904271"
+   ],
+   "proposal": "C",
+   "query": "cone*[tiab] AND (dormant[tiab] OR \"non-functional\"[tiab] OR \"remain functional\"[tiab] OR \"light responses\"[tiab]) AND (\"retinitis pigmentosa\"[tiab] OR \"retinal degeneration\"[tiab]) AND surviv*[tiab]",
+   "source": "pubmed",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 33,
+   "id": "N05",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "41701365",
+    "40171489",
+    "36499371",
+    "38417110",
+    "37734866",
+    "38993872",
+    "35070660",
+    "37108642"
+   ],
+   "proposal": "C",
+   "query": "\"dormant cones\" AND \"retinitis pigmentosa\"",
+   "records": [
+    {
+     "doi": "10.1007/s00347-026-02399-8",
+     "journal": "Ophthalmologie",
+     "pmcid": null,
+     "pmid": "41701365",
+     "source": "MED",
+     "title": "[Optogenetic reactivation of dormant cone photoreceptors].",
+     "year": "2026"
+    },
+    {
+     "doi": "10.1016/j.isci.2025.112106",
+     "journal": "iScience",
+     "pmcid": "PMC11960651",
+     "pmid": "40171489",
+     "source": "MED",
+     "title": "Reactivating the phototransduction cascade with a mutation agnostic gene therapy preserves vision in rod-cone dystrophies.",
+     "year": "2025"
+    },
+    {
+     "doi": "10.3390/ijms232315041",
+     "journal": "Int J Mol Sci",
+     "pmcid": "PMC9735806",
+     "pmid": "36499371",
+     "source": "MED",
+     "title": "Optogenetic Therapy for Visual Restoration.",
+     "year": "2022"
+    },
+    {
+     "doi": "10.1093/stcltm/szae005",
+     "journal": "Stem Cells Transl Med",
+     "pmcid": "PMC11016853",
+     "pmid": "38417110",
+     "source": "MED",
+     "title": "Recent Progress in Photoreceptor Cell-Based Therapy for Degenerative Retinal Disease.",
+     "year": "2024"
+    },
+    {
+     "doi": "10.1101/cshperspect.a041660",
+     "journal": "Cold Spring Harb Perspect Med",
+     "pmcid": "PMC11293536",
+     "pmid": "37734866",
+     "source": "MED",
+     "title": "Optogenetic Vision Restoration.",
+     "year": "2024"
+    },
+    {
+     "doi": "10.3389/frtra.2023.1130086",
+     "journal": "Front Transplant",
+     "pmcid": "PMC11235385",
+     "pmid": "38993872",
+     "source": "MED",
+     "title": "A treatment within sight: challenges in the development of stem cell-derived photoreceptor therapies for retinal degenerative diseases.",
+     "year": "2023"
+    },
+    {
+     "doi": "10.4103/tjo.tjo_46_21",
+     "journal": "Taiwan J Ophthalmol",
+     "pmcid": "PMC8757513",
+     "pmid": "35070660",
+     "source": "MED",
+     "title": "Metabolic rescue of cone photoreceptors in retinitis pigmentosa.",
+     "year": "2021"
+    },
+    {
+     "doi": "10.3390/ijms24087481",
+     "journal": "Int J Mol Sci",
+     "pmcid": "PMC10139437",
+     "pmid": "37108642",
+     "source": "MED",
+     "title": "Retinitis Pigmentosa: Current Clinical Management and Emerging Therapies.",
+     "year": "2023"
+    }
+   ],
+   "source": "europe_pmc",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 1,
+   "id": "N06",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "21122474"
+   ],
+   "proposal": "D",
+   "query": "cone*[tiab] AND \"retinitis pigmentosa\"[tiab] AND (reactivat*[tiab] OR \"functional recovery\"[tiab] OR \"therapeutic window\"[tiab]) AND (review[pt] OR \"systematic review\"[pt] OR \"meta-analysis\"[pt])",
+   "source": "pubmed",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 18,
+   "id": "N06",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "41626423",
+    "42449957",
+    "43037734",
+    "41304743",
+    "43078822",
+    "33445564",
+    "34055398",
+    "37123408"
+   ],
+   "proposal": "D",
+   "query": "cone AND \"retinitis pigmentosa\" AND \"therapeutic window\" AND (\"systematic review\" OR \"evidence map\" OR \"evidence atlas\")",
+   "records": [
+    {
+     "doi": "10.1016/j.xops.2025.101010",
+     "journal": "Ophthalmol Sci",
+     "pmcid": "PMC12859255",
+     "pmid": "41626423",
+     "source": "MED",
+     "title": "Novel Genotype-Phenotype Correlations in &lt;i&gt;CRB1&lt;/i&gt;-Retinopathies: Insights from Isoforms and Protein Domains Linked to Disease Severity.",
+     "year": "2026"
+    },
+    {
+     "doi": "10.3390/ijms27135683",
+     "journal": "Int J Mol Sci",
+     "pmcid": "PMC13361460",
+     "pmid": "42449957",
+     "source": "MED",
+     "title": "Molecular Mechanisms of Photobiomodulation in Retinal Diseases: Cytochrome c Oxidase, Mitochondrial Bioenergetics and Cytoprotective Signalling.",
+     "year": "2026"
+    },
+    {
+     "doi": "10.1007/s00335-026-10292-7",
+     "journal": "Mamm Genome",
+     "pmcid": "PMC13774033",
+     "pmid": "43037734",
+     "source": "MED",
+     "title": "Taurine metabolism: a potential target for neuroprotection in age-related neurodegenerative diseases.",
+     "year": "2026"
+    },
+    {
+     "doi": "10.3390/pharmaceutics17111405",
+     "journal": "Pharmaceutics",
+     "pmcid": "PMC12655462",
+     "pmid": "41304743",
+     "source": "MED",
+     "title": "Base and Prime Editing for Inherited Retinal Diseases: Delivery Platforms, Safety, Efficacy, and Translational Perspectives.",
+     "year": "2025"
+    },
+    {
+     "doi": "10.1038/s41392-026-03087-4",
+     "journal": "Signal Transduct Target Ther",
+     "pmcid": "PMC13796966",
+     "pmid": "43078822",
+     "source": "MED",
+     "title": "Diabetic retinopathy: epidemiology, risk factors, mechanisms, clinical features, diagnosis and management.",
+     "year": "2026"
+    },
+    {
+     "doi": "10.3390/medicina57010064",
+     "journal": "Medicina (Kaunas)",
+     "pmcid": "PMC7826687",
+     "pmid": "33445564",
+     "source": "MED",
+     "title": "Update on Gene Therapy Clinical Trials for Choroideremia and Potential Experimental Therapies.",
+     "year": "2021"
+    },
+    {
+     "doi": "10.1155/2021/6678364",
+     "journal": "J Ophthalmol",
+     "pmcid": "PMC8149232",
+     "pmid": "34055398",
+     "source": "MED",
+     "title": "Off-Label Use of 0.19\u2009mg Fluocinolone Acetonide Intravitreal Implant: A Systematic Review.",
+     "year": "2021"
+    },
+    {
+     "doi": "10.3389/fcell.2023.1177711",
+     "journal": "Front Cell Dev Biol",
+     "pmcid": "PMC10135873",
+     "pmid": "37123408",
+     "source": "MED",
+     "title": "The double-edged sword of inflammation in inherited retinal degenerations: Clinical and preclinical evidence for mechanistically and prognostically impactful but treatable complications.",
+     "year": "2023"
+    }
+   ],
+   "source": "europe_pmc",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 5,
+   "id": "N07",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "34687673",
+    "23063618",
+    "35585866",
+    "27519951",
+    "24257901"
+   ],
+   "proposal": "E",
+   "query": "(\"secondary cone\"[tiab] OR \"cone degeneration\"[tiab] OR \"cone death\"[tiab]) AND \"retinitis pigmentosa\"[tiab] AND (identifiab*[tiab] OR \"mathematical model*\"[tiab] OR \"competing hypotheses\"[tiab])",
+   "source": "pubmed",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 1,
+   "id": "N07",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "35585866"
+   ],
+   "proposal": "E",
+   "query": "\"secondary cone degeneration\" AND (identifiability OR \"non-identifiable\" OR \"mathematical model\")",
+   "records": [
+    {
+     "doi": "10.3389/fnagi.2022.765966",
+     "journal": "Front Aging Neurosci",
+     "pmcid": "PMC9108254",
+     "pmid": "35585866",
+     "source": "MED",
+     "title": "Inverse Problem Reveals Conditions for Characteristic Retinal Degeneration Patterns in Retinitis Pigmentosa Under the Trophic Factor Hypothesis.",
+     "year": "2022"
+    }
+   ],
+   "source": "europe_pmc",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 1,
+   "id": "N08",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "29782487"
+   ],
+   "proposal": "method",
+   "query": "\"permutation test*\"[tiab] AND (normali*[tiab] OR \"feature selection\"[tiab] OR \"gene selection\"[tiab]) AND (\"each permutation\"[tiab] OR \"within each permutation\"[tiab] OR \"re-estimat*\"[tiab] OR \"selection bias\"[tiab])",
+   "source": "pubmed",
+   "stage": "planned",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 1,
+   "id": "N05",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "26968922"
+   ],
+   "proposal": "C",
+   "query": "\"dormant cone*\"[tiab]",
+   "source": "pubmed",
+   "stage": "added after the first hit lists were read (C6-NOVELTY/1a)",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 7,
+   "id": "N05",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "41701365",
+    "41776166",
+    "41690604",
+    "31947650",
+    "21122474",
+    "20576849",
+    "27050517"
+   ],
+   "proposal": "C",
+   "query": "cone*[tiab] AND reactivat*[tiab] AND \"retinitis pigmentosa\"[tiab]",
+   "source": "pubmed",
+   "stage": "added after the first hit lists were read (C6-NOVELTY/1a)",
+   "status": "DONE"
+  },
+  {
+   "date": "2027-01-01",
+   "filters": "sorted by relevance; first eight records kept; no date, language or type filter beyond the query",
+   "hits": 1,
+   "id": "N08",
+   "period": "All years up to the date of the search.",
+   "pmids": [
+    "11983868"
+   ],
+   "proposal": "method",
+   "query": "\"selection bias\"[ti] AND \"gene extraction\"[ti]",
+   "source": "pubmed",
+   "stage": "added after the first hit lists were read (C6-NOVELTY/1a)",
+   "status": "DONE"
+  }
+ ],
+ "queries": 21
+}
