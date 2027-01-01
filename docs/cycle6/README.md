@@ -92,6 +92,32 @@ None of these is a statement about patients, about function or about treatment.
 - Profiles (O06): 18 rows, no row with three directly measured axes, clustering not run. Only structure is measured
   directly in any row; metabolism, oxidative stress, phototransduction and circuit never are.
 
+## What block 4B found (front 6E: strategy, O08, O09)
+
+`COHORT_ELIGIBILITY.md`, `ACCESS_GAPS.md` and `PRIORITIES.md`. This block is metadata and planning: no cohort was opened.
+
+- The screen of Cycle 5 has 141 rows and 0 eligible; its counts follow from its table. The scan behind it recalled
+  7/16 cohorts this repository already knew (Wilson 95% interval 0.231 to 0.668).
+  Of the 9 lost, 8 were lost because no model label was read, and
+  4 of those carry a key the scan did not read.
+  216 single-cell retina projects carry no label at all. Zero eligible rows is an observation about
+  this screen and does not show that no eligible data exist.
+- Contract of G4, availability only: the open rd10 P21 series deposits one aggregated filtered matrix and no file per library.
+  Missing: raw and filtered feature-barcode matrix of each library; the aggregation table and its normalisation mode. G4, D02 and G6 stay blocked; the reserve of G6 was not opened.
+- Two recorded searches of GEO returned 7 series, read by title only. None answers
+  whether sorted cones on a matched strain exist or whether counts, RNA and function were taken in the same unit: both stay unknown.
+- O08: the human atlas was read as metadata from its article only; Cycle 6 examined 0 cells and 0 donors of it. In the sorted-cone
+  libraries 84 correlations across retinas were computed and none can be an edge: with six retinas the
+  smallest corrected p is 7/90. The network is reported as unavailable. Eight datasets were used more than once; no reuse counts as replication.
+- O09, first table: hypotheses are ranked inside one context only, by dominance. 11 of
+  24 cells have no source at all, which is kept apart from evidence against. Strict rankings:
+  K1: C6-PHOTO above C6-CIRCUIT; K1: C6-MEASURE above C6-CIRCUIT; K1: C6-STRUCT above C6-CIRCUIT; K3: C6-MEASURE above C6-PHOTO; K4: C6-STRUCT above C6-REDOX C6-CIRCUIT.
+- O09, second table: 6 of 10 measurements are on the frontier (M2, M3, M6, M7, M8, M10). The first position changes
+  with the weights: the repeat of the scan with more keys comes first when access and cost count, and the paired measurements that need a
+  laboratory come first when the separation of hypotheses counts twice.
+- Ten paths have a sheet; 2 were executed or partly executed in
+  this cycle and the rest are proposals. Nothing was requested from or sent to anyone.
+
 ## States of the analyses
 
 Three separate fields: the operational state, the evidence class, and the scientific verdict in the token of its protocol.
@@ -115,6 +141,7 @@ Three separate fields: the operational state, the evidence class, and the scient
 | C6-DEPTH/1 | VERIFIED | F1 | 0 of 480 flags change |
 | C6-NOVELTY/1 (O10, search and sheets) | VERIFIED for the search; the internal draft is PLANNED | literature search; adds no evidence grade | labels: 4 `CLOSE_PRIOR_WORK`, 2 `UNKNOWN`, 1 `PRIOR_WORK_FOUND`, 1 `METHOD_KNOWN` |
 | C6-MODELS/1 (O04, O06, O07) | VERIFIED | F1 for simulations and identifiability; F2 descriptive for the evidence matrix | no verdict by plan; 83200 readings for the benchmark and 5200 for a post hoc diagnostic |
+| C6-STRATEGY/1 (O08, O09, paths, contracts) | VERIFIED | metadata and planning; the correlation table is F2 exploratory, post hoc | no verdict; rankings are judgments on stated criteria |
 | D02, G4, G6, Chen S02, OCT-980 | unchanged | as recorded | historical states preserved; not touched |
 
 ## Gates
@@ -125,16 +152,16 @@ A gate records whether a technical requirement was met. A PASS leaves the scient
 |---|---|---|
 | C6-0 Base and scope | PASS, with two recorded deviations | Base is main `e32ead1`. Rules read. `BASELINE.md`. Protected folders unchanged (`python -m retina_cycle6 verify`). Deviations: CPython 3.12.3 in place of 3.12.14; `retina_origins verify` already fails on main in this environment |
 | C6-1 Custody | PASS | `manifests/cycle6/exposure_register.json` written before the first fetch; 13 reserved identifiers and aliases; `tests/cycle6/test_custody.py` |
-| C6-2 Contracts | PASS for the nine plans of blocks 1 to 4A; NOT_RUN for later blocks | `PROTOCOLS.md`; digests in `manifests/cycle6/cycle6.sha256` |
+| C6-2 Contracts | PASS for the ten plans of blocks 1 to 4B; NOT_RUN for later blocks | `PROTOCOLS.md`; digests in `manifests/cycle6/cycle6.sha256` |
 | C6-3 Audit | PASS, with three targets BLOCKED | `AUDIT.md`. Blocked: P23H execution and Mueller (access), CONE-M1/1 and the sealed seed (custody) |
 | C6-4 Robustness, code on synthetic tables (F1) | PASS | `tests/cycle6/test_panels.py`: steps of known size, a blocked contrast, no gene in both sets of a reading |
 | C6-4 Robustness, execution on the open data (F2) | PASS, with one level BLOCKED | `PANEL_SENSITIVITY.md`, `SIGNALS.md`, `SORTED_CONES_REVIEW.md`. Historical results kept; reading B computed from values by sample; the functional level of O01 is blocked for lack of a paired light response |
 | C6-5 Atlas | NOT_RUN | block 5 |
 | C6-6 Models | PASS | `CAUSAL_MODELS.md`, `SIMULATION_REPORT.md`; generator and evaluator are separate modules; new seeds; worst scenario reported for each rule; `tests/cycle6/test_models.py` |
-| C6-7 Strategy | NOT_RUN | block 4 |
+| C6-7 Strategy | PASS, with the atlas tables not read | `PRIORITIES.md`, `COHORT_ELIGIBILITY.md`, `ACCESS_GAPS.md`: ten path sheets, two queues, three contracts with their smallest missing set, access inventory, one conditional decision for each hypothesis; `tests/cycle6/test_strategy.py`. Not done: expression tables of the human atlas (hosts outside the network policy), so marker specificity is NOT_COMPUTED |
 | C6-8 Product | NOT_RUN | block 6; only `verify`, `inventory`, `fetch` and `audit` exist in the command line |
 | C6-9 Final review | NOT_RUN | an independent audit has not happened and is pending |
-| C6-10 Coverage of the deliverables | NOT_RUN | Delivered: O01 and O02 (descriptive level), O04, O06 (descriptive matrix; clustering not run by the criterion of the plan), O07, and of O10 the matrix and the sheets. Not delivered: O03, O05, O08, O09, the Explorer and the internal draft |
+| C6-10 Coverage of the deliverables | NOT_RUN | Delivered: O01 and O02 (descriptive level), O04, O06 (descriptive matrix; clustering not run by the criterion of the plan), O07, O08 (coverage, correlations with the network unavailable, register of reuse), O09 (two tables), and of O10 the matrix and the sheets. Not delivered: O03, O05, the Explorer and the internal draft |
 | C6-11 Scientific communication | PARTIAL: PASS for the recorded search, NOT_RUN for the draft | `NOVELTY.md`; 21 recorded queries; no row carries a label of originality; `tests/cycle6/test_novelty.py` |
 
 ## How to run

@@ -1,0 +1,498 @@
+{
+ "clinical_n": 0,
+ "coexpression": {
+  "edges": 0,
+  "groups": {
+   "BALBc_P21": {
+    "an_edge_is_possible": false,
+    "pairs": 28,
+    "retinas": 6,
+    "smallest_holm_p": "7/90",
+    "smallest_p": "1/360"
+   },
+   "C57BL6J_P35": {
+    "an_edge_is_possible": false,
+    "pairs": 28,
+    "retinas": 3,
+    "smallest_holm_p": "1",
+    "smallest_p": "1/3"
+   },
+   "RhoKO_P90": {
+    "an_edge_is_possible": false,
+    "pairs": 28,
+    "retinas": 4,
+    "smallest_holm_p": "1",
+    "smallest_p": "1/12"
+   },
+   "rd1_P21": {
+    "an_edge_is_possible": false,
+    "pairs": 28,
+    "retinas": 6,
+    "smallest_holm_p": "7/90",
+    "smallest_p": "1/360"
+   }
+  },
+  "limits": "With six retinas the smallest p is 2/720 and the smallest Holm p is 28 x 2/720 = 7/90, above 1/20. If no group has more retinas, no edge can exist and the network is reported as unavailable. A correlation across retinas is not coexpression within a cell, an inverse one is not compensation, and a set of correlations is not a causal network.",
+  "network": "UNAVAILABLE: no group has enough retinas for any pair to reach the threshold after correction",
+  "pairs_computed": 84
+ },
+ "contracts": {
+  "D02": {
+   "requirements": [
+    {
+     "requirement": "independent regional counts of rods and cones",
+     "state": "ABSENT in every open dataset of this repository"
+    },
+    {
+     "requirement": "tissue RNA and cell-resolved RNA from the same animals",
+     "state": "ABSENT"
+    },
+    {
+     "requirement": "anatomical link between the measures",
+     "state": "ABSENT"
+    },
+    {
+     "requirement": "identity reference that does not use outcome genes",
+     "state": "ABSENT"
+    },
+    {
+     "requirement": "recovery of each cell class",
+     "state": "ABSENT"
+    },
+    {
+     "requirement": "control of bias",
+     "state": "ABSENT; it can be measured by an independent channel (Z of the rank table) or bounded by a stated radius, which widens the interval"
+    },
+    {
+     "requirement": "justified margin, variance, precision, number of animals and controls",
+     "state": "NOT_SET; the minimum of G6 is not borrowed"
+    }
+   ],
+   "state": "BLOCKED, unchanged"
+  },
+  "G4": {
+   "check": {
+    "contract": "The contract of G4 is unchanged and G4 stays BLOCKED.",
+    "items": [
+     {
+      "basis": "every library lists NONE as supplementary file",
+      "item": "raw feature-barcode matrix of each library, before aggregation",
+      "state": "NOT_DEPOSITED"
+     },
+     {
+      "basis": "the same",
+      "item": "filtered matrix of each library, before aggregation",
+      "state": "NOT_DEPOSITED"
+     },
+     {
+      "basis": "no aggregation table among the files; the order of the libraries is inferred",
+      "item": "mapping of barcode suffix to library",
+      "state": "NOT_DEPOSITED"
+     },
+     {
+      "basis": "processing lines name the genome build",
+      "item": "reference",
+      "state": "STATED"
+     },
+     {
+      "basis": "cellranger 3.0.1",
+      "item": "version of the pipeline",
+      "state": "STATED"
+     },
+     {
+      "basis": "the processing lines say the four samples were combined with depth normalised between them",
+      "item": "aggregation record",
+      "state": "PARTLY"
+     },
+     {
+      "basis": "the aggregate holds filtered barcodes only",
+      "item": "empty droplets and controls",
+      "state": "NOT_RECOVERABLE_FROM_THE_DEPOSIT"
+     },
+     {
+      "basis": "rebuilding matrices from reads would be an approximate reprocessing, not the original files; it was not started",
+      "item": "raw reads",
+      "state": "IN_THE_READ_ARCHIVE"
+     }
+    ],
+    "libraries": 4,
+    "library_titles": [
+     "rd10_m",
+     "rd10_f",
+     "wt_m",
+     "wt_f"
+    ],
+    "per_library_supplementary_files": [],
+    "series_supplementary_files": [
+     "GSE183206_aggr_filtered_counts_matrix.h5"
+    ],
+    "smallest_missing_set": [
+     "raw and filtered feature-barcode matrix of each library",
+     "the aggregation table and its normalisation mode"
+    ],
+    "source": {
+     "file": "GSE183206_series_matrix.txt.gz",
+     "note": "pinned series matrix already in custody; nothing was downloaded",
+     "sha256": "7f3b150b9bf90a0dd3c9967b688588050abfc7e43dd0f5117c7c8644a0dd206b"
+    }
+   },
+   "state": "BLOCKED, unchanged"
+  },
+  "G6": {
+   "requirements": [
+    {
+     "requirement": "first eligible reserve, chronology and attestations of the custodian",
+     "state": "PRESERVED; the reserve was not opened and no cohort was substituted"
+    },
+    {
+     "requirement": "rd10 P21 untreated against wild type, whole retina, single-cell RNA",
+     "state": "NOT_CHECKED: checking needs the reserve"
+    },
+    {
+     "requirement": "at least six animals per arm, one litter per animal, pairs of the same sex and batch, balance of sexes",
+     "state": "NOT_CHECKED"
+    },
+    {
+     "requirement": "independent identity, control of selection, coverage, bias, outcomes not yet examined",
+     "state": "NOT_CHECKED"
+    },
+    {
+     "requirement": "every other requirement of the frozen contract",
+     "state": "the frozen contract is the authority and was not edited"
+    },
+    {
+     "requirement": "no replication declared from P23H, rd1 or F1",
+     "state": "HELD: none is declared"
+    }
+   ],
+   "state": "BLOCKED_BY_CUSTODY, unchanged"
+  }
+ },
+ "coverage_rows": 11,
+ "date": "2027-01-01",
+ "geo_search": [
+  {
+   "date": "2027-01-01",
+   "hits": 6,
+   "query": "cone[All Fields] AND (sorted[All Fields] OR FACS[All Fields] OR \"flow cytometry\"[All Fields]) AND (rd1[All Fields] OR rd10[All Fields] OR \"retinitis pigmentosa\"[All Fields]) AND \"Mus musculus\"[Organism] AND gse[Entry Type]",
+   "records": [
+    {
+     "accession": "GSE141601",
+     "date": "2020/11/04",
+     "exposed_in_this_repository": false,
+     "in_the_screen_of_cycle5": false,
+     "kind": "Expression profiling by high throughput sequencing",
+     "samples": 6,
+     "title": "HDAC inhibition ameliorates cone survival in retinitis pigmentosa mice"
+    },
+    {
+     "accession": "GSE161622",
+     "date": "2021/01/20",
+     "exposed_in_this_repository": true,
+     "in_the_screen_of_cycle5": true,
+     "kind": "Expression profiling by high throughput sequencing",
+     "samples": 17,
+     "title": "Retinitis pigmentosa (RP) mouse cone transcriptom change with Txnip treatment"
+    },
+    {
+     "accession": "GSE168503",
+     "date": "2021/03/15",
+     "exposed_in_this_repository": true,
+     "in_the_screen_of_cycle5": false,
+     "kind": "Expression profiling by high throughput sequencing",
+     "samples": 18,
+     "title": "Wildtype (wt) mouse cone transcriptome change with Txnip treatment"
+    },
+    {
+     "accession": "GSE256407",
+     "date": "2025/04/22",
+     "exposed_in_this_repository": false,
+     "in_the_screen_of_cycle5": false,
+     "kind": "Expression profiling by high throughput sequencing",
+     "samples": 6,
+     "title": "The effect of acute knockout of Nr2e3 on mouse photoreceptor cells"
+    },
+    {
+     "accession": "GSE347438",
+     "date": "2026/12/10",
+     "exposed_in_this_repository": false,
+     "in_the_screen_of_cycle5": false,
+     "kind": "Expression profiling by high throughput sequencing",
+     "samples": 30,
+     "title": "A synthetic PGC1a co-activator reprograms microglial immunometabolism to preserve cone function in retinal degeneration"
+    },
+    {
+     "accession": "GSE59201",
+     "date": "2015/01/20",
+     "exposed_in_this_repository": false,
+     "in_the_screen_of_cycle5": false,
+     "kind": "Expression profiling by array",
+     "samples": 20,
+     "title": "Gene expression changes during retinal development and rod specification."
+    }
+   ],
+   "reserved_not_opened": [],
+   "series_returned": 6,
+   "source": "NCBI GEO DataSets (gds) through E-utilities"
+  },
+  {
+   "date": "2027-01-01",
+   "hits": 1,
+   "query": "(cone[All Fields] OR cones[All Fields]) AND (electroretinogra*[All Fields] OR \"light response\"[All Fields]) AND (\"single cell\"[All Fields] OR \"RNA-seq\"[All Fields]) AND (rd10[All Fields] OR rd1[All Fields] OR P23H[All Fields]) AND \"Mus musculus\"[Organism] AND gse[Entry Type]",
+   "records": [
+    {
+     "accession": "GSE327434",
+     "date": "2026/08/06",
+     "exposed_in_this_repository": false,
+     "in_the_screen_of_cycle5": false,
+     "kind": "Expression profiling by high throughput sequencing",
+     "samples": 10,
+     "title": "Halofantrine protects photoreceptors in multiple models of retinal degeneration [rd10]"
+    }
+   ],
+   "reserved_not_opened": [],
+   "series_returned": 1,
+   "source": "NCBI GEO DataSets (gds) through E-utilities"
+  }
+ ],
+ "human_atlas": {
+  "can_tell": {
+   "cell_from_nucleus": "not checked",
+   "cone_from_rod_glia_epithelium": "not checked",
+   "rna_from_chromatin": "the article names both modalities; no table was read"
+  },
+  "characters_read": 99635,
+  "examined_by_cycle6": {
+   "cell_types": 0,
+   "cells": 0,
+   "donors": 0,
+   "individual_human_records": 0,
+   "studies": 0
+  },
+  "expression_tables": "NOT_READ: the hosts that serve the atlas are outside the network policy of this session, and no bulk download was attempted",
+  "marker_specificity": "NOT_COMPUTED",
+  "not_a_replication": "A reference atlas of healthy tissue is not a replication of a disease finding, and it does not replace controls of the same model.",
+  "numbers_beside_cells_or_nuclei": [
+   "3.4 million cells",
+   "3.9 million cells",
+   "3.9 million single nuclei"
+  ],
+  "numbers_beside_donors": [
+   "122 donors",
+   "125 donors",
+   "57 donors",
+   "65 donors",
+   "75 donors",
+   "91 donors"
+  ],
+  "reading": "FULL_TEXT_TERMS: numbers and words matched by pattern; no passage copied",
+  "source": "PMID 41578023, open-access text PMC13050529",
+  "words_present": {
+   "CC BY": 0,
+   "CELLxGENE": 5,
+   "EGA": 4,
+   "GSE": 5,
+   "HRA": 0,
+   "Human Cell Atlas": 4,
+   "Zenodo": 8,
+   "dbGaP": 0,
+   "licen": 1,
+   "scRNA": 31,
+   "snATAC": 42,
+   "snRNA": 60
+  }
+ },
+ "hypothesis_table": {
+  "rows": 24,
+  "states": {
+   "EVALUATED": 13,
+   "INSUFFICIENT_DATA": 11
+  },
+  "strict_rankings": [
+   "K1: C6-PHOTO above C6-CIRCUIT",
+   "K1: C6-MEASURE above C6-CIRCUIT",
+   "K1: C6-STRUCT above C6-CIRCUIT",
+   "K3: C6-MEASURE above C6-PHOTO",
+   "K4: C6-STRUCT above C6-REDOX C6-CIRCUIT"
+  ]
+ },
+ "id": "C6-STRATEGY/1",
+ "measurement_table": {
+  "first_changes_with_weights": true,
+  "frontier": [
+   "M2",
+   "M3",
+   "M6",
+   "M7",
+   "M8",
+   "M10"
+  ],
+  "note": "A position is a support for a decision. It is not a probability of success, a power or a cost in money.",
+  "orders": {
+   "access and cost doubled": [
+    "M10",
+    "M1",
+    "M2",
+    "M3",
+    "M6",
+    "M7",
+    "M8",
+    "M9",
+    "M5",
+    "M4"
+   ],
+   "equal": [
+    "M10",
+    "M2",
+    "M1",
+    "M3",
+    "M6",
+    "M7",
+    "M8",
+    "M5",
+    "M4",
+    "M9"
+   ],
+   "separation doubled": [
+    "M3",
+    "M6",
+    "M7",
+    "M8",
+    "M5",
+    "M2",
+    "M10",
+    "M1",
+    "M4",
+    "M9"
+   ]
+  }
+ },
+ "paths": {
+  "first_changes_with_weights": true,
+  "frontier": [
+   "01",
+   "04",
+   "06",
+   "09"
+  ],
+  "orders": {
+   "access, time and cost doubled": [
+    "06",
+    "07",
+    "10",
+    "09",
+    "04",
+    "01",
+    "05",
+    "02",
+    "03",
+    "08"
+   ],
+   "equal": [
+    "06",
+    "07",
+    "10",
+    "01",
+    "09",
+    "04",
+    "03",
+    "02",
+    "05",
+    "08"
+   ],
+   "scientific value doubled": [
+    "01",
+    "06",
+    "07",
+    "10",
+    "09",
+    "03",
+    "04",
+    "02",
+    "05",
+    "08"
+   ]
+  },
+  "queues": {
+   "FUTURE_COLLABORATION": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "08",
+    "09"
+   ],
+   "IMMEDIATE_COMPUTATION": [
+    "06",
+    "07",
+    "10"
+   ]
+  },
+  "status": {
+   "01": "PROPOSAL",
+   "02": "PROPOSAL",
+   "03": "PROPOSAL",
+   "04": "NOT_RUN in this cycle; the earlier contract is unchanged",
+   "05": "BLOCKED_BY_ACCESS",
+   "06": "PARTLY_EXECUTED (mapping in front 6C)",
+   "07": "EXECUTED",
+   "08": "PROPOSAL",
+   "09": "PROPOSAL",
+   "10": "PROPOSAL"
+  }
+ },
+ "plan": "manifests/cycle6/plans/C6-STRATEGY-1.json",
+ "questions": [
+  {
+   "answer": "UNKNOWN. Of the series returned, the ones already used here compare groups of different strains. The others were read by title only, and a title does not state the strain of the control. No record was opened, so none can be called compatible.",
+   "found": [
+    "GSE141601 (6 samples)",
+    "GSE161622 (17 samples, already used here)",
+    "GSE168503 (18 samples, already used here)",
+    "GSE256407 (6 samples)",
+    "GSE347438 (30 samples)",
+    "GSE59201 (20 samples)"
+   ],
+   "hits": 6,
+   "question": "Are there sorted-cone comparisons on a compatible genetic background?",
+   "searched": "cone[All Fields] AND (sorted[All Fields] OR FACS[All Fields] OR \"flow cytometry\"[All Fields]) AND (rd1[All Fields] OR rd10[All Fields] OR \"retinitis pigmentosa\"[All Fields]) AND \"Mus musculus\"[Organism] AND gse[Entry Type]"
+  },
+  {
+   "answer": "NOT_FOUND in what was screened: 0 of 141 rows are eligible. In the open series 3 items are not deposited (raw feature-barcode matrix of each library, before aggregation; filtered matrix of each library, before aggregation; mapping of barcode suffix to library), and its cone calls use genes of the cascade. The screen recalled 7/16 known cohorts, so absence in the screen is not absence in the archives.",
+   "found": [],
+   "hits": 141,
+   "question": "Is there rd10 P21 cone data with identity independent of the outcomes and libraries before aggregation?",
+   "searched": "the frozen screen of Cycle 5 and the pinned record of the open rd10 P21 single-cell series"
+  },
+  {
+   "answer": "NOT_FOUND. The extraction of Cycle 5 (C5-MEASURES/3, seven papers) records: 'Still missing: for one model and one stage, cone RNA, segment structure, soma counts and cone function taken from the same animals.' The series returned by the search were read by title only.",
+   "found": [
+    "GSE327434 (10 samples)"
+   ],
+   "hits": 1,
+   "question": "Are counts, RNA, metabolism and function linked in the same unit anywhere?",
+   "searched": "(cone[All Fields] OR cones[All Fields]) AND (electroretinogra*[All Fields] OR \"light response\"[All Fields]) AND (\"single cell\"[All Fields] OR \"RNA-seq\"[All Fields]) AND (rd10[All Fields] OR rd1[All Fields] OR P23H[All Fields]) AND \"Mus musculus\"[Organism] AND gse[Entry Type]"
+  },
+  {
+   "answer": "Label of the recorded search for the survival and function claim: PRIOR_WORK_FOUND. Function of remaining cones in advanced degeneration is reported by the sources listed. Whether a study follows the same identified cones over time was not established by those queries: UNKNOWN.",
+   "found": [
+    "PMID 36977418 (FULL_TEXT_TERMS)"
+   ],
+   "hits": 4,
+   "question": "Are there studies that follow the native function and the fate of cones identified beforehand?",
+   "searched": "C6-NOVELTY/1, the recorded queries of claim N05 (PubMed and Europe PMC)"
+  }
+ ],
+ "reused_datasets": 8,
+ "screen": {
+  "eligible": 0,
+  "lost_by_step": {
+   "degeneration label": 8,
+   "tissue filter": 1
+  },
+  "recall": "7/16",
+  "rows": 141
+ },
+ "state": "VERIFIED"
+}

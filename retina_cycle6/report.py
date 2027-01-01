@@ -386,6 +386,8 @@ def write():
         novelty_page()
     if (RESULTS / "C6-MODELS-1.json").is_file():
         models_pages()
+    if (RESULTS / "C6-STRATEGY-1.json").is_file():
+        strategy_pages()
     return sorted(p.name for p in DOCS.glob("*.md"))
 
 
@@ -864,3 +866,205 @@ An entry is `DIRECT`, `INDIRECT`, `DISCORDANT` or `NO_DATA`. A missing measureme
 - {stability['origin_confound']} {stability['rival']} {stability['not_a_subtype']}
 """
     (DOCS / "CAUSAL_MODELS.md").write_text(page, encoding="utf-8")
+
+
+def strategy_pages():
+    r, audit = _load("C6-STRATEGY-1.json"), _load("C6-SCREEN-AUDIT-1.json")
+    products, sheets = DATA / "products", json.loads((DATA / "strategy" / "paths.json").read_text(encoding="utf-8"))
+    support, measures = _csv(products / "O09" / "hypothesis_evidence.csv"), _csv(products / "O09" / "measurement_priority.csv")
+    cover, reuse = _csv(products / "O08" / "public_reference_coverage.csv"), _csv(products / "O08" / "studies_used_more_than_once.csv")
+    hyp = _load("hypotheses.json", DATA / "models")["hypotheses"]
+    hyp = hyp if isinstance(hyp, dict) else {h["id"]: h for h in hyp}
+    rec, g4, atlas, net = audit["recall"], r["contracts"]["G4"]["check"], r["human_atlas"], r["coexpression"]
+    searches = [g for g in r["geo_search"] if "records" in g]
+    blocked_search = [g for g in r["geo_search"] if "records" not in g]
+    page = f"""# C6-STRATEGY/1: the eligibility screen of Cycle 5, audited, and what the open data allow
+
+State: {r['state']}. Date: {r['date']}. Plan: `manifests/cycle6/plans/C6-STRATEGY-1.json`, written before the audit and the searches.
+Grade: metadata and planning. No cohort was opened, no reserved accession was queried, and the frozen screen was not changed.
+Results: `manifests/cycle6/results/C6-SCREEN-AUDIT-1.json` and `manifests/cycle6/results/C6-STRATEGY-1.json`.
+
+## The screen
+
+`manifests/cycle5/COHORT_ELIGIBILITY.csv` has {audit['rows']} rows. Eligible: {audit['eligible']}. Rows with outcomes opened: {audit['outcomes_opened']}.
+The counts of its summary follow from the table: {fx(audit['counts_follow_from_the_table'])}.
+
+{table(['Class', 'Rows'], sorted(audit['counts']['c5_class'].items()))}
+
+## Why 7 of 16 known cohorts passed
+
+The scan of the read archive was checked against {rec['held']} cohorts this repository already knew.
+
+{table(['Step', 'Known cohorts'], [['kept by the tissue filter', rec['kept_by_the_tissue_filter']], ['carry a degeneration label in the fields read', rec['with_a_degeneration_label']],
+        ['passed both', rec['kept_and_labelled']], ['declared or hinted single cell', rec['declared_or_hinted_single_cell']]])}
+
+Recall is {rec['share']} (Wilson 95% interval {rec['wilson_95'][0]} to {rec['wilson_95'][1]}). The {len(audit['lost_known_cohorts'])} lost:
+
+{table(['Project', 'Lost at', 'Reading', 'Keys present and not read'],
+       [[x['project'], x['step'], x['reading'], ', '.join(x['keys_present_and_not_read']) or 'none'] for x in audit['lost_known_cohorts']])}
+
+{chr(10).join('- ' + line for line in audit['reading'])}
+
+Synonyms and aliases: the label list recognised no model in {audit['lost_by_reading'].get('a genotype or strain key was read and no model label was recognised in it', 0)} known cohorts
+whose genotype or strain key was read, and {audit['lost_by_reading'].get('a key that may hold the genotype was present and not read', 0)} carried a key that was not read.
+The scan was not repeated with more keys or more names: that is item M10 of `PRIORITIES.md` and needs its own plan.
+
+## The eight rows blocked by data
+
+{table(['Row', 'Origin', 'G6', 'M1', 'Reserve'], [[x['id'], x['origin'], x['g6'][:90], x['m1'][:90], x['reserve']] for x in audit['blocked_by_data']])}
+
+None was opened. A blocked row is not a negative result.
+
+## Four questions of the mandate
+
+{chr(10).join(f"**{q['question']}**" + chr(10) + chr(10) + f"Searched: {q['searched']}. " + (('Found: ' + '; '.join(q['found']) + '. ') if q['found'] else '') + chr(10) + chr(10) + q['answer'] + chr(10) for q in r['questions'])}
+## Two searches of GEO (metadata only)
+
+{table(['Query', 'Hits', 'Reserved, not opened', 'Series returned (title, samples)'],
+       [[g['query'], g['hits'], ', '.join(g['reserved_not_opened']) or 'none', '; '.join(f"{x['accession']}: {x['title'][:70]} ({x['samples']})" for x in g['records']) or 'none'] for g in searches])}
+{('Blocked: ' + '; '.join(g.get('why', '') for g in blocked_search)) if blocked_search else ''}
+Source: NCBI GEO DataSets through E-utilities, {r['date']}, at most 40 records per query, no other filter. Titles are text written by the
+submitters; they were read as data. No data file of these series was opened.
+
+## Contract of G4: availability only
+
+Source: {g4['source']['file']} (sha256 `{g4['source']['sha256'][:16]}…`), {g4['source']['note']}. Libraries: {g4['libraries']} ({', '.join(g4['library_titles'])}).
+
+{table(['Item', 'State', 'Basis'], [[i['item'], i['state'], i['basis']] for i in g4['items']])}
+
+Smallest missing set: {'; '.join(g4['smallest_missing_set'])}. {g4['contract']}
+
+## Contracts of D02 and G6
+
+{table(['D02 requires', 'State'], [[x['requirement'], x['state']] for x in r['contracts']['D02']['requirements']])}
+
+{table(['G6 requires', 'State'], [[x['requirement'], x['state']] for x in r['contracts']['G6']['requirements']])}
+
+## O08: what the public references cover
+
+The human atlas ({atlas['source']}): the article text gives these numbers beside "donors": {', '.join(atlas.get('numbers_beside_donors', [])) or 'not read'};
+beside "cells" or "nuclei": {', '.join(atlas.get('numbers_beside_cells_or_nuclei', [])) or 'not read'}. They describe the published source.
+Cycle 6 examined {atlas['examined_by_cycle6']['cells']} cells, {atlas['examined_by_cycle6']['donors']} donors, {atlas['examined_by_cycle6']['cell_types']} cell types and
+{atlas['examined_by_cycle6']['studies']} studies of it. Expression tables: {atlas['expression_tables']}. Marker specificity: {atlas['marker_specificity']}.
+{atlas.get('not_a_replication', '')}
+
+{table(['Source', 'Modality', 'Unit', 'Units examined', 'Function in the same unit'],
+       [[c['source'][:60], c['modality'][:40], c['unit'][:50], c['units_examined_by_cycle6'], c['function_in_same_unit'][:50]] for c in cover])}
+
+Full table: `manifests/cycle6/products/O08/public_reference_coverage.csv` ({len(cover)} rows).
+
+### Correlations across retinas (F2 exploratory, post hoc)
+
+{table(['Group', 'Retinas', 'Pairs', 'Smallest p', 'Smallest Holm p', 'An edge is possible'],
+       [[k, g['retinas'], g['pairs'], g['smallest_p'], g['smallest_holm_p'], fx(g['an_edge_is_possible'])] for k, g in sorted(net['groups'].items())])}
+
+Network: {net['network']}. {net['pairs_computed']} correlations are stored in `manifests/cycle6/products/O08/coexpression_edges.csv`; {net['edges']} are edges.
+{net['limits']}
+
+### Datasets used more than once
+
+{table(['Dataset', 'Uses', 'Earlier', 'In Cycle 6', 'Independent evidence'], [[u['dataset'], u['uses'], u['earlier_uses'], u['cycle6_uses'], u['independent_evidence']] for u in reuse])}
+
+## Limits
+
+- The audit reads a frozen screen; it did not run a new one.
+- GEO was searched with two queries. ENA, BioStudies, institutional repositories and Dryad were not searched in this block.
+- The correlation table cannot show coexpression within a cell: each value is one library of pooled sorted cones.
+"""
+    (DOCS / "COHORT_ELIGIBILITY.md").write_text(page, encoding="utf-8")
+
+    gaps = f"""# C6-STRATEGY/1: access gaps
+
+Nothing on this page was requested, sent or downloaded. A blocked item is not a negative result.
+
+{table(['Item', 'Where it is recorded', 'State', 'Minimum that would unblock it', 'Note'],
+       [[a['item'], a['record'], a['state'], a['minimum'], a['note']] for a in sheets['access_inventory']])}
+
+## Smallest missing set for the contract of G4
+
+{chr(10).join('- ' + x for x in g4['smallest_missing_set'])}
+
+## What this session could not reach
+
+- Expression tables of the human atlas: {atlas['expression_tables']}.
+- Python 3.12.14 (3.12.3 was used).
+- Databases not searched for O10: Embase, Scopus, Web of Science, patents, conference abstracts.
+
+## Draft of a request (local, not sent)
+
+{sheets['draft_request']}
+"""
+    (DOCS / "ACCESS_GAPS.md").write_text(gaps, encoding="utf-8")
+
+    order, routes = r["measurement_table"], r["paths"]
+    by_context = {}
+    for s in support:
+        by_context.setdefault((s["context"], s["context_label"]), []).append(s)
+    crit = ["measure_matches_mechanism", "units_linked", "confounders_separated", "independence", "direction_consistent", "precision",
+            "contrary_tests_survived", "transportable"]
+    blocks = []
+    for (key, label), rows in sorted(by_context.items()):
+        done = [s for s in rows if s["state"] == "EVALUATED"]
+        none = [s["hypothesis"] for s in rows if s["state"] != "EVALUATED"]
+        blocks.append(f"### {key}: {label}\n\n" + table(["Hypothesis", "Origins", "Levels (8 criteria)", "Ranks above", "Main doubt", "Would invert the reading"],
+                      [[s["hypothesis"], s["biological_origins"], " ".join(s[c] for c in crit), s["ranks_above"], s["main_doubt"], s["observation_that_would_invert"]] for s in done])
+                      + f"\n\nINSUFFICIENT_DATA (no source, which is different from evidence against): {', '.join(none) or 'none'}.")
+    plan = json.loads((DATA / "plans" / "C6-STRATEGY-1.json").read_text(encoding="utf-8"))
+    pri = f"""# C6-STRATEGY/1: priorities (O09)
+
+Two separate tables. The first orders how well each hypothesis is supported inside one context. The second orders the measurements
+that would change a decision. A well supported hypothesis may need little further work, and an uncertain one may justify the next measurement.
+{order['note']}
+
+## Table 1: support of each hypothesis, by context
+
+Rule, written before the levels: {plan['hypothesis_ranking']['rule']} {plan['hypothesis_ranking']['levels']}
+Criteria, in the order of the level column: {', '.join(crit)}.
+
+{(chr(10) + chr(10)).join(blocks)}
+
+Strict rankings found: {'; '.join(r['hypothesis_table']['strict_rankings'])}. Everything else is tied or incomparable.
+Rows: {r['hypothesis_table']['rows']} ({', '.join(f'{k} {v}' for k, v in sorted(r['hypothesis_table']['states'].items()))}).
+Full table with the favourable and the contrary evidence: `manifests/cycle6/products/O09/hypothesis_evidence.csv`.
+
+## Table 2: measurements that would change a decision
+
+Rule: {plan['measurement_ranking']['rule']}
+
+{table(['Id', 'Measurement', 'Pairs separated (F1 count)', 'Access', 'Independence', 'Relative cost', 'Queue', 'Dominated by', 'Result that would change the choice'],
+       [[m['id'], m['measurement'], m['pairs_separated'], m['access'], m['independence'], m['relative_cost'], m['queue'], m['dominated_by'], m['result_that_would_change_the_choice']] for m in measures])}
+
+Higher is better in every level column: access 3 is open now, and relative cost 3 is computation only.
+Frontier (not dominated): {', '.join(order['frontier'])}.
+
+{table(['Weights', 'Order'], [[k, ' '.join(v)] for k, v in order['orders'].items()])}
+
+The first position changes with the weights: {fx(order['first_changes_with_weights'])}. With access and cost counted, the cheap computational
+items come first; with separation of hypotheses counted twice, the paired measurements that need a laboratory come first.
+{next((m['count_note'] for m in measures if m['count_note']), '')}
+
+## The ten paths
+
+{table(['Path', 'Name', 'Status in this cycle', 'Queue', 'Decision', 'Excludes', 'Independence', 'Quality', 'Access', 'Time', 'Cost'],
+       [[p['id'], p['name'], p['status'], p['queue']] + [p['levels'][k] for k in ('decision', 'excludes', 'independence', 'quality', 'access', 'time', 'cost')] for p in sheets['paths']])}
+
+Frontier: {', '.join(routes['frontier'])}.
+
+{table(['Weights', 'Order of the paths'], [[k, ' '.join(v)] for k, v in routes['orders'].items()])}
+
+The first path changes with the weights: {fx(routes['first_changes_with_weights'])}.
+Queue for immediate computation: {', '.join(routes['queues']['IMMEDIATE_COMPUTATION'])}. Queue for future collaboration: {', '.join(routes['queues']['FUTURE_COLLABORATION'])}.
+Each sheet (question, earlier result, resource, missing data, what it can tell apart, feasibility, dependencies, decision, reason to stop) is in
+`manifests/cycle6/strategy/paths.json`.
+
+## One conditional decision for each hypothesis
+
+{table(['Hypothesis', 'Conditional decision'], [[k, v['conditional_decision']] for k, v in hyp.items()])}
+
+## Limits
+
+- Levels are judgments written with their basis; another reader may set them differently, which is why the components are stored.
+- No budget, probability of success, power or amount of money is stated anywhere.
+- No ranking is given across contexts: the outcomes are not comparable between models and stages.
+"""
+    (DOCS / "PRIORITIES.md").write_text(pri, encoding="utf-8")

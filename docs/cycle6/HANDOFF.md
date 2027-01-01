@@ -64,15 +64,30 @@ To repeat: `python -c "from retina_cycle6 import models; models.run()"` (about t
 One defect of Cycle 6 code was repaired in this block: `artifact_audit.read_contrast` took the logarithm of a zero case mean
 in its per-gene table; it now stores no ratio there. No stored result changes (the audits still match).
 
+## Done (block 4B, front 6E)
+
+| Item | Where |
+|---|---|
+| Plan, written first | `manifests/cycle6/plans/C6-STRATEGY-1.json` |
+| Audit of the frozen screen (141 rows, recall 7 of 16) | `manifests/cycle6/results/C6-SCREEN-AUDIT-1.json`, `COHORT_ELIGIBILITY.md` |
+| Contracts of D02, G4 (availability check) and G6; two searches of GEO; four questions of the mandate | `manifests/cycle6/results/C6-STRATEGY-1.json` |
+| O08: coverage, correlations across retinas (network unavailable), datasets used more than once | `manifests/cycle6/products/O08/` |
+| O09: support of hypotheses by context; measurements that would change a decision | `manifests/cycle6/products/O09/`, `PRIORITIES.md` |
+| Ten path sheets, access inventory, a draft request that was not sent | `manifests/cycle6/strategy/paths.json`, `ACCESS_GAPS.md` |
+
+To repeat: `python -c "from retina_cycle6 import strategy; strategy.run('<inputs>', '<date>')"` (network for GEO and the article text;
+`offline=True` reads the cache under `RETINA_C6_WORK`), then `report.write()`.
+Not done in this block: the expression tables of the human atlas were not read (hosts outside the network policy); ENA, BioStudies,
+institutional repositories and Dryad were not searched; the scan of Cycle 5 was not repeated with more keys (item M10, needs its own plan).
+
 ## Open
 
 In the owner's order of priority:
 
 1. (done)
-2. O10: novelty matrix from recorded searches (NCBI E-utilities, Europe PMC), five article sheets.
-3. Front 6D and 6E: O04 bias benchmark, O06 mechanism profiles, O07 identifiability, O08 public reference coverage,
-   O09 priorities, ten strategic paths, access gaps.
-4. Front 6C: atlas of the 87 claims of C5-MEASURES, O03 temporal edges, O05 recovery windows.
+2. (done: O10 search, matrix and sheets; the internal draft is in item 5)
+3. (done: fronts 6D and 6E)
+4. NEXT. Front 6C: atlas of the 87 claims of C5-MEASURES, O03 temporal edges, O05 recovery windows.
 5. Command line (`inventory`, `panels`, `atlas`, `simulate`, `prioritize`, `report`, `run`), `cycle6_products.json`, the local
    Cone State Explorer, the INTERNAL DRAFT manuscript, the remaining pages, tests T01 to T27, the final report.
 
