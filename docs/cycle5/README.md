@@ -6,16 +6,18 @@ as missing.
 
 **Grade.** The controls, the tests and the battery of `retina_cycle5` are F1: exact arithmetic or
 seeded simulation, `clinical_n = 0`. The cohort table reads public metadata only, and no count,
-matrix or outcome was opened for it. Two readings added after the close are F2, exploratory, on
-public tables collected by others: `C5-WITHIN/1` and `C5-ARTIFACT/1` (section 5). No reserved or
-private cohort was opened. G4, G6 and D02 stay blocked and D03 stays F2.
+matrix or outcome was opened for it. Three readings added after the close are F2, exploratory, on
+public tables collected by others: `C5-WITHIN/1`, `C5-ARTIFACT/1` and `C5-SORTED/1` (section 5).
+No reserved or private cohort was opened. G4, G6 and D02 stay blocked and D03 stays F2.
 
 **Not a discovery.** Nothing on this page is a biological finding. It gives no evidence for or
 against a reversible state of cone dysfunction. The simulated results describe how methods behave
-on libraries whose truth is known. They say nothing new about a retina. The two readings of
-public data are retrospective. One was infeasible. The other found no fall of cone
+on libraries whose truth is known. They say nothing new about a retina. The three readings of
+public data are retrospective. One was infeasible. One found no fall of cone
 phototransduction transcripts beyond the fall of cone markers, which for the Rpe65-/- arrays is
-what their authors wrote in 2006.
+what their authors wrote in 2006. The third, in sorted cones, returned `LOWER` by its fixed rule
+for a small net difference between rd1 on FVB and BALB/c wild type. Strain and genotype cannot be
+separated in it, and the sign of the difference depends on the gene list.
 
 ## What is in the tree
 
@@ -34,7 +36,8 @@ what their authors wrote in 2006.
 | `manifests/cycle5/measures/`, `docs/cycle5/CONE_MEASURES.md` | 87 statements about cones from seven open-access papers, with their own hash inventory | Published statements |
 | `retina_cycle5/within_cone.py`, `manifests/cycle5/within_cone/`, `docs/cycle5/WITHIN_CONE.md` | One fixed reading of the public matrix GSE183206: plan, result and page | F2, exploratory |
 | `retina_cycle5/artifact_screen.py`, `artifact.py`, `artifact_page.py`, `manifests/cycle5/artifact/`, `docs/cycle5/ARTIFACT.md` | `C5-ARTIFACT/1`: screen of public bulk series, plan and marker reference fixed before the run, result, notes and page | F2, exploratory |
-| `tests/cycle5/` | 330 tests | — |
+| `retina_cycle5/sorted_cones.py`, `manifests/cycle5/sorted/`, `docs/cycle5/SORTED_CONES.md` | `C5-SORTED/1`: one fixed reading of sorted-cone counts of two public series. Plan, code and tests fixed before the run, then result, notes and page | F2, exploratory, strain-confounded |
+| `tests/cycle5/` | 419 tests | — |
 
 ## Gates
 
@@ -43,11 +46,11 @@ what their authors wrote in 2006.
 | RC5-0 Inventory reconciled | INDETERMINATE | Section 6 below | No separate inventory document. The baseline replay predates the last two commits of `main`. |
 | RC5-1 P23H receipt audited, or the block documented | BLOCKED | Section 2. No execution receipt of the P23H analysis exists in any ref of this repository. Private inputs were not accessed. | Receipt checks, input hashes in the authorized environment, the recount in the eligible subset |
 | RC5-2 PR #21 method under separate adversarial tests | INDETERMINATE | Section 4 and `STRESS_DEVELOPMENT.md`: two development seeds, 16 scenarios, 5 replicates each | The sealed run. Prediction HB3 failed on both development seeds. |
-| RC5-3 Cohorts by metadata, reserve not spent | PASS, with limits | Section 3. 141 rows, 0 eligible, 0 outcomes opened by that screen, one project held for the owner. `C5-ARTIFACT/1` (section 5) later read the processed bulk tables of four rows classed INELIGIBLE, none with a reserve mark | The registered search of PR #21 was not run. Four leads are unread. |
+| RC5-3 Cohorts by metadata, reserve not spent | PASS, with limits | Section 3. 141 rows, 0 eligible, 0 outcomes opened by that screen, one project held for the owner. `C5-ARTIFACT/1` (section 5) later read the processed bulk tables of four rows classed INELIGIBLE, none with a reserve mark. `C5-SORTED/1` (section 5) later read the count files of control samples of GSE161622, one row classed INELIGIBLE with no reserve mark, and of GSE168503, which is not a row. The table was not edited and still says `outcomes_opened` = `no` for that row | The registered search of PR #21 was not run. Four leads are unread. |
 | RC5-4 RNA, structure, abundance and function kept apart | INDETERMINATE | Section 5 and `CONE_MEASURES.md`: 87 rows from seven open-access papers, each quote checked on its line of the PMC text | The linkage graph. Sources beyond these seven. One paper is blocked. Gap G1 narrowed by one cross-study step and stays open: no animal has both measures. |
 | RC5-5 Reversibility hypotheses with falsifiers | FAIL, not delivered | — | The whole document |
 | RC5-6 Visualization validated, if implemented | Not applicable | Not implemented | — |
-| RC5-7 Existing tests, new tests and hashes | INDETERMINATE | 330 tests of `tests/cycle5` pass. `manifests/cycle5/cycle5.sha256` verifies. On this tree, `python3 -m retina_english verify` returns PASS and `.claude/tools/retina_claims.py` matches 59 of 59 claims. | Replay of the other existing suites, and of all of them in the reference container |
+| RC5-7 Existing tests, new tests and hashes | INDETERMINATE | 419 tests of `tests/cycle5` pass. `manifests/cycle5/cycle5.sha256` verifies. On this tree, `python3 -m retina_english verify` returns PASS and `.claude/tools/retina_claims.py` matches 59 of 59 claims. | Replay of the other existing suites, and of all of them in the reference container |
 | RC5-8 Independent audit and final report | FAIL, not delivered | — | Independent reimplementation, reviewers, final report |
 
 ## 1. The mandatory control: a mixture that looks like a selective deficit
@@ -312,6 +315,60 @@ According to PubMed, three searches returned 43 records, 40 of them distinct. Ti
 of the abstracts were read, and no full text. The queries and the closest records, with their
 DOIs, are in [`ARTIFACT.md`](ARTIFACT.md). No claim of novelty is made.
 
+### Are cone phototransduction transcripts lower in sorted rd1 cones? (`C5-SORTED/1`, exploratory F2, strain-confounded)
+
+The two readings above work in single cells of two animals per genotype and in bulk retina. This
+one reads cones that were physically sorted, so that the sort removes the other retinal cells and
+the retina is the unit. The numbers are in [`SORTED_CONES.md`](SORTED_CONES.md).
+
+- **Data.** Per-sample count files of two public GEO series of one paper (PMID 33847261):
+  FACS-sorted H2BGFP cones, 1,000 per retina, Smart-seq2. The contrast with a verdict is six P21
+  rd1 control retinas (rd1 on FVB, GSE161622) against six P21 BALB/c control retinas (GSE168503).
+  The Txnip-treated samples were excluded by design and not read.
+- **Pre-registration** (`7a2dddf`). The sizes and sha256 of the 19 files, the gene lists with
+  their Ensembl IDs, the two scales, the exclusion rules, the exact permutation test over all 924
+  assignments and the verdict rule (`LOWER`, `NOT_LOWER`, `INDETERMINATE`) were committed and
+  pushed before any count was read. Plan, code and tests are byte for byte the same today
+  (`manifests/cycle5/sorted/sorted.sha256`, first three lines).
+- **Result** (`4602277`). The rule returns `LOWER` on the primary score and `LOWER` on the
+  co-primary scale. No retina was excluded and there was no deviation from the plan. A second run
+  reproduced `result.json` and the page byte for byte.
+
+| Scale | rd1 (6) | Wild type (6) | Difference | Exact two-sided p | Shifts not rejected at 1/20 | Without one retina |
+|---|---|---|---|---|---|---|
+| Primary: mean log2(CPM + 1) of Gnat2, Cnga3, Pde6c, Opn1mw, Opn1sw, Guca1b | 10.431 | 10.635 | -0.203 | 1/231 | -0.313 to -0.094 | -0.231 to -0.181 |
+| Co-primary: primary minus the mean of Arr3 and Rxrg | +1.010 | +1.296 | -0.286 | 1/462 | -0.424 to -0.148 | -0.315 to -0.258 |
+
+What the result says and what it does not say:
+
+- The token is the output of the fixed rule. The difference is small, and it is a net of large
+  gene differences of opposite sign: Opn1sw -2.418, Guca1b -1.049, Gnat2 -0.960, Opn1mw -0.061,
+  Cnga3 +0.096, Pde6c +3.172 (log2). Without Opn1sw the score is higher in rd1 (+0.240). Without
+  Gnat2, or without Guca1b, its p is no longer below 1/20. The sign depends on the gene list,
+  which was fixed before the run and was not changed.
+- Strain and genotype are not separated: rd1 is on FVB and the wild type is BALB/c. These series
+  hold no wild-type FVB cones. The result is labelled 'strain-confounded F2' whatever the verdict.
+- The wild-type sorts carry more rod RNA than the rd1 sorts (rod score 7.298 against 3.459). No
+  retina crossed the exclusion line, and the cone identity score does not differ between the
+  groups (+0.083, p 5/22).
+- The descriptive contrast, P90 Rho-/- (4 retinas) against P35 C57BL/6J (3 retinas), gives -1.620
+  on the primary score and -0.753 on the co-primary, p 2/35 on both. It carries no verdict: 2/35
+  is the smallest p that 35 assignments allow.
+- Cone degeneration is under way in rd1 at P21. Nothing here shows a state that comes before cone
+  death, and nothing speaks to reversibility. The study satisfies no requirement of G4, G6 or
+  D02. D02 stays BLOCKED.
+
+Novelty. Lower phototransduction transcripts in the cone clusters of RP models were reported
+before in single-cell data (PMID 35413909, PMID 34799683, PMID 42990930), and so was the decline
+of cone opsin mRNA in rd1 whole retina (PMID 31481030). Whether a retina-level contrast of sorted
+rd1 cones against wild-type cones was published is unknown. According to PubMed, seven queries
+returned 52 records, 44 of them distinct, and their titles and abstracts were read. A search of
+the 2,597 mouse retina projects of the BioProject catalogue found no series of sorted cones with
+an RP arm beside a wild-type arm, other than the two read here. Full-text search in PMC and in
+Europe PMC and the GEO search were refused by the session proxy and are recorded as blocks. The
+queries, the counts and the closest records, with their DOIs, are in
+[`SORTED_CONES.md`](SORTED_CONES.md). No claim of novelty is made.
+
 ## 6. Inventory at close
 
 - Branch `claude/admiring-davinci-cptgct`, on `main` at `730716b9b718291b3ce838ece1e13016a5fb07c9`.
@@ -340,6 +397,10 @@ DOIs, are in [`ARTIFACT.md`](ARTIFACT.md). No claim of novelty is made.
 - For `C5-ARTIFACT/1`: the held series GSE281959, a second reader for the screen, cone counts
   from the animals that gave the RNA, and any other scale for the three tables where the cone
   outcome was not down. The last would be a new question and needs its own plan first.
+- For `C5-SORTED/1`: sorted cones of a strain-matched wild type (FVB without rd1, or rd1 on the
+  BALB/c background), the full-text and GEO searches that the session proxy refused, the figures
+  and supplements of the source paper, and any other gene list or scale. The last would be a new
+  question and needs its own plan first.
 
 ## 8. Reproduce
 
@@ -347,6 +408,7 @@ DOIs, are in [`ARTIFACT.md`](ARTIFACT.md). No claim of novelty is made.
 export PYTHONDONTWRITEBYTECODE=1
 sha256sum -c manifests/cycle5/cycle5.sha256 manifests/cycle5/measures/measures.sha256
 sha256sum -c manifests/cycle5/within_cone/within_cone.sha256 manifests/cycle5/artifact/artifact.sha256
+sha256sum -c manifests/cycle5/sorted/sorted.sha256
 python3 -m unittest discover -s tests/cycle5
 python3 -c "from retina_cycle5 import controls; print(controls.mixture_control())"
 python3 -c "from retina_cycle5 import eligibility; print(eligibility.build()[1]['counts'])"
@@ -371,6 +433,15 @@ in `manifests/cycle5/artifact/plan.json`. With each table at `FOLDER/<series>/<f
 ```sh
 python3 -m retina_cycle5.artifact FOLDER      # checks the pins, rewrites result.json
 python3 -m retina_cycle5.artifact_page        # writes docs/cycle5/ARTIFACT.md with the notes
+```
+
+`C5-SORTED/1` reads 19 public count files that are not in the tree. Their names, sizes and sha256
+are the `samples` of `manifests/cycle5/sorted/plan.json`. With each file at
+`FOLDER/<series>/<file name>`:
+
+```sh
+python3 -m retina_cycle5.sorted_cones FOLDER  # checks the pins; refuses to replace a stored result it does not reproduce
+python3 -m retina_cycle5.sorted_cones page    # rewrites docs/cycle5/SORTED_CONES.md from the stored result and notes
 ```
 
 ## Resumo em português (pt-BR)
@@ -413,3 +484,17 @@ nenhum a exclui. Tecido inteiro não distingue menos cones de cones com menos tr
 dos quatro marcadores são genes da própria cascata do cone. Nada disso é achado novo: o ajuste e
 a leitura dos arrays Rpe65-/- já estavam publicados, e a novidade desta forma entre séries é
 desconhecida. D02 segue bloqueado.
+
+Em 2027-01-01 entrou o estudo `C5-SORTED/1` (F2 exploratório, rotulado 'strain-confounded F2';
+plano, código e testes gravados e enviados antes de ler qualquer contagem). Em cones separados
+fisicamente por FACS (1.000 por retina; seis retinas rd1 em fundo FVB contra seis retinas BALB/c
+selvagens, em P21), a regra fixa devolveu o veredito `LOWER` (mais baixo) nas duas escalas:
+diferença de -0,203 log2 no escore primário (p exato 1/231) e de -0,286 na escala co-primária
+(p exato 1/462). O resultado é frágil e não é uma descoberta. A diferença é o saldo de diferenças
+grandes e opostas entre genes (Opn1sw -2,418; Pde6c +3,172), e o sinal se inverte sem Opn1sw.
+Linhagem e genótipo não podem ser separados, porque as séries não têm cones FVB selvagens. Em rd1
+a degeneração dos cones já está em curso em P21: nada aqui mostra um estado anterior à morte dos
+cones nem fala de reversibilidade. O estudo não satisfaz nenhum requisito de G4, G6 ou D02, que
+seguem bloqueados. A novidade do contraste em cones separados ficou como `unknown`
+(desconhecida): nenhuma comparação desse tipo foi encontrada, mas as buscas em texto completo
+(PMC, Europe PMC) e no GEO foram recusadas pelo proxy da sessão e estão registradas como bloqueio.
