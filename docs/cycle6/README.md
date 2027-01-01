@@ -74,14 +74,14 @@ None of these is a statement about patients, about function or about treatment.
   in the other, and no rule that reads only such a table can be right in both.
 - Each rule has a scenario that defeats it in nearly every table: a fall of the identity markers per cone hides a true
   deficit (1893 wrong of 2000 for the identity-only reading), a rise of them invents one (1965 of 2000).
-- Rod-derived signal in the outcome genes, with rods lost, gives `SURVIVES` in 949 to 1127 of 2000 tables although the level
-  per cone did not change.
+- Rod-derived signal in the outcome genes, with rods lost, gives `SURVIVES` in 949 of 2000 tables for the identity-only
+  reading and in 1127 of 2000 for the main reading, although the level per cone did not change.
 - The criterion used in block 2 to call two identity genes discordant is raised in 832 of 2000 null tables, where neither gene
   changed. The count of 7 discordant contexts of 9 in `SIGNALS.md` therefore cannot be read as 7 real disagreements. The
   stored result of block 2 is unchanged; this limit is added to it here.
 - D02: the bulk contrast alone has rank 1 of 4. Counts identify only the count term, and not even that when they share the
   bias of the RNA. Regulation and mixture are separated only by an independent estimate of the mixture.
-- Of 15 pairs of hypotheses, 11 are distinguishable under the assumptions of the toy model and 4 only if secondary effects
+- Of 15 pairs of hypotheses, 10 are distinguishable under the assumptions of the toy model and 5 only if secondary effects
   do not occur; the pair of the mixture example is the sixteenth row. None of the 16 is distinguishable on the two axes the
   open data hold. The metabolic and the phototransduction hypotheses are separated only by the order of two quantities in
   the same unit over time.
@@ -89,8 +89,8 @@ None of these is a statement about patients, about function or about treatment.
   selection can raise the response per remaining cone while cells are lost; rescued cones that do not respond raise
   survival and lower the response per remaining cone. None of the seven published sources of C5-MEASURES/3 gives a cone
   count and a cone response from the same unit.
-- Profiles (O06): 18 rows, no row with three directly measured axes, clustering not run. Metabolism, oxidative stress and
-  circuit are never measured directly in the rows.
+- Profiles (O06): 18 rows, no row with three directly measured axes, clustering not run. Only structure is measured
+  directly in any row; metabolism, oxidative stress, phototransduction and circuit never are.
 
 ## States of the analyses
 
