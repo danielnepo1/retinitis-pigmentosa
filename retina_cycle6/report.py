@@ -388,6 +388,8 @@ def write():
         models_pages()
     if (RESULTS / "C6-STRATEGY-1.json").is_file():
         strategy_pages()
+    if (RESULTS / "C6-ATLAS-1.json").is_file():
+        atlas_page()
     return sorted(p.name for p in DOCS.glob("*.md"))
 
 
@@ -1068,3 +1070,132 @@ Each sheet (question, earlier result, resource, missing data, what it can tell a
 - No ranking is given across contexts: the outcomes are not comparable between models and stages.
 """
     (DOCS / "PRIORITIES.md").write_text(pri, encoding="utf-8")
+
+
+def atlas_page():
+    r, products = _load("C6-ATLAS-1.json"), DATA / "products"
+    plan = json.loads((DATA / "plans" / "C6-ATLAS-1.json").read_text(encoding="utf-8"))
+    events, links = _csv(products / "O03" / "events.csv"), _csv(products / "O03" / "temporal_edges.csv")
+    graphs = _load("precedence_graph.json", products / "O03")["graphs"]
+    wins, pairs = _csv(products / "O05" / "recovery_windows.csv"), _csv(products / "atlas" / "never_measured_together.csv")
+    sheets = _load("cone_profiles.json", products / "atlas")["profiles"]
+    o, rel = r["observations"], r["relations"]
+    seen = [e for e in events if e["censoring"] != "NOT_MEASURED"]
+    missing = [e for e in events if e["censoring"] == "NOT_MEASURED"]
+    slug = lambda name: name.replace("_", " ").lower()
+
+    def mermaid(model, g):
+        lines = ["```mermaid", "flowchart LR"] + [f"  {n}[\"{slug(n)}\"]" for n in g["nodes"]]
+        lines += [f"  {e['source']} -->|{slug(e['level'])}| {e['target']}" for e in g["edges"]]
+        return "\n".join(lines + ["```"])
+    page = f"""# C6-ATLAS/1: atlas of cone states, order of events (O03) and recovery windows (O05)
+
+State: {r['state']}. Plan: `manifests/cycle6/plans/C6-ATLAS-1.json`, written before any event, relation, edge or window was computed.
+Grade: {r['grade']}
+
+## What the atlas holds
+
+{o['rows']} lines: {o['by_origin']['AUTHOR_STATEMENT']} statements of authors from seven open-access papers (C5-MEASURES/3, frozen, not changed) and
+{o['by_origin']['PROJECT_RECALCULATION']} numbers computed by this project, kept in separate rows. Table: `manifests/cycle6/products/atlas/observations.csv`.
+
+{table(['Kind of value', 'Lines', 'Meaning'], [[k, o['by_value_kind'].get(k, 0), v] for k, v in plan['missing_values'].items()])}
+
+State axes can coexist; no sequence is imposed. Lines by axis: {', '.join(f'{k} {v}' for k, v in sorted(o['by_state_axis'].items()))}.
+Axes with no observed line in any model: {', '.join(o['axes_without_any_observed_line'])}.
+
+Sources: {len(r['overlap']['sources_of_the_claims'])} papers. Also in the source index of the Observatory: {', '.join(r['overlap']['also_in_the_observatory_index']) or 'none'}.
+Also confirmed in PubMed by C6-NOVELTY/1: {', '.join(r['overlap']['also_confirmed_in_c6_novelty']) or 'none'}. {r['overlap']['counting_rule']}
+
+## Relations between lines
+
+{table(['Relation', 'Pairs'], [[k, v] for k, v in rel['by_type'].items()])}
+
+{rel['rows']} pairs inside one model, `manifests/cycle6/products/atlas/relations.csv`. No pair is `INDEPENDENT_VERIFIED`: that label needs a recorded
+proof that animals, laboratory and data are separate, and none was found. Studies are not joined by genotype, age or shared authors.
+
+{table(['Pair', 'Relation', 'Why it matters'], [[c['pair'], c['relation'], c['note']] for c in rel['critical_examples']])}
+
+The reuse of the rd10 single-cell series by another analysis is recorded at `{r['overlap']['reuse_note']}`.
+
+## What was never measured together
+
+For each model and each pair of cone axes, the closest documented link between two observed lines:
+{', '.join(f'{k} {v}' for k, v in sorted(r['matrix']['closest_link'].items()))} (of {r['matrix']['pairs']} pairs).
+Pairs measured in the same animal or the same cell: {r['matrix']['pairs_in_the_same_animal_or_cell']}.
+
+{table(['Model', 'Axis', 'Axis', 'Closest link', 'Basis'], [[p['model'], p['axis_a'], p['axis_b'], p['closest_link'], p['basis']] for p in pairs if p['closest_link'] != 'NEVER_MEASURED'])}
+
+Every other pair is `NEVER_MEASURED`: at least one of the two axes has no observed line in that model
+(`manifests/cycle6/products/atlas/never_measured_together.csv`; cells by state, model, stage and scale in `state_matrix.csv`).
+
+## Situations
+
+{table(['Situation', 'In the atlas', 'Lines'], [[s['situation'], s['found'], s['lines'] or 'none'] for s in r['situations']])}
+
+## Reversibility scale
+
+{table(['Level', 'Meaning', 'Lines'], [[k, v, o['R'].get(k, 0)] for k, v in plan['reversibility_scale'].items() if k != 'note'])}
+
+{plan['reversibility_scale']['note']} No line reaches R1: no source gives a cone structure line and a cone function line at the same stage.
+
+## O03: order of events
+
+Vocabulary: {', '.join(slug(v) for v in plan['events']['vocabulary'])}. Added for these sources: {'; '.join(slug(v) for v in plan['events']['added'])}.
+{plan['events']['interval']} {plan['events']['edge']}
+
+{table(['Id', 'Model', 'Event', 'Last age without', 'First age with', 'Censoring', 'Lines', 'Basis'],
+       [[e['id'], e['model'], slug(e['event']), e['last_age_without_change'] or 'none', e['first_age_with_change'], e['censoring'], e['sources'], e['basis']] for e in seen])}
+
+Ages are days of each model's own clock (postnatal days for mice, days of differentiation for organoids). Every event is cross-sectional:
+units followed over time: {r['events']['followed_units']}.
+
+Not measured: {'; '.join(f"{e['model']} {slug(e['event'])} ({e['basis']})" for e in missing)}.
+
+### Edges
+
+{r['edges']['rows']} pairs of events: {', '.join(f'{k} {v}' for k, v in sorted(r['edges']['by_order'].items()))}.
+`BEFORE` by level: {', '.join(f'{slug(k)} {v}' for k, v in r['edges']['before_by_level'].items())}.
+
+{table(['Model', 'First', 'Second', 'Level', 'Lines', 'Basis'], [[l['model'], slug(l['first']), slug(l['second']), slug(l['level']), f"{l['first_sources']} -> {l['second_sources']}", l['basis']] for l in links if l['order'] == 'BEFORE'])}
+
+Each `BEFORE` is an order of first detections in different animals. It is not an order inside one cone, one retina or one animal, and it is not a cause.
+Two of the four rest on a density of labelled cones called comparable without an equivalence test, and two on a whole-retina response that is not isolated from cones.
+{plan['events']['limits']}
+
+{(chr(10) + chr(10)).join(f"**{model}**: {len(g['nodes'])} events seen, {len(g['edges'])} ordered pairs, {len(g['indeterminate'])} pairs of indeterminate order. All links indirect: {fx(g['all_links_indirect'])}." + chr(10) + chr(10) + mermaid(model, g) for model, g in sorted(graphs.items()))}
+
+Full tables: `manifests/cycle6/products/O03/events.csv`, `temporal_edges.csv`, `precedence_graph.json`.
+
+## O05: recovery windows
+
+{table(['Model', 'Ages with a cone observation', 'Last observation of viability', 'Function', 'Recovery line', 'Window', 'Missing link'],
+       [[w['model'], w['ages_with_a_cone_observation'], w['last_observation_of_viability'], w['function'], w['recovery_observed'], w['window'], w['missing_link']] for w in wins])}
+
+{plan['recovery']}
+No model has a line of recovery, so no first or last stage with recovery exists and every window is `WINDOW_NOT_ESTIMABLE`.
+This is absence of follow-up or of measurement. It is not evidence that recovery is impossible.
+
+{table(['Kind', 'What it would need', 'Lines in the atlas'], [[k['kind'], k['needs'], k['lines_in_the_atlas']] for k in r['recovery_kinds']['kinds']])}
+
+Records named elsewhere in this cycle and not extracted here: {'; '.join(f"PMID {x['pmid']}, {x['title']}" for x in r['recovery_kinds']['records_named_not_extracted']) or 'none'}
+({(r['recovery_kinds']['records_named_not_extracted'] or [dict(extent='')])[0]['extent']}).
+
+## Cone profile sheets for the Explorer
+
+{table(['Sheet', 'Experiments', 'Composite', 'Missing'], [[k, v['experiments'], fx(v['lines_from_different_experiments']), ', '.join(v['missing']) or 'none'] for k, v in sheets.items()])}
+
+A composite sheet carries this warning: "{next(v['warning'] for v in sheets.values() if v['lines_from_different_experiments'])}"
+File: `manifests/cycle6/products/atlas/cone_profiles.json`.
+
+## The expectation written in the plan
+
+{r['expectation_of_the_plan']['stated']} Held: {fx(r['expectation_of_the_plan']['held'])}.
+
+## Limits
+
+- The atlas reads seven papers and the open data of this repository. It is not a survey of the field.
+- Sex, region, technical replicates and uncertainty were not extracted by Cycle 5 and are marked `UNKNOWN`, not zero.
+- Events were read from the claim lines by hand; each cites its lines, and a test checks that every age appears in the cited line.
+- Nothing here is a statement about patients. Animal ages are not converted to human time.
+"""
+    (DOCS / "EVIDENCE_ATLAS.md").write_text(page, encoding="utf-8")

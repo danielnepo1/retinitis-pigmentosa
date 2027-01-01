@@ -80,6 +80,18 @@ To repeat: `python -c "from retina_cycle6 import strategy; strategy.run('<inputs
 Not done in this block: the expression tables of the human atlas were not read (hosts outside the network policy); ENA, BioStudies,
 institutional repositories and Dryad were not searched; the scan of Cycle 5 was not repeated with more keys (item M10, needs its own plan).
 
+## Done (block 5, front 6C)
+
+| Item | Where |
+|---|---|
+| Plan, written first | `manifests/cycle6/plans/C6-ATLAS-1.json` |
+| Atlas: observations, relations, state matrix, pairs never measured together, profile sheets | `manifests/cycle6/products/atlas/` |
+| O03: events with censoring, edges by level, graph by model | `manifests/cycle6/products/O03/` |
+| O05: recovery windows | `manifests/cycle6/products/O05/recovery_windows.csv` |
+| Result and page | `manifests/cycle6/results/C6-ATLAS-1.json`, `EVIDENCE_ATLAS.md` |
+
+To repeat: `python -c "from retina_cycle6 import atlas, report; atlas.run(); report.write()"` (offline, a few seconds).
+
 ## Open
 
 In the owner's order of priority:
@@ -87,7 +99,8 @@ In the owner's order of priority:
 1. (done)
 2. (done: O10 search, matrix and sheets; the internal draft is in item 5)
 3. (done: fronts 6D and 6E)
-4. NEXT. Front 6C: atlas of the 87 claims of C5-MEASURES, O03 temporal edges, O05 recovery windows.
+4. (done: front 6C)
+5. NEXT, item below.
 5. Command line (`inventory`, `panels`, `atlas`, `simulate`, `prioritize`, `report`, `run`), `cycle6_products.json`, the local
    Cone State Explorer, the INTERNAL DRAFT manuscript, the remaining pages, tests T01 to T27, the final report.
 

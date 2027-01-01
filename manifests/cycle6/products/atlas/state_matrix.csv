@@ -1,0 +1,46 @@
+model,stage,state_axis,scale,lines,observed,not_measured,unknown,ids,sources,R
+P23H,P90,"tissue, not cone-specific",whole retina,1,1,0,0,C6-P05,GSE156533,R0
+P23H,PW4,"tissue, not cone-specific",tissue,1,1,0,0,TOM-03,34799683,R0
+P23H,PW4 and PW7,outer segment,tissue,1,1,0,0,TOM-05,34799683,R0
+P23H,PW7,relative expression,cell cluster,2,2,0,0,TOM-06 TOM-07,34799683,R0
+P23H,all,cell body integrity,tissue,1,0,1,0,TOM-09,34799683,R_UNKNOWN
+P23H,all,"tissue, not cone-specific",tissue,1,0,1,0,TOM-08,34799683,R_UNKNOWN
+PRPF31_organoid,D285,identity,cell cluster,1,1,0,0,BEL-05,41595581,R0
+PRPF31_organoid,D60,post-synaptic response,organoid,1,0,0,1,BEL-07,41595581,R0
+PRPF31_organoid,D85,identity,cell cluster,1,1,0,0,BEL-04,41595581,R0
+PRPF31_organoid,D85,"tissue, not cone-specific",cell cluster,1,1,0,0,BEL-06,41595581,R0
+PRPF31_organoid,all,"tissue, not cone-specific",tissue,1,0,1,0,BEL-08,41595581,R_UNKNOWN
+PRPF31_organoid_AAV,not stated on this line,post-synaptic response,cell,1,0,0,1,ELI-05,42816512,R_UNKNOWN
+organoid_no_disease,after photostimulation,cell body integrity,tissue,1,1,0,0,CEL-06,42586989,R_UNKNOWN
+organoid_no_disease,after photostimulation,post-synaptic response,tissue,1,0,0,1,CEL-09,42586989,R_UNKNOWN
+organoid_no_disease,after photostimulation,relative expression,cell cluster,1,1,0,0,CEL-03,42586989,R_UNKNOWN
+organoid_no_disease,after photostimulation,"tissue, not cone-specific",tissue,1,1,0,0,CEL-05,42586989,R_UNKNOWN
+organoid_no_disease,after photostimulation and dark recovery,outer segment,tissue,1,1,0,0,CEL-07,42586989,R_UNKNOWN
+rd1,P21,relative expression,tissue,1,1,0,0,C6-P01,33847261,R0
+rd10,"2 weeks to 6 months, eight time points","tissue, not cone-specific",whole retina,1,0,0,1,KAR-10,35413909,R0
+rd10,"2, 5, 9, 24 and 48 weeks","tissue, not cone-specific",whole retina,1,0,0,0,ROS-12,24683495,NOT_APPLICABLE
+rd10,3 and 9 weeks,"tissue, not cone-specific",tissue,1,1,0,0,ROS-08,24683495,R0
+rd10,3 weeks and older,"tissue, not cone-specific",whole retina,1,1,0,0,ROS-06,24683495,R0
+rd10,5 weeks,"tissue, not cone-specific",tissue,1,1,0,0,ROS-11,24683495,R0
+rd10,"5, 7 and 9 weeks","tissue, not cone-specific",tissue,1,1,0,0,ROS-10,24683495,R0
+rd10,7 and 24 weeks,"tissue, not cone-specific",whole retina,1,0,0,0,ROS-13,24683495,NOT_APPLICABLE
+rd10,7 and 24 weeks (ROS-13),outer segment,tissue,1,0,0,1,ROS-14,24683495,R0
+rd10,"P18, P28 and later","tissue, not cone-specific",tissue,1,1,0,0,MUR-12,27551484,R0
+rd10,P21,cell body integrity,tissue,1,1,0,0,MUR-05,27551484,R0
+rd10,P21,relative expression,tissue,2,2,0,0,KAR-06 C6-P02,35413909,R0
+rd10,P21,"tissue, not cone-specific",whole retina,1,0,0,1,C6-P03,GSE183206,R0
+rd10,P21 and P42,outer segment,tissue,1,1,0,0,MUR-07,27551484,R0
+rd10,P21 and P42,"tissue, not cone-specific",tissue,2,0,0,0,MUR-03 MUR-08,27551484,NOT_APPLICABLE
+rd10,P28,"tissue, not cone-specific",whole retina,1,1,0,0,C6-P06,GSE200621,R0
+rd10,P30,"tissue, not cone-specific",whole retina,1,1,0,0,C6-P04,GSE94534,R0
+rd10,P42,cell body integrity,tissue,1,1,0,0,MUR-06,27551484,R0
+rd10,P42,stress,tissue,1,1,0,0,MUR-10,27551484,R0
+rd10,P59,cell body integrity,tissue,1,1,0,0,KAR-08,35413909,R0
+rd10,P59,outer segment,tissue,1,1,0,0,KAR-09,35413909,R0
+rd10,all,cell body integrity,tissue,3,0,3,0,KAR-12 ROS-15 MUR-18,24683495 27551484 35413909,R_UNKNOWN
+rd10,all,native cone current,tissue,1,0,1,0,ROS-16,24683495,R_UNKNOWN
+rd10,all,relative expression,tissue,2,0,2,0,ROS-17 MUR-15,24683495 27551484,R_UNKNOWN
+rd10,all,"tissue, not cone-specific",tissue,2,0,2,0,KAR-11 MUR-14,27551484 35413909,R_UNKNOWN
+rd10,all ages,"tissue, not cone-specific",tissue,3,0,1,0,ROS-05 ROS-07 ROS-09,24683495,NOT_APPLICABLE R_UNKNOWN
+rd10,all ages,"tissue, not cone-specific",whole retina,2,0,0,0,ROS-03 ROS-04,24683495,NOT_APPLICABLE
+rd10,not stated on this line,"tissue, not cone-specific",tissue,1,1,0,0,KAR-04,35413909,R_UNKNOWN
