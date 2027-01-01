@@ -37,7 +37,8 @@ separated in it, and the sign of the difference depends on the gene list.
 | `retina_cycle5/within_cone.py`, `manifests/cycle5/within_cone/`, `docs/cycle5/WITHIN_CONE.md` | One fixed reading of the public matrix GSE183206: plan, result and page | F2, exploratory |
 | `retina_cycle5/artifact_screen.py`, `artifact.py`, `artifact_page.py`, `manifests/cycle5/artifact/`, `docs/cycle5/ARTIFACT.md` | `C5-ARTIFACT/1`: screen of public bulk series, plan and marker reference fixed before the run, result, notes and page | F2, exploratory |
 | `retina_cycle5/sorted_cones.py`, `manifests/cycle5/sorted/`, `docs/cycle5/SORTED_CONES.md` | `C5-SORTED/1`: one fixed reading of sorted-cone counts of two public series. Plan, code and tests fixed before the run, then result, notes and page | F2, exploratory, strain-confounded |
-| `tests/cycle5/` | 419 tests | — |
+| `retina_cycle5/addendum_search.py`, `manifests/cycle5/sorted/addendum_*`, `docs/cycle5/SORTED_CONES_ADDENDUM.md` | `C5-SORTED/1-A1`: the three searches that the proxy had refused for `C5-SORTED/1`, run later the same day. Queries, counts, records returned and the sentences kept from open texts | F2, exploratory; changes no number and no verdict |
+| `tests/cycle5/` | 455 tests | — |
 
 ## Gates
 
@@ -50,7 +51,7 @@ separated in it, and the sign of the difference depends on the gene list.
 | RC5-4 RNA, structure, abundance and function kept apart | INDETERMINATE | Section 5 and `CONE_MEASURES.md`: 87 rows from seven open-access papers, each quote checked on its line of the PMC text | The linkage graph. Sources beyond these seven. One paper is blocked. Gap G1 narrowed by one cross-study step and stays open: no animal has both measures. |
 | RC5-5 Reversibility hypotheses with falsifiers | FAIL, not delivered | — | The whole document |
 | RC5-6 Visualization validated, if implemented | Not applicable | Not implemented | — |
-| RC5-7 Existing tests, new tests and hashes | INDETERMINATE | 419 tests of `tests/cycle5` pass. `manifests/cycle5/cycle5.sha256` verifies. On this tree, `python3 -m retina_english verify` returns PASS and `.claude/tools/retina_claims.py` matches 59 of 59 claims. | Replay of the other existing suites, and of all of them in the reference container |
+| RC5-7 Existing tests, new tests and hashes | INDETERMINATE | 455 tests of `tests/cycle5` pass. `manifests/cycle5/cycle5.sha256` verifies. On this tree, `python3 -m retina_english verify` returns PASS and `.claude/tools/retina_claims.py` matches 59 of 59 claims. | Replay of the other existing suites, and of all of them in the reference container |
 | RC5-8 Independent audit and final report | FAIL, not delivered | — | Independent reimplementation, reviewers, final report |
 
 ## 1. The mandatory control: a mixture that looks like a selective deficit
@@ -369,6 +370,23 @@ Europe PMC and the GEO search were refused by the session proxy and are recorded
 queries, the counts and the closest records, with their DOIs, are in
 [`SORTED_CONES.md`](SORTED_CONES.md). No claim of novelty is made.
 
+Addendum `C5-SORTED/1-A1`. The owner allowed the two hosts later the same day and the three
+refused searches were run: eleven fixed queries, 22 GEO records, and 1,023 articles of PMC and
+Europe PMC, of which 857 have an open text that was read by pattern. 222 open texts have a
+sentence on sorted, purified or isolated cones, 50 name an RP model beside it and 10 name wild
+type there too. None of the 50 reports a transcriptome of sorted or purified cones that compares
+an RP model with wild type, other than the two series read here. The label of the sorted-cone
+contrast stays `unknown`: 166 articles are outside the open store and were judged by title, the
+open texts were read by pattern and not in full, and figures and supplements were not read. The
+fourth GEO query found no series of sorted cones of a strain-matched wild type. The addendum
+adds a closest record that the notes of the run do not list (PMID 32842706: lower cone opsin
+transcripts in Rho-/- retina after division by the transcript of a cone reporter, without
+sorting) and two published comparisons that do not point the same way (PMID 40171489: no
+significant change of cone cascade transcripts in rd10 cones at P126 in single-cell data;
+PMID 39389360: lower cone cascade proteins in rd10 retina and not in P23H retina). It changes
+no number, no verdict and no gate. The queries, the counts, the records and the quotes are in
+[`SORTED_CONES_ADDENDUM.md`](SORTED_CONES_ADDENDUM.md). No claim of novelty is made.
+
 ## 6. Inventory at close
 
 - Branch `claude/admiring-davinci-cptgct`, on `main` at `730716b9b718291b3ce838ece1e13016a5fb07c9`.
@@ -398,9 +416,12 @@ queries, the counts and the closest records, with their DOIs, are in
   from the animals that gave the RNA, and any other scale for the three tables where the cone
   outcome was not down. The last would be a new question and needs its own plan first.
 - For `C5-SORTED/1`: sorted cones of a strain-matched wild type (FVB without rd1, or rd1 on the
-  BALB/c background), the full-text and GEO searches that the session proxy refused, the figures
-  and supplements of the source paper, and any other gene list or scale. The last would be a new
-  question and needs its own plan first.
+  BALB/c background), the figures and supplements of the source paper, and any other gene list
+  or scale. The last would be a new question and needs its own plan first. The full-text and GEO
+  searches that the session proxy refused were run later as `C5-SORTED/1-A1`. Not done there:
+  the full text of the 166 articles outside the open store, two of them from the laboratory that
+  deposited the series (PMID 31036641, PMID 32352930), preprint servers, archives other than
+  GEO, and a second reader.
 
 ## 8. Reproduce
 
@@ -408,7 +429,7 @@ queries, the counts and the closest records, with their DOIs, are in
 export PYTHONDONTWRITEBYTECODE=1
 sha256sum -c manifests/cycle5/cycle5.sha256 manifests/cycle5/measures/measures.sha256
 sha256sum -c manifests/cycle5/within_cone/within_cone.sha256 manifests/cycle5/artifact/artifact.sha256
-sha256sum -c manifests/cycle5/sorted/sorted.sha256
+sha256sum -c manifests/cycle5/sorted/sorted.sha256 manifests/cycle5/sorted/addendum.sha256
 python3 -m unittest discover -s tests/cycle5
 python3 -c "from retina_cycle5 import controls; print(controls.mixture_control())"
 python3 -c "from retina_cycle5 import eligibility; print(eligibility.build()[1]['counts'])"
@@ -442,6 +463,16 @@ are the `samples` of `manifests/cycle5/sorted/plan.json`. With each file at
 ```sh
 python3 -m retina_cycle5.sorted_cones FOLDER  # checks the pins; refuses to replace a stored result it does not reproduce
 python3 -m retina_cycle5.sorted_cones page    # rewrites docs/cycle5/SORTED_CONES.md from the stored result and notes
+```
+
+The addendum `C5-SORTED/1-A1` reads no count. Its page is printed from the stored record and
+notes. Its searches need the hosts `eutils.ncbi.nlm.nih.gov`, `www.ebi.ac.uk` and
+`pmc-oa-opendata.s3.amazonaws.com`, and the services change, so a later run can return other
+counts:
+
+```sh
+python3 -m retina_cycle5.addendum_search page  # rewrites docs/cycle5/SORTED_CONES_ADDENDUM.md
+python3 -m retina_cycle5.addendum_search run   # asks GEO, PMC and Europe PMC again and rewrites the record
 ```
 
 ## Resumo em português (pt-BR)
@@ -498,3 +529,15 @@ cones nem fala de reversibilidade. O estudo não satisfaz nenhum requisito de G4
 seguem bloqueados. A novidade do contraste em cones separados ficou como `unknown`
 (desconhecida): nenhuma comparação desse tipo foi encontrada, mas as buscas em texto completo
 (PMC, Europe PMC) e no GEO foram recusadas pelo proxy da sessão e estão registradas como bloqueio.
+
+Mais tarde no mesmo dia, com os dois hosts liberados pelo dono, as três buscas recusadas foram
+executadas como adendo `C5-SORTED/1-A1`: onze consultas fixas, 22 registros do GEO e 1.023
+artigos do PMC e do Europe PMC, dos quais 857 têm texto aberto, lido por padrão. Em 50 deles um
+modelo de RP aparece ao lado de cones separados ou purificados, e nenhum relata um transcriptoma
+de cones separados que compare um modelo de RP com o selvagem, além das duas séries lidas aqui.
+O rótulo continua `unknown`: 166 artigos estão fora do acervo aberto e foram julgados só pelo
+título, os textos abertos foram lidos por padrão e não por inteiro, e figuras e suplementos não
+foram lidos. O adendo acrescenta um registro próximo que as notas da execução não listavam
+(PMID 32842706) e duas comparações publicadas que não apontam na mesma direção (PMID 40171489,
+PMID 39389360). Ele não altera nenhum número, veredito ou gate. Detalhes em
+[`SORTED_CONES_ADDENDUM.md`](SORTED_CONES_ADDENDUM.md).
