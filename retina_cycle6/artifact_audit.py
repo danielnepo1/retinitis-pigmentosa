@@ -262,7 +262,7 @@ def read_contrast(table, one, sets, rule, fixed_threshold=None):
                          undefined_assignments={key: sum(v is None for v in values[key]) for key in "PCA"})
     out["per_gene"] = {g: dict(state=states[g], control_mean=None if not isinstance(level[g], list) else
                                sum(level[g][i] for i in control) / len(control),
-                               log2_ratio=None if states[g] != "used" else
+                               log2_ratio=None if states[g] != "used" or sum(level[g][i] for i in case) <= 0 else
                                log2((sum(level[g][i] for i in case) / len(case)) / (sum(level[g][i] for i in control) / len(control))))
                        for g in level}
     return out

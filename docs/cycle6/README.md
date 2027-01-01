@@ -65,6 +65,33 @@ None of these is a statement about patients, about function or about treatment.
 - Of the five working questions, A is kept as a worked example of B, C as a section of D, and B is the one selected for the
   internal draft.
 
+## What block 4A found (front 6D, F1)
+
+`SIMULATION_REPORT.md` and `CAUSAL_MODELS.md`. Everything simulated is F1 in arbitrary units and says nothing new about biology.
+
+- Two synthetic scenarios with opposite truths give the same tissue tables: every cone transcript halved in each cone, and
+  half of the cones lost. The registered reading calls both `ARTIFACT` in about 95 of 100 tables. It is right in one and wrong
+  in the other, and no rule that reads only such a table can be right in both.
+- Each rule has a scenario that defeats it in nearly every table: a fall of the identity markers per cone hides a true
+  deficit (1893 wrong of 2000 for the identity-only reading), a rise of them invents one (1965 of 2000).
+- Rod-derived signal in the outcome genes, with rods lost, gives `SURVIVES` in 949 to 1127 of 2000 tables although the level
+  per cone did not change.
+- The criterion used in block 2 to call two identity genes discordant is raised in 832 of 2000 null tables, where neither gene
+  changed. The count of 7 discordant contexts of 9 in `SIGNALS.md` therefore cannot be read as 7 real disagreements. The
+  stored result of block 2 is unchanged; this limit is added to it here.
+- D02: the bulk contrast alone has rank 1 of 4. Counts identify only the count term, and not even that when they share the
+  bias of the RNA. Regulation and mixture are separated only by an independent estimate of the mixture.
+- Of 15 pairs of hypotheses, 11 are distinguishable under the assumptions of the toy model and 4 only if secondary effects
+  do not occur; the pair of the mixture example is the sixteenth row. None of the 16 is distinguishable on the two axes the
+  open data hold. The metabolic and the phototransduction hypotheses are separated only by the order of two quantities in
+  the same unit over time.
+- Survival and function: in the toy model the output alone does not tell loss of cones from loss of response per cone;
+  selection can raise the response per remaining cone while cells are lost; rescued cones that do not respond raise
+  survival and lower the response per remaining cone. None of the seven published sources of C5-MEASURES/3 gives a cone
+  count and a cone response from the same unit.
+- Profiles (O06): 18 rows, no row with three directly measured axes, clustering not run. Metabolism, oxidative stress and
+  circuit are never measured directly in the rows.
+
 ## States of the analyses
 
 Three separate fields: the operational state, the evidence class, and the scientific verdict in the token of its protocol.
@@ -87,6 +114,7 @@ Three separate fields: the operational state, the evidence class, and the scient
 | C6-SIGNALS/1, functional level | BLOCKED (`BLOCKED_NO_PAIRED_FUNCTION`) | none | not run |
 | C6-DEPTH/1 | VERIFIED | F1 | 0 of 480 flags change |
 | C6-NOVELTY/1 (O10, search and sheets) | VERIFIED for the search; the internal draft is PLANNED | literature search; adds no evidence grade | labels: 4 `CLOSE_PRIOR_WORK`, 2 `UNKNOWN`, 1 `PRIOR_WORK_FOUND`, 1 `METHOD_KNOWN` |
+| C6-MODELS/1 (O04, O06, O07) | VERIFIED | F1 for simulations and identifiability; F2 descriptive for the evidence matrix | no verdict by plan; 83200 readings for the benchmark and 5200 for a post hoc diagnostic |
 | D02, G4, G6, Chen S02, OCT-980 | unchanged | as recorded | historical states preserved; not touched |
 
 ## Gates
@@ -97,16 +125,16 @@ A gate records whether a technical requirement was met. A PASS leaves the scient
 |---|---|---|
 | C6-0 Base and scope | PASS, with two recorded deviations | Base is main `e32ead1`. Rules read. `BASELINE.md`. Protected folders unchanged (`python -m retina_cycle6 verify`). Deviations: CPython 3.12.3 in place of 3.12.14; `retina_origins verify` already fails on main in this environment |
 | C6-1 Custody | PASS | `manifests/cycle6/exposure_register.json` written before the first fetch; 13 reserved identifiers and aliases; `tests/cycle6/test_custody.py` |
-| C6-2 Contracts | PASS for the eight plans of blocks 1 to 3; NOT_RUN for later blocks | `PROTOCOLS.md`; digests in `manifests/cycle6/cycle6.sha256` |
+| C6-2 Contracts | PASS for the nine plans of blocks 1 to 4A; NOT_RUN for later blocks | `PROTOCOLS.md`; digests in `manifests/cycle6/cycle6.sha256` |
 | C6-3 Audit | PASS, with three targets BLOCKED | `AUDIT.md`. Blocked: P23H execution and Mueller (access), CONE-M1/1 and the sealed seed (custody) |
 | C6-4 Robustness, code on synthetic tables (F1) | PASS | `tests/cycle6/test_panels.py`: steps of known size, a blocked contrast, no gene in both sets of a reading |
 | C6-4 Robustness, execution on the open data (F2) | PASS, with one level BLOCKED | `PANEL_SENSITIVITY.md`, `SIGNALS.md`, `SORTED_CONES_REVIEW.md`. Historical results kept; reading B computed from values by sample; the functional level of O01 is blocked for lack of a paired light response |
 | C6-5 Atlas | NOT_RUN | block 5 |
-| C6-6 Models | NOT_RUN | block 4 |
+| C6-6 Models | PASS | `CAUSAL_MODELS.md`, `SIMULATION_REPORT.md`; generator and evaluator are separate modules; new seeds; worst scenario reported for each rule; `tests/cycle6/test_models.py` |
 | C6-7 Strategy | NOT_RUN | block 4 |
 | C6-8 Product | NOT_RUN | block 6; only `verify`, `inventory`, `fetch` and `audit` exist in the command line |
 | C6-9 Final review | NOT_RUN | an independent audit has not happened and is pending |
-| C6-10 Coverage of the deliverables | NOT_RUN | O01 and O02 are delivered at the descriptive level; of O10 the novelty matrix and the five sheets are delivered and the internal draft is not; O03 to O09 are not |
+| C6-10 Coverage of the deliverables | NOT_RUN | Delivered: O01 and O02 (descriptive level), O04, O06 (descriptive matrix; clustering not run by the criterion of the plan), O07, and of O10 the matrix and the sheets. Not delivered: O03, O05, O08, O09, the Explorer and the internal draft |
 | C6-11 Scientific communication | PARTIAL: PASS for the recorded search, NOT_RUN for the draft | `NOVELTY.md`; 21 recorded queries; no row carries a label of originality; `tests/cycle6/test_novelty.py` |
 
 ## How to run

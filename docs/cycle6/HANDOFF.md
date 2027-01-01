@@ -48,6 +48,22 @@ Written so that the work can continue if a session ends. Updated at every block.
 Not done in block 3: the internal draft manuscript (it belongs to block 6 and must cite `NOVELTY.md`).
 To repeat the search offline from the cache: `RETINA_C6_WORK=<folder with C6-NOVELTY> python -c "from retina_cycle6 import novelty; novelty.search('<date>', offline=True)"`.
 
+## Done (block 4A, front 6D)
+
+| Item | Where |
+|---|---|
+| Plan | `manifests/cycle6/plans/C6-MODELS-1.json` |
+| Generator and evaluator, apart | `retina_cycle6/sim_generator.py`, `retina_cycle6/sim_evaluator.py` |
+| O04 benchmark and didactic mixture | `manifests/cycle6/products/O04/`, `SIMULATION_REPORT.md` |
+| D02 rank table | `manifests/cycle6/results/C6-D02-1.json` |
+| O06 evidence matrix and stability report | `manifests/cycle6/products/O06/` |
+| O07 pairs, frame of survival and function | `manifests/cycle6/products/O07/`, `CAUSAL_MODELS.md` |
+| Map of hypotheses | `manifests/cycle6/models/hypotheses.json` |
+
+To repeat: `python -c "from retina_cycle6 import models; models.run()"` (about three minutes), then `python -c "from retina_cycle6 import report; report.write()"`.
+One defect of Cycle 6 code was repaired in this block: `artifact_audit.read_contrast` took the logarithm of a zero case mean
+in its per-gene table; it now stores no ratio there. No stored result changes (the audits still match).
+
 ## Open
 
 In the owner's order of priority:

@@ -1,0 +1,176 @@
+{
+ "additivity": {
+  "linear": "losses of output: 1/2 and 1/2 alone, 3/4 together; the sum of the two would be 1",
+  "reading": "The two changes do not add in either model. No synergy and no benefit is implied: this is arithmetic of a toy model.",
+  "saturating": "losses of output: 1/12 each alone, 3/14 together; the sum of the two would be 1/6"
+ },
+ "assumptions": [
+  "every cone of a condition has the same response",
+  "the output depends only on the summed current",
+  "no link is assumed between survival and response"
+ ],
+ "clinical_n": 0,
+ "conditions": [
+  {
+   "cohort_count": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "condition": "reference",
+   "output_linear": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "output_saturating": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "quadrant": "SURVIVAL_PRESERVED+FUNCTION_PRESERVED",
+   "response_per_remaining_cone": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "summed_current": {
+    "exact": "1",
+    "value": 1.0
+   }
+  },
+  {
+   "cohort_count": {
+    "exact": "1/2",
+    "value": 0.5
+   },
+   "condition": "survival only",
+   "output_linear": {
+    "exact": "1/2",
+    "value": 0.5
+   },
+   "output_saturating": {
+    "exact": "11/12",
+    "value": 0.916667
+   },
+   "quadrant": "SURVIVAL_REDUCED+FUNCTION_PRESERVED",
+   "response_per_remaining_cone": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "summed_current": {
+    "exact": "1/2",
+    "value": 0.5
+   }
+  },
+  {
+   "cohort_count": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "condition": "response only",
+   "output_linear": {
+    "exact": "1/2",
+    "value": 0.5
+   },
+   "output_saturating": {
+    "exact": "11/12",
+    "value": 0.916667
+   },
+   "quadrant": "SURVIVAL_PRESERVED+FUNCTION_REDUCED",
+   "response_per_remaining_cone": {
+    "exact": "1/2",
+    "value": 0.5
+   },
+   "summed_current": {
+    "exact": "1/2",
+    "value": 0.5
+   }
+  },
+  {
+   "cohort_count": {
+    "exact": "1/2",
+    "value": 0.5
+   },
+   "condition": "both",
+   "output_linear": {
+    "exact": "1/4",
+    "value": 0.25
+   },
+   "output_saturating": {
+    "exact": "11/14",
+    "value": 0.785714
+   },
+   "quadrant": "SURVIVAL_REDUCED+FUNCTION_REDUCED",
+   "response_per_remaining_cone": {
+    "exact": "1/2",
+    "value": 0.5
+   },
+   "summed_current": {
+    "exact": "1/4",
+    "value": 0.25
+   }
+  }
+ ],
+ "counterexamples": [
+  {
+   "cohort_count": {
+    "exact": "1/2",
+    "value": 0.5
+   },
+   "name": "selective loss among unequal cones",
+   "response_per_remaining_cone": {
+    "exact": "3/2",
+    "value": 1.5
+   },
+   "setup": "half of the cones respond at 3/2 and half at 1/2; the weak half dies",
+   "shows": "the response per remaining cone rises by selection while the cohort lost half of its cells",
+   "summed_current": {
+    "exact": "3/4",
+    "value": 0.75
+   }
+  },
+  {
+   "cohort_count": {
+    "exact": "4/5",
+    "value": 0.8
+   },
+   "name": "rescued cones that do not respond",
+   "response_per_remaining_cone": {
+    "exact": "5/16",
+    "value": 0.3125
+   },
+   "setup": "before: half of the cohort alive, each at 1/2. after: 4/5 alive, the rescued 3/10 at 0",
+   "shows": "survival improves, the response per remaining cone falls from 1/2 to 5/16 and the summed current stays at 1/4",
+   "summed_current": {
+    "exact": "1/4",
+    "value": 0.25
+   }
+  },
+  {
+   "cohort_count": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "name": "saturating output",
+   "response_per_remaining_cone": {
+    "exact": "1/2",
+    "value": 0.5
+   },
+   "setup": "response only, output = x/(x+K) with K = 1/10, scaled to 1 at the reference",
+   "shows": "the current halves and the output stays at 11/12, above the line of 4/5",
+   "summed_current": {
+    "exact": "1/2",
+    "value": 0.5
+   }
+  }
+ ],
+ "denominators": {
+  "function": "response per remaining cone divided by the response of a reference cone",
+  "line": "preserved means at least 4/5 of the reference; the line is arbitrary",
+  "survival": "cones alive divided by the cones of the original cohort, not by the cones found at the time of the measure"
+ },
+ "from_output_alone": {
+  "linear": "survival only and response only give the same output, 1/2: the output cannot tell them apart",
+  "saturating": "survival only and response only both give 11/12"
+ },
+ "grade": "F1",
+ "id": "C6-MODELS/1 O07 frame",
+ "units": "arbitrary; no physiological scale"
+}

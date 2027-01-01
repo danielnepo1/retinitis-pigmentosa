@@ -1,0 +1,370 @@
+{
+ "channels": {
+  "K": {
+   "B": 0,
+   "C": 1,
+   "M": 0,
+   "U": 0
+  },
+  "K_shared": {
+   "B": 1,
+   "C": 1,
+   "M": 0,
+   "U": 0
+  },
+  "W": {
+   "B": 0,
+   "C": 0,
+   "M": 1,
+   "U": 0
+  },
+  "X": {
+   "B": 1,
+   "C": 0,
+   "M": 1,
+   "U": 1
+  },
+  "Y": {
+   "B": 1,
+   "C": 1,
+   "M": 1,
+   "U": 1
+  },
+  "Z": {
+   "B": 1,
+   "C": 0,
+   "M": 0,
+   "U": 0
+  }
+ },
+ "clinical_n": 0,
+ "common_support": "When a stratum is missing in one group, the reweighting that defines M has no value for it. Channel W is then unavailable and only R = U + M is read: see the designs without W.",
+ "designs": [
+  {
+   "channels": [
+    "Y"
+   ],
+   "collisions": [
+    [
+     "A_rod_loss",
+     "B_regulation",
+     "C_capture",
+     "D_mixture",
+     "E_combination"
+    ],
+    [
+     "F_cancellation",
+     "G_nothing"
+    ]
+   ],
+   "identified": [],
+   "not_identified": [
+    "C",
+    "U",
+    "M",
+    "B",
+    "R"
+   ],
+   "of": 4,
+   "rank": 1
+  },
+  {
+   "channels": [
+    "Y",
+    "K"
+   ],
+   "collisions": [
+    [
+     "B_regulation",
+     "C_capture",
+     "D_mixture"
+    ]
+   ],
+   "identified": [
+    "C"
+   ],
+   "not_identified": [
+    "U",
+    "M",
+    "B",
+    "R"
+   ],
+   "of": 4,
+   "rank": 2
+  },
+  {
+   "channels": [
+    "Y",
+    "K",
+    "X"
+   ],
+   "collisions": [
+    [
+     "B_regulation",
+     "C_capture",
+     "D_mixture"
+    ]
+   ],
+   "identified": [
+    "C"
+   ],
+   "not_identified": [
+    "U",
+    "M",
+    "B",
+    "R"
+   ],
+   "of": 4,
+   "rank": 2
+  },
+  {
+   "channels": [
+    "Y",
+    "K",
+    "X",
+    "Z"
+   ],
+   "collisions": [
+    [
+     "B_regulation",
+     "D_mixture"
+    ]
+   ],
+   "identified": [
+    "C",
+    "B",
+    "R"
+   ],
+   "not_identified": [
+    "U",
+    "M"
+   ],
+   "of": 4,
+   "rank": 3
+  },
+  {
+   "channels": [
+    "Y",
+    "K",
+    "X",
+    "Z",
+    "W"
+   ],
+   "collisions": [],
+   "identified": [
+    "C",
+    "U",
+    "M",
+    "B",
+    "R"
+   ],
+   "not_identified": [],
+   "of": 4,
+   "rank": 4
+  },
+  {
+   "channels": [
+    "Y",
+    "K_shared"
+   ],
+   "collisions": [
+    [
+     "A_rod_loss",
+     "C_capture"
+    ],
+    [
+     "B_regulation",
+     "D_mixture"
+    ]
+   ],
+   "identified": [
+    "R"
+   ],
+   "not_identified": [
+    "C",
+    "U",
+    "M",
+    "B"
+   ],
+   "of": 4,
+   "rank": 2
+  },
+  {
+   "channels": [
+    "Y",
+    "K_shared",
+    "X"
+   ],
+   "collisions": [
+    [
+     "B_regulation",
+     "D_mixture"
+    ]
+   ],
+   "identified": [
+    "C",
+    "B",
+    "R"
+   ],
+   "not_identified": [
+    "U",
+    "M"
+   ],
+   "of": 4,
+   "rank": 3
+  },
+  {
+   "channels": [
+    "Y",
+    "K_shared",
+    "Z"
+   ],
+   "collisions": [
+    [
+     "B_regulation",
+     "D_mixture"
+    ]
+   ],
+   "identified": [
+    "C",
+    "B",
+    "R"
+   ],
+   "not_identified": [
+    "U",
+    "M"
+   ],
+   "of": 4,
+   "rank": 3
+  },
+  {
+   "channels": [
+    "Y",
+    "K",
+    "Z"
+   ],
+   "collisions": [
+    [
+     "B_regulation",
+     "D_mixture"
+    ]
+   ],
+   "identified": [
+    "C",
+    "B",
+    "R"
+   ],
+   "not_identified": [
+    "U",
+    "M"
+   ],
+   "of": 4,
+   "rank": 3
+  }
+ ],
+ "equation": "Y = C + U + M + B + e",
+ "grade": "F1",
+ "id": "C6-MODELS/1 D02",
+ "imperfect_counts": {
+  "R": "-3/8",
+  "intervals": [
+   {
+    "contains_zero": false,
+    "error_radius_per_channel": "0",
+    "interval_of_R": [
+     "-3/8",
+     "-3/8"
+    ],
+    "reading": "R is below zero"
+   },
+   {
+    "contains_zero": true,
+    "error_radius_per_channel": "1/8",
+    "interval_of_R": [
+     "-3/4",
+     "0"
+    ],
+    "reading": "abstain"
+   },
+   {
+    "contains_zero": true,
+    "error_radius_per_channel": "1/4",
+    "interval_of_R": [
+     "-9/8",
+     "3/8"
+    ],
+    "reading": "abstain"
+   },
+   {
+    "contains_zero": true,
+    "error_radius_per_channel": "1/2",
+    "interval_of_R": [
+     "-15/8",
+     "9/8"
+    ],
+    "reading": "abstain"
+   }
+  ],
+  "rule": "R = U + M = Y - K - Z, each channel within its error radius, so R within three radii",
+  "template": "E_combination"
+ },
+ "not_the_marker_index": "C is the contrast of log2 rod to cone number ratios. It is not the marker index of Cycle 5.",
+ "reference": "Wild type. The interaction between weights and stratum means is assigned to U, as in the protocol of Cycle 3.",
+ "same_Y": {
+  "-1": [
+   "A_rod_loss",
+   "B_regulation",
+   "C_capture",
+   "D_mixture",
+   "E_combination"
+  ],
+  "0": [
+   "F_cancellation",
+   "G_nothing"
+  ]
+ },
+ "templates": {
+  "A_rod_loss": {
+   "B": "0",
+   "C": "-1",
+   "M": "0",
+   "U": "0"
+  },
+  "B_regulation": {
+   "B": "0",
+   "C": "0",
+   "M": "0",
+   "U": "-1"
+  },
+  "C_capture": {
+   "B": "-1",
+   "C": "0",
+   "M": "0",
+   "U": "0"
+  },
+  "D_mixture": {
+   "B": "0",
+   "C": "0",
+   "M": "-1",
+   "U": "0"
+  },
+  "E_combination": {
+   "B": "-1/8",
+   "C": "-1/2",
+   "M": "-1/8",
+   "U": "-1/4"
+  },
+  "F_cancellation": {
+   "B": "0",
+   "C": "-1",
+   "M": "0",
+   "U": "1"
+  },
+  "G_nothing": {
+   "B": "0",
+   "C": "0",
+   "M": "0",
+   "U": "0"
+  }
+ }
+}

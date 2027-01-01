@@ -384,6 +384,8 @@ def write():
         signals_page()
     if (DATA / "products" / "O10" / "novelty_matrix.csv").is_file():
         novelty_page()
+    if (RESULTS / "C6-MODELS-1.json").is_file():
+        models_pages()
     return sorted(p.name for p in DOCS.glob("*.md"))
 
 
@@ -674,3 +676,191 @@ searches found no such publication; originality stays uncertain). No row carries
 {g['why']}
 """
     (DOCS / "NOVELTY.md").write_text(page, encoding="utf-8")
+
+
+def _csv(path):
+    import csv
+    with open(path, encoding="utf-8", newline="") as handle:
+        return list(csv.DictReader(handle))
+
+
+def models_pages():
+    products = DATA / "products"
+    result, d02 = _load("C6-MODELS-1.json"), _load("C6-D02-1.json")
+    bench, pairs = _csv(products / "O04" / "bias_benchmark.csv"), _csv(products / "O07" / "identifiability.csv")
+    mix, frame = _load("mixture_demo.json", products / "O04"), _load("survival_function.json", products / "O07")
+    profiles, stability = _csv(products / "O06" / "mechanism_profiles.csv"), _load("stability_report.json", products / "O06")
+    hyp, plan = _load("hypotheses.json", DATA / "models"), json.loads((DATA / "plans" / "C6-MODELS-1.json").read_text(encoding="utf-8"))
+    b = result["benchmark"]
+    main = [r for r in bench if r["design"] == "3v3"]
+    cell = lambda r: f"{r['SURVIVES']} / {r['ARTIFACT']} / {r['INDETERMINATE']}"
+    by = lambda rows, scenario, rule: next(r for r in rows if r["scenario"] == scenario and r["rule"] == rule)
+    rules = b["rules"]
+    page = f"""# C6-MODELS/1: synthetic experiments (F1)
+
+State: {result['state']}. Grade: F1, arbitrary units. Plan: `manifests/cycle6/plans/C6-MODELS-1.json`, written before the first run.
+Full table: `manifests/cycle6/products/O04/bias_benchmark.csv` ({b['rows']} rows). Readings used: {b['readings']} for the benchmark and
+{b['readings_with_the_post_hoc_diagnostic'] - b['readings']} for a diagnostic added afterwards, of a budget of 90000.
+Seeds: {', '.join(str(s) for s in b['seeds'])} (new; both reported, none selected).
+
+{plan['rule']} The generator (`retina_cycle6/sim_generator.py`) keeps the truth. The evaluator
+(`retina_cycle6/sim_evaluator.py`) receives a table and nothing else. The verdict rule is the registered rule of C5-ARTIFACT/1, unchanged.
+
+## What the rules are
+
+{table(["Rule", "Meaning"], [[k, v] for k, v in plan["rules"].items()])}
+
+A wrong call is `SURVIVES` when the outcome level per cone did not fall, or `ARTIFACT` when it did. `INDETERMINATE` is an abstention.
+
+## Design 3 against 3: SURVIVES / ARTIFACT / INDETERMINATE out of {main[0]['n']}
+
+{table(["Scenario", "Outcome per cone lower?"] + rules,
+       [[s, plan["scenarios"][s]["truth"]] + [cell(by(main, s, r)) for r in rules] for s in plan["scenarios"]])}
+
+## Wrong calls, with Wilson 95% intervals (3 against 3)
+
+{table(["Scenario"] + rules,
+       [[s] + [f"{by(main, s, r)['wrong_calls']}/{by(main, s, r)['n']} ({float(by(main, s, r)['wrong_low']):.3f} to {float(by(main, s, r)['wrong_high']):.3f})"
+               for r in rules] for s in plan["scenarios"]])}
+
+## Worst scenario of each rule
+
+{table(["Design", "Rule", "Worst scenario", "Wrong calls", "Interval"],
+       [[w["design"], w["rule"], w["scenario"], w["wrong"], f"{w['interval'][0]:.3f} to {w['interval'][1]:.3f}"] for w in b["worst"]])}
+
+No average over scenarios is reported: a rule that is right in most scenarios can be wrong in nearly every replicate of one.
+
+## The twin scenarios
+
+{b['twin_scenarios']['note']}. Share of `ARTIFACT`:
+
+{table(["Design and rule", "global_proportional (truth: lower)", "pure_composition (truth: not lower)"],
+       [[k, v["global_proportional_ARTIFACT"], v["pure_composition_ARTIFACT"]] for k, v in b["twin_scenarios"]["verdicts"].items()])}
+
+A fall of every cone transcript by half in each cone, and the loss of half of the cones, give the same tissue table. The reading
+calls both `ARTIFACT`. It is right in one and wrong in the other, and no rule that reads only this table can do better. This is
+the model's reason to abstain from a statement about the level per cone when only tissue RNA is available.
+
+## Reading the result
+
+- Every rule can be driven to a wrong call in nearly every replicate by one of the two adverse scenarios. They were built to
+  do that: a fall of the identity markers per cone hides a true deficit, and a rise of them invents one.
+- The abstaining extension removes wrong calls where the two identity genes disagree, and abstains more. It does not help
+  when the two genes move together.
+- The refit changes the p value and, in these scenarios, changes few verdicts.
+- These numbers describe the rule on tables built for the purpose. They are not an external validation and give no error
+  rate for any real dataset.
+
+## The discordance flag raises false alarms (post hoc)
+
+{result['discordance_flag']['status'].capitalize()}.
+
+{table(["Design", "Scenario", "Identity genes changed", "Tables flagged", "Wilson 95%"],
+       [[r["design"], r["scenario"], r["identity_genes_changed"], r["flagged"], f"{r['interval'][0]:.3f} to {r['interval'][1]:.3f}"]
+        for r in result["discordance_flag"]["rows"]])}
+
+{result['discordance_flag']['reading']}
+
+## The decomposition of D02
+
+`manifests/cycle6/results/C6-D02-1.json`. {d02['equation']}. {d02['reference']} {d02['not_the_marker_index']}
+
+{table(["Channels read", "Rank of 4", "Identified", "Not identified", "Templates that give the same readings"],
+       [[" + ".join(x["channels"]), x["rank"], ", ".join(x["identified"]) or "none", ", ".join(x["not_identified"]) or "none",
+         "; ".join(" = ".join(c) for c in x["collisions"]) or "none"] for x in d02["designs"]])}
+
+Templates with the same Y: {'; '.join(f"Y = {y}: {', '.join(n)}" for y, n in d02['same_Y'].items())}. `F_cancellation` is a loss of rods
+and a rise within strata of the same size: the bulk contrast is zero, as when nothing changed.
+`K_shared` is a count that carries the same bias as the RNA: with Y it no longer identifies C.
+Imperfect counts ({d02['imperfect_counts']['rule']}), template {d02['imperfect_counts']['template']}, true R = {d02['imperfect_counts']['R']}:
+
+{table(["Error radius of each channel", "Interval of R", "Reading"],
+       [[i["error_radius_per_channel"], " to ".join(i["interval_of_R"]), i["reading"]] for i in d02["imperfect_counts"]["intervals"]])}
+
+{d02['common_support']}
+
+## The didactic mixture (O04)
+
+`manifests/cycle6/products/O04/mixture_demo.json`. {mix['units']}.
+
+{chr(10).join('- ' + s for s in mix['steps'])}
+
+{table(["What is observed", "What it separates", "Why"], [[o["observed"], o["separates"], o["why"]] for o in mix["observation"]])}
+
+{mix['still_open']}
+"""
+    (DOCS / "SIMULATION_REPORT.md").write_text(page, encoding="utf-8")
+
+    h = hyp["hypotheses"]
+    page = f"""# C6-MODELS/1: rival hypotheses and what would tell them apart
+
+{hyp['rule']} {hyp['grade']}
+Files: `manifests/cycle6/models/hypotheses.json`, `manifests/cycle6/products/O07/identifiability.csv`,
+`manifests/cycle6/products/O07/survival_function.json`, `manifests/cycle6/products/O06/mechanism_profiles.csv`.
+
+Reading extent of a source: {'; '.join(f'`{k}`: {v}' for k, v in hyp['reading'].items())}.
+
+## Assumed links
+
+{table(["From", "To", "Hypothesis", "Status"], [[e["from"], e["to"], e["hypothesis"], e["status"]] for e in hyp["edges"]])}
+
+"""
+    for key, one in h.items():
+        page += f"## {key}\n\n{one['statement']}\n\n" + table(["Field", "Content"], [
+            ["Support", "<br>".join(f"{s['source']} ({s['reading']}): {s['says']}" for s in one["support"])],
+            ["Contrary evidence and limits", "<br>".join(one["contrary_or_limits"])], ["Not observed", ", ".join(one["unobserved"])],
+            ["Measurement that cannot be done without", one["indispensable_measurement"]], ["Result that would weaken it", one["would_weaken"]],
+            ["Result that would decide nothing", one["inconclusive"]], ["Where it has been looked at", one["validity_by_model"]],
+            ["May hold together with", ", ".join(one["coexists_with"])], ["Conditional decision", one["conditional_decision"]]]) + "\n\n"
+    page += f"""## Pairs of mechanisms (O07, F1)
+
+{plan['pairs']['rule']}
+
+{plan['pairs']['assumption']} Axes: {'; '.join(f'`{k}`: {v}' for k, v in plan['pairs']['axes'].items())}.
+The open data of this repository hold only `Vr` and `Pr`.
+
+{table(["Pair", "In the model", "In the open data", "Smallest separating set", "One isolated measure is enough", "What could still fail in real data"],
+       [[p["pair"], p["status"], p["in_open_data"], p["smallest_separating_set"] or "none", p["single_isolated_measure_suffices"],
+         p["what_could_still_fail"] or p["why_not_single"]] for p in pairs])}
+
+Counts: {'; '.join(f'{k}: {v}' for k, v in result['pairs'].items())}. In the open data: {'; '.join(f'{k}: {v}' for k, v in result['pairs_in_open_data'].items())}.
+Pairs that no single isolated measure separates: {'; '.join(result['pairs_without_a_single_isolated_measure'])}.
+{result['pair_attempts'][0]['change'].capitalize()} (first table: {result['pair_attempts'][0]['result']}).
+
+## Survival and function are two outcomes (O07, F1)
+
+Denominators. Survival: {frame['denominators']['survival']}. Function: {frame['denominators']['function']}. {frame['denominators']['line'].capitalize()}.
+Assumptions of the toy model: {'; '.join(frame['assumptions'])}.
+
+{table(["Condition", "Cohort count", "Response per remaining cone", "Summed current", "Output, linear", "Output, saturating", "Cell of the frame"],
+       [[c["condition"], fx(c["cohort_count"]), fx(c["response_per_remaining_cone"]), fx(c["summed_current"]), fx(c["output_linear"]),
+         fx(c["output_saturating"]), c["quadrant"]] for c in frame["conditions"]])}
+
+From the output alone: {frame['from_output_alone']['linear']}. {frame['additivity']['linear'].capitalize()}. With a saturating output:
+{frame['additivity']['saturating']}. {frame['additivity']['reading']}
+
+When the assumptions are relaxed:
+
+{table(["Counterexample", "Setup", "Cohort count", "Response per remaining cone", "Summed current", "What it shows"],
+       [[c["name"], c["setup"], fx(c["cohort_count"]), fx(c["response_per_remaining_cone"]), fx(c["summed_current"]), c["shows"]]
+        for c in frame["counterexamples"]])}
+
+Published sources of C5-MEASURES/3 placed in the frame
+(`manifests/cycle6/products/O07/published_sources_in_the_frame.csv`; counts by cell: {'; '.join(f'{k}: {v}' for k, v in result['published_sources_in_the_frame'].items())}). None reports a cone count and a cone response from the same unit.
+
+## Evidence matrix of profiles (O06, F2 descriptive)
+
+{plan['profiles']['labels_note']} Labels: {'; '.join(f'{k}: {v}' for k, v in plan['profiles']['labels'].items())}.
+An entry is `DIRECT`, `INDIRECT`, `DISCORDANT` or `NO_DATA`. A missing measurement is never read as normal.
+
+{table(["Model", "Genotype", "Stage", "Region", "Source"] + list(plan["profiles"]["labels"])[:5] + ["Label"],
+       [[r["model"], r["genotype"], r["stage"], r["region"], r["source"]] + [r[a] for a in list(plan["profiles"]["labels"])[:5]] + [r["label"]] for r in profiles])}
+
+- Clustering: {stability['clustering']}. Rows with three directly measured axes: {stability['rows_with_three_direct_axes']} of {stability['rows']}.
+  Criterion of the plan: {stability['criterion']}
+- Axes never measured directly in any row: {', '.join(stability['axes_never_measured_directly'])}.
+- Do different genotypes share a signal? {stability['shared_signals']}
+- Does one genotype change between stages? {stability['same_genotype_across_stages']}
+- {stability['origin_confound']} {stability['rival']} {stability['not_a_subtype']}
+"""
+    (DOCS / "CAUSAL_MODELS.md").write_text(page, encoding="utf-8")
