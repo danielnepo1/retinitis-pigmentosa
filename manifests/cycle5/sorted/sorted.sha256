@@ -1,0 +1,3 @@
+88c2c111a41b1856d362eb7addca858f3f212b5f1b9039cebca0eb77acd3add4  manifests/cycle5/sorted/plan.json
+77e0950673a4424e79523184b6433fba593da3277ebd87852e9d903d16aa131c  retina_cycle5/sorted_cones.py
+9cee869bdbee02c5f72d582a9862df0f9b519d3f46782ebd37028c019ef8fced  tests/cycle5/test_sorted_cones.py

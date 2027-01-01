@@ -1,0 +1,856 @@
+{
+ "id": "C5-SORTED/1",
+ "grade": "F2",
+ "label": "strain-confounded F2",
+ "exploratory": true,
+ "written": "2027-01-01",
+ "dates": "UTC",
+ "status": "Pre-registration. Written and committed before any count of the files below was read. It is a reading of public data collected by others. It satisfies no requirement of D02, G4 or G6 and changes no state.",
+ "question": "In physically sorted cones, are cone phototransduction transcripts lower in cones of an RP model than in wild-type cones, once the other retinal cells are removed by sorting?",
+ "why": [
+  "C5-ARTIFACT/1 read whole-retina tables and gave 4 ARTIFACT, 0 SURVIVES and 3 INDETERMINATE. Whole retina cannot tell fewer cones from cones that hold fewer of these transcripts.",
+  "C5-WITHIN/1 was INFEASIBLE on GSE183206, which has two animals per genotype.",
+  "The owner names three reports of lower cone phototransduction transcripts in cone clusters of single-cell data (PMID 35413909, PMID 34799683, PMID 42990930). They were not read for this plan. What this reading can add is a contrast between retinas, in cones that were physically sorted."
+ ],
+ "source": {
+  "paper": {
+   "pmid": "33847261",
+   "pmcid": "PMC8081528",
+   "doi": "10.7554/eLife.66240",
+   "citation": "Xue Y, Wang SK, Rana P, West ER, Hong CM, Feng H, Wu DM, Cepko CL. AAV-Txnip prolongs cone survival and vision in mouse models of retinitis pigmentosa. eLife 2021;10:e66240."
+  },
+  "series": [
+   {
+    "id": "GSE161622",
+    "title": "Retinitis pigmentosa (RP) mouse cone transcriptom change with Txnip treatment",
+    "submitted": "2020-11-17",
+    "public": "2021-01-20",
+    "last_update": "2021-04-14",
+    "bioproject": "PRJNA678960",
+    "sra": "SRP292909",
+    "samples": 17,
+    "samples_used": 10
+   },
+   {
+    "id": "GSE168503",
+    "title": "Wildtype (wt) mouse cone transcriptome change with Txnip treatment",
+    "submitted": "2021-03-08",
+    "public": "2021-03-15",
+    "last_update": "2021-04-14",
+    "bioproject": "PRJNA707576",
+    "sra": "SRP309830",
+    "samples": 18,
+    "samples_used": 9
+   }
+  ],
+  "days_between_submissions": 111,
+  "files_from": "The supplementary file of each sample on the NCBI GEO file server (ftp.ncbi.nlm.nih.gov), retrieved on 2027-01-01 (UTC). Each size equals the size that the series filelist.txt gives.",
+  "as_the_series_records_say": {
+   "cells": "1,000 H2BGFP labeled cones per retina sample were FACS sorted out, and subject for RNA-sequencing.",
+   "labelling": "cone-specific H2BGFP for FACS sorting",
+   "injection": "AAVs were injected to neonatal eyes of mice at P0.",
+   "extraction": "Retinas were dissected, dissociated with papain, and subjected to cell sorting. Cones were isolated in Buffer TCL by antibody staining.",
+   "library": "Libraries were constructed by the Broad Institute Genomics Platform using a modified Smart-Seq2 protocol",
+   "instrument": "NextSeq 500",
+   "processing": [
+    "Reads were aligned using STAR and quantified using featureCounts",
+    "Analysis of differential gene expression was performed using DESeq2",
+    "Genome_build: GRCm38.p6",
+    "Supplementary_files_format_and_content: Matrix table with raw gene counts for every gene and every sample."
+   ]
+  },
+  "as_the_methods_of_the_paper_say": {
+   "read": "Section titles of the whole paper, and the text of five Methods parts: Animals (the opening paragraph of Materials and methods), Subretinal injection, Flow cytometry and cell sorting, RNA sequencing, Statistics. Results, figures and supplementary files were not read.",
+   "strains": "rd1 mice were the albino FVB strain, which carries the Pde6b rd1 allele. BALB/c and FVB mice came from Charles River Laboratories; some FVB mice came from Taconic. C57BL/6J carries a null mutation in Nnt and the other strains do not. The Rho-/- mice were a gift (Lem et al., 1999); their background strain is not stated in the parts read.",
+   "control": "Every control group is an eye injected with the reporter virus alone. For sorting the reporter was AAV8-SynP136-H2BGFP at 10^9 vector genomes per eye, described as giving better cone specificity and lower expression than the other reporter, RedO-H2BGFP.",
+   "sorting": "Retinas were dissociated with papain and sorted on a MoFlo Astrios EQ. 1,000 H2BGFP-positive cones per retina went into 10 microlitres of Buffer TCL with 1% beta-mercaptoethanol and were frozen at -80 degrees C.",
+   "library": "On the day of submission the lysates were thawed and loaded into a 96-well plate for a modified Smart-Seq2 protocol at the Broad Institute Genomics Platform, with about 6 million reads per sample.",
+   "not_stated_in_the_parts_read": [
+    "which retinas came from the same mouse",
+    "how many mice gave the retinas of a group",
+    "the day of dissection or of sorting of any retina",
+    "the purity of any sort",
+    "the sex of the mice",
+    "which samples shared a plate or a sequencing run"
+   ]
+  },
+  "file_format": {
+   "program": "featureCounts v1.6.2",
+   "options": "-p -T 4 -t exon -g gene_id -a Mus_musculus.GRCm38.94.gtf -G Mus_musculus.GRCm38.dna.primary_assembly.fa -C -O",
+   "annotation": "Ensembl release 94 on GRCm38, as the first line of each file names it",
+   "columns": [
+    "Geneid",
+    "Chr",
+    "Start",
+    "End",
+    "Strand",
+    "Length",
+    "one count column"
+   ],
+   "rows": 54532,
+   "identifier": "Ensembl gene identifier without a version suffix, each listed once",
+   "identifier_column_sha256": "0cab82a9f863f81928b58df622081b537f37b00dae04ff05252b0fc2e0d5454d",
+   "same_in_all_19_files": "program, options apart from file names, number of rows and identifier column"
+  },
+  "batch_and_plate_hints": [
+   "Each GEO file name carries a sample number, a label and a plate well, for example S064_A2-1-F04.",
+   "The six rd1 retinas are S064 to S069, labels A2-1 to A2-6, wells F04 to F09. The six BALB/c retinas are S076 to S081, labels C-R1 to C-R6, wells G04 to G09.",
+   "The first line of each count file names the file that featureCounts wrote. For all twelve files of the verdict contrast that name holds the word 'cones'. For the seven files of the descriptive contrast it holds the word 'sawyer'.",
+   "Sample numbers and wells of the twelve do not overlap. That is what one 96-well plate in one run would give. No record states that the twelve were prepared or sequenced together.",
+   "The GEO file names of GSE161622 drop the run word and those of GSE168503 keep it.",
+   "File names end in p5mDups and the sample descriptions of GSE161622 end in p3merged. The records do not explain either suffix.",
+   "The two series were submitted 111 days apart."
+  ],
+  "in_the_series_and_not_used": {
+   "txnip_treated_samples": "16 samples, listed under excluded_by_design. Their files were not downloaded.",
+   "archives": "GSE161622_RAW.tar and GSE168503_RAW.tar were not downloaded: the 19 files were fetched one by one.",
+   "tables_of_the_authors": [
+    "GSE161622_res_P21_rd1_Txnip_sig.csv.gz",
+    "GSE161622_res_P90_Rho-KO_Txnip_sig.csv.gz",
+    "GSE168503_res_P21_BALBc_Txnip_sig.csv.gz",
+    "GSE168503_res_P35_C57BL6J_Txnip_sig.csv.gz"
+   ],
+   "tables_of_the_authors_note": "Results of the authors' comparison of treated with control cones. Not downloaded, not read."
+  },
+  "in_this_repository": [
+   "Both series are rows of the screen of C5-ARTIFACT/1 (manifests/cycle5/artifact/SCREEN.csv): EXCLUDED, NOT_WHOLE_RETINA.",
+   "GSE161622 is a row of manifests/cycle5/COHORT_ELIGIBILITY.csv: c5_class INELIGIBLE, g6_status INELIGIBLE (NO_RD10;ASSAY_NOT_DECLARED_SINGLE_CELL), m1_status NOT_ELIGIBLE_UNDER_M1 (SORTED_NOT_DROPLET;NO_WT_ARM_IN_INDEXED_DESIGN), no reserve mark, outcomes_opened 'no'. That was true when the table was written. The table is frozen and is not edited here. GSE168503 is not a row of it."
+  ]
+ },
+ "read_before_this_file": [
+  "The file listings of both series on the NCBI file server: names, dates and sizes.",
+  "filelist.txt of both series.",
+  "The design fields of both series matrices. They hold no values (data_row_count 0). Contact lines were not kept.",
+  "The 19 per-sample files of the four control groups: downloaded, each size compared with filelist.txt, each hashed whole.",
+  "In those 19 files: the two header lines and the identifier column. Each data line was cut at its first tab and the rest dropped. No count was split out, summed, printed or seen.",
+  "The NCBI gene table for the mouse, for the Ensembl identifiers of the twelve genes.",
+  "The summary lines of the two series records. They state how many genes the authors found changed with Txnip treatment in each strain. They say nothing about rd1 against wild type.",
+  "The PubMed record of the paper (title and abstract), the titles of its sections and the five Methods parts named above.",
+  "One Results title seen in that list reads 'Txnip enhances Na+/K+ pump function and cone opsin expression'. Its text was not read. It is about the treatment, and it is named here because it bears on cone opsins."
+ ],
+ "not_read_before_this_file": [
+  "Any count of any file.",
+  "Any file of a Txnip-treated sample.",
+  "The authors' four result tables and the two archives.",
+  "The Results, figures, legends and supplementary files of the paper.",
+  "The family SOFT files: they were fetched and not opened."
+ ],
+ "unit": {
+  "unit": "The retina. Each file is 1,000 sorted cones of one retina.",
+  "animal_linkage": "Not reported. Neither the series records nor the Methods parts read say which retinas came from the same mouse.",
+  "what_the_labels_suggest": [
+   "BALB/c control retinas are labelled C-R1 to C-R6 and the Txnip-treated retinas of that series C-L1 to C-L6. That would fit six mice with the reporter alone in one eye and the treatment in the other, so one control retina per mouse. The records do not say so.",
+   "rd1 control retinas are labelled A2-1 to A2-6, with no eye code. The Txnip-treated rd1 retinas are D-L1 to D-L3. The six rd1 control retinas may come from three to six mice."
+  ],
+  "consequence": "No pairing is given, so retinas cannot be aggregated by mouse. The dependence is reported instead: see sensitivity 'pairing'. If both groups were three mice, three against three has 20 assignments and no p below 1/10."
+ },
+ "groups": {
+  "rd1_P21": "P21 rd1 control cones 1 to 6 of GSE161622: rd1 on FVB, reporter alone.",
+  "BALBc_P21": "P21 BALB/c control cones 1 to 6 of GSE168503: wild type, reporter alone.",
+  "RhoKO_P90": "P90 Rho-/- control cones 1 to 4 of GSE161622.",
+  "C57BL6J_P35": "P35 C57BL/6J control cones 1 to 3 of GSE168503."
+ },
+ "contrasts": [
+  {
+   "name": "rd1_P21_vs_BALBc_P21",
+   "kind": "verdict",
+   "case": "rd1_P21",
+   "control": "BALBc_P21",
+   "case_name": "rd1",
+   "control_name": "wild type",
+   "retinas": "6 against 6",
+   "assignments": 924,
+   "smallest_p": "1/462"
+  },
+  {
+   "name": "RhoKO_P90_vs_C57BL6J_P35",
+   "kind": "descriptive",
+   "case": "RhoKO_P90",
+   "control": "C57BL6J_P35",
+   "case_name": "P90 Rho-/-",
+   "control_name": "P35 C57BL/6J",
+   "retinas": "4 against 3",
+   "assignments": 35,
+   "smallest_p": "2/35",
+   "why_no_verdict": "The smallest attainable two-sided p is 2/35, above 1/20. Age, strain and genotype all differ between the groups. The numbers are reported."
+  }
+ ],
+ "samples": [
+  {
+   "gsm": "GSM4911295",
+   "series": "GSE161622",
+   "group": "rd1_P21",
+   "title": "P21 rd1 control cones 1",
+   "file": "GSM4911295_featureCounts_S064_A2-1-F04_p5mDups.txt.gz",
+   "bytes": 3731486,
+   "sha256": "0bdff5b37469abeddd259eec8888e49b663fbcb7f69896396acb7ad03c9caf18",
+   "sample_number": "S064",
+   "label": "A2-1",
+   "well": "F04",
+   "run_named_in_file": "cones",
+   "characteristics": [
+    "strain/genotype: rd1 (FVB)",
+    "age: post natal day 21",
+    "treatment: Control",
+    "cell type: retinal cones",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM4911296",
+   "series": "GSE161622",
+   "group": "rd1_P21",
+   "title": "P21 rd1 control cones 2",
+   "file": "GSM4911296_featureCounts_S065_A2-2-F05_p5mDups.txt.gz",
+   "bytes": 3733304,
+   "sha256": "8f9017217586a5618cfb0f38c8bd16447d7144e932daae06f5829a46f335168c",
+   "sample_number": "S065",
+   "label": "A2-2",
+   "well": "F05",
+   "run_named_in_file": "cones",
+   "characteristics": [
+    "strain/genotype: rd1 (FVB)",
+    "age: post natal day 21",
+    "treatment: Control",
+    "cell type: retinal cones",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM4911297",
+   "series": "GSE161622",
+   "group": "rd1_P21",
+   "title": "P21 rd1 control cones 3",
+   "file": "GSM4911297_featureCounts_S066_A2-3-F06_p5mDups.txt.gz",
+   "bytes": 3734368,
+   "sha256": "8ec5cc0ad71b8083cc3f3933db76702d210abc9105b080bb6cda66152f280815",
+   "sample_number": "S066",
+   "label": "A2-3",
+   "well": "F06",
+   "run_named_in_file": "cones",
+   "characteristics": [
+    "strain/genotype: rd1 (FVB)",
+    "age: post natal day 21",
+    "treatment: Control",
+    "cell type: retinal cones",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM4911298",
+   "series": "GSE161622",
+   "group": "rd1_P21",
+   "title": "P21 rd1 control cones 4",
+   "file": "GSM4911298_featureCounts_S067_A2-4-F07_p5mDups.txt.gz",
+   "bytes": 3742126,
+   "sha256": "d1669dacbf8d84fcdd46239a53c1de765a8afb3c5ad5a3b4b3b805826a7d0270",
+   "sample_number": "S067",
+   "label": "A2-4",
+   "well": "F07",
+   "run_named_in_file": "cones",
+   "characteristics": [
+    "strain/genotype: rd1 (FVB)",
+    "age: post natal day 21",
+    "treatment: Control",
+    "cell type: retinal cones",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM4911299",
+   "series": "GSE161622",
+   "group": "rd1_P21",
+   "title": "P21 rd1 control cones 5",
+   "file": "GSM4911299_featureCounts_S068_A2-5-F08_p5mDups.txt.gz",
+   "bytes": 3741694,
+   "sha256": "bd68683c02257ca8d5294af665d91a878b78eceba09701b156d03f9bc107df8a",
+   "sample_number": "S068",
+   "label": "A2-5",
+   "well": "F08",
+   "run_named_in_file": "cones",
+   "characteristics": [
+    "strain/genotype: rd1 (FVB)",
+    "age: post natal day 21",
+    "treatment: Control",
+    "cell type: retinal cones",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM4911300",
+   "series": "GSE161622",
+   "group": "rd1_P21",
+   "title": "P21 rd1 control cones 6",
+   "file": "GSM4911300_featureCounts_S069_A2-6-F09_p5mDups.txt.gz",
+   "bytes": 3744155,
+   "sha256": "f2f1654d82f17b19338af86a6800e416b0bb4476e0151cb9f80873d488abdf66",
+   "sample_number": "S069",
+   "label": "A2-6",
+   "well": "F09",
+   "run_named_in_file": "cones",
+   "characteristics": [
+    "strain/genotype: rd1 (FVB)",
+    "age: post natal day 21",
+    "treatment: Control",
+    "cell type: retinal cones",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM4911304",
+   "series": "GSE161622",
+   "group": "RhoKO_P90",
+   "title": "P90 Rho-/- control cones 1",
+   "file": "GSM4911304_featureCounts_S077_J-R1-G05_p5mDups.txt.gz",
+   "bytes": 3740633,
+   "sha256": "cf676b58e2cc38b2ba745aee7a77207a8650ced6112d8a6b3cd5570ddd7a8929",
+   "sample_number": "S077",
+   "label": "J-R1",
+   "well": "G05",
+   "run_named_in_file": "sawyer",
+   "characteristics": [
+    "strain/genotype: Rho-/-",
+    "age: post natal day 90",
+    "treatment: Control",
+    "cell type: retinal cones",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM4911305",
+   "series": "GSE161622",
+   "group": "RhoKO_P90",
+   "title": "P90 Rho-/- control cones 2",
+   "file": "GSM4911305_featureCounts_S078_J-R2-G06_p5mDups.txt.gz",
+   "bytes": 3739364,
+   "sha256": "0cf4f6cf8f5467f17a01070c44541e3c449e98c7089e222daef99a630fa46952",
+   "sample_number": "S078",
+   "label": "J-R2",
+   "well": "G06",
+   "run_named_in_file": "sawyer",
+   "characteristics": [
+    "strain/genotype: Rho-/-",
+    "age: post natal day 90",
+    "treatment: Control",
+    "cell type: retinal cones",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM4911306",
+   "series": "GSE161622",
+   "group": "RhoKO_P90",
+   "title": "P90 Rho-/- control cones 3",
+   "file": "GSM4911306_featureCounts_S079_J-R3-G07_p5mDups.txt.gz",
+   "bytes": 3740963,
+   "sha256": "17f3b4cf6e4fe2eaf0e6ed5e3f68e30cd0f37d157f0655417b54ded16e079380",
+   "sample_number": "S079",
+   "label": "J-R3",
+   "well": "G07",
+   "run_named_in_file": "sawyer",
+   "characteristics": [
+    "strain/genotype: Rho-/-",
+    "age: post natal day 90",
+    "treatment: Control",
+    "cell type: retinal cones",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM4911307",
+   "series": "GSE161622",
+   "group": "RhoKO_P90",
+   "title": "P90 Rho-/- control cones 4",
+   "file": "GSM4911307_featureCounts_S080_J-R4-G08_p5mDups.txt.gz",
+   "bytes": 3745810,
+   "sha256": "8c97c955eed89a28cb1943ecd6a5cc14317b909d0a15f3f1d44c36e72f852889",
+   "sample_number": "S080",
+   "label": "J-R4",
+   "well": "G08",
+   "run_named_in_file": "sawyer",
+   "characteristics": [
+    "strain/genotype: Rho-/-",
+    "age: post natal day 90",
+    "treatment: Control",
+    "cell type: retinal cones",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM5144836",
+   "series": "GSE168503",
+   "group": "BALBc_P21",
+   "title": "P21 BALB/c control cones 1",
+   "file": "GSM5144836_featureCounts_cones_S076_C-R1-G04_p5mDups.txt.gz",
+   "bytes": 3731988,
+   "sha256": "1f1226def9d6407629b96c05f450b03e50c051243850294b70448976c8061847",
+   "sample_number": "S076",
+   "label": "C-R1",
+   "well": "G04",
+   "run_named_in_file": "cones",
+   "characteristics": [
+    "strain: BALBC (albino wt)",
+    "tissue: retinal cones",
+    "age: post natal day 21",
+    "treatment: Control",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM5144837",
+   "series": "GSE168503",
+   "group": "BALBc_P21",
+   "title": "P21 BALB/c control cones 2",
+   "file": "GSM5144837_featureCounts_cones_S077_C-R2-G05_p5mDups.txt.gz",
+   "bytes": 3735278,
+   "sha256": "f861ac90a96ce2b6c9b70961754ff6873a7a2b6171ef8b92ba855eb4aee3856e",
+   "sample_number": "S077",
+   "label": "C-R2",
+   "well": "G05",
+   "run_named_in_file": "cones",
+   "characteristics": [
+    "strain: BALBC (albino wt)",
+    "tissue: retinal cones",
+    "age: post natal day 21",
+    "treatment: Control",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM5144838",
+   "series": "GSE168503",
+   "group": "BALBc_P21",
+   "title": "P21 BALB/c control cones 3",
+   "file": "GSM5144838_featureCounts_cones_S078_C-R3-G06_p5mDups.txt.gz",
+   "bytes": 3733676,
+   "sha256": "10f021e7ec89cfa6182a373372893a0db68d789b90e6dcc0aec46a8f25641ec2",
+   "sample_number": "S078",
+   "label": "C-R3",
+   "well": "G06",
+   "run_named_in_file": "cones",
+   "characteristics": [
+    "strain: BALBC (albino wt)",
+    "tissue: retinal cones",
+    "age: post natal day 21",
+    "treatment: Control",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM5144839",
+   "series": "GSE168503",
+   "group": "BALBc_P21",
+   "title": "P21 BALB/c control cones 4",
+   "file": "GSM5144839_featureCounts_cones_S079_C-R4-G07_p5mDups.txt.gz",
+   "bytes": 3742573,
+   "sha256": "acc9aa7a96d27de5cb67c2decd63ad7a64da1a516e6f960bcbe09e70568f9db1",
+   "sample_number": "S079",
+   "label": "C-R4",
+   "well": "G07",
+   "run_named_in_file": "cones",
+   "characteristics": [
+    "strain: BALBC (albino wt)",
+    "tissue: retinal cones",
+    "age: post natal day 21",
+    "treatment: Control",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM5144840",
+   "series": "GSE168503",
+   "group": "BALBc_P21",
+   "title": "P21 BALB/c control cones 5",
+   "file": "GSM5144840_featureCounts_cones_S080_C-R5-G08_p5mDups.txt.gz",
+   "bytes": 3744288,
+   "sha256": "3fc90a05f9f48b0629bb3945fc044aa4aaa4b211358fcfd6e2a223da8d50ba47",
+   "sample_number": "S080",
+   "label": "C-R5",
+   "well": "G08",
+   "run_named_in_file": "cones",
+   "characteristics": [
+    "strain: BALBC (albino wt)",
+    "tissue: retinal cones",
+    "age: post natal day 21",
+    "treatment: Control",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM5144841",
+   "series": "GSE168503",
+   "group": "BALBc_P21",
+   "title": "P21 BALB/c control cones 6",
+   "file": "GSM5144841_featureCounts_cones_S081_C-R6-G09_p5mDups.txt.gz",
+   "bytes": 3741374,
+   "sha256": "ef59ec53b71688f45db8df2c91e0b507b1d4ee13b7698d0ef6b029f8446ca39c",
+   "sample_number": "S081",
+   "label": "C-R6",
+   "well": "G09",
+   "run_named_in_file": "cones",
+   "characteristics": [
+    "strain: BALBC (albino wt)",
+    "tissue: retinal cones",
+    "age: post natal day 21",
+    "treatment: Control",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM5144848",
+   "series": "GSE168503",
+   "group": "C57BL6J_P35",
+   "title": "P35 C57BL/6J control cones 1",
+   "file": "GSM5144848_featureCounts_sawyer_S047_H1-R1-D11_p5mDups.txt.gz",
+   "bytes": 3736047,
+   "sha256": "716424388d28913773d93a5f49727ab24d7e628d210357d03f294f577f8465d8",
+   "sample_number": "S047",
+   "label": "H1-R1",
+   "well": "D11",
+   "run_named_in_file": "sawyer",
+   "characteristics": [
+    "strain: C57BL/6J (pigmented wt)",
+    "tissue: retinal cones",
+    "age: post natal day 35",
+    "treatment: Control",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM5144849",
+   "series": "GSE168503",
+   "group": "C57BL6J_P35",
+   "title": "P35 C57BL/6J control cones 2",
+   "file": "GSM5144849_featureCounts_sawyer_S049_H1-R3-E01_p5mDups.txt.gz",
+   "bytes": 3737554,
+   "sha256": "0102da26766cfd73291504b88f6e373a02f28d23f7642da893476b56390a6a28",
+   "sample_number": "S049",
+   "label": "H1-R3",
+   "well": "E01",
+   "run_named_in_file": "sawyer",
+   "characteristics": [
+    "strain: C57BL/6J (pigmented wt)",
+    "tissue: retinal cones",
+    "age: post natal day 35",
+    "treatment: Control",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  },
+  {
+   "gsm": "GSM5144850",
+   "series": "GSE168503",
+   "group": "C57BL6J_P35",
+   "title": "P35 C57BL/6J control cones 3",
+   "file": "GSM5144850_featureCounts_sawyer_S050_H1-R4-E02_p5mDups.txt.gz",
+   "bytes": 3735780,
+   "sha256": "d9def8609118704497d849fa73ade92f72c571f0ab0ab870ef573e078ee1361b",
+   "sample_number": "S050",
+   "label": "H1-R4",
+   "well": "E02",
+   "run_named_in_file": "sawyer",
+   "characteristics": [
+    "strain: C57BL/6J (pigmented wt)",
+    "tissue: retinal cones",
+    "age: post natal day 35",
+    "treatment: Control",
+    "labeling: cone-specific H2BGFP for FACS sorting"
+   ]
+  }
+ ],
+ "excluded_by_design": {
+  "why": "Txnip-treated samples are not part of the question. They are never opened.",
+  "samples": [
+   {
+    "gsm": "GSM4911301",
+    "series": "GSE161622",
+    "title": "P21 rd1 Txnip cones 1"
+   },
+   {
+    "gsm": "GSM4911302",
+    "series": "GSE161622",
+    "title": "P21 rd1 Txnip cones 2"
+   },
+   {
+    "gsm": "GSM4911303",
+    "series": "GSE161622",
+    "title": "P21 rd1 Txnip cones 3"
+   },
+   {
+    "gsm": "GSM4911308",
+    "series": "GSE161622",
+    "title": "P90 Rho-/- Txnip cones 1"
+   },
+   {
+    "gsm": "GSM4911309",
+    "series": "GSE161622",
+    "title": "P90 Rho-/- Txnip cones 2"
+   },
+   {
+    "gsm": "GSM4911310",
+    "series": "GSE161622",
+    "title": "P90 Rho-/- Txnip cones 3"
+   },
+   {
+    "gsm": "GSM4911311",
+    "series": "GSE161622",
+    "title": "P90 Rho-/- Txnip cones 4"
+   },
+   {
+    "gsm": "GSM5144842",
+    "series": "GSE168503",
+    "title": "P21 BALB/c Txnip cones 1"
+   },
+   {
+    "gsm": "GSM5144843",
+    "series": "GSE168503",
+    "title": "P21 BALB/c Txnip cones 2"
+   },
+   {
+    "gsm": "GSM5144844",
+    "series": "GSE168503",
+    "title": "P21 BALB/c Txnip cones 3"
+   },
+   {
+    "gsm": "GSM5144845",
+    "series": "GSE168503",
+    "title": "P21 BALB/c Txnip cones 4"
+   },
+   {
+    "gsm": "GSM5144846",
+    "series": "GSE168503",
+    "title": "P21 BALB/c Txnip cones 5"
+   },
+   {
+    "gsm": "GSM5144847",
+    "series": "GSE168503",
+    "title": "P21 BALB/c Txnip cones 6"
+   },
+   {
+    "gsm": "GSM5144851",
+    "series": "GSE168503",
+    "title": "P35 C57BL/6J Txnip cones 1"
+   },
+   {
+    "gsm": "GSM5144852",
+    "series": "GSE168503",
+    "title": "P35 C57BL/6J Txnip cones 2"
+   },
+   {
+    "gsm": "GSM5144853",
+    "series": "GSE168503",
+    "title": "P35 C57BL/6J Txnip cones 3"
+   }
+  ]
+ },
+ "genes": {
+  "sets": {
+   "cone_phototransduction": {
+    "Gnat2": "ENSMUSG00000009108",
+    "Cnga3": "ENSMUSG00000026114",
+    "Pde6c": "ENSMUSG00000024992",
+    "Opn1mw": "ENSMUSG00000031394",
+    "Opn1sw": "ENSMUSG00000058831",
+    "Guca1b": "ENSMUSG00000023979"
+   },
+   "cone_identity": {
+    "Arr3": "ENSMUSG00000060890",
+    "Rxrg": "ENSMUSG00000015843"
+   },
+   "rod": {
+    "Rho": "ENSMUSG00000030324",
+    "Gnat1": "ENSMUSG00000034837",
+    "Pde6b": "ENSMUSG00000029491",
+    "Nrl": "ENSMUSG00000040632"
+   }
+  },
+  "ncbi_gene_id": {
+   "Gnat2": "14686",
+   "Cnga3": "12790",
+   "Pde6c": "110855",
+   "Opn1mw": "14539",
+   "Opn1sw": "12057",
+   "Guca1b": "107477",
+   "Arr3": "170735",
+   "Rxrg": "20183",
+   "Rho": "212541",
+   "Gnat1": "14685",
+   "Pde6b": "18587",
+   "Nrl": "18185"
+  },
+  "fixed_by": "The owner named the three lists. Identifiers were fixed here before any count was read.",
+  "source": {
+   "file": "Mus_musculus.gene_info.gz",
+   "url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Mus_musculus.gene_info.gz",
+   "retrieved": "2027-01-01",
+   "bytes": 3942087,
+   "sha256": "e8a696d01c7752a2d4af818e0395eab4cbfb88c672c0889658f849fc6c2f1d0f",
+   "check": "Each of the twelve symbols has one record for Mus musculus with one Ensembl gene, and each of those identifiers is listed once in the identifier column of the count files."
+  },
+  "notes": [
+   "Guca1b is described as expressed in rods as well as in cones, and the other five outcome genes as cone genes. This is background knowledge of the author of the plan. It was not checked against a source here.",
+   "Pde6b is the gene mutated in rd1, so its level in rd1 is not a clean measure of rod carry-over. The rod score is kept as the owner defined it."
+  ]
+ },
+ "scale": {
+  "count": "The seventh column of a file: fragments that featureCounts assigned to the gene.",
+  "total": "The sum of that column over all 54,532 rows of the file.",
+  "cpm": "count x 1,000,000 / total",
+  "level": "log2(cpm + 1)",
+  "note": "featureCounts ran with -O, so a fragment that overlaps two genes counts for both. The total is the sum of assigned counts and not a number of fragments."
+ },
+ "scores": {
+  "primary": "Cone phototransduction score: the mean, over Gnat2, Cnga3, Pde6c, Opn1mw, Opn1sw and Guca1b, of the level.",
+  "identity": "The mean, over Arr3 and Rxrg, of the level.",
+  "co_primary": "primary minus identity, for each retina.",
+  "rod": "Rod contamination score: the mean, over Rho, Gnat1, Pde6b and Nrl, of the level.",
+  "rod_minus_identity": "rod minus identity, for each retina.",
+  "both_scales": "Both scales are reported. Neither replaces the other.",
+  "why_the_second_scale": "Counts per million are shares of a library, so RNA of other cells or a change in a few abundant transcripts moves every level. The co-primary scale compares the outcome genes with two cone genes outside the cascade within the same retina."
+ },
+ "qc": {
+  "reported_for_every_retina": [
+   "total of assigned counts",
+   "number of genes with a count above zero",
+   "count, counts per million and level of each of the twelve genes",
+   "primary, identity, co_primary, rod and rod_minus_identity"
+  ],
+  "rules": {
+   "minimum_assigned_counts": 500000,
+   "minimum_identity_count": 10,
+   "maximum_rod_minus_identity": 1.0
+  },
+  "tokens": {
+   "LIBRARY_BELOW_MINIMUM": "The total of assigned counts is below 500,000. At that total one count is 2 counts per million. The paper states about 6 million reads per sample, so a smaller library is a failed one.",
+   "CONE_IDENTITY_NOT_DETECTED": "Arr3 or Rxrg has fewer than 10 counts. Such a sample is not read as cones, and its co-primary value would rest on an empty denominator.",
+   "ROD_ABOVE_CONE_IDENTITY": "The rod score is more than one log2 unit above the identity score: the rod markers read at more than twice the level of the cone identity genes."
+  },
+  "about_the_rod_rule": [
+   "It is a coarse line against a sort that is mostly rod RNA. It was not calibrated on data.",
+   "By rough arithmetic of the author of this plan, from typical whole-retina abundances, the line sits where a third to a half of the RNA would be rod RNA. That arithmetic is an estimate, not a measurement.",
+   "By the usual description of the rd1 model, most rods are lost by three weeks of age. That description was not checked against a source for this plan. If it holds, this rule can in practice remove only wild-type retinas. The rod score of every retina is reported, and the test is repeated with every retina (sensitivity 'all_retinas').",
+   "Rod RNA in a wild-type sort lowers every cone level of that sort on the primary scale, which works against a verdict of LOWER. It can raise Guca1b there, which works for it. The co-primary scale is touched only through Guca1b."
+  ],
+  "about_the_identity_rule": "Cones of rd1 that have lost Arr3 or Rxrg transcripts would be excluded by this rule although they were sorted as cones. The reading with every retina shows what the rule changed.",
+  "fixed": "These rules were written before any count was read. A retina is excluded only by them, and none is dropped after the values are seen.",
+  "after_exclusion": "The test runs on the retinas kept. The contrast is feasible when each group keeps at least 3 retinas and the smallest attainable two-sided p is below 1/20. Otherwise the verdict is INDETERMINATE with the reason INFEASIBLE, whatever the means. With fewer than 2 retinas in a group nothing is estimated."
+ },
+ "test": {
+  "statistic": "The mean of the case retinas minus the mean of the control retinas, on each scale.",
+  "assignments": "Every way to choose the case retinas among the retinas kept: C(12, 6) = 924 when none is excluded.",
+  "p": "Exact and two-sided, by the doubling rule of retina_cycle5.permutation: min(1, 2 x the smaller tail), ties counted in both tails. With six against six the distribution is symmetric, so this is also the share of assignments at least as far from zero as the observed one.",
+  "alpha": "1/20",
+  "below_alpha": "p < 1/20, strictly.",
+  "interval": "The set of constant shifts that the same test does not reject at 1/20 (retina_cycle5.permutation.shift_interval), with the middle of its breakpoints as the shift estimate. When the design cannot reject, no interval is given.",
+  "leave_one_out": "The difference of means without one retina, for each retina kept: twelve estimates per scale when none is excluded.",
+  "designs": {
+   "6 against 6": {
+    "assignments": 924,
+    "smallest_p": "1/462"
+   },
+   "3 against 6": {
+    "assignments": 84,
+    "smallest_p": "1/42"
+   },
+   "4 against 3": {
+    "assignments": 35,
+    "smallest_p": "2/35"
+   },
+   "3 against 3": {
+    "assignments": 20,
+    "smallest_p": "1/10"
+   }
+  }
+ },
+ "verdict": {
+  "tokens": [
+   "LOWER",
+   "NOT_LOWER",
+   "INDETERMINATE"
+  ],
+  "rule": {
+   "LOWER": "The primary score is lower in rd1 (difference of means below zero), the two-sided p is below 1/20, every leave-one-retina-out estimate stays below zero, and the difference on the co-primary scale is below zero as well.",
+   "NOT_LOWER": "The rd1 mean of the primary score is not lower: the difference of means is zero or above.",
+   "INDETERMINATE": "Anything else. Each failed condition is named: P_NOT_BELOW_ALPHA, LEAVE_ONE_OUT_CHANGES_SIGN, OTHER_SCALE_NOT_LOWER, or INFEASIBLE."
+  },
+  "of_the_study": "The rule applied to the primary score of rd1_P21_vs_BALBc_P21.",
+  "per_scale": "The same rule with the two scales exchanged is reported for the co-primary scale. Both are reported. Neither replaces the other.",
+  "not_evidence_of_absence": "A non-significant result is not evidence of no difference.",
+  "label": "The result is labelled 'strain-confounded F2' whatever the verdict."
+ },
+ "sensitivity": {
+  "in_the_verdict": "None of these enters the verdict.",
+  "all_retinas": "The same comparison with every retina, whatever the exclusion rules say.",
+  "leave_one_gene_out": "Both scales with each of the six outcome genes left out in turn. Without Guca1b the score holds only the five genes that rods do not share.",
+  "per_gene": "For each of the twelve genes: the difference of mean level and its exact p. Twelve tests, no correction, no verdict.",
+  "scores_of_quality": "The same comparison for the identity score and for the rod score.",
+  "pairing": "Animal linkage is not reported. The test is repeated with the retinas of one group taken two by two as one mouse, for each of the 15 ways to pair six retinas, first for rd1 and then for BALB/c: three mice against six retinas, 84 assignments, smallest p 1/42. The smallest and the largest p over the 15 pairings are reported for each scale."
+ },
+ "limits": [
+  {
+   "id": "strain",
+   "text": "The groups differ in strain as well as in genotype: rd1 on FVB against BALB/c wild type. A difference between them can come from the strain. These series hold no wild-type FVB cones."
+  },
+  {
+   "id": "model",
+   "text": "rd1 is not rd10 and is not P23H. Nothing here carries over to another model, and nothing to people."
+  },
+  {
+   "id": "stage",
+   "text": "Cone degeneration is under way in rd1 at P21. Lower transcripts at that age do not show a state that comes before cone death, and say nothing about whether it can be reversed."
+  },
+  {
+   "id": "batch",
+   "text": "Possible batch between series. The groups sit in two GEO series submitted 111 days apart. The file headers name one run for all twelve files, but the day of dissection and of sorting is not reported, and two strains cannot share a litter."
+  },
+  {
+   "id": "purity",
+   "text": "FACS purity is not reported for these samples. Other cells and loose RNA can be carried into a sort, and differently in a retina that has lost its rods. The rod score and the identity score of each retina are reported."
+  },
+  {
+   "id": "selection",
+   "text": "Sorted cones are cones that took up the virus and still expressed the reporter. In rd1 they are surviving cones and need not be a fair sample of all cones."
+  },
+  {
+   "id": "unit",
+   "text": "The unit is the retina and animal linkage is not reported. If two retinas of a group came from one mouse, 924 assignments overstate the evidence. The pairing reading bounds this."
+  },
+  {
+   "id": "shares",
+   "text": "Counts per million are shares of a library. The co-primary scale removes a shift of the whole library only in so far as Arr3 and Rxrg are stable between the groups. If they fall in rd1 cones, the co-primary difference is pulled toward zero."
+  },
+  {
+   "id": "gene_list",
+   "text": "Guca1b is described as expressed in rods as well. If so, rod carry-over into a wild-type sort would raise it there. The reading without Guca1b is reported."
+  },
+  {
+   "id": "cone_types",
+   "text": "Opn1sw and Opn1mw vary across the mouse retina. The part of the retina that the injection reached is not reported, so the mix of cone types can differ between sorts."
+  },
+  {
+   "id": "rna_only",
+   "text": "A transcript level is not a protein level, a structure or a function."
+  },
+  {
+   "id": "one_experiment",
+   "text": "Six retinas per group from one laboratory and one experiment. The rule gives one verdict; every other number is descriptive."
+  },
+  {
+   "id": "non_significant",
+   "text": "A non-significant result is not evidence of no difference."
+  }
+ ],
+ "deviations": "None is allowed silently. Any change after this commit gets its own note and a new identifier (C5-SORTED/1-D1 and so on), and is reported beside the result of this plan, never in its place.",
+ "after_the_run": "Notes written after the run go to manifests/cycle5/sorted/notes.json: deviations, the novelty search with its queries, date and counts, the closest records with PMID and DOI, and what was not checked. A label of novelty is 'reported before' or 'unknown'.",
+ "held_for_the_owner": {
+  "accessions": [
+   "GSE281959",
+   "PRJNA1565336"
+  ],
+  "note": "Not opened and not used here. GSE355465, the GEO series that the screen of C5-ARTIFACT/1 lists under PRJNA1565336, is held with it."
+ },
+ "outputs": {
+  "result": "manifests/cycle5/sorted/result.json",
+  "page": "docs/cycle5/SORTED_CONES.md",
+  "notes": "manifests/cycle5/sorted/notes.json"
+ }
+}
