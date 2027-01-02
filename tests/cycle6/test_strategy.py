@@ -81,7 +81,8 @@ class G4(unittest.TestCase):
     def state(self, per_library, series_files):
         with tempfile.TemporaryDirectory() as folder:
             matrix(folder, per_library, series_files)
-            check = strategy.g4_check(folder)
+            raw = (Path(folder) / "GSE183206" / "GSE183206_series_matrix.txt.gz").read_bytes()
+            check = strategy.parse_g4_series_matrix(raw)
         return {i["item"].split(",")[0].split(" of ")[0]: i["state"] for i in check["items"]}, check
 
     def test_a_deposit_without_library_files_is_reported_as_missing(self):

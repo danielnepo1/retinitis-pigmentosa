@@ -142,7 +142,7 @@ const VIEWS = {
   },
   "Panels and genes": () => {
     const max = Math.max(...D.genes.map(g => Math.abs(g.difference)));
-    return [$("h2", { text: "Whole retina: three readings of the same contrast" }), $("p", { class: "soft", text: "A uses the registered reference, B a reference of two identity genes, C the wider outcome panel. The reference step is A to B, the panel step B to C. n is animals per group." }),
+    return [$("h2", { text: "Whole retina: three readings of the same contrast" }), $("p", { class: "soft", text: "A uses the registered reference, B a reference of two identity genes, C the wider outcome panel. The reference step is A to B, the panel step B to C. n is samples per group (sample columns; e.g. GSE94534 pools two retinas per sample and GSE3249 does not state animals per replicate)." }),
       table(D.panels, ["dataset", "contrast", "n_case", "n_control", "status", "delta_A", "delta_B", "delta_C", "reference_step", "panel_step", "token", "reading_A", "reading_B", "reading_C"], { caption: "Log2 differences; a blocked or not computed contrast says so in the status column" }),
       $("h2", { text: "Sorted cones: difference by gene" }), $("p", { class: "soft", text: D.genes_note }),
       card(D.genes.map(g => $("div", { class: "row" }, $("div", { text: g.gene + " (" + (g.difference > 0 ? "higher" : "lower") + ")" }), $("div", {}, $("div", { class: "track", "aria-hidden": "true" }, $("div", { class: "axis" }),

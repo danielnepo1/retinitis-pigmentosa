@@ -204,7 +204,8 @@ def open_pinned(path, url, reg=None):
     """The bytes of a cached copy of an exposed table, checked against its pin. Custody applies to the path too."""
     reg = reg or register()
     check(str(path), reg=reg)
-    return authentic(Path(path).read_bytes(), pin_of(url, reg))
+    pin = pin_of(url, reg)
+    return authentic(Path(path).read_bytes(), pin)
 
 
 def fetch(url, folder, reg=None, offline=False):

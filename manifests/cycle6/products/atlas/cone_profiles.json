@@ -1,6 +1,6 @@
 {
  "clinical_n": 0,
- "id": "C6-ATLAS/1 profiles",
+ "id": "C6-ATLAS/2 profiles",
  "profiles": {
   "P23H, week 7": {
    "experiments": 1,
@@ -281,5 +281,6 @@
    "stage": "P42",
    "warning": "A composite sheet. Its lines come from different experiments and animals. It is not the observed trajectory of one cell."
   }
- }
+ },
+ "supersedes": "C6-ATLAS/1 profiles"
 }

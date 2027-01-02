@@ -74,8 +74,8 @@ rd1,stress,native cone current,NEVER_MEASURED,"no observed line for: stress, nat
 rd1,relative expression,metabolism,NEVER_MEASURED,no observed line for: metabolism,no
 rd1,relative expression,native cone current,NEVER_MEASURED,no observed line for: native cone current,no
 rd1,metabolism,native cone current,NEVER_MEASURED,"no observed line for: metabolism, native cone current",no
-rd10,cell body integrity,outer segment,SAME_COHORT,closest link between any two observed lines of the two axes,no
-rd10,cell body integrity,stress,UNKNOWN,closest link between any two observed lines of the two axes,no
+rd10,cell body integrity,outer segment,UNKNOWN,closest link between any two observed lines of the two axes,no
+rd10,cell body integrity,stress,CROSS_STUDY,closest link between any two observed lines of the two axes,no
 rd10,cell body integrity,relative expression,UNKNOWN,closest link between any two observed lines of the two axes,no
 rd10,cell body integrity,metabolism,NEVER_MEASURED,no observed line for: metabolism,no
 rd10,cell body integrity,native cone current,NEVER_MEASURED,no observed line for: native cone current,no

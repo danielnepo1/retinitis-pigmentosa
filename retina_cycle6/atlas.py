@@ -74,6 +74,8 @@ def state_axis(axis, target, measure):
     if measure.startswith("share of captured cells"):
         return "identity"
     if axis == "SOMA_COUNT":
+        if cone and ("PNA" in target or "PNA" in measure):
+            return "outer segment"
         return "cell body integrity" if cone else "tissue, not cone-specific"
     if axis == "RNA":
         return "relative expression" if "cone" in target else "tissue, not cone-specific"
@@ -246,12 +248,12 @@ EVENTS = [  # curated readings of the claim lines; ages in days of the model's c
          method="immunofluorescence", unit="not stated"),
     dict(model="rd10", event="CONE_ULTRASTRUCTURE_DAMAGE", sources=["MUR-10"], last_without=None, first_with=42, basis="electron microscopy at one age only",
          method="electron microscopy", unit="not stated"),
-    dict(model="rd10", event="CELL_LOSS", sources=["MUR-05", "MUR-06"], last_without=21, first_with=42,
-         basis="density of labelled cones called comparable at the first age, without an equivalence test, and decreased at the second",
+    dict(model="rd10", event="LABELLED_CONE_DENSITY_DECREASE", sources=["MUR-05", "MUR-06"], last_without=None, first_with=42,
+         basis="density of PNA segment-labelled cells (not cone somata, MUR-03) decreased at P42; P21 called comparable qualitatively without an equivalence test, so last unaffected age is unknown and cell body loss is not established",
          method="whole mounts with a label of segments", unit="6 per group"),
-    dict(model="rd10", event="CIRCUIT_RESPONSE_DECREASE", sources=["ROS-06"], last_without=21, first_with=35,
-         basis="whole-retina flash response, not isolated from cones; 'older' is read as the next age examined", method="full-field flash electroretinogram",
-         unit="3 animals per age group"),
+    dict(model="rd10", event="CIRCUIT_RESPONSE_DECREASE", sources=["ROS-06"], last_without=None, first_with=35,
+         basis="whole-retina flash response, not isolated from cones; text says amplitude increased until 3 weeks without a wild-type comparison at P21, so last unaffected age is unknown; 'older' is read as the next age examined (5 weeks)",
+         method="full-field flash electroretinogram", unit="3 animals per age group"),
     dict(model="P23H", event="PHOTORECEPTOR_LAYER_THINNING", sources=["TOM-03"], last_without=None, first_with=28, basis="one age; rods and cones together",
          method="tomography", unit="eyes"),
     dict(model="P23H", event="SEGMENT_CHANGE", sources=["TOM-05"], last_without=None, first_with=28, basis="stated without n or a measurement",
@@ -262,7 +264,8 @@ EVENTS = [  # curated readings of the claim lines; ages in days of the model's c
          basis="higher at day 85 and lower at day 285, one pooled library per condition: opposite signs, kept as stated", method="single-cell RNA-seq", unit="pooled library"),
 ]
 NOT_MEASURED = {  # events of the vocabulary with no line, or a line that says none
-    "rd10": {"CONE_CURRENT_REDUCTION": "ROS-16, KAR-11, MUR-14: no response isolated from cones, no electroretinogram", "SUBSTRATE_CHANGE": "no line",
+    "rd10": {"CELL_LOSS": "MUR-05, MUR-06 count PNA segment-labelled cells, not cone somata (MUR-03, MUR-18); KAR-08, KAR-12, ROS-15 report no cone soma count",
+             "CONE_CURRENT_REDUCTION": "ROS-16, KAR-11, MUR-14: no response isolated from cones, no electroretinogram", "SUBSTRATE_CHANGE": "no line",
              "OXIDATIVE_STRESS": "no line", "INFLAMMATION": "no line"},
     "P23H": {"CONE_CURRENT_REDUCTION": "TOM-08: no electroretinogram", "CELL_LOSS": "TOM-09: no cone count", "ROD_LOSS": "no count; layer thickness only",
              "SUBSTRATE_CHANGE": "TOM-07 is a transcript, not a flux", "OXIDATIVE_STRESS": "no line", "INFLAMMATION": "no line", "CIRCUIT_RESPONSE_DECREASE": "no line"},
@@ -360,7 +363,7 @@ def situations(rows):
     has = lambda model, axis: [r["id"] for r in rows if r["model_key"] == model and r["state_axis"] == axis and r["value_kind"] in OBSERVED]
     models = sorted({r["model_key"] for r in rows} - {"organoid_no_disease"})  # not a disease model (CEL-02, CEL-10)
     molecular = {m: has(m, "relative expression") for m in models if has(m, "relative expression") and not has(m, "native cone current")}
-    fewer = [r["id"] for r in rows if r["state_axis"] == "cell body integrity" and "decreas" in r["estimate"]]
+    fewer = [r["id"] for r in rows if ("PNA" in r["outcome"] or "label" in r["outcome"]) and "decreas" in r["estimate"]]
     none = "NOT_OBSERVED_IN_THE_ATLAS"
     return [
         dict(situation="function preserved", found=none, lines=""),
@@ -487,14 +490,14 @@ def run():
     write_csv(folder / "relations.csv", links, list(links[0]))
     write_csv(folder / "state_matrix.csv", matrix, list(matrix[0]))
     write_csv(folder / "never_measured_together.csv", pairs, list(pairs[0]))
-    write_json(folder / "cone_profiles.json", dict(id="C6-ATLAS/1 profiles", profiles=sheets, clinical_n=CLINICAL_N))
+    write_json(folder / "cone_profiles.json", dict(id="C6-ATLAS/2 profiles", supersedes="C6-ATLAS/1 profiles", profiles=sheets, clinical_n=CLINICAL_N))
     write_csv(PRODUCTS / "O03" / "events.csv", table, list(table[0]))
     write_csv(PRODUCTS / "O03" / "temporal_edges.csv", order, list(order[0]))
-    write_json(PRODUCTS / "O03" / "precedence_graph.json", dict(id="C6-ATLAS/1 graph", graphs=web, clinical_n=CLINICAL_N))
+    write_json(PRODUCTS / "O03" / "precedence_graph.json", dict(id="C6-ATLAS/2 graph", supersedes="C6-ATLAS/1 graph", graphs=web, clinical_n=CLINICAL_N))
     write_csv(PRODUCTS / "O05" / "recovery_windows.csv", wins, list(wins[0]))
     levels = Counter(l["level"] for l in order if l["order"] == "BEFORE")
     result = dict(
-        id="C6-ATLAS/1", plan="manifests/cycle6/plans/C6-ATLAS-1.json", state="VERIFIED", grade=plan()["grade"],
+        id="C6-ATLAS/2", supersedes="C6-ATLAS/1", plan="manifests/cycle6/plans/C6-ATLAS-1.json", state="VERIFIED", grade=plan()["grade"],
         observations=dict(rows=len(rows), by_origin=dict(Counter(r["origin"] for r in rows)), by_value_kind=dict(Counter(r["value_kind"] for r in rows)),
                           by_state_axis=dict(Counter(r["state_axis"] for r in rows)),
                           axes_without_any_observed_line=sorted(set(plan()["state_axes"]) - {r["state_axis"] for r in rows if r["value_kind"] in OBSERVED}),
@@ -517,7 +520,7 @@ def run():
                                      held=levels.get("SAME_CONE", 0) + levels.get("SAME_RETINA", 0) + levels.get("SAME_ANIMAL", 0) == 0
                                      and not any(r["R"] in ("R2", "R3") for r in rows) and all(w["window"] == "WINDOW_NOT_ESTIMABLE" for w in wins)),
         clinical_n=CLINICAL_N)
-    write_json(RESULTS / "C6-ATLAS-1.json", result)
+    write_json(RESULTS / "C6-ATLAS-2.json", result)
     return result
 
 

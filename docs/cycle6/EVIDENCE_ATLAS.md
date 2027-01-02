@@ -17,7 +17,7 @@ Grade: Descriptive. Author statements keep the status they have in C5-MEASURES/3
 | UNKNOWN | 6 | not stated on the line or not extracted |
 | NOT_APPLICABLE | 46 | a design or method line |
 
-State axes can coexist; no sequence is imposed. Lines by axis: cell body integrity 8, design (no state) 38, identity 2, native cone current 1, outer segment 5, post-synaptic response 3, relative expression 8, stress 1, tissue, not cone-specific 27.
+State axes can coexist; no sequence is imposed. Lines by axis: cell body integrity 6, design (no state) 38, identity 2, native cone current 1, outer segment 7, post-synaptic response 3, relative expression 8, stress 1, tissue, not cone-specific 27.
 Axes with no observed line in any model: absolute abundance, behaviour, device support, final fate, metabolism, native cone current, post-synaptic response, protein activity.
 
 These counts describe the sources of this atlas only. The Observatory audit of an earlier cycle (`docs/discovery/observatory/audit/Evidence.csv`, 40 rows) was checked for shared
@@ -55,7 +55,7 @@ The reuse of the rd10 single-cell series by another analysis is recorded at `doc
 ## What is not found measured together
 
 For each model and each pair of cone axes, the closest documented link between two observed lines:
-CROSS_STUDY 1, NEVER_MEASURED 80, SAME_COHORT 1, UNKNOWN 8 (of 90 pairs).
+CROSS_STUDY 2, NEVER_MEASURED 80, UNKNOWN 8 (of 90 pairs).
 Pairs documented as measured in the same animal or the same cell: 0.
 
 | Model | Axis | Axis | Closest link | Basis |
@@ -64,8 +64,8 @@ Pairs documented as measured in the same animal or the same cell: 0.
 | organoid_no_disease | cell body integrity | outer segment | UNKNOWN | closest link between any two observed lines of the two axes |
 | organoid_no_disease | cell body integrity | relative expression | UNKNOWN | closest link between any two observed lines of the two axes |
 | organoid_no_disease | outer segment | relative expression | UNKNOWN | closest link between any two observed lines of the two axes |
-| rd10 | cell body integrity | outer segment | SAME_COHORT | closest link between any two observed lines of the two axes |
-| rd10 | cell body integrity | stress | UNKNOWN | closest link between any two observed lines of the two axes |
+| rd10 | cell body integrity | outer segment | UNKNOWN | closest link between any two observed lines of the two axes |
+| rd10 | cell body integrity | stress | CROSS_STUDY | closest link between any two observed lines of the two axes |
 | rd10 | cell body integrity | relative expression | UNKNOWN | closest link between any two observed lines of the two axes |
 | rd10 | outer segment | stress | UNKNOWN | closest link between any two observed lines of the two axes |
 | rd10 | outer segment | relative expression | UNKNOWN | closest link between any two observed lines of the two axes |
@@ -113,8 +113,8 @@ For each event and source: the last age reported without the change and the firs
 | EV05 | rd10 | segment change | none | 21 | LEFT_CENSORED | MUR-07 | inner segment wider at the first age examined |
 | EV06 | rd10 | segment change | none | 59 | LEFT_CENSORED | KAR-09 | cones without outer segments, reported without a count |
 | EV07 | rd10 | cone ultrastructure damage | none | 42 | LEFT_CENSORED | MUR-10 | electron microscopy at one age only |
-| EV08 | rd10 | cell loss | 21 | 42 | INTERVAL | MUR-05 MUR-06 | density of labelled cones called comparable at the first age, without an equivalence test, and decreased at the second |
-| EV09 | rd10 | circuit response decrease | 21 | 35 | INTERVAL | ROS-06 | whole-retina flash response, not isolated from cones; 'older' is read as the next age examined |
+| EV08 | rd10 | labelled cone density decrease | none | 42 | LEFT_CENSORED | MUR-05 MUR-06 | density of PNA segment-labelled cells (not cone somata, MUR-03) decreased at P42; P21 called comparable qualitatively without an equivalence test, so last unaffected age is unknown and cell body loss is not established |
+| EV09 | rd10 | circuit response decrease | none | 35 | LEFT_CENSORED | ROS-06 | whole-retina flash response, not isolated from cones; text says amplitude increased until 3 weeks without a wild-type comparison at P21, so last unaffected age is unknown; 'older' is read as the next age examined (5 weeks) |
 | EV10 | P23H | photoreceptor layer thinning | none | 28 | LEFT_CENSORED | TOM-03 | one age; rods and cones together |
 | EV11 | P23H | segment change | none | 28 | LEFT_CENSORED | TOM-05 | stated without n or a measurement |
 | EV12 | P23H | molecular expression change | none | 49 | LEFT_CENSORED | TOM-06 | one age sampled |
@@ -123,22 +123,17 @@ For each event and source: the last age reported without the change and the firs
 Ages are days of each model's own clock (postnatal days for mice, days of differentiation for organoids). Every event is cross-sectional:
 units followed over time: 0.
 
-Not measured: rd10 cone current reduction (ROS-16, KAR-11, MUR-14: no response isolated from cones, no electroretinogram); rd10 inflammation (no line); rd10 oxidative stress (no line); rd10 substrate change (no line); P23H cell loss (TOM-09: no cone count); P23H circuit response decrease (no line); P23H cone current reduction (TOM-08: no electroretinogram); P23H inflammation (no line); P23H oxidative stress (no line); P23H rod loss (no count; layer thickness only); P23H substrate change (TOM-07 is a transcript, not a flux); PRPF31_organoid cell loss (no line); PRPF31_organoid cone current reduction (BEL-08: photoreceptor activity not evaluated); PRPF31_organoid segment change (no line).
+Not measured: rd10 cell loss (MUR-05, MUR-06 count PNA segment-labelled cells, not cone somata (MUR-03, MUR-18); KAR-08, KAR-12, ROS-15 report no cone soma count); rd10 cone current reduction (ROS-16, KAR-11, MUR-14: no response isolated from cones, no electroretinogram); rd10 inflammation (no line); rd10 oxidative stress (no line); rd10 substrate change (no line); P23H cell loss (TOM-09: no cone count); P23H circuit response decrease (no line); P23H cone current reduction (TOM-08: no electroretinogram); P23H inflammation (no line); P23H oxidative stress (no line); P23H rod loss (no count; layer thickness only); P23H substrate change (TOM-07 is a transcript, not a flux); PRPF31_organoid cell loss (no line); PRPF31_organoid cone current reduction (BEL-08: photoreceptor activity not evaluated); PRPF31_organoid segment change (no line).
 
 ### Edges
 
-37 pairs of events: BEFORE 4, ORDER_INDETERMINATE 33.
-`BEFORE` by level: between age groups 1, between studies 3, same animal 0, same cone 0, same retina 0.
+37 pairs of events: ORDER_INDETERMINATE 37.
+`BEFORE` by level: between age groups 0, between studies 0, same animal 0, same cone 0, same retina 0.
 
-| Model | First | Second | Level | Lines | Basis |
-|---|---|---|---|---|---|
-| rd10 | molecular expression change | cell loss | between studies | KAR-06 -> MUR-05 MUR-06 | MOLECULAR_EXPRESSION_CHANGE is reported at day 21, an age at which CELL_LOSS is reported unchanged (day 21) |
-| rd10 | molecular expression change | circuit response decrease | between studies | KAR-06 -> ROS-06 | MOLECULAR_EXPRESSION_CHANGE is reported at day 21, an age at which CIRCUIT_RESPONSE_DECREASE is reported unchanged (day 21) |
-| rd10 | segment change | cell loss | between age groups | MUR-07 -> MUR-05 MUR-06 | SEGMENT_CHANGE is reported at day 21, an age at which CELL_LOSS is reported unchanged (day 21) |
-| rd10 | segment change | circuit response decrease | between studies | MUR-07 -> ROS-06 | SEGMENT_CHANGE is reported at day 21, an age at which CIRCUIT_RESPONSE_DECREASE is reported unchanged (day 21) |
+No pair of events has a supported BEFORE edge (0 of 37 pairs; all 37 pairs are ORDER_INDETERMINATE).
 
-Each `BEFORE` is an order of first detections in different animals. It is not an order inside one cone, one retina or one animal, and it is not a cause.
-Two of the four rest on a density of labelled cones called comparable without an equivalence test, and two on a whole-retina response that is not isolated from cones.
+Any `BEFORE` edge is an order of first detections in different animals, not an order inside one cone, one retina or one animal, and it is not a cause.
+In C6-ATLAS/2 (superseding C6-ATLAS/1), MUR-05/06 is preserved as a labelled-cone-density event (PNA segment label, not cone cell bodies) with unknown last unaffected age, and ROS-06 has unknown last unaffected age at P21, removing all four unsupported cross-animal BEFORE edges of C6-ATLAS/1.
 First detection is not biological onset. Different ages in different animals are cross-sections. Postnatal days of rd1 and rd10 are not aligned, organoid days are another clock, and no animal age is converted to human time. A coincident peak shows no colocalisation, precedence or cause.
 
 **P23H**: 3 events seen, 0 ordered pairs, 3 pairs of indeterminate order. All links indirect: yes.
@@ -157,21 +152,17 @@ flowchart LR
   CAPTURED_CONE_SHARE_CHANGE["captured cone share change"]
 ```
 
-**rd10**: 7 events seen, 4 ordered pairs, 19 pairs of indeterminate order. All links indirect: yes.
+**rd10**: 7 events seen, 0 ordered pairs, 21 pairs of indeterminate order. All links indirect: yes.
 
 ```mermaid
 flowchart LR
-  CELL_LOSS["cell loss"]
   CIRCUIT_RESPONSE_DECREASE["circuit response decrease"]
   CONE_ULTRASTRUCTURE_DAMAGE["cone ultrastructure damage"]
+  LABELLED_CONE_DENSITY_DECREASE["labelled cone density decrease"]
   MOLECULAR_EXPRESSION_CHANGE["molecular expression change"]
   PHOTORECEPTOR_LAYER_THINNING["photoreceptor layer thinning"]
   ROD_LOSS["rod loss"]
   SEGMENT_CHANGE["segment change"]
-  MOLECULAR_EXPRESSION_CHANGE -->|between studies| CELL_LOSS
-  MOLECULAR_EXPRESSION_CHANGE -->|between studies| CIRCUIT_RESPONSE_DECREASE
-  SEGMENT_CHANGE -->|between age groups| CELL_LOSS
-  SEGMENT_CHANGE -->|between studies| CIRCUIT_RESPONSE_DECREASE
 ```
 
 Full tables: `manifests/cycle6/products/O03/events.csv`, `temporal_edges.csv`, `precedence_graph.json`.

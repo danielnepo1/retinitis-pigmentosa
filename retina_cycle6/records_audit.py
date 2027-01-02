@@ -65,7 +65,9 @@ def d03():
         rows.append(row("D03-E4", f"{label}: change of G - P", edge["delta_GP"], dgp, **dict(kw, inputs=replay)))
         rows.append(row("D03-E4", f"{label}: weight of Cnga3 at which the change of S(w) is zero", edge["cnga3_weight_at_zero"],
                         -dgp / (dgc - dgp), **dict(kw, inputs=replay, unit="weight")))
-        rows.append(row("D03-E4", f"{label}: sign of C - P changes", True, (before[1] - before[2] > 0) != (after[1] - after[2] > 0),
+        recorded_sign_change = (edge["CP_before"] > 0) != (edge["CP_after"] > 0)
+        rows.append(row("D03-E4", f"{label}: sign of C - P changes", recorded_sign_change,
+                        (before[1] - before[2] > 0) != (after[1] - after[2] > 0),
                         "exact", **dict(kw, inputs=replay, unit="")))
     return rows, dict(selections=table, every_selection_has_S_below_zero=all(t["S"] < 0 for t in table),
                       every_selection_has_S_w_below_zero_for_every_w=all(t["S_w_below_zero_for_every_w"] for t in table),

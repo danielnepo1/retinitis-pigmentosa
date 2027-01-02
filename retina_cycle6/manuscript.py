@@ -115,7 +115,7 @@ composition. Here we test how far that reading depends on choices made inside th
 ## Methods
 
 Data. Public series only, each pinned by digest in the exposure register (`docs/cycle6/EXPOSURE_REGISTER.md`): {f['series']} whole-retina series giving {f['contrasts']} contrasts, and sorted-cone series
-({f['contrast']}, and a second model). The unit is the animal or the retina; cells and libraries are never counted as animals.
+({f['contrast']}, and a second model). The reported n counts sample columns per group (animals, retinas, or pooled samples as each series reports — e.g. GSE94534 pools two retinas per sample and GSE3249 does not state animals per replicate); cells and libraries are never counted as animals.
 
 Three readings. Reading A divides the outcome genes by the registered reference. Reading B uses two identity genes as the reference. Reading C widens the outcome panel.
 The reference step is the change from A to B and the panel step the change from B to C; the two add up to the total by construction.

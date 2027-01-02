@@ -360,7 +360,7 @@ def _own_rows():
             for value in node:
                 walk(value, label)
 
-    walk(panel)
+    walk(panel["contrasts"])
     for dataset, label, delta in found:
         signs = {k: (delta[k] > 0) - (delta[k] < 0) for k in "ABC"}
         same = len(set(signs.values())) == 1
@@ -446,24 +446,35 @@ def flag_rate(replicates=1000):
                         "disagreements between the two genes.")
 
 
+def write_v2_profiles():
+    """Issue C6-MODELS/2 (superseding C6-MODELS/1) with corrected 15-row O06 profiles without modifying C6-MODELS-1.json."""
+    base = json.loads((RESULTS / "C6-MODELS-1.json").read_text(encoding="utf-8"))
+    matrix, stability = profiles()
+    stability["id"] = "C6-MODELS/2 O06"
+    stability["supersedes"] = "C6-MODELS/1 O06"
+    write_csv(PRODUCTS / "O06" / "mechanism_profiles.csv", matrix, list(matrix[0]))
+    write_json(PRODUCTS / "O06" / "stability_report.json", stability)
+    result = dict(base)
+    result["id"] = "C6-MODELS/2"
+    result["supersedes"] = "C6-MODELS/1"
+    result["profiles"] = dict(rows=len(matrix), labels=dict(Counter(r["label"] for r in matrix)), clustering=stability["clustering"])
+    write_json(RESULTS / "C6-MODELS-2.json", result)
+    return result
+
+
 def run(limit=None):
     rows, summary = benchmark(limit)
     spec = gen.plan()
-    write_csv(PRODUCTS / "O04" / "bias_benchmark.csv", rows, BENCH_COLUMNS)
-    write_json(PRODUCTS / "O04" / "mixture_demo.json", mixture())
     decomposition, frame, pair_rows = d02(), survival_function(), pairs()
-    write_json(RESULTS / "C6-D02-1.json", decomposition)
-    write_json(PRODUCTS / "O07" / "survival_function.json", frame)
-    write_csv(PRODUCTS / "O07" / "identifiability.csv", pair_rows, list(pair_rows[0]))
     blocked = not_evaluable()
-    write_csv(PRODUCTS / "O07" / "published_sources_in_the_frame.csv", blocked, list(blocked[0]))
     matrix, stability = profiles()
-    write_csv(PRODUCTS / "O06" / "mechanism_profiles.csv", matrix, list(matrix[0]))
-    write_json(PRODUCTS / "O06" / "stability_report.json", stability)
+    stability["id"] = "C6-MODELS/2 O06"
+    stability["supersedes"] = "C6-MODELS/1 O06"
     twin = {(r["design"], r["rule"]): r for r in rows if r["scenario"] == "global_proportional"}
     result = dict(
-        id="C6-MODELS/1", grade="F1 for simulations and identifiability; F2 descriptive for the evidence matrix", plan="manifests/cycle6/plans/C6-MODELS-1.json",
-        state="PARTIAL" if limit else "VERIFIED", benchmark=dict(
+        id="C6-MODELS/2", supersedes="C6-MODELS/1",
+        grade="F1 for simulations and identifiability; F2 descriptive for the evidence matrix", plan="manifests/cycle6/plans/C6-MODELS-1.json",
+        state="PARTIAL" if limit else "VERIFIED", written_to_repository=not bool(limit), benchmark=dict(
             scenarios=len(spec["scenarios"]), rules=list(ev.RULES), designs=list(spec["designs"]), rows=len(rows), **summary,
             budget_respected=summary["readings"] <= 90000,
             twin_scenarios=dict(note="global_proportional and pure_composition give the same tables by construction, with opposite truths",
@@ -475,9 +486,18 @@ def run(limit=None):
         pairs_without_a_single_isolated_measure=[r["pair"] for r in pair_rows if not r["single_isolated_measure_suffices"]],
         profiles=dict(rows=len(matrix), labels=dict(Counter(r["label"] for r in matrix)), clustering=stability["clustering"]),
         published_sources_in_the_frame=dict(Counter(r["quadrant"] for r in blocked)), clinical_n=CLINICAL_N)
-    if not limit:
-        result["discordance_flag"] = flag_rate()
-        result["benchmark"]["readings_with_the_post_hoc_diagnostic"] = summary["readings"] + result["discordance_flag"]["readings"]
-        result["benchmark"]["budget_respected"] = result["benchmark"]["readings_with_the_post_hoc_diagnostic"] <= 90000
-    write_json(RESULTS / "C6-MODELS-1.json", result)
+    if limit:
+        return result
+    write_csv(PRODUCTS / "O04" / "bias_benchmark.csv", rows, BENCH_COLUMNS)
+    write_json(PRODUCTS / "O04" / "mixture_demo.json", mixture())
+    write_json(RESULTS / "C6-D02-1.json", decomposition)
+    write_json(PRODUCTS / "O07" / "survival_function.json", frame)
+    write_csv(PRODUCTS / "O07" / "identifiability.csv", pair_rows, list(pair_rows[0]))
+    write_csv(PRODUCTS / "O07" / "published_sources_in_the_frame.csv", blocked, list(blocked[0]))
+    write_csv(PRODUCTS / "O06" / "mechanism_profiles.csv", matrix, list(matrix[0]))
+    write_json(PRODUCTS / "O06" / "stability_report.json", stability)
+    result["discordance_flag"] = flag_rate()
+    result["benchmark"]["readings_with_the_post_hoc_diagnostic"] = summary["readings"] + result["discordance_flag"]["readings"]
+    result["benchmark"]["budget_respected"] = result["benchmark"]["readings_with_the_post_hoc_diagnostic"] <= 90000
+    write_json(RESULTS / "C6-MODELS-2.json", result)
     return result

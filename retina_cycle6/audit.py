@@ -46,7 +46,7 @@ def run(inputs, matrix=None):
 def files():
     """What the inventory pins: the plans, the register, the results, the package and its tests."""
     out = []
-    for folder, pattern in ((DATA, "**/*"), (ROOT / "retina_cycle6", "*.py"), (ROOT / "tests/cycle6", "*.py")):
+    for folder, pattern in ((DATA, "**/*"), (ROOT / "retina_cycle6", "*.py"), (ROOT / "retina_cycle6", "*.html"), (ROOT / "tests/cycle6", "*.py")):
         out += [p for p in sorted(folder.glob(pattern)) if p.is_file() and p != INVENTORY and "__pycache__" not in p.parts]
     return out
 
@@ -76,14 +76,24 @@ def check_inventory(path=INVENTORY, complete=True):
 
 
 def protected_changes(base="origin/main"):
-    """Files of the protected folders that differ from the base revision. None when git cannot answer."""
+    """Files of the protected folders that differ from the merge base with base. None when git or base ref is unavailable."""
     try:
-        found = subprocess.run(["git", "-C", str(ROOT), "diff", "--name-only", base, "--", *PROTECTED],
-                               capture_output=True, text=True, check=True).stdout.split()
-        fresh = subprocess.run(["git", "-C", str(ROOT), "ls-files", "--others", "--exclude-standard", "--", *PROTECTED],
-                               capture_output=True, text=True, check=True).stdout.split()
+        merge_base = subprocess.run(
+            ["git", "-C", str(ROOT), "merge-base", base, "HEAD"],
+            capture_output=True, text=True, check=True,
+        ).stdout.strip()
+        found_raw = subprocess.run(
+            ["git", "-C", str(ROOT), "diff", "--name-only", "-z", merge_base, "--", *PROTECTED],
+            capture_output=True, text=True, check=True,
+        ).stdout
+        fresh_raw = subprocess.run(
+            ["git", "-C", str(ROOT), "ls-files", "--others", "--exclude-standard", "-z", "--", *PROTECTED],
+            capture_output=True, text=True, check=True,
+        ).stdout
     except (OSError, subprocess.CalledProcessError):
         return None
+    found = [p for p in found_raw.split("\0") if p]
+    fresh = [p for p in fresh_raw.split("\0") if p]
     return sorted(set(found + fresh))
 
 
@@ -121,5 +131,6 @@ def verify():
     except review.Mismatch as error:
         check("battery seal addendum", False, str(error))
     changed = protected_changes()
-    check("protected folders unchanged against origin/main", changed == [], "git not available" if changed is None else ", ".join(changed[:5]))
+    check("protected folders unchanged against merge-base with origin/main", changed == [],
+          "git or baseline ref not available" if changed is None else ", ".join(changed[:5]))
     return dict(status="PASS" if all(c["status"] == "PASS" for c in checks) else "FAIL", checks=checks, clinical_n=0)

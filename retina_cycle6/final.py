@@ -39,7 +39,9 @@ def _table(header, rows):
 def context():
     from . import explorer, manuscript, products
     f = manuscript.facts()
-    strategy, atlas, models = _json("manifests/cycle6/results/C6-STRATEGY-1.json"), _json("manifests/cycle6/results/C6-ATLAS-1.json"), _json("manifests/cycle6/results/C6-MODELS-1.json")
+    strategy = _json("manifests/cycle6/results/C6-STRATEGY-2.json") if (ROOT / "manifests/cycle6/results/C6-STRATEGY-2.json").is_file() else _json("manifests/cycle6/results/C6-STRATEGY-1.json")
+    atlas = _json("manifests/cycle6/results/C6-ATLAS-2.json") if (ROOT / "manifests/cycle6/results/C6-ATLAS-2.json").is_file() else _json("manifests/cycle6/results/C6-ATLAS-1.json")
+    models = _json("manifests/cycle6/results/C6-MODELS-2.json") if (ROOT / "manifests/cycle6/results/C6-MODELS-2.json").is_file() else _json("manifests/cycle6/results/C6-MODELS-1.json")
     ident = _csv("manifests/cycle6/products/O07/identifiability.csv")
     hyp = [r for r in ident if r["pair"].count("C6-") == 2]
     measures = {r["id"]: r for r in _csv("manifests/cycle6/products/O09/measurement_priority.csv")}
@@ -56,7 +58,9 @@ def answers(c):
     tokens = c["influence"]["summary_tokens"]
     frontier = s["measurement_table"]["frontier"]
     orders = s["measurement_table"]["orders"]
+    first_place = s["measurement_table"].get("first_place", {k: [v[0]] for k, v in orders.items()})
     name = lambda key: f"{key} ({m[key]['measurement']})"
+    names = lambda keys: " and ".join(name(k) for k in keys)
     return [
         ("01", "Does the relative Gnat2 signal persist in the recorded selections, and what does it say about protein activity?",
          f"It persists as RNA. Gnat2 is lower in {f['gnat2_lower']} of {f['gnat2_total']} contexts and lower relative to the identity genes in {f['gnat2_rel']} of {f['gnat2_rel_total']} where that can be computed. "
@@ -88,7 +92,7 @@ def answers(c):
          "Blocked: D02, G4 and G6, whose contracts are unchanged. What would change each state is in the column `observation_that_would_invert` of `hypothesis_evidence.csv`; for G4 it is the per-library matrices of the rd10 single-cell series."),
         ("07", "What is the next analysis with permitted data, the most useful access request, and the most informative collaboration?",
          f"Next analysis: {name('M10')}; it reads public metadata only. Most useful access request: the per-library matrices of GSE183206 before aggregation, which the deposit does not hold "
-         f"({name('M1')}); a draft of the request is in `manifests/cycle6/strategy/paths.json` and was not sent. Most informative collaboration: {name('M3')}, first when separation is weighted double."),
+         f"({name('M1')}); a draft of the request is in `manifests/cycle6/strategy/paths.json` and was not sent. Most informative collaboration (joint first when separation is weighted double): {names(first_place['separation doubled'])}."),
         ("08", "What did Cycle 6 add beyond the publications and Cycle 5?",
          f"An audit by separate code ({f['match']} of {f['audited']} values matching, {f['mismatch']} mismatches, {f['not_recomputed']} not recomputable); the split of the Cycle 5 reading into a reference step and a panel step; "
          "the sorted-cone sign traced to single genes with a wild-type yardstick; a benchmark where each reading rule meets the scenario that defeats it; an atlas that shows which cone measures are not found together in the sources read; and a recorded literature search. "
@@ -98,8 +102,8 @@ def answers(c):
          f"Only a difference of RNA between groups; the functional level is {f['functional']}. PDE6C has no independent support for compensation: its direction is mixed "
          f"({f['pde6c_higher']} higher, {f['pde6c_lower']} lower of {f['pde6c_total']}), and its large rise appears only where the two groups are different strains."),
         ("10", "Was the sequence of events observed in the same unit or rebuilt between studies? Which recovery intervals can be reported?",
-         f"Rebuilt. {len(c['edges'])} pairs have a readable order, all in rd10 and all between different animals: {sum(e['level'] == 'BETWEEN_STUDIES' for e in c['edges'])} between studies and "
-         f"{sum(e['level'] == 'BETWEEN_AGE_GROUPS' for e in c['edges'])} between age groups of one study; {a['edges']['by_order'].get('ORDER_INDETERMINATE', 0)} pairs are indeterminate. "
+         f"Neither: {len(c['edges'])} pairs have a readable order and all {a['edges']['by_order'].get('ORDER_INDETERMINATE', 0)} pairs are indeterminate "
+         "(in C6-ATLAS/2, removing the unsupported P21 baselines on MUR-05/06 and ROS-06 reduced the 4 cross-animal BEFORE edges of C6-ATLAS/1 to 0). "
          "None is inside one cone, one retina or one animal. No recovery interval can be reported: every window is WINDOW_NOT_ESTIMABLE."),
         ("11", "Do molecular profiles cross genotypes, or follow platform, stage and background? How much public data was actually processed?",
          f"Not separable here. The lower Gnat2 RNA appears across genotypes, but each context is also its own platform, stage and strain. The profile matrix has {c['models']['profiles']['rows']} rows and was not clustered "
@@ -107,7 +111,7 @@ def answers(c):
          "(4 mice, one aggregated matrix), and 87 statements of seven open-access papers. From the human atlas: 0 cells, metadata only."),
         ("12", "Which hypothesis is best supported in each context, which measurement would most reduce uncertainty, and which article proposal deserves critical review now?",
          f"By context: {'; '.join(s['hypothesis_table']['strict_rankings'])}; the P23H context has no strict ranking. No hypothesis is best across contexts, and none is compared between contexts. "
-         f"Measurement: it depends on the weights. With equal weights {name(orders['equal'][0])} comes first; with separation weighted double, {name(orders['separation doubled'][0])}. "
+         f"Measurement: it depends on the weights. With equal weights {names(first_place['equal'])} comes first; with separation weighted double, joint first: {names(first_place['separation doubled'])}. "
          "Article proposal for critical review now: B (composition and normalisation), as an internal draft in `INTERNAL_DRAFT.md`."),
     ]
 
@@ -123,7 +127,7 @@ def contributions(c):
          "a cone response that is normal in the same unit would cut the link to function", f"agrees with published single-cell work (PMID 35413909); the rd10 single-cell context is that paper's own data and is not a replication; search label {label('N01')}"],
         ["A reading rule cannot tell a global change from a change of composition", "`manifests/cycle6/results/C6-MODELS-1.json`", f"ARTIFACT in {f['twin_a']} and {f['twin_b']} tables of the twin scenarios (F1)",
          "with subtype profiles the pair separates, except for a change of capture", "not applicable: a property of the rule on synthetic tables", f"F1 only; search label {label('N08')}"],
-        ["No two cone measures in one animal among the sources read; order of events rebuilt between animals", "`manifests/cycle6/results/C6-ATLAS-1.json`", "0 pairs documented in the same animal or cell; 4 ordered pairs, all between animals",
+        ["No two cone measures in one animal among the sources read; no supported precedence order between events", "`manifests/cycle6/results/C6-ATLAS-2.json`", f"0 pairs documented in the same animal or cell; {len(c['edges'])} ordered pairs ({c['atlas']['edges']['by_order'].get('ORDER_INDETERMINATE', 0)} indeterminate)",
          "the Observatory audit of an earlier cycle holds a row for PMID 36977418 (light responses of degenerating rd10 cones) that this atlas did not merge", "merging that row adds a cone response line for rd10; whether it pairs with structure in one unit is not known", f"added to this repository in this cycle; search label {label('N06')}"],
     ]
 

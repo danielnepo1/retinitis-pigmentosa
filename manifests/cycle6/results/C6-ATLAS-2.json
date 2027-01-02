@@ -1,0 +1,302 @@
+{
+ "clinical_n": 0,
+ "edges": {
+  "before": [],
+  "before_by_level": {
+   "BETWEEN_AGE_GROUPS": 0,
+   "BETWEEN_STUDIES": 0,
+   "SAME_ANIMAL": 0,
+   "SAME_CONE": 0,
+   "SAME_RETINA": 0
+  },
+  "by_order": {
+   "ORDER_INDETERMINATE": 37
+  },
+  "rows": 37
+ },
+ "events": {
+  "by_censoring": {
+   "LEFT_CENSORED": 13,
+   "NOT_MEASURED": 15
+  },
+  "followed_units": 0,
+  "rows": 28
+ },
+ "expectation_of_the_plan": {
+  "held": true,
+  "stated": "The claim table was read for structure. Its stage and linkage columns suggest that every age group is a different set of animals and that no line follows one animal or one cone. If so, SAME_CONE, SAME_RETINA and SAME_ANIMAL precedence, R2, R3 and every recovery window are expected to be empty, and that emptiness is the result to report."
+ },
+ "grade": "Descriptive. Author statements keep the status they have in C5-MEASURES/3 (read, not reanalysed). Project rows are F2 and keep their recorded verdicts. The atlas adds no evidence grade.",
+ "graphs": {
+  "P23H": {
+   "all_links_indirect": true,
+   "edges": 0,
+   "indeterminate": 3,
+   "nodes": 3
+  },
+  "PRPF31_organoid": {
+   "all_links_indirect": true,
+   "edges": 0,
+   "indeterminate": 0,
+   "nodes": 1
+  },
+  "rd10": {
+   "all_links_indirect": true,
+   "edges": 0,
+   "indeterminate": 21,
+   "nodes": 7
+  }
+ },
+ "id": "C6-ATLAS/2",
+ "matrix": {
+  "cells": 45,
+  "closest_link": {
+   "CROSS_STUDY": 2,
+   "NEVER_MEASURED": 80,
+   "UNKNOWN": 8
+  },
+  "pairs": 90,
+  "pairs_in_the_same_animal_or_cell": 0
+ },
+ "observations": {
+  "R": {
+   "NOT_APPLICABLE": 46,
+   "R0": 28,
+   "R_UNKNOWN": 19
+  },
+  "axes_without_any_observed_line": [
+   "absolute abundance",
+   "behaviour",
+   "device support",
+   "final fate",
+   "metabolism",
+   "native cone current",
+   "post-synaptic response",
+   "protein activity"
+  ],
+  "by_origin": {
+   "AUTHOR_STATEMENT": 87,
+   "PROJECT_RECALCULATION": 6
+  },
+  "by_state_axis": {
+   "cell body integrity": 6,
+   "design (no state)": 38,
+   "identity": 2,
+   "native cone current": 1,
+   "outer segment": 7,
+   "post-synaptic response": 3,
+   "relative expression": 8,
+   "stress": 1,
+   "tissue, not cone-specific": 27
+  },
+  "by_value_kind": {
+   "MEASURED": 27,
+   "NOT_APPLICABLE": 46,
+   "NOT_MEASURED": 12,
+   "QUALITATIVE": 2,
+   "UNKNOWN": 6
+  },
+  "rows": 93
+ },
+ "overlap": {
+  "also_confirmed_in_c6_novelty": [
+   "27551484",
+   "35413909",
+   "41595581"
+  ],
+  "also_in_the_observatory_index": [
+   "35413909"
+  ],
+  "counting_rule": "Each paper and each deposited series counts once. A press report, a preprint and the final article are one origin, and a second analysis of a series is not a replication.",
+  "reuse_note": "docs/discovery/observatory/REVIEW.md:165",
+  "sources_of_the_claims": [
+   "24683495",
+   "27551484",
+   "34799683",
+   "35413909",
+   "41595581",
+   "42586989",
+   "42816512"
+  ]
+ },
+ "plan": "manifests/cycle6/plans/C6-ATLAS-1.json",
+ "profiles": {
+  "P23H, week 7": {
+   "composite": false,
+   "experiments": 1,
+   "missing": [
+    "recovery"
+   ]
+  },
+  "rd1 sorted cones, day 21": {
+   "composite": false,
+   "experiments": 1,
+   "missing": [
+    "cell body integrity",
+    "outer segment",
+    "metabolism",
+    "function",
+    "recovery"
+   ]
+  },
+  "rd10, day 21": {
+   "composite": true,
+   "experiments": 3,
+   "missing": [
+    "metabolism",
+    "recovery"
+   ]
+  },
+  "rd10, day 42": {
+   "composite": true,
+   "experiments": 2,
+   "missing": [
+    "GNAT2",
+    "metabolism",
+    "recovery"
+   ]
+  }
+ },
+ "recovery_kinds": {
+  "kinds": [
+   {
+    "kind": "preservation by a change in the rate of loss",
+    "lines_in_the_atlas": 0,
+    "needs": "a slope that differs over time in the same unit"
+   },
+   {
+    "kind": "partial recovery by an initial gain",
+    "lines_in_the_atlas": 0,
+    "needs": "a gain at the start with the same later rate of loss"
+   },
+   {
+    "kind": "sustained recovery",
+    "lines_in_the_atlas": 0,
+    "needs": "an earlier worsening, a later improvement and its persistence in the same unit"
+   },
+   {
+    "kind": "replacement of cells",
+    "lines_in_the_atlas": 0,
+    "needs": "new cells in place of lost ones; not a recovery of the survivors"
+   },
+   {
+    "kind": "compensation by the circuit",
+    "lines_in_the_atlas": 0,
+    "needs": "a change downstream with the cone current unchanged"
+   },
+   {
+    "kind": "assisted vision",
+    "lines_in_the_atlas": 0,
+    "needs": "a response with a device or a vector; it does not establish restoration of the native cone current"
+   }
+  ],
+  "records_named_not_extracted": [
+   {
+    "extent": "title confirmed in PubMed by C6-NOVELTY/1; content not extracted; no line of the atlas",
+    "pmid": "36977418",
+    "title": "Cones and cone pathways remain functional in advanced retinal degeneration."
+   },
+   {
+    "extent": "title confirmed in PubMed by C6-NOVELTY/1; content not extracted; no line of the atlas",
+    "pmid": "42842903",
+    "title": "Optogenetic Therapy for Restoring Aspects of Visual Function."
+   },
+   {
+    "extent": "title confirmed in PubMed by C6-NOVELTY/1; content not extracted; no line of the atlas",
+    "pmid": "28712537",
+    "title": "Efficacy and safety of voretigene neparvovec (AAV2-hRPE65v2) in patients with RPE65-mediated inherited retinal dystrophy: a randomised, controlled, open-label, phase 3 trial."
+   }
+  ]
+ },
+ "relations": {
+  "by_type": {
+   "CROSS_STUDY": 112,
+   "INDEPENDENT_VERIFIED": 0,
+   "OVERLAP_POSSIBLE": 0,
+   "PAIRED_EYES": 0,
+   "SAME_ANIMAL_OTHER_REGION": 0,
+   "SAME_COHORT": 8,
+   "SAME_UNIT": 3,
+   "UNKNOWN": 32
+  },
+  "critical_examples": [
+   {
+    "note": "The tomography was taken in other animals and does not pair with the four libraries.",
+    "pair": "KAR-04 | KAR-06",
+    "relation": "SAME_COHORT"
+   },
+   {
+    "note": "A bridge between studies. The PNA label marks segments and does not necessarily count cell bodies.",
+    "pair": "KAR-06 | MUR-05",
+    "relation": "CROSS_STUDY"
+   },
+   {
+    "note": "The author statement and the project recalculation read the same four libraries: one origin.",
+    "pair": "KAR-06 | C6-P02",
+    "relation": "SAME_UNIT"
+   },
+   {
+    "note": "A bridge between studies: the count and the RNA come from different animals in different laboratories.",
+    "pair": "MUR-05 | C6-P02",
+    "relation": "CROSS_STUDY"
+   },
+   {
+    "note": "A second analysis of the same series does not multiply the sample of D03.",
+    "pair": "C6-P02 | C6-P03",
+    "relation": "SAME_UNIT"
+   }
+  ],
+  "rows": 155
+ },
+ "situations": [
+  {
+   "found": "NOT_OBSERVED_IN_THE_ATLAS",
+   "lines": "",
+   "situation": "function preserved"
+  },
+  {
+   "found": "NOT_OBSERVED_IN_THE_ATLAS",
+   "lines": "",
+   "situation": "stress with residual function"
+  },
+  {
+   "found": "OBSERVED",
+   "lines": "P23H: TOM-06 TOM-07; rd1: C6-P01; rd10: KAR-06 C6-P02",
+   "situation": "molecular change without a measured function"
+  },
+  {
+   "found": "NOT_OBSERVED_IN_THE_ATLAS",
+   "lines": "",
+   "situation": "dysfunction with demonstrated viability"
+  },
+  {
+   "found": "NOT_OBSERVED_IN_THE_ATLAS",
+   "lines": "",
+   "situation": "cell present without a detectable response"
+  },
+  {
+   "found": "NOT_OBSERVED_IN_THE_ATLAS",
+   "lines": "",
+   "situation": "recovery observed"
+  },
+  {
+   "found": "OBSERVED",
+   "lines": "MUR-06",
+   "situation": "fewer labelled cells (the loss of a label is not classed as death)"
+  },
+  {
+   "found": "NOT_OBSERVED_IN_THE_ATLAS",
+   "lines": "",
+   "situation": "loss confirmed by a count of cell bodies"
+  }
+ ],
+ "state": "VERIFIED",
+ "supersedes": "C6-ATLAS/1",
+ "windows": {
+  "by_window": {
+   "WINDOW_NOT_ESTIMABLE": 5
+  },
+  "recovery_lines": 0,
+  "rows": 5
+ }
+}

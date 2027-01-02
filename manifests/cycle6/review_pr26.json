@@ -1,0 +1,288 @@
+{
+ "id": "C6-REVIEW-PR26/1",
+ "pr": 26,
+ "base_main_sha": "e4ef367cc044bf32bb2e6e8447fc0192fddf61de",
+ "comments": 20,
+ "any_published_number_or_verdict_changes": true,
+ "frozen_v1_records_preserved": [
+  "manifests/cycle6/results/C6-ATLAS-1.json",
+  "manifests/cycle6/results/C6-MODELS-1.json",
+  "manifests/cycle6/results/C6-STRATEGY-1.json",
+  "manifests/cycle6/results/C6-AUDIT-1.summary.json",
+  "manifests/cycle6/results/C6-RECORDS-AUDIT-1.json",
+  "manifests/cycle6/results/C6-ARTIFACT-AUDIT-1.json",
+  "manifests/cycle6/results/C6-SORTED-AUDIT-1.json",
+  "manifests/cycle6/results/C6-REPLAY-1.json"
+ ],
+ "versioned_records_issued": [
+  "manifests/cycle6/results/C6-ATLAS-2.json",
+  "manifests/cycle6/results/C6-MODELS-2.json",
+  "manifests/cycle6/results/C6-STRATEGY-2.json",
+  "manifests/cycle6/review_pr26.json"
+ ],
+ "verdict_and_number_changes": [
+  {
+   "identifier": "C6-ATLAS/2 (supersedes C6-ATLAS/1)",
+   "what": "MUR-05/06 recategorized from CELL_LOSS / cell body integrity to LABELLED_CONE_DENSITY_DECREASE / outer segment with unknown last_without; ROS-06 last_without changed from 21 to unknown.",
+   "before": {
+    "events_interval": 2,
+    "events_left_censored": 11,
+    "events_not_measured": 14,
+    "edges_before": 4,
+    "edges_indeterminate": 33,
+    "rd10_graph_edges": 4,
+    "obs_cell_body_integrity": 8,
+    "obs_outer_segment": 5
+   },
+   "after": {
+    "events_interval": 0,
+    "events_left_censored": 13,
+    "events_not_measured": 15,
+    "edges_before": 0,
+    "edges_indeterminate": 37,
+    "rd10_graph_edges": 0,
+    "obs_cell_body_integrity": 6,
+    "obs_outer_segment": 7
+   }
+  },
+  {
+   "identifier": "C6-MODELS/2 (supersedes C6-MODELS/1)",
+   "what": "O06 mechanism_profiles walks only panel['contrasts'], removing 3 duplicate GSE3249 array_scale_sensitivity rows.",
+   "before": {
+    "o06_rows": 18,
+    "labels": {
+     "RP-C": 8,
+     "INDETERMINATE": 5,
+     "RP-F": 3,
+     "RP-D": 2
+    }
+   },
+   "after": {
+    "o06_rows": 15,
+    "labels": {
+     "RP-C": 5,
+     "INDETERMINATE": 5,
+     "RP-F": 3,
+     "RP-D": 2
+    }
+   }
+  },
+  {
+   "identifier": "C6-STRATEGY/2 (supersedes C6-STRATEGY/1)",
+   "what": "K1 C6-MEASURE records GSE200621 as PANEL_DOMINANT (direction_consistent 1->0, transportable 1->0); M3 drops unmeasured axis P (pairs_separated 11->9); M7 drops unmeasured axis T (pairs_separated 11->9); tied measurement scores share competition rank and joint winners.",
+   "before": {
+    "k1_c6_measure_direction_consistent": 1,
+    "k1_c6_measure_transportable": 1,
+    "m3_pairs_separated": 11,
+    "m7_pairs_separated": 11,
+    "frontier": [
+     "M2",
+     "M3",
+     "M6",
+     "M7",
+     "M8",
+     "M10"
+    ],
+    "separation_doubled_first": "M3 (unique in prose)"
+   },
+   "after": {
+    "k1_c6_measure_direction_consistent": 0,
+    "k1_c6_measure_transportable": 0,
+    "m3_pairs_separated": 9,
+    "m7_pairs_separated": 9,
+    "frontier": [
+     "M2",
+     "M6",
+     "M8",
+     "M10"
+    ],
+    "separation_doubled_first": [
+     "M6",
+     "M8"
+    ]
+   }
+  }
+ ],
+ "entries": [
+  {
+   "item": 1,
+   "comment": 5119979298,
+   "where": "retina_cycle6/__main__.py:38",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-REVIEW-PR26/1",
+   "published_change": false,
+   "what": "Default --matrix to pinned GSE183206 matrix under --inputs, or raise FileNotFoundError before any writes."
+  },
+  {
+   "item": 2,
+   "comment": 5119979315,
+   "where": "retina_cycle6/models.py:452",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-MODELS/2",
+   "published_change": false,
+   "what": "Keep limited simulate runs (--limit) in memory without overwriting recorded repository files."
+  },
+  {
+   "item": 3,
+   "comment": 5119979337,
+   "where": "retina_cycle6/records_audit.py:69",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-REVIEW-PR26/1",
+   "published_change": false,
+   "what": "Derive D03-E4 recorded sign-change boolean from edge['CP_before'] and edge['CP_after'] instead of literal True."
+  },
+  {
+   "item": 4,
+   "comment": 5119979352,
+   "where": "retina_cycle6/review.py:160",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-REVIEW-PR26/1",
+   "published_change": false,
+   "what": "Reject unexpected result or page diffs (allowing only docs/cycle5/ARTIFACT.md) and state NOT_RUN when within_cone is omitted."
+  },
+  {
+   "item": 5,
+   "comment": 5119979370,
+   "where": "retina_cycle6/strategy.py:90",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-STRATEGY/2",
+   "published_change": false,
+   "what": "Load GSE183206 series matrix through custody.open_pinned in g4_check; separate pure parser for synthetic fixtures."
+  },
+  {
+   "item": 6,
+   "comment": 5119979387,
+   "where": "retina_cycle6/__main__.py:90",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-REVIEW-PR26/1",
+   "published_change": false,
+   "what": "Return BLOCKED overall status (with FAIL precedence) when any step is BLOCKED or BLOCKED_BY_NETWORK."
+  },
+  {
+   "item": 7,
+   "comment": 5119979420,
+   "where": "retina_cycle6/artifact_audit.py:212; retina_cycle6/sorted_audit.py:193-194",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-REVIEW-PR26/1",
+   "published_change": false,
+   "what": "Compute tolerant and exact rational tail counts separately and classify disagreements as INDETERMINATE_BY_ROUNDING."
+  },
+  {
+   "item": 8,
+   "comment": 5119979452,
+   "where": "retina_cycle6/atlas.py:76-77,251",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-ATLAS/2",
+   "published_change": true,
+   "what": "Reclassify MUR-05/06 from CELL_LOSS / cell body integrity to LABELLED_CONE_DENSITY_DECREASE / outer segment with unknown last_without."
+  },
+  {
+   "item": 9,
+   "comment": 5119979470,
+   "where": "retina_cycle6/atlas.py:253",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-ATLAS/2",
+   "published_change": true,
+   "what": "Set ROS-06 last_without to None (unknown at P21); BEFORE edges drop from 4 to 0."
+  },
+  {
+   "item": 10,
+   "comment": 5119979481,
+   "where": "retina_cycle6/audit.py:49",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-REVIEW-PR26/1",
+   "published_change": false,
+   "what": "Include retina_cycle6/explorer_template.html in audit.files() and pin its digest in cycle6.sha256."
+  },
+  {
+   "item": 11,
+   "comment": 5119979511,
+   "where": "retina_cycle6/audit.py:87,124",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-REVIEW-PR26/1",
+   "published_change": false,
+   "what": "Compare protected folders against git merge-base with -z null-terminated output and accurate unavailable-baseline message."
+  },
+  {
+   "item": 12,
+   "comment": 5119979529,
+   "where": "retina_cycle6/custody.py:207",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-REVIEW-PR26/1",
+   "published_change": false,
+   "what": "Resolve and validate pin_of(url, reg) before calling Path(path).read_bytes()."
+  },
+  {
+   "item": 13,
+   "comment": 5119979541,
+   "where": "retina_cycle6/models.py:363",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-MODELS/2",
+   "published_change": true,
+   "what": "Walk only panel['contrasts'] in _own_rows(), reducing O06 mechanism_profiles.csv from 18 to 15 rows."
+  },
+  {
+   "item": 14,
+   "comment": 5119979555,
+   "where": "retina_cycle6/novelty.py:58",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-REVIEW-PR26/1",
+   "published_change": false,
+   "what": "Use deterministic SHA-256 digest of ordered PMID list for summary cache filename."
+  },
+  {
+   "item": 15,
+   "comment": 5119979568,
+   "where": "retina_cycle6/novelty.py:94",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-REVIEW-PR26/1",
+   "published_change": false,
+   "what": "Bind query cache entries to query text and retrieval date, refresh on online runs, preserve retrieved_on date on offline replay."
+  },
+  {
+   "item": 16,
+   "comment": 5119979576,
+   "where": "retina_cycle6/strategy.py:261",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-STRATEGY/2",
+   "published_change": true,
+   "what": "State GSE94534 (REFERENCE_DOMINANT) vs GSE200621 (PANEL_DOMINANT) for K1 C6-MEASURE; reassess direction_consistent and transportable to 0."
+  },
+  {
+   "item": 17,
+   "comment": 5119979595,
+   "where": "retina_cycle6/strategy.py:344",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-STRATEGY/2",
+   "published_change": true,
+   "what": "Remove unmeasured protein/activity axis P from M3; pairs_separated changes from 11 to 9."
+  },
+  {
+   "item": 18,
+   "comment": 5119979610,
+   "where": "retina_cycle6/strategy.py:352",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-STRATEGY/2",
+   "published_change": true,
+   "what": "Remove unmeasured temporal axis T from M7; pairs_separated changes from 11 to 9."
+  },
+  {
+   "item": 19,
+   "comment": 5119979622,
+   "where": "retina_cycle6/strategy.py:392",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-STRATEGY/2",
+   "published_change": true,
+   "what": "Assign standard competition ranks to tied scores and preserve joint first-place winners (M6 and M8 when separation is doubled)."
+  },
+  {
+   "item": 20,
+   "comment": 5119979638,
+   "where": "retina_cycle6/explorer_template.html:145; retina_cycle6/manuscript.py:118",
+   "disposition": "FIXED_UNDER_NEW_IDENTIFIER",
+   "identifier": "C6-REVIEW-PR26/1",
+   "published_change": false,
+   "what": "Label n as samples per group (sample columns) with pooling limitation for GSE94534 and GSE3249."
+  }
+ ]
+}
