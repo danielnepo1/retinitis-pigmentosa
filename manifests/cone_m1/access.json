@@ -1,0 +1,32 @@
+{
+  "protocol": "CONE-M1/1",
+  "command": "python3 -m retina_cone_m1 screen GSE161622 GSE97534 GSE254669 GSE186612",
+  "date_utc": "2026-12-30",
+  "counts_downloaded": 0,
+  "attempts": [
+    {
+      "accession": "GSE161622",
+      "status": "BLOCKED",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE161nnn/GSE161622/soft/GSE161622_family.soft.gz",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+    },
+    {
+      "accession": "GSE97534",
+      "status": "BLOCKED",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE97nnn/GSE97534/soft/GSE97534_family.soft.gz",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+    },
+    {
+      "accession": "GSE254669",
+      "status": "BLOCKED",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254669/soft/GSE254669_family.soft.gz",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+    },
+    {
+      "accession": "GSE186612",
+      "status": "BLOCKED",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE186nnn/GSE186612/soft/GSE186612_family.soft.gz",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+    }
+  ]
+}

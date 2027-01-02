@@ -1,0 +1,88 @@
+{
+  "id": "CONE-M1/1",
+  "prose": "docs/cone_m1/PROTOCOL.md",
+  "base_commit": "2a364223836d8b9d3fbda00ae8fb710d6d88ee02",
+  "clinical_n": 0,
+  "eligibility": {
+    "organism": "Mus musculus",
+    "assay": "droplet single-cell RNA-seq of dissociated retina",
+    "codes": ["SORTED_NOT_DROPLET", "TISSUE_OR_CONE_RNA_SEQ", "NOT_A_DEGENERATION_MODEL", "NO_DEGENERATION_ARM",
+              "NO_WT_ARM_IN_INDEXED_DESIGN", "TOO_FEW_ANIMALS", "NO_UNFILTERED_MATRIX", "ANIMAL_NOT_IDENTIFIED",
+              "EXPOSED_COHORT", "ALIAS_NOT_RESOLVED"],
+    "cell_umi_min_without_filtered_matrix": 500
+  },
+  "outcomes": {
+    "cone": ["Gnat2", "Cnga3", "Pde6c"],
+    "rod": ["Gnat1", "Cnga1", "Pde6a"]
+  },
+  "panels": {
+    "cone": [["Arr3"], ["Opn1mw", "Opn1sw"], ["Gngt2"], ["Pde6h"], ["Rxrg"], ["Cngb3"]],
+    "split": [[["Arr3"], ["Opn1mw", "Opn1sw"]], [["Gngt2"], ["Pde6h"], ["Rxrg"], ["Cngb3"]]],
+    "rod": ["Rho", "Gngt1", "Nrl", "Nr2e3", "Cngb1", "Slc24a1"],
+    "rod_min": 4
+  },
+  "legacy_rule": {
+    "cone_votes": [["Arr3"], ["Rxrg"], ["Opn1mw", "Opn1sw"]],
+    "rod_votes": [["Nrl"], ["Nr2e3"], ["Gngt1"]]
+  },
+  "qc": {"genes_min": 200, "umi_min": 500, "mitochondrial_max": 0.1, "retention_min": 0.7, "cells_min": 200},
+  "ambient": {
+    "empty_umi_range": [10, 100], "empties_min": 100, "empty_pool_min": 3000,
+    "rod_frequency_min": 0.005, "rod_mode_split": 0.5, "non_rod_min": 50, "median_umi_min": 3,
+    "overload_max": 0.35
+  },
+  "score": {
+    "breadth_min": 2, "score_floor": 0.2, "margin_floor": 1.0, "margin_offset": 0.05, "own_umi_floor": 100
+  },
+  "calibration": {
+    "wt_animals_min": 4, "rods_min": 200, "seeds_min": 20, "seed_excess_umi": 5, "seed_rod_max": 0.25,
+    "rod_null_min": 0.5, "rod_null_quantile": 0.99,
+    "doublet_partners": 5, "doublet_stride": 7, "doublet_leak_target": 0.1
+  },
+  "gates": {
+    "animals_min": 4, "seed_retention_min": 0.8, "doublet_leak_max": 0.15,
+    "agreement_min": 0.7, "agreement_shift_max": 0.15, "doublet_fraction_max": 0.25
+  },
+  "pool": {"cells_min": 20, "umi_min": 10000, "outcome_umi_min": 20},
+  "statistics": {"unit": "animal", "confidence": 0.95},
+  "hypotheses": {
+    "H1": {"reference_min": 10, "gain_min": 0.3},
+    "H2": {"log2_ratio_max": 1.0},
+    "H3": {"S_max": -0.5, "G_max": -0.25}
+  },
+  "bench": {
+    "evidence": "F1", "entropy": 582917, "development_entropies": [1, 2, 3, 99, 730241], "replicates": 10, "animals": 5,
+    "jitter_log2": {"cones": 0.4, "load": 0.5, "rods": 0.15},
+    "base": {
+      "WT": {"rods": 0.7, "cones": 0.03, "load": 300, "cone_log2": {}},
+      "RP": {"rods": 0.4, "cones": 0.06, "load": 150,
+             "cone_log2": {"Gnat2": -1.0, "Cnga3": -0.1, "Pde6c": -0.1}}
+    },
+    "order": ["base", "null", "acute", "marker", "opsin", "depth_soup", "rho_model", "shallow",
+              "doublets", "overload", "intrinsic", "rod_marker_loss", "inner_cone"],
+    "scenarios": {
+      "base": {},
+      "null": {"RP": {"cone_log2": {}}},
+      "acute": {"WT": {"load": 150}, "RP": {"load": 500}},
+      "marker": {"RP": {"cone_log2": {"Gnat2": -1.0, "Cnga3": -0.1, "Pde6c": -0.1, "Arr3": -1, "Opn1mw": -1,
+                                      "Opn1sw": -1, "Gngt2": -1, "Pde6h": -1, "Rxrg": -1, "Cngb3": -1}}},
+      "opsin": {"RP": {"cone_log2": {"Gnat2": -1.0, "Cnga3": -0.1, "Pde6c": -0.1, "Opn1mw": -3, "Opn1sw": -3}}},
+      "depth_soup": {"both": {"soup_by_depth": 1}},
+      "rho_model": {"disease_genes": ["Rho"], "RP": {"rod_log2": {"Rho": -6}}},
+      "shallow": {"RP": {"depth": 0.5}},
+      "doublets": {"both": {"doublets": 0.15}},
+      "overload": {"both": {"load": 2000}},
+      "intrinsic": {"RP": {"rod_in_cone": 0.15}},
+      "rod_marker_loss": {"RP": {"rod_log2": {"Rho": -2, "Gngt1": -2, "Nrl": -2, "Nr2e3": -2, "Cngb1": -2,
+                                              "Slc24a1": -2}}},
+      "inner_cone": {"both": {"inner_cone": 15}}
+    },
+    "acceptance": {
+      "core": ["base", "null", "acute", "marker", "opsin", "depth_soup", "rho_model", "shallow"],
+      "missing_max": 1, "recall_min": 0.8, "count_bias_max": 0.15, "false_max": 0.05, "doublet_max": 0.15, "S_error_max": 0.15,
+      "less_count_bias_than_legacy_in": ["base", "acute"],
+      "no_pass_in": ["null", "overload", "inner_cone"],
+      "share_min": 0.8, "H2_pass_in": "base", "H3_pass_in": "base", "H2_refuted_in": "intrinsic"
+    }
+  }
+}
