@@ -1,8 +1,8 @@
-# C6-STRATEGY/1: priorities (O09)
+# C6-STRATEGY/2: priorities (O09)
 
 Two separate tables. The first orders how well each hypothesis is supported inside one context. The second orders the measurements
 that would change a decision. A well supported hypothesis may need little further work, and an uncertain one may justify the next measurement.
-A position is a support for a decision. It is not a probability of success, a power or a cost in money.
+Tied scores receive the same rank (standard competition ranking). A position is a support for a decision. It is not a probability of success, a power or a cost in money.
 
 ## Table 1: support of each hypothesis, by context
 
@@ -14,7 +14,7 @@ Criteria, in the order of the level column: measure_matches_mechanism, units_lin
 | Hypothesis | Origins | Levels (8 criteria) | Ranks above | Main doubt | Would invert the reading |
 |---|---|---|---|---|---|
 | C6-PHOTO | 1 | 1 0 0 1 2 0 1 0 | C6-CIRCUIT | whether the fall is per cone or of selection | a normal cone light response in the same animals |
-| C6-MEASURE | 3 | 2 1 0 2 1 0 1 1 | C6-CIRCUIT | how much of the difference is recovery and reference | the same difference with cones identified without cascade genes |
+| C6-MEASURE | 3 | 2 1 0 2 0 0 1 0 | C6-CIRCUIT | how much of the difference is recovery and reference | the same difference with cones identified without cascade genes |
 | C6-STRUCT | 1 | 2 0 1 1 1 1 0 0 | C6-CIRCUIT | whether structure changes before any loss of response | structure and response of the same cones |
 | C6-CIRCUIT | 1 | 0 0 0 1 0 0 0 0 | none | everything | cone current and ganglion output of the same retina |
 
@@ -62,25 +62,25 @@ Rule: Dominance first: a ranks above b only if it is at least as good on every c
 |---|---|---|---|---|---|---|---|---|
 | M1 | libraries of GSE183206 before aggregation, and the selections repeated per library | 0 | 2 | 1 | 3 | IMMEDIATE_COMPUTATION | M10 | a contrast that vanishes when recovery per library is controlled |
 | M2 | an rd10 P21 cohort with cone identity from a reporter, against wild type | 5 | 1 | 3 | 1 | FUTURE_COLLABORATION | none | no difference once identity does not use cascade genes |
-| M3 | cone light response and Gnat2 RNA from the same unit | 11 | 0 | 3 | 0 | FUTURE_COLLABORATION | none | a normal response where the RNA is lower |
+| M3 | cone light response and Gnat2 RNA from the same unit | 9 | 0 | 3 | 0 | FUTURE_COLLABORATION | M6 M8 | a normal response where the RNA is lower |
 | M4 | regional counts, tissue RNA and cell-resolved RNA from the same animals (contract of D02) | 5 | 0 | 3 | 0 | FUTURE_COLLABORATION | M2 M3 M5 M6 M7 M8 | the bulk difference fully accounted for by counts |
-| M5 | a flux measure with cone counts in the same animals | 9 | 0 | 3 | 0 | FUTURE_COLLABORATION | M3 M6 M7 M8 | normal flux per cone while the response has fallen |
+| M5 | a flux measure with cone counts in the same animals | 9 | 0 | 3 | 0 | FUTURE_COLLABORATION | M6 M8 | normal flux per cone while the response has fallen |
 | M6 | outer segment structure and light response of the same cones | 11 | 0 | 3 | 0 | FUTURE_COLLABORATION | none | a preserved response at a matched loss of structure |
-| M7 | a damage marker and an energy measure in the same animals over time | 11 | 0 | 3 | 0 | FUTURE_COLLABORATION | none | damage before any fall of energy, or the reverse |
+| M7 | a damage marker and an energy measure in the same animals over time | 9 | 0 | 3 | 0 | FUTURE_COLLABORATION | M6 M8 | damage before any fall of energy, or the reverse |
 | M8 | cone current and ganglion cell output of the same retina | 11 | 0 | 3 | 0 | FUTURE_COLLABORATION | none | output that does not follow the current |
 | M9 | wild-type sorted cones of the strain that carries rd1 | 0 | 1 | 2 | 1 | FUTURE_COLLABORATION | M2 | the rd1 difference disappears against matched wild type |
 | M10 | the scan of Cycle 5 repeated with the design keys it did not read | 0 | 3 | 1 | 3 | IMMEDIATE_COMPUTATION | none | an eligible cohort appears |
 
 Higher is better in every level column: access 3 is open now, and relative cost 3 is computation only.
-Frontier (not dominated): M2, M3, M6, M7, M8, M10.
+Frontier (not dominated): M2, M6, M8, M10.
 
-| Weights | Order |
-|---|---|
-| access and cost doubled | M10 M1 M2 M3 M6 M7 M8 M9 M5 M4 |
-| equal | M10 M2 M1 M3 M6 M7 M8 M5 M4 M9 |
-| separation doubled | M3 M6 M7 M8 M5 M2 M10 M1 M4 M9 |
+| Weights | Joint first place | Order |
+|---|---|---|
+| access and cost doubled | M10 | M10 M1 M2 M6 M8 M9 M3 M5 M7 M4 |
+| equal | M10 | M10 M2 M1 M6 M8 M3 M5 M7 M4 M9 |
+| separation doubled | M6, M8 | M6 M8 M3 M5 M7 M2 M10 M1 M4 M9 |
 
-The first position changes with the weights: yes. With access and cost counted, the cheap computational
+The first position changes with the weights: yes. Tied scores receive the same rank (standard competition ranking); joint winners are preserved rather than broken by identifier order. With access and cost counted, the cheap computational
 items come first; with separation of hypotheses counted twice, the paired measurements that need a laboratory come first.
 The count is 0 because the toy model has no axis for what this measurement resolves (recovery per library, strain, or whether a cohort exists). Its value is not captured by the count.
 

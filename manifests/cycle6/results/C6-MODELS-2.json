@@ -1,0 +1,240 @@
+{
+ "benchmark": {
+  "budget_respected": true,
+  "designs": [
+   "3v3",
+   "5v5"
+  ],
+  "partial": false,
+  "readings": 83200,
+  "readings_with_the_post_hoc_diagnostic": 88400,
+  "rows": 128,
+  "rules": [
+   "A_recorded",
+   "B_recorded",
+   "B_refit",
+   "B_abstain"
+  ],
+  "scenarios": 16,
+  "seeds": [
+   20270101,
+   20270102
+  ],
+  "twin_scenarios": {
+   "note": "global_proportional and pure_composition give the same tables by construction, with opposite truths",
+   "verdicts": {
+    "3v3 A_recorded": {
+     "global_proportional_ARTIFACT": "1897/2000",
+     "pure_composition_ARTIFACT": "1887/2000"
+    },
+    "3v3 B_abstain": {
+     "global_proportional_ARTIFACT": "1778/2000",
+     "pure_composition_ARTIFACT": "1764/2000"
+    },
+    "3v3 B_recorded": {
+     "global_proportional_ARTIFACT": "1901/2000",
+     "pure_composition_ARTIFACT": "1900/2000"
+    },
+    "3v3 B_refit": {
+     "global_proportional_ARTIFACT": "1911/2000",
+     "pure_composition_ARTIFACT": "1907/2000"
+    },
+    "5v5 A_recorded": {
+     "global_proportional_ARTIFACT": "592/600",
+     "pure_composition_ARTIFACT": "587/600"
+    },
+    "5v5 B_abstain": {
+     "global_proportional_ARTIFACT": "574/600",
+     "pure_composition_ARTIFACT": "580/600"
+    },
+    "5v5 B_recorded": {
+     "global_proportional_ARTIFACT": "590/600",
+     "pure_composition_ARTIFACT": "587/600"
+    },
+    "5v5 B_refit": {
+     "global_proportional_ARTIFACT": "590/600",
+     "pure_composition_ARTIFACT": "587/600"
+    }
+   }
+  },
+  "worst": [
+   {
+    "design": "3v3",
+    "interval": [
+     0.937925,
+     0.957355
+    ],
+    "rule": "A_recorded",
+    "scenario": "global_proportional",
+    "wrong": "1897/2000",
+    "wrong_rate": 0.9485
+   },
+   {
+    "design": "3v3",
+    "interval": [
+     0.87448,
+     0.902028
+    ],
+    "rule": "B_abstain",
+    "scenario": "global_proportional",
+    "wrong": "1778/2000",
+    "wrong_rate": 0.889
+   },
+   {
+    "design": "3v3",
+    "interval": [
+     0.97576,
+     0.98739
+    ],
+    "rule": "B_recorded",
+    "scenario": "adverse_false_signal",
+    "wrong": "1965/2000",
+    "wrong_rate": 0.9825
+   },
+   {
+    "design": "3v3",
+    "interval": [
+     0.972881,
+     0.985278
+    ],
+    "rule": "B_refit",
+    "scenario": "adverse_false_signal",
+    "wrong": "1960/2000",
+    "wrong_rate": 0.98
+   },
+   {
+    "design": "5v5",
+    "interval": [
+     0.973913,
+     0.993229
+    ],
+    "rule": "A_recorded",
+    "scenario": "global_proportional",
+    "wrong": "592/600",
+    "wrong_rate": 0.986667
+   },
+   {
+    "design": "5v5",
+    "interval": [
+     0.937264,
+     0.970259
+    ],
+    "rule": "B_abstain",
+    "scenario": "global_proportional",
+    "wrong": "574/600",
+    "wrong_rate": 0.956667
+   },
+   {
+    "design": "5v5",
+    "interval": [
+     0.99062,
+     0.999706
+    ],
+    "rule": "B_recorded",
+    "scenario": "adverse_false_signal",
+    "wrong": "599/600",
+    "wrong_rate": 0.998333
+   },
+   {
+    "design": "5v5",
+    "interval": [
+     0.99062,
+     0.999706
+    ],
+    "rule": "B_refit",
+    "scenario": "adverse_false_signal",
+    "wrong": "599/600",
+    "wrong_rate": 0.998333
+   }
+  ]
+ },
+ "clinical_n": 0,
+ "discordance_flag": {
+  "reading": "In these two scenarios the identity genes do not change, yet the flag is raised in a large share of the tables: two ratios that are both near one often fall on opposite sides of it. The criterion therefore counts noise as disagreement. The count of discordant contexts in C6-SIGNALS/1 uses the same criterion and cannot be read as that many real disagreements between the two genes.",
+  "readings": 5200,
+  "rows": [
+   {
+    "design": "3v3",
+    "flagged": "832/2000",
+    "identity_genes_changed": false,
+    "interval": [
+     0.39458,
+     0.437743
+    ],
+    "rate": 0.416,
+    "scenario": "null"
+   },
+   {
+    "design": "3v3",
+    "flagged": "872/2000",
+    "identity_genes_changed": false,
+    "interval": [
+     0.41441,
+     0.457835
+    ],
+    "rate": 0.436,
+    "scenario": "deficit_outcome_only"
+   },
+   {
+    "design": "5v5",
+    "flagged": "256/600",
+    "identity_genes_changed": false,
+    "interval": [
+     0.387682,
+     0.466585
+    ],
+    "rate": 0.426667,
+    "scenario": "null"
+   },
+   {
+    "design": "5v5",
+    "flagged": "268/600",
+    "identity_genes_changed": false,
+    "interval": [
+     0.407352,
+     0.48666
+    ],
+    "rate": 0.446667,
+    "scenario": "deficit_outcome_only"
+   }
+  ],
+  "status": "post hoc: added after the benchmark was read"
+ },
+ "grade": "F1 for simulations and identifiability; F2 descriptive for the evidence matrix",
+ "id": "C6-MODELS/2",
+ "pair_attempts": [
+  {
+   "change": "D is an optional secondary effect of C6-PHOTO and C6-STRUCT as well; made after the first table was seen, so post hoc",
+   "fault": "a secondary rise of the damage marker D was allowed for C6-MET only, against the caveat written for that axis: a damage marker can follow any of the other mechanisms",
+   "result": "13 DISTINGUISHABLE_UNDER_ASSUMPTIONS and 3 INCONCLUSIVE_BY_UNCERTAINTY of 16 pairs",
+   "what": "first table of sign patterns"
+  }
+ ],
+ "pairs": {
+  "DISTINGUISHABLE_UNDER_ASSUMPTIONS": 11,
+  "INCONCLUSIVE_BY_UNCERTAINTY": 5
+ },
+ "pairs_in_open_data": {
+  "INDISTINGUISHABLE_IN_OBSERVED_DATA": 16
+ },
+ "pairs_without_a_single_isolated_measure": [
+  "C6-MET | C6-PHOTO",
+  "composition only | composition and levels (O04)"
+ ],
+ "plan": "manifests/cycle6/plans/C6-MODELS-1.json",
+ "profiles": {
+  "clustering": "NOT_RUN: the criterion of the plan is not met",
+  "labels": {
+   "INDETERMINATE": 5,
+   "RP-C": 5,
+   "RP-D": 2,
+   "RP-F": 3
+  },
+  "rows": 15
+ },
+ "published_sources_in_the_frame": {
+  "NOT_EVALUABLE": 7
+ },
+ "state": "VERIFIED",
+ "supersedes": "C6-MODELS/1"
+}

@@ -206,10 +206,13 @@ def _three(level, sets, case, control, rule, scaled, pooled=False):
 
 
 def _share(values, observed):
-    """Absolute-value rule of the record: assignments at least as far from zero as the observed one, ties within 1e-12."""
-    hits = sum(v is None or abs(v) >= abs(observed) - TIE for v in values)
-    near = sum(v is not None and abs(abs(v) - abs(observed)) <= 1e-9 and abs(abs(v) - abs(observed)) > TIE for v in values)
-    return Fraction(hits, len(values)), near
+    """Absolute-value rule: compute tolerant (1e-12) and exact rational counts separately."""
+    obs_abs = abs(observed)
+    obs_rat = abs(Fraction(observed))
+    hits_tol = sum(v is None or abs(v) >= obs_abs - TIE for v in values)
+    hits_exact = sum(v is None or abs(Fraction(v)) >= obs_rat for v in values)
+    near = sum(v is not None and abs(Fraction(v)) != obs_rat and abs(abs(v) - obs_abs) <= 1e-9 for v in values)
+    return Fraction(hits_tol, len(values)), near, Fraction(hits_exact, len(values))
 
 
 def decide(delta, separated, fraction):
@@ -257,7 +260,10 @@ def read_contrast(table, one, sets, rule, fixed_threshold=None):
         ps = {key: _share(values[key], delta[key]) for key in "PCA"}
         separated = {key: ps[key][0] <= threshold for key in "PCA"}
         verdict, basis, remaining = decide(delta, separated, fraction)
-        out[name] = dict(delta=delta, p={key: ps[key][0] for key in "PCA"}, near_ties={key: ps[key][1] for key in "PCA"},
+        out[name] = dict(delta=delta, p={key: ps[key][0] for key in "PCA"},
+                         p_exact={key: ps[key][2] for key in "PCA"},
+                         rounding_disagreement={key: ps[key][0] != ps[key][2] for key in "PCA"},
+                         near_ties={key: ps[key][1] for key in "PCA"},
                          separated=separated, verdict=verdict, basis=basis, fraction_remaining=remaining,
                          undefined_assignments={key: sum(v is None for v in values[key]) for key in "PCA"})
     out["per_gene"] = {g: dict(state=states[g], control_mean=None if not isinstance(level[g], list) else
@@ -315,8 +321,12 @@ def audit(folder):
             rows.append(row(target, f"{label}: threshold", old["threshold"], main["threshold"], "fraction", **kw))
             for key in "PCA":
                 rows.append(row(target, f"{label}: delta {key}", old["delta"][key], r0["delta"][key], unit="log2", **kw))
-                rows.append(row(target, f"{label}: p {key}", old["p"][key], r0["p"][key], "fraction", unit="exact p", **kw,
-                                note="" if not r0["near_ties"][key] else f"{r0['near_ties'][key]} near ties"))
+                p_row = row(target, f"{label}: p {key}", old["p"][key], r0["p"][key], "fraction", unit="exact p", **kw,
+                            note="" if not r0["near_ties"][key] else f"{r0['near_ties'][key]} near ties")
+                if r0.get("rounding_disagreement", {}).get(key):
+                    p_row["classification"] = "INDETERMINATE_BY_ROUNDING"
+                    p_row["note"] = f"tolerant p={r0['p'][key]} differs from exact rational p={r0['p_exact'][key]}"
+                rows.append(p_row)
                 rows.append(row(target, f"{label}: separated {key}", old["separated"][key], r0["separated"][key], "exact", **kw))
             rows.append(row(target, f"{label}: fraction remaining", old["fraction_remaining"], r0["fraction_remaining"], **kw))
             rows.append(row(target, f"{label}: verdict", old["verdict"], r0["verdict"], "exact", **kw))
@@ -335,7 +345,11 @@ def audit(folder):
                 if key in (side.get("delta") or {}):
                     rows.append(row(target, f"{label}: identity-only delta {key}", side["delta"][key], s0["delta"][key], unit="log2", **kw))
                 if key in (side.get("p") or {}):
-                    rows.append(row(target, f"{label}: identity-only p {key}", side["p"][key], s0["p"][key], "fraction", **kw))
+                    sp_row = row(target, f"{label}: identity-only p {key}", side["p"][key], s0["p"][key], "fraction", **kw)
+                    if s0.get("rounding_disagreement", {}).get(key):
+                        sp_row["classification"] = "INDETERMINATE_BY_ROUNDING"
+                        sp_row["note"] = f"tolerant p={s0['p'][key]} differs from exact rational p={s0['p_exact'][key]}"
+                    rows.append(sp_row)
             for key in ("verdict", "basis"):
                 if key in side:
                     rows.append(row(target, f"{label}: identity-only {key}", side[key], s0[key], "exact", **kw))

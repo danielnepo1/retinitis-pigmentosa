@@ -4,6 +4,7 @@ Only bibliographic facts, counts and notes written for this project are stored. 
 a cache outside the repository.
 """
 
+from hashlib import sha256
 from pathlib import Path
 from urllib.parse import quote
 import json
@@ -34,13 +35,27 @@ def cache():
     return custody.outside(folder)
 
 
-def get(url, name, offline=False):
+def summary_cache_name(part):
+    """Deterministic cache filename for an ordered PMID batch across Python processes."""
+    digest = sha256(",".join(part).encode("utf-8")).hexdigest()[:16]
+    return f"summary_{part[0]}_{len(part)}_{digest}.json"
+
+
+def query_cache_name(key, query, date):
+    """Cache filename bound to the query key, actual query text and retrieval date."""
+    digest = sha256(f"{query}\0{date}".encode("utf-8")).hexdigest()[:16]
+    return f"{key}_{date}_{digest}.json"
+
+
+def get(url, name, offline=False, *, refresh=False):
     """One request, kept in the cache outside the repository. Custody applies to the URL."""
     custody.check(url)
     path = cache() / name
-    if not path.is_file():
-        if offline:
+    if offline:
+        if not path.is_file():
             raise FileNotFoundError(name)
+        return path.read_bytes()
+    if refresh or not path.is_file():
         done = subprocess.run(["curl", "-sS", "--fail", "--max-time", "90", "-o", str(path), url], capture_output=True, text=True)
         time.sleep(0.4)
         if done.returncode:
@@ -49,13 +64,26 @@ def get(url, name, offline=False):
     return path.read_bytes()
 
 
+def _load_or_fetch_query(url, key, query, date, offline=False):
+    """Fetch or replay a query bound to its exact query text and retrieval date."""
+    name = query_cache_name(key, query, date)
+    meta_path = cache() / (name + ".meta.json")
+    raw = get(url, name, offline=offline, refresh=not offline)
+    if offline:
+        retrieved_on = json.loads(meta_path.read_text(encoding="utf-8"))["retrieved_on"] if meta_path.is_file() else date
+    else:
+        retrieved_on = date
+        meta_path.write_text(json.dumps(dict(key=key, query=query, url=url, retrieved_on=retrieved_on), sort_keys=True), encoding="utf-8")
+    return raw, retrieved_on
+
+
 def summaries(ids, offline=False):
     """Title, journal, date, DOI and publication types of PubMed records, by PMID."""
     out = {}
     ids = sorted(set(ids))
     for start in range(0, len(ids), 100):
         part = ids[start:start + 100]
-        raw = get(f"{EUTILS}esummary.fcgi?db=pubmed&retmode=json&id={','.join(part)}", f"summary_{part[0]}_{len(part)}_{abs(hash(tuple(part))) % 10 ** 8}.json", offline)
+        raw = get(f"{EUTILS}esummary.fcgi?db=pubmed&retmode=json&id={','.join(part)}", summary_cache_name(part), offline)
         result = json.loads(raw)["result"]
         for uid in result.get("uids", []):
             one = result[uid]
@@ -66,18 +94,20 @@ def summaries(ids, offline=False):
     return out
 
 
-def pubmed(term, key, size=8, offline=False):
-    raw = get(f"{EUTILS}esearch.fcgi?db=pubmed&retmode=json&sort=relevance&retmax={size}&term={quote(term)}", f"{key}.json", offline)
+def pubmed(term, key, size=8, offline=False, date="unknown"):
+    url = f"{EUTILS}esearch.fcgi?db=pubmed&retmode=json&sort=relevance&retmax={size}&term={quote(term)}"
+    raw, retrieved_on = _load_or_fetch_query(url, key, term, date, offline=offline)
     found = json.loads(raw)["esearchresult"]
-    return int(found["count"]), found.get("idlist", [])
+    return int(found["count"]), found.get("idlist", []), retrieved_on
 
 
-def europe_pmc(query, key, size=8, offline=False):
-    raw = get(f"{EPMC}?query={quote(query)}&format=json&pageSize={size}&resultType=lite", f"{key}.json", offline)
+def europe_pmc(query, key, size=8, offline=False, date="unknown"):
+    url = f"{EPMC}?query={quote(query)}&format=json&pageSize={size}&resultType=lite"
+    raw, retrieved_on = _load_or_fetch_query(url, key, query, date, offline=offline)
     found = json.loads(raw)
     rows = [dict(pmid=r.get("pmid"), pmcid=r.get("pmcid"), doi=r.get("doi"), title=r.get("title", ""), journal=r.get("journalTitle", ""),
                  year=r.get("pubYear", ""), source=r.get("source")) for r in found.get("resultList", {}).get("result", [])]
-    return int(found.get("hitCount", 0)), rows
+    return int(found.get("hitCount", 0)), rows, retrieved_on
 
 
 def search(date, offline=False):
@@ -94,12 +124,12 @@ def search(date, offline=False):
                              filters="sorted by relevance; first eight records kept; no date, language or type filter beyond the query")
                 try:
                     if source == "pubmed":
-                        count, ids = pubmed(query, f"{key}{tag}_pubmed_{number}", offline=offline)
-                        entry.update(status="DONE", hits=count, pmids=ids)
+                        count, ids, retrieved_on = pubmed(query, f"{key}{tag}_pubmed_{number}", offline=offline, date=date)
+                        entry.update(status="DONE", hits=count, pmids=ids, date=retrieved_on)
                         wanted.update(ids)
                     else:
-                        count, rows = europe_pmc(query, f"{key}{tag}_epmc_{number}", offline=offline)
-                        entry.update(status="DONE", hits=count, records=rows, pmids=[r["pmid"] for r in rows if r["pmid"]])
+                        count, rows, retrieved_on = europe_pmc(query, f"{key}{tag}_epmc_{number}", offline=offline, date=date)
+                        entry.update(status="DONE", hits=count, records=rows, pmids=[r["pmid"] for r in rows if r["pmid"]], date=retrieved_on)
                         wanted.update(r["pmid"] for r in rows if r["pmid"])
                 except (ConnectionError, FileNotFoundError) as error:
                     entry.update(status="BLOCKED_BY_NETWORK", hits=None, pmids=[], why=str(error))

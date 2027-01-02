@@ -89,10 +89,10 @@
    "question": "In what order were events first detected, and in which unit?",
    "reproduction_level": "deterministic, offline",
    "rows_by_file": {
-    "manifests/cycle6/products/O03/events.csv": 27,
+    "manifests/cycle6/products/O03/events.csv": 28,
     "manifests/cycle6/products/O03/temporal_edges.csv": 37
    },
-   "rows_observed": 64,
+   "rows_observed": 65,
    "rows_simulated": 0,
    "source": "manifests/cycle5/measures/CONE_MEASURES.csv (frozen)",
    "technical_state": "VERIFIED",
@@ -181,9 +181,9 @@
    "question": "Do molecular profiles group by mechanism across genotypes, or by platform, stage and strain?",
    "reproduction_level": "deterministic, offline",
    "rows_by_file": {
-    "manifests/cycle6/products/O06/mechanism_profiles.csv": 18
+    "manifests/cycle6/products/O06/mechanism_profiles.csv": 15
    },
-   "rows_observed": 18,
+   "rows_observed": 15,
    "rows_simulated": 0,
    "source": "C5-MEASURES/3 claims and stored results of Cycle 6",
    "technical_state": "PARTIAL",

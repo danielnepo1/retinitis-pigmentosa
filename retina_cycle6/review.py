@@ -148,16 +148,44 @@ def replay_within(matrix, strict=True):
     return guarded_replay(within_cone, ("RESULT", "PAGE"), lambda: within_cone.main(matrix), strict)
 
 
+KNOWN_EXTENDED_PAGES = frozenset({"docs/cycle5/ARTIFACT.md"})
+
+
 def replays(folder, matrix=None):
     """C6-REPLAY/1: what a replay of the two modules gives, recorded without writing over anything."""
-    out = dict(id="C6-REPLAY/1", rule="A replay through retina_cycle6.review compares and refuses. It never writes into a frozen folder.",
-               artifact=replay_artifact(folder, strict=False))
-    out["within_cone"] = replay_within(matrix, strict=False) if matrix else "NOT_RUN: the pinned matrix was not supplied"
+    artifact_out = replay_artifact(folder, strict=False)
+    unexpected_artifact = sorted(
+        path for path, found in artifact_out.items()
+        if not found["same_bytes"] and path not in KNOWN_EXTENDED_PAGES
+    )
+    if unexpected_artifact:
+        raise Mismatch(f"the artifact replay does not match the frozen bytes of {', '.join(unexpected_artifact)}")
+    if matrix:
+        within_out = replay_within(matrix, strict=False)
+        unexpected_within = sorted(
+            path for path, found in within_out.items() if not found["same_bytes"]
+        )
+        if unexpected_within:
+            raise Mismatch(f"the within-cone replay does not match the frozen bytes of {', '.join(unexpected_within)}")
+    else:
+        within_out = "NOT_RUN: the pinned matrix was not supplied"
+    out = dict(
+        id="C6-REPLAY/1",
+        rule="A replay through retina_cycle6.review compares and refuses. It never writes into a frozen folder.",
+        artifact=artifact_out,
+        within_cone=within_out,
+    )
     pages = [path for part in (out["artifact"], out["within_cone"]) if isinstance(part, dict)
              for path, found in part.items() if not found["same_bytes"]]
     out["files_that_a_plain_replay_would_have_changed"] = pages
-    out["reading"] = ("The result files are reproduced byte for byte by the recorded code. A page that differs was extended after "
-                      "its run: the unguarded main() of the module would have replaced it with the shorter generated page.")
+    if matrix:
+        out["reading"] = ("Both result files are reproduced byte for byte by the recorded code. "
+                          "Only the known post-run extended page (docs/cycle5/ARTIFACT.md) differs: "
+                          "the unguarded main() of the module would have replaced it with the shorter generated page.")
+    else:
+        out["reading"] = ("The artifact result file is reproduced byte for byte by the recorded code, and only the known "
+                          "post-run extended page (docs/cycle5/ARTIFACT.md) differs. "
+                          "The within-cone replay is NOT_RUN because the pinned matrix was not supplied.")
     write_json(RESULTS / "C6-REPLAY-1.json", out)
     return out
 

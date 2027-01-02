@@ -178,7 +178,7 @@ class Events(unittest.TestCase):
 
     def test_stored_edges_claim_no_order_inside_one_unit_and_no_cause(self):
         stored = rows(PRODUCTS / "O03" / "temporal_edges.csv")
-        result = json.loads((RESULTS / "C6-ATLAS-1.json").read_text(encoding="utf-8"))
+        result = json.loads((RESULTS / "C6-ATLAS-2.json").read_text(encoding="utf-8"))
         self.assertTrue(all(r["same_unit"] == "no" and r["causal"].startswith("no") for r in stored))
         self.assertTrue(all(r["level"] in ("BETWEEN_AGE_GROUPS", "BETWEEN_STUDIES") for r in stored))
         levels = result["edges"]["before_by_level"]
@@ -238,7 +238,7 @@ class Profiles(unittest.TestCase):
 
 
 class Result(unittest.TestCase):
-    result = json.loads((RESULTS / "C6-ATLAS-1.json").read_text(encoding="utf-8"))
+    result = json.loads((RESULTS / "C6-ATLAS-2.json").read_text(encoding="utf-8"))
 
     def test_nothing_was_measured_in_the_same_animal_or_cell(self):
         self.assertEqual(self.result["matrix"]["pairs_in_the_same_animal_or_cell"], 0)

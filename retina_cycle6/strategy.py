@@ -84,10 +84,10 @@ def screen_audit():
 
 # ---------------------------------------------------------------- G4: availability only
 
-def g4_check(inputs):
-    custody.check("GSE183206")
-    path = Path(inputs) / "GSE183206" / "GSE183206_series_matrix.txt.gz"
-    raw = path.read_bytes()
+G4_MATRIX_URL = "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183206/matrix/GSE183206_series_matrix.txt.gz"
+
+
+def parse_g4_series_matrix(raw, filename="GSE183206_series_matrix.txt.gz", note="pinned series matrix already in custody; nothing was downloaded"):
     found = {}
     for line in gzip.decompress(raw).decode("utf-8", "replace").splitlines():
         if line.startswith("!"):
@@ -100,7 +100,7 @@ def g4_check(inputs):
     version = sorted(set(re.findall(r"cellranger (?:count|aggr|mkfastq) \(v([\d.]+)\)", text)))
     bare, table = not [c for c in per_sample if c != "NONE"], any(f.lower().endswith((".csv", ".csv.gz", ".tsv", ".tsv.gz")) for f in series_files)
     return dict(
-        source=dict(file=path.name, sha256=sha256(raw).hexdigest(), note="pinned series matrix already in custody; nothing was downloaded"),
+        source=dict(file=filename, sha256=sha256(raw).hexdigest(), note=note),
         libraries=len(per_sample), library_titles=[c for cells in found.get("!Sample_title", []) for c in cells],
         series_supplementary_files=series_files, per_library_supplementary_files=[c for c in per_sample if c != "NONE"],
         items=[
@@ -119,6 +119,13 @@ def g4_check(inputs):
         smallest_missing_set=(["raw and filtered feature-barcode matrix of each library"] if bare else []) +
                              ([] if table else ["the aggregation table and its normalisation mode"]),
         contract="The contract of G4 is unchanged and G4 stays BLOCKED.")
+
+
+def g4_check(inputs):
+    custody.check("GSE183206")
+    path = Path(inputs) / "GSE183206" / "GSE183206_series_matrix.txt.gz"
+    raw = custody.open_pinned(path, G4_MATRIX_URL)
+    return parse_g4_series_matrix(raw, filename=path.name)
 
 
 # ---------------------------------------------------------------- two searches of GEO, metadata only
@@ -257,9 +264,10 @@ EVIDENCE = [
      "phototransduction transcripts lower in cone cells; contrast of Gnat2 below zero in 8 of 8 selections of the same 4 mice",
      "D01 REFUTED for its comparison; Pde6c not lower; cells called cones with genes of the cascade", "whether the fall is per cone or of selection",
      "a normal cone light response in the same animals"),
-    ("C6-MEASURE", "K1", ["GSE183206", "GSE94534 (P30)", "GSE200621 (P28)"], (2, 1, 0, 2, 1, 0, 1, 1),
-     "reference step larger than the panel step in the two rd10 bulk contrasts; the within-cone reading was INFEASIBLE",
-     "the sign of the Gnat2 contrast holds across selections", "how much of the difference is recovery and reference", "the same difference with cones identified without cascade genes"),
+    ("C6-MEASURE", "K1", ["GSE183206", "GSE94534 (P30)", "GSE200621 (P28)"], (2, 1, 0, 2, 0, 0, 1, 0),
+     "reference step larger than the panel step in GSE94534 (P30: -0.317245 vs -0.033955, REFERENCE_DOMINANT); the within-cone reading (GSE183206) was INFEASIBLE",
+     "GSE200621 (P28) is PANEL_DOMINANT (panel step -0.054387 vs reference step -0.006621); the sign of the Gnat2 contrast holds across selections",
+     "how much of the difference is recovery and reference", "the same difference with cones identified without cascade genes"),
     ("C6-STRUCT", "K1", ["PMID 27551484 (MUR-07)"], (2, 0, 1, 1, 1, 1, 0, 0),
      "cone inner segment wider at P21 (6 per group)", "cone density called comparable to wild type at P21, without the densities (MUR-05)",
      "whether structure changes before any loss of response", "structure and response of the same cones"),
@@ -341,7 +349,7 @@ MEASURES = [
      "C6-MEASURE against C6-PHOTO", "a contrast that vanishes when recovery per library is controlled", "the authors or the repository hold the files", False),
     ("M2", "an rd10 P21 cohort with cone identity from a reporter, against wild type", ("Pr", "V"), 1, 3, 1, "FUTURE_COLLABORATION",
      "C6-MEASURE against C6-PHOTO; composition against level", "no difference once identity does not use cascade genes", "the G6 reserve, or a new cohort", True),
-    ("M3", "cone light response and Gnat2 RNA from the same unit", ("I", "Pr", "P"), 0, 3, 0, "FUTURE_COLLABORATION",
+    ("M3", "cone light response and Gnat2 RNA from the same unit", ("I", "Pr"), 0, 3, 0, "FUTURE_COLLABORATION",
      "C6-PHOTO against C6-MEASURE and against C6-CIRCUIT", "a normal response where the RNA is lower", "a recording laboratory", True),
     ("M4", "regional counts, tissue RNA and cell-resolved RNA from the same animals (contract of D02)", ("V", "Vr", "Pr"), 0, 3, 0, "FUTURE_COLLABORATION",
      "every term of D02; C6-MEASURE against the biological hypotheses", "the bulk difference fully accounted for by counts", "a breeding laboratory", True),
@@ -349,7 +357,7 @@ MEASURES = [
      "C6-MET against C6-PHOTO, C6-STRUCT and C6-MEASURE", "normal flux per cone while the response has fallen", "a metabolism laboratory", True),
     ("M6", "outer segment structure and light response of the same cones", ("S", "I"), 0, 3, 0, "FUTURE_COLLABORATION",
      "C6-STRUCT against C6-PHOTO", "a preserved response at a matched loss of structure", "imaging and recording in one preparation", True),
-    ("M7", "a damage marker and an energy measure in the same animals over time", ("D", "E", "T"), 0, 3, 0, "FUTURE_COLLABORATION",
+    ("M7", "a damage marker and an energy measure in the same animals over time", ("D", "E"), 0, 3, 0, "FUTURE_COLLABORATION",
      "C6-MET against C6-REDOX", "damage before any fall of energy, or the reverse", "a time course in one colony", True),
     ("M8", "cone current and ganglion cell output of the same retina", ("I", "O"), 0, 3, 0, "FUTURE_COLLABORATION",
      "C6-CIRCUIT against C6-PHOTO and C6-STRUCT", "output that does not follow the current", "a recording laboratory", True),
@@ -383,16 +391,23 @@ def measurement_priority():
         r["dominated_by"] = " ".join(o["id"] for o in rows if o is not r and all(a >= b for a, b in zip(vector(o), vector(r))) and vector(o) != vector(r)) or "none"
         r["on_the_frontier"] = r["dominated_by"] == "none"
     top = max(r["pairs_separated"] for r in rows) or 1
-    orders = {}
+    orders, first_place = {}, {}
     for name, w in WEIGHTS.items():
         score = lambda r: w[0] * F(3 * r["pairs_separated"], top) + w[1] * r["access"] + w[2] * r["independence"] + w[3] * r["relative_cost"]
         ordered = sorted(rows, key=lambda r: (-score(r), r["id"]))
         orders[name] = [r["id"] for r in ordered]
-        for position, r in enumerate(ordered, 1):
-            r["position_" + name.replace(" ", "_")] = position
-    return rows, dict(frontier=[r["id"] for r in rows if r["on_the_frontier"]], orders=orders,
-                      first_changes_with_weights=len({o[0] for o in orders.values()}) > 1,
-                      note="A position is a support for a decision. It is not a probability of success, a power or a cost in money.")
+        prev_score, rank = None, 0
+        for idx, r in enumerate(ordered, 1):
+            sc = score(r)
+            if sc != prev_score:
+                rank = idx
+                prev_score = sc
+            r["position_" + name.replace(" ", "_")] = rank
+        top_score = score(ordered[0])
+        first_place[name] = [r["id"] for r in ordered if score(r) == top_score]
+    return rows, dict(frontier=[r["id"] for r in rows if r["on_the_frontier"]], orders=orders, first_place=first_place,
+                      first_changes_with_weights=len({tuple(w) for w in first_place.values()}) > 1,
+                      note="Tied scores receive the same rank (standard competition ranking). A position is a support for a decision. It is not a probability of success, a power or a cost in money.")
 
 
 def paths_order():
@@ -478,12 +493,35 @@ def run(inputs, date, offline=False):
     write_csv(PRODUCTS / "O09" / "measurement_priority.csv", measures, list(measures[0]))
     contracts = {k: dict(state=v["state"], requirements=[dict(requirement=a, state=b) for a, b in v["requirements"]]) for k, v in CONTRACTS.items()}
     contracts["G4"] = dict(state="BLOCKED, unchanged", check=g4)
-    result = dict(id="C6-STRATEGY/1", plan="manifests/cycle6/plans/C6-STRATEGY-1.json", state="VERIFIED", date=date,
+    result = dict(id="C6-STRATEGY/2", supersedes="C6-STRATEGY/1", plan="manifests/cycle6/plans/C6-STRATEGY-1.json", state="VERIFIED", date=date,
                   screen=dict(rows=audit["rows"], eligible=audit["eligible"], recall=audit["recall"]["share"], lost_by_step=audit["lost_by_step"]),
                   contracts=contracts, geo_search=geo, questions=questions(audit, g4, geo), human_atlas=atlas, coexpression=network, coverage_rows=len(cover), reused_datasets=len(used),
                   hypothesis_table=dict(rows=len(support), states=dict(Counter(r["state"] for r in support)),
                                         strict_rankings=[f"{r['context']}: {r['hypothesis']} above {r['ranks_above']}" for r in support
                                                          if r.get("ranks_above") not in ("none", "not ranked: no data")]),
                   measurement_table=order, paths=routes, clinical_n=CLINICAL_N)
-    write_json(RESULTS / "C6-STRATEGY-1.json", result)
+    write_json(RESULTS / "C6-STRATEGY-2.json", result)
+    return result
+
+
+def write_v2_priorities():
+    """Issue C6-STRATEGY/2 (superseding C6-STRATEGY/1) with corrected O09 hypothesis and measurement tables."""
+    base = json.loads((RESULTS / "C6-STRATEGY-1.json").read_text(encoding="utf-8"))
+    support = hypothesis_evidence()
+    measures, order = measurement_priority()
+    routes = paths_order()
+    write_csv(PRODUCTS / "O09" / "hypothesis_evidence.csv", support, list(support[0]))
+    write_csv(PRODUCTS / "O09" / "measurement_priority.csv", measures, list(measures[0]))
+    result = dict(base)
+    result["id"] = "C6-STRATEGY/2"
+    result["supersedes"] = "C6-STRATEGY/1"
+    result["hypothesis_table"] = dict(
+        rows=len(support),
+        states=dict(Counter(r["state"] for r in support)),
+        strict_rankings=[f"{r['context']}: {r['hypothesis']} above {r['ranks_above']}" for r in support
+                         if r.get("ranks_above") not in ("none", "not ranked: no data")],
+    )
+    result["measurement_table"] = order
+    result["paths"] = routes
+    write_json(RESULTS / "C6-STRATEGY-2.json", result)
     return result

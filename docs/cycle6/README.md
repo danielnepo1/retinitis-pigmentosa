@@ -89,7 +89,7 @@ None of these is a statement about patients, about function or about treatment.
   selection can raise the response per remaining cone while cells are lost; rescued cones that do not respond raise
   survival and lower the response per remaining cone. None of the seven published sources of C5-MEASURES/3 gives a cone
   count and a cone response from the same unit.
-- Profiles (O06): 18 rows, no row with three directly measured axes, clustering not run. Only structure is measured
+- Profiles (O06, C6-MODELS/2): 15 rows, no row with three directly measured axes, clustering not run. Only structure is measured
   directly in any row; metabolism, oxidative stress, phototransduction and circuit never are.
 
 ## What block 4B found (front 6E: strategy, O08, O09)
@@ -112,7 +112,7 @@ None of these is a statement about patients, about function or about treatment.
 - O09, first table: hypotheses are ranked inside one context only, by dominance. 11 of
   24 cells have no source at all, which is kept apart from evidence against. Strict rankings:
   K1: C6-PHOTO above C6-CIRCUIT; K1: C6-MEASURE above C6-CIRCUIT; K1: C6-STRUCT above C6-CIRCUIT; K3: C6-MEASURE above C6-PHOTO; K4: C6-STRUCT above C6-REDOX C6-CIRCUIT.
-- O09, second table: 6 of 10 measurements are on the frontier (M2, M3, M6, M7, M8, M10). The first position changes
+- O09, second table (C6-STRATEGY/2): 4 of 10 measurements are on the frontier (M2, M6, M8, M10). The first position changes
   with the weights: the repeat of the scan with more keys comes first when access and cost count, and the paired measurements that need a
   laboratory come first when the separation of hypotheses counts twice.
 - Ten paths have a sheet; 2 were executed or partly executed in
@@ -172,7 +172,7 @@ Three separate fields: the operational state, the evidence class, and the scient
 | C6-NOVELTY/1 (O10, search and sheets) | VERIFIED for the search; the internal draft is PLANNED | literature search; adds no evidence grade | labels: 4 `CLOSE_PRIOR_WORK`, 2 `UNKNOWN`, 1 `PRIOR_WORK_FOUND`, 1 `METHOD_KNOWN` |
 | C6-MODELS/1 (O04, O06, O07) | VERIFIED | F1 for simulations and identifiability; F2 descriptive for the evidence matrix | no verdict by plan; 83200 readings for the benchmark and 5200 for a post hoc diagnostic |
 | C6-STRATEGY/1 (O08, O09, paths, contracts) | VERIFIED | metadata and planning; the correlation table is F2 exploratory, post hoc | no verdict; rankings are judgments on stated criteria |
-| C6-ATLAS/1 (atlas, O03, O05) | VERIFIED | descriptive; author statements not reanalysed, project rows F2 | no verdict; 4 ordered pairs between different animals, 0 recovery windows estimable |
+| C6-ATLAS/2 (atlas, O03, O05) | VERIFIED | descriptive; author statements not reanalysed, project rows F2 | no verdict; 0 ordered pairs (BEFORE), 37 ORDER_INDETERMINATE, 0 recovery windows estimable |
 | D02, G4, G6, Chen S02, OCT-980 | unchanged | as recorded | historical states preserved; not touched |
 
 ## Gates

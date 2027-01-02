@@ -50,8 +50,10 @@ def _json(path):
 
 
 def data():
-    signals, influence, atlas = _json(RESULTS / "C6-SIGNALS-1.json"), _json(RESULTS / "C6-INFLUENCE-1.json"), _json(RESULTS / "C6-ATLAS-1.json")
-    strategy, products = _json(RESULTS / "C6-STRATEGY-1.json"), _json(DATA / "cycle6_products.json")["products"]
+    signals, influence = _json(RESULTS / "C6-SIGNALS-1.json"), _json(RESULTS / "C6-INFLUENCE-1.json")
+    atlas = _json(RESULTS / "C6-ATLAS-2.json") if (RESULTS / "C6-ATLAS-2.json").is_file() else _json(RESULTS / "C6-ATLAS-1.json")
+    strategy = _json(RESULTS / "C6-STRATEGY-2.json") if (RESULTS / "C6-STRATEGY-2.json").is_file() else _json(RESULTS / "C6-STRATEGY-1.json")
+    products = _json(DATA / "cycle6_products.json")["products"]
     panels = _csv(RESULTS / "panel_sensitivity.csv")
     done = [p for p in panels if p["status"] == "COMPUTED"]
     gnat2 = signals["direction_stability"]["Gnat2"]

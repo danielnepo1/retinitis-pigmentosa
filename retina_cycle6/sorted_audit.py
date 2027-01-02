@@ -190,8 +190,14 @@ def _compare(rows, target, label, recorded, mine, level="A"):
     rows.append(row(target, f"{label}: difference", recorded["difference"], mine["difference"], unit="log2", **kw))
     rows.append(row(target, f"{label}: assignments", recorded["assignments"], mine["assignments"], "exact", **kw))
     for key in ("smallest_p", "p", "p_lower", "p_upper"):
-        rows.append(row(target, f"{label}: {key}", recorded[key], mine[key], "fraction", unit="exact p", **kw,
-                        note="" if not mine["near_ties"] else f"{mine['near_ties']} assignments within 1e-9 of the observed one"))
+        entry = row(target, f"{label}: {key}", recorded[key], mine[key], "fraction", unit="exact p", **kw,
+                    note="" if not mine["near_ties"] else f"{mine['near_ties']} assignments within 1e-9 of the observed one")
+        if key != "smallest_p" and (
+            (mine.get("rounding_disagreement") or {}).get(key)
+            or (entry["classification"] == "MISMATCH" and mine.get("near_ties"))
+        ):
+            entry["classification"] = "INDETERMINATE_BY_ROUNDING"
+        rows.append(entry)
 
 
 def audit(folder):

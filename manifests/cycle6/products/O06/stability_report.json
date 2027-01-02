@@ -16,13 +16,14 @@
   }
  ],
  "grade": "F2 descriptive",
- "id": "C6-MODELS/1 O06",
+ "id": "C6-MODELS/2 O06",
  "not_a_subtype": "No computed grouping is a clinical subtype. No person is classified.",
  "origin_confound": "Every row is one laboratory, one model and one technology. Mechanism cannot be separated from the origin of the data.",
  "rival": "C6-MEASURE stays outside the profiles as a methodological explanation of every INDIRECT entry based on RNA.",
- "rows": 18,
+ "rows": 15,
  "rows_with_three_direct_axes": 0,
  "same_genotype_across_stages": "rd10: the rows differ by what each source measured (P21: RP-F; P59: RP-D; 3 to 9 weeks: RP-F; P21 and P42: RP-D). The change of label between rows follows the source, not the stage: no source measured the same axes at two stages.",
  "shared_signals": "Cone transcripts of phototransduction are reported lower in P23H mice at 7 weeks (TOM-06) and in rd10 mice at P21 (KAR-06). Both are RNA from cells called cones, from two laboratories, at different ages: the contexts are not comparable, and the signal is indirect in both.",
- "stability_tests": "NOT_RUN: there are no groups to test"
+ "stability_tests": "NOT_RUN: there are no groups to test",
+ "supersedes": "C6-MODELS/1 O06"
 }

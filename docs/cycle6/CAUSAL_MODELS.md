@@ -1,4 +1,4 @@
-# C6-MODELS/1: rival hypotheses and what would tell them apart
+# C6-MODELS/2: rival hypotheses and what would tell them apart
 
 Hypotheses may hold together. No share of the cause is given to any of them: nothing in the open data identifies one. A map of hypotheses. It adds no evidence grade. Each source keeps the grade and the reading extent stated beside it.
 Files: `manifests/cycle6/models/hypotheses.json`, `manifests/cycle6/products/O07/identifiability.csv`,
@@ -187,9 +187,6 @@ An entry is `DIRECT`, `INDIRECT`, `DISCORDANT` or `NO_DATA`. A missing measureme
 | human retinal organoids | PRPF31 patient line against an unrelated control line | D85 to D285 | organoid | PMID 41595581 | NO_DATA | NO_DATA | INDIRECT | NO_DATA | NO_DATA | RP-C |
 | human organoids and pigment epithelium | PRPF31 patient line, gene augmentation | not stated on the line | organoid | PMID 42816512 | NO_DATA | NO_DATA | NO_DATA | NO_DATA | NO_DATA | INDETERMINATE |
 | mouse, rd1, sorted cones | Pde6b rd1 on FVB against BALB/c wild type | P21 | sorted cones | C6-INFLUENCE/1 (F2 exploratory) | NO_DATA | NO_DATA | DISCORDANT | NO_DATA | NO_DATA | INDETERMINATE |
-| mouse, bulk retina | GSE3249 Rpe65-/- vs wild type at 2 months | see the contrast | whole retina | C6-PANEL/1 (F2 exploratory) | NO_DATA | NO_DATA | INDIRECT | NO_DATA | NO_DATA | RP-C |
-| mouse, bulk retina | GSE3249 Rpe65-/- vs wild type at 4 months | see the contrast | whole retina | C6-PANEL/1 (F2 exploratory) | NO_DATA | NO_DATA | INDIRECT | NO_DATA | NO_DATA | RP-C |
-| mouse, bulk retina | GSE3249 Rpe65-/- vs wild type at 6 months | see the contrast | whole retina | C6-PANEL/1 (F2 exploratory) | NO_DATA | NO_DATA | INDIRECT | NO_DATA | NO_DATA | RP-C |
 | mouse, bulk retina | GSE3249 Rpe65-/- vs wild type at 2 months | see the contrast | whole retina | C6-PANEL/1 (F2 exploratory) | NO_DATA | NO_DATA | DISCORDANT | NO_DATA | NO_DATA | INDETERMINATE |
 | mouse, bulk retina | GSE3249 Rpe65-/- vs wild type at 4 months | see the contrast | whole retina | C6-PANEL/1 (F2 exploratory) | NO_DATA | NO_DATA | DISCORDANT | NO_DATA | NO_DATA | INDETERMINATE |
 | mouse, bulk retina | GSE3249 Rpe65-/- vs wild type at 6 months | see the contrast | whole retina | C6-PANEL/1 (F2 exploratory) | NO_DATA | NO_DATA | DISCORDANT | NO_DATA | NO_DATA | INDETERMINATE |
@@ -198,7 +195,7 @@ An entry is `DIRECT`, `INDIRECT`, `DISCORDANT` or `NO_DATA`. A missing measureme
 | mouse, bulk retina | GSE200621 rd10 with saline vs wild type at P28 | see the contrast | whole retina | C6-PANEL/1 (F2 exploratory) | NO_DATA | NO_DATA | INDIRECT | NO_DATA | NO_DATA | RP-C |
 | mouse, bulk retina | GSE238216 Rpe65-/- vs wild type at P64, base diet | see the contrast | whole retina | C6-PANEL/1 (F2 exploratory) | NO_DATA | NO_DATA | INDIRECT | NO_DATA | NO_DATA | RP-C |
 
-- Clustering: NOT_RUN: the criterion of the plan is not met. Rows with three directly measured axes: 0 of 18.
+- Clustering: NOT_RUN: the criterion of the plan is not met. Rows with three directly measured axes: 0 of 15.
   Criterion of the plan: Clustering is explored only if at least 8 independent units (one laboratory and one model each) have a DIRECT entry on at least 3 of the 5 axes, measured in comparable units. Otherwise the delivery is the descriptive matrix. Stability would be tested by resampling units, leaving one study out, changing the panel, the normalisation and the treatment of missing data, against a null structure.
 - Axes never measured directly in any row: RP-A, RP-B, RP-C, RP-E.
 - Do different genotypes share a signal? Cone transcripts of phototransduction are reported lower in P23H mice at 7 weeks (TOM-06) and in rd10 mice at P21 (KAR-06). Both are RNA from cells called cones, from two laboratories, at different ages: the contexts are not comparable, and the signal is indirect in both.

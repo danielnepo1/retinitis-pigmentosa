@@ -35,7 +35,16 @@ def step(name, args):
             raise FileNotFoundError("--inputs must be a folder outside the repository: external inputs are never read from, or written into, the protected tree")
         return str(folder)
     if name == "audit":
-        return audit.run(need(), args.matrix)
+        folder = need()
+        matrix = args.matrix
+        if not matrix:
+            default_matrix = Path(folder) / "GSE183206" / "GSE183206_aggr_filtered_counts_matrix.h5"
+            if not default_matrix.is_file():
+                raise FileNotFoundError(
+                    f"pinned matrix not found at {default_matrix}; supply --matrix <path> or run fetch into --inputs"
+                )
+            matrix = str(default_matrix)
+        return audit.run(folder, matrix)
     if name == "panels":
         folder = need()
         return dict(panel=panels.panel(folder)["verdict"], signals=signals.signals(folder)["verdict"])
@@ -87,7 +96,9 @@ def coordinate(args):
     after = _digest()
     changed = sorted(k for k in set(before) | set(after) if before.get(k) != after.get(k))
     bad = [k for k, v in modules.items() if v["status"] == "FAIL"]
-    return dict(status="FAIL" if bad else "PASS", profile=None if wanted else args.profile, products=wanted or "all of the profile", offline=args.offline, modules=modules,
+    blocked = [k for k, v in modules.items() if v["status"] in ("BLOCKED", "BLOCKED_BY_NETWORK")]
+    status = "FAIL" if bad else "BLOCKED" if blocked else "PASS"
+    return dict(status=status, profile=None if wanted else args.profile, products=wanted or "all of the profile", offline=args.offline, modules=modules,
                 files_changed_by_this_run=changed,
                 note="A deterministic step leaves the stored files byte for byte as they were. A BLOCKED step names the argument that would unblock it.")
 

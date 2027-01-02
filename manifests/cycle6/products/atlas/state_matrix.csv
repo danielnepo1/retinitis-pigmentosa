@@ -26,14 +26,14 @@ rd10,"5, 7 and 9 weeks","tissue, not cone-specific",tissue,1,1,0,0,ROS-10,246834
 rd10,7 and 24 weeks,"tissue, not cone-specific",whole retina,1,0,0,0,ROS-13,24683495,NOT_APPLICABLE
 rd10,7 and 24 weeks (ROS-13),outer segment,tissue,1,0,0,1,ROS-14,24683495,R0
 rd10,"P18, P28 and later","tissue, not cone-specific",tissue,1,1,0,0,MUR-12,27551484,R0
-rd10,P21,cell body integrity,tissue,1,1,0,0,MUR-05,27551484,R0
+rd10,P21,outer segment,tissue,1,1,0,0,MUR-05,27551484,R0
 rd10,P21,relative expression,tissue,2,2,0,0,KAR-06 C6-P02,35413909,R0
 rd10,P21,"tissue, not cone-specific",whole retina,1,0,0,1,C6-P03,GSE183206,R0
 rd10,P21 and P42,outer segment,tissue,1,1,0,0,MUR-07,27551484,R0
 rd10,P21 and P42,"tissue, not cone-specific",tissue,2,0,0,0,MUR-03 MUR-08,27551484,NOT_APPLICABLE
 rd10,P28,"tissue, not cone-specific",whole retina,1,1,0,0,C6-P06,GSE200621,R0
 rd10,P30,"tissue, not cone-specific",whole retina,1,1,0,0,C6-P04,GSE94534,R0
-rd10,P42,cell body integrity,tissue,1,1,0,0,MUR-06,27551484,R0
+rd10,P42,outer segment,tissue,1,1,0,0,MUR-06,27551484,R0
 rd10,P42,stress,tissue,1,1,0,0,MUR-10,27551484,R0
 rd10,P59,cell body integrity,tissue,1,1,0,0,KAR-08,35413909,R0
 rd10,P59,outer segment,tissue,1,1,0,0,KAR-09,35413909,R0

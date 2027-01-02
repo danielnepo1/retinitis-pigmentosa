@@ -696,7 +696,8 @@ def _csv(path):
 
 def models_pages():
     products = DATA / "products"
-    result, d02 = _load("C6-MODELS-1.json"), _load("C6-D02-1.json")
+    result = _load("C6-MODELS-2.json") if (RESULTS / "C6-MODELS-2.json").is_file() else _load("C6-MODELS-1.json")
+    d02 = _load("C6-D02-1.json")
     bench, pairs = _csv(products / "O04" / "bias_benchmark.csv"), _csv(products / "O07" / "identifiability.csv")
     mix, frame = _load("mixture_demo.json", products / "O04"), _load("survival_function.json", products / "O07")
     profiles, stability = _csv(products / "O06" / "mechanism_profiles.csv"), _load("stability_report.json", products / "O06")
@@ -802,7 +803,7 @@ Imperfect counts ({d02['imperfect_counts']['rule']}), template {d02['imperfect_c
     (DOCS / "SIMULATION_REPORT.md").write_text(page, encoding="utf-8")
 
     h = hyp["hypotheses"]
-    page = f"""# C6-MODELS/1: rival hypotheses and what would tell them apart
+    page = f"""# {result['id']}: rival hypotheses and what would tell them apart
 
 {hyp['rule']} {hyp['grade']}
 Files: `manifests/cycle6/models/hypotheses.json`, `manifests/cycle6/products/O07/identifiability.csv`,
@@ -877,7 +878,8 @@ An entry is `DIRECT`, `INDIRECT`, `DISCORDANT` or `NO_DATA`. A missing measureme
 
 
 def strategy_pages():
-    r, audit = _load("C6-STRATEGY-1.json"), _load("C6-SCREEN-AUDIT-1.json")
+    r = _load("C6-STRATEGY-2.json") if (RESULTS / "C6-STRATEGY-2.json").is_file() else _load("C6-STRATEGY-1.json")
+    audit = _load("C6-SCREEN-AUDIT-1.json")
     products, sheets = DATA / "products", json.loads((DATA / "strategy" / "paths.json").read_text(encoding="utf-8"))
     support, measures = _csv(products / "O09" / "hypothesis_evidence.csv"), _csv(products / "O09" / "measurement_priority.csv")
     cover, reuse = _csv(products / "O08" / "public_reference_coverage.csv"), _csv(products / "O08" / "studies_used_more_than_once.csv")
@@ -1018,7 +1020,7 @@ Nothing on this page was requested, sent or downloaded. A blocked item is not a 
                       [[s["hypothesis"], s["biological_origins"], " ".join(s[c] for c in crit), s["ranks_above"], s["main_doubt"], s["observation_that_would_invert"]] for s in done])
                       + f"\n\nINSUFFICIENT_DATA (no source, which is different from evidence against): {', '.join(none) or 'none'}.")
     plan = json.loads((DATA / "plans" / "C6-STRATEGY-1.json").read_text(encoding="utf-8"))
-    pri = f"""# C6-STRATEGY/1: priorities (O09)
+    pri = f"""# {r['id']}: priorities (O09)
 
 Two separate tables. The first orders how well each hypothesis is supported inside one context. The second orders the measurements
 that would change a decision. A well supported hypothesis may need little further work, and an uncertain one may justify the next measurement.
@@ -1045,9 +1047,9 @@ Rule: {plan['measurement_ranking']['rule']}
 Higher is better in every level column: access 3 is open now, and relative cost 3 is computation only.
 Frontier (not dominated): {', '.join(order['frontier'])}.
 
-{table(['Weights', 'Order'], [[k, ' '.join(v)] for k, v in order['orders'].items()])}
+{table(['Weights', 'Joint first place', 'Order'], [[k, ', '.join(order.get('first_place', {}).get(k, [v[0]])), ' '.join(v)] for k, v in order['orders'].items()])}
 
-The first position changes with the weights: {fx(order['first_changes_with_weights'])}. With access and cost counted, the cheap computational
+The first position changes with the weights: {fx(order['first_changes_with_weights'])}. Tied scores receive the same rank (standard competition ranking); joint winners are preserved rather than broken by identifier order. With access and cost counted, the cheap computational
 items come first; with separation of hypotheses counted twice, the paired measurements that need a laboratory come first.
 {next((m['count_note'] for m in measures if m['count_note']), '')}
 
@@ -1079,7 +1081,8 @@ Each sheet (question, earlier result, resource, missing data, what it can tell a
 
 
 def atlas_page():
-    r, products = _load("C6-ATLAS-1.json"), DATA / "products"
+    r = _load("C6-ATLAS-2.json") if (RESULTS / "C6-ATLAS-2.json").is_file() else _load("C6-ATLAS-1.json")
+    products = DATA / "products"
     plan = json.loads((DATA / "plans" / "C6-ATLAS-1.json").read_text(encoding="utf-8"))
     events, links = _csv(products / "O03" / "events.csv"), _csv(products / "O03" / "temporal_edges.csv")
     graphs = _load("precedence_graph.json", products / "O03")["graphs"]
@@ -1094,7 +1097,7 @@ def atlas_page():
         lines = ["```mermaid", "flowchart LR"] + [f"  {n}[\"{slug(n)}\"]" for n in g["nodes"]]
         lines += [f"  {e['source']} -->|{slug(e['level'])}| {e['target']}" for e in g["edges"]]
         return "\n".join(lines + ["```"])
-    page = f"""# C6-ATLAS/1: atlas of cone states, order of events (O03) and recovery windows (O05)
+    page = f"""# {r['id']}: atlas of cone states, order of events (O03) and recovery windows (O05)
 
 State: {r['state']}. Plan: `manifests/cycle6/plans/C6-ATLAS-1.json`, written before any event, relation, edge or window was computed.
 Grade: {r['grade']}
@@ -1165,10 +1168,10 @@ Not measured: {'; '.join(f"{e['model']} {slug(e['event'])} ({e['basis']})" for e
 {r['edges']['rows']} pairs of events: {', '.join(f'{k} {v}' for k, v in sorted(r['edges']['by_order'].items()))}.
 `BEFORE` by level: {', '.join(f'{slug(k)} {v}' for k, v in r['edges']['before_by_level'].items())}.
 
-{table(['Model', 'First', 'Second', 'Level', 'Lines', 'Basis'], [[l['model'], slug(l['first']), slug(l['second']), slug(l['level']), f"{l['first_sources']} -> {l['second_sources']}", l['basis']] for l in links if l['order'] == 'BEFORE'])}
+{table(['Model', 'First', 'Second', 'Level', 'Lines', 'Basis'], [[l['model'], slug(l['first']), slug(l['second']), slug(l['level']), f"{l['first_sources']} -> {l['second_sources']}", l['basis']] for l in links if l['order'] == 'BEFORE']) if any(l['order'] == 'BEFORE' for l in links) else 'No pair of events has a supported BEFORE edge (0 of ' + str(r['edges']['rows']) + ' pairs; all ' + str(r['edges']['by_order'].get('ORDER_INDETERMINATE', 0)) + ' pairs are ORDER_INDETERMINATE).'}
 
-Each `BEFORE` is an order of first detections in different animals. It is not an order inside one cone, one retina or one animal, and it is not a cause.
-Two of the four rest on a density of labelled cones called comparable without an equivalence test, and two on a whole-retina response that is not isolated from cones.
+Any `BEFORE` edge is an order of first detections in different animals, not an order inside one cone, one retina or one animal, and it is not a cause.
+In C6-ATLAS/2 (superseding C6-ATLAS/1), MUR-05/06 is preserved as a labelled-cone-density event (PNA segment label, not cone cell bodies) with unknown last unaffected age, and ROS-06 has unknown last unaffected age at P21, removing all four unsupported cross-animal BEFORE edges of C6-ATLAS/1.
 {plan['events']['limits']}
 
 {(chr(10) + chr(10)).join(f"**{model}**: {len(g['nodes'])} events seen, {len(g['edges'])} ordered pairs, {len(g['indeterminate'])} pairs of indeterminate order. All links indirect: {fx(g['all_links_indirect'])}." + chr(10) + chr(10) + mermaid(model, g) for model, g in sorted(graphs.items()))}
