@@ -1,0 +1,837 @@
+{
+ "clinical_n": 0,
+ "contexts": [
+  {
+   "cone_identification": "FACS of cones labelled by a viral reporter (H2BGFP); no gene of the outcome selects the cells",
+   "confound": "genotype, strain and series change together",
+   "function": "none: no light response was measured in the same unit",
+   "key": "sorted_rd1",
+   "label": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "unit": "retina (1,000 sorted cones each)",
+   "viability": "cells that took up the virus, kept the reporter and survived dissociation; cone survival in the retina was not counted"
+  },
+  {
+   "cone_identification": "FACS of cones labelled by a viral reporter (H2BGFP); no gene of the outcome selects the cells",
+   "confound": "genotype and age change together",
+   "function": "none: no light response was measured in the same unit",
+   "key": "sorted_RhoKO",
+   "label": "Sorted cones, Rho-/- P90 minus C57BL/6J P35",
+   "n": {
+    "case": 4,
+    "control": 3
+   },
+   "unit": "retina (1,000 sorted cones each)",
+   "viability": "cells that took up the virus, kept the reporter and survived dissociation; cone survival in the retina was not counted"
+  },
+  {
+   "cone_identification": "none: whole tissue",
+   "confound": "a change in whole retina can be a change in the number of cones",
+   "function": "none: no light response was measured in the same unit",
+   "key": "bulk_GSE3249_0",
+   "label": "Bulk retina, GSE3249, Rpe65-/- vs wild type at 2 months",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "unit": "replicate; animals per replicate not stated in the record",
+   "viability": "not measured"
+  },
+  {
+   "cone_identification": "none: whole tissue",
+   "confound": "a change in whole retina can be a change in the number of cones",
+   "function": "none: no light response was measured in the same unit",
+   "key": "bulk_GSE3249_1",
+   "label": "Bulk retina, GSE3249, Rpe65-/- vs wild type at 4 months",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "unit": "replicate; animals per replicate not stated in the record",
+   "viability": "not measured"
+  },
+  {
+   "cone_identification": "none: whole tissue",
+   "confound": "a change in whole retina can be a change in the number of cones",
+   "function": "none: no light response was measured in the same unit",
+   "key": "bulk_GSE3249_2",
+   "label": "Bulk retina, GSE3249, Rpe65-/- vs wild type at 6 months",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "unit": "replicate; animals per replicate not stated in the record",
+   "viability": "not measured"
+  },
+  {
+   "cone_identification": "none: whole tissue",
+   "confound": "a change in whole retina can be a change in the number of cones",
+   "function": "none: no light response was measured in the same unit",
+   "key": "bulk_GSE94534_3",
+   "label": "Bulk retina, GSE94534, rd10 vs wild type at P30",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "unit": "sample of two retinas",
+   "viability": "not measured"
+  },
+  {
+   "cone_identification": "none: whole tissue",
+   "confound": "a change in whole retina can be a change in the number of cones",
+   "function": "none: no light response was measured in the same unit",
+   "key": "bulk_GSE156533_4",
+   "label": "Bulk retina, GSE156533, Rho P23H/WT vs wild-type littermates at P90",
+   "n": {
+    "case": 4,
+    "control": 3
+   },
+   "unit": "whole retina of one mouse, as the record lists sex per sample",
+   "viability": "not measured"
+  },
+  {
+   "cone_identification": "none: whole tissue",
+   "confound": "a change in whole retina can be a change in the number of cones",
+   "function": "none: no light response was measured in the same unit",
+   "key": "bulk_GSE200621_5",
+   "label": "Bulk retina, GSE200621, rd10 with saline vs wild type at P28",
+   "n": {
+    "case": 3,
+    "control": 3
+   },
+   "unit": "sample; the record does not say what a sample holds",
+   "viability": "not measured"
+  },
+  {
+   "cone_identification": "none: whole tissue",
+   "confound": "a change in whole retina can be a change in the number of cones",
+   "function": "none: no light response was measured in the same unit",
+   "key": "bulk_GSE238216_6",
+   "label": "Bulk retina, GSE238216, Rpe65-/- vs wild type at P64, base diet",
+   "n": {
+    "case": 4,
+    "control": 4
+   },
+   "unit": "one retina of one mouse",
+   "viability": "not measured"
+  },
+  {
+   "cone_identification": "computational calls from expression",
+   "confound": "two mice per group; the calls of cones use marker genes of the same cascade",
+   "function": "none: no light response was measured in the same unit",
+   "key": "single_cell_rd10",
+   "label": "Single-cell rd10 against wild type (D03), shared cone calls, stored aggregates",
+   "n": {
+    "case": 2,
+    "control": 2
+   },
+   "unit": "mouse (4, one library each)",
+   "viability": "cells that survived dissociation and capture"
+  }
+ ],
+ "direction_stability": {
+  "Cnga3": {
+   "HIGHER": 4,
+   "LOWER": 3,
+   "NOT_COMPUTABLE": 3,
+   "ZERO": 0,
+   "relative_HIGHER": 3,
+   "relative_LOWER": 3,
+   "relative_NOT_COMPUTABLE": 4
+  },
+  "Gnat2": {
+   "HIGHER": 2,
+   "LOWER": 8,
+   "NOT_COMPUTABLE": 0,
+   "ZERO": 0,
+   "relative_HIGHER": 0,
+   "relative_LOWER": 9,
+   "relative_NOT_COMPUTABLE": 1
+  },
+  "Guca1b": {
+   "HIGHER": 0,
+   "LOWER": 6,
+   "NOT_COMPUTABLE": 4,
+   "ZERO": 0,
+   "relative_HIGHER": 1,
+   "relative_LOWER": 5,
+   "relative_NOT_COMPUTABLE": 4
+  },
+  "Opn1mw": {
+   "HIGHER": 2,
+   "LOWER": 7,
+   "NOT_COMPUTABLE": 1,
+   "ZERO": 0,
+   "relative_HIGHER": 1,
+   "relative_LOWER": 8,
+   "relative_NOT_COMPUTABLE": 1
+  },
+  "Opn1sw": {
+   "HIGHER": 1,
+   "LOWER": 8,
+   "NOT_COMPUTABLE": 1,
+   "ZERO": 0,
+   "relative_HIGHER": 0,
+   "relative_LOWER": 9,
+   "relative_NOT_COMPUTABLE": 1
+  },
+  "Pde6c": {
+   "HIGHER": 4,
+   "LOWER": 6,
+   "NOT_COMPUTABLE": 0,
+   "ZERO": 0,
+   "relative_HIGHER": 2,
+   "relative_LOWER": 7,
+   "relative_NOT_COMPUTABLE": 1
+  },
+  "S = G - (C + P)/2 of the Observatory": {
+   "HIGHER": 1,
+   "LOWER": 6,
+   "NOT_COMPUTABLE": 3,
+   "ZERO": 0,
+   "relative_HIGHER": 1,
+   "relative_LOWER": 6,
+   "relative_NOT_COMPUTABLE": 3
+  },
+  "six-gene mean of C5-SORTED/1": {
+   "HIGHER": 2,
+   "LOWER": 4,
+   "NOT_COMPUTABLE": 4,
+   "ZERO": 0,
+   "relative_HIGHER": 0,
+   "relative_LOWER": 6,
+   "relative_NOT_COMPUTABLE": 4
+  }
+ },
+ "functional_level": "BLOCKED_NO_PAIRED_FUNCTION",
+ "gene_sheets": [
+  {
+   "contrary_result": "None in the second sorted model, where the direction is the same (-1.358). In whole retina, relative to the identity genes, it is lower in 7 of 7 contrasts where it can be computed.",
+   "favoured": "None can be favoured. Genotype, strain and series are one column of the design.",
+   "gene": "Gnat2",
+   "limit": "RNA of 1,000 sorted cones per retina. Not protein, not enzyme activity, not a light response, not a cell count. One age.",
+   "observed": "A fall was observed in sorted rd1 cones against BALB/c cones (-0.960 log2, six retinas against six).",
+   "share_of_absolute_sum": 0.1238,
+   "statuses": {
+    "compensatory response": "NOT_EXCLUDED",
+    "compositional effect": "EVIDENCE_AGAINST",
+    "cone subtype mixture": "NOT_EXCLUDED",
+    "depth": "EVIDENCE_AGAINST",
+    "remodelling with disease": "ALIASED",
+    "retinal region": "NOT_TESTABLE_HERE",
+    "rod carry-over in the sorted fraction": "EVIDENCE_AGAINST",
+    "strain or batch": "ALIASED"
+   },
+   "strongest_rival": "A difference between strains. The wild-type comparison available is C57BL/6J against BALB/c, not FVB.",
+   "within_group": "Spearman correlation with Pde6c across six retinas: +0.37 inside rd1 and -0.83 inside BALB/c (descriptive, n = 6 each).",
+   "would_change": "Wild-type FVB cones sorted by the same protocol; the same gene in the same mutation on a second background; the animal of each retina; a light response per living cone measured in the same unit as the RNA."
+  },
+  {
+   "contrary_result": "In Rho-/- against C57BL/6J the gene changes by -0.380, the opposite direction. In whole retina, relative to the identity genes, it is lower in 3 of 4 contrasts where it can be computed.",
+   "favoured": "A difference between strains or ages: two wild-type groups differ in the same direction by at least half as much.",
+   "gene": "Cnga3",
+   "limit": "RNA of 1,000 sorted cones per retina. Not protein, not enzyme activity, not a light response, not a cell count. One age.",
+   "observed": "A rise was observed in sorted rd1 cones against BALB/c cones (+0.096 log2, six retinas against six).",
+   "share_of_absolute_sum": 0.012382,
+   "statuses": {
+    "compensatory response": "NOT_EXCLUDED",
+    "compositional effect": "NOT_EXCLUDED",
+    "cone subtype mixture": "NOT_EXCLUDED",
+    "depth": "EVIDENCE_AGAINST",
+    "remodelling with disease": "ALIASED",
+    "retinal region": "NOT_TESTABLE_HERE",
+    "rod carry-over in the sorted fraction": "NOT_EXCLUDED",
+    "strain or batch": "SUFFICIENT_ALONE"
+   },
+   "strongest_rival": "An effect of the rd1 mutation on cones, as remodelling or as a response to injury, which this design cannot separate from strain.",
+   "within_group": "Spearman correlation with Pde6c across six retinas: -0.03 inside rd1 and +0.54 inside BALB/c (descriptive, n = 6 each).",
+   "would_change": "Wild-type FVB cones sorted by the same protocol; the same gene in the same mutation on a second background; the animal of each retina; a light response per living cone measured in the same unit as the RNA."
+  },
+  {
+   "contrary_result": "In Rho-/- against C57BL/6J the gene changes by -1.845, the opposite direction. In whole retina, relative to the identity genes, it is lower in 6 of 7 contrasts where it can be computed.",
+   "favoured": "A difference between strains or ages: two wild-type groups differ in the same direction by at least half as much.",
+   "gene": "Pde6c",
+   "limit": "RNA of 1,000 sorted cones per retina. Not protein, not enzyme activity, not a light response, not a cell count. One age.",
+   "observed": "A rise was observed in sorted rd1 cones against BALB/c cones (+3.172 log2, six retinas against six).",
+   "share_of_absolute_sum": 0.408927,
+   "statuses": {
+    "compensatory response": "NOT_EXCLUDED",
+    "compositional effect": "EVIDENCE_AGAINST",
+    "cone subtype mixture": "NOT_EXCLUDED",
+    "depth": "EVIDENCE_AGAINST",
+    "remodelling with disease": "ALIASED",
+    "retinal region": "NOT_TESTABLE_HERE",
+    "rod carry-over in the sorted fraction": "EVIDENCE_AGAINST",
+    "strain or batch": "SUFFICIENT_ALONE"
+   },
+   "strongest_rival": "An effect of the rd1 mutation on cones, as remodelling or as a response to injury, which this design cannot separate from strain.",
+   "within_group": null,
+   "would_change": "Wild-type FVB cones sorted by the same protocol; the same gene in the same mutation on a second background; the animal of each retina; a light response per living cone measured in the same unit as the RNA."
+  },
+  {
+   "contrary_result": "None in the second sorted model, where the direction is the same (-0.928). In whole retina, relative to the identity genes, it is lower in 6 of 7 contrasts where it can be computed.",
+   "favoured": "None can be favoured. Genotype, strain and series are one column of the design.",
+   "gene": "Opn1mw",
+   "limit": "RNA of 1,000 sorted cones per retina. Not protein, not enzyme activity, not a light response, not a cell count. One age.",
+   "observed": "A fall was observed in sorted rd1 cones against BALB/c cones (-0.061 log2, six retinas against six).",
+   "share_of_absolute_sum": 0.007867,
+   "statuses": {
+    "compensatory response": "NOT_EXCLUDED",
+    "compositional effect": "EVIDENCE_AGAINST",
+    "cone subtype mixture": "ALIASED",
+    "depth": "EVIDENCE_AGAINST",
+    "remodelling with disease": "ALIASED",
+    "retinal region": "NOT_TESTABLE_HERE",
+    "rod carry-over in the sorted fraction": "EVIDENCE_AGAINST",
+    "strain or batch": "ALIASED"
+   },
+   "strongest_rival": "A difference between strains. The wild-type comparison available is C57BL/6J against BALB/c, not FVB.",
+   "within_group": "Spearman correlation with Pde6c across six retinas: +0.77 inside rd1 and +1.00 inside BALB/c (descriptive, n = 6 each).",
+   "would_change": "Wild-type FVB cones sorted by the same protocol; the same gene in the same mutation on a second background; the animal of each retina; a light response per living cone measured in the same unit as the RNA."
+  },
+  {
+   "contrary_result": "None in the second sorted model, where the direction is the same (-3.083). In whole retina, relative to the identity genes, it is lower in 7 of 7 contrasts where it can be computed.",
+   "favoured": "None can be favoured. Genotype, strain and series are one column of the design.",
+   "gene": "Opn1sw",
+   "limit": "RNA of 1,000 sorted cones per retina. Not protein, not enzyme activity, not a light response, not a cell count. One age.",
+   "observed": "A fall was observed in sorted rd1 cones against BALB/c cones (-2.418 log2, six retinas against six).",
+   "share_of_absolute_sum": 0.31179,
+   "statuses": {
+    "compensatory response": "NOT_EXCLUDED",
+    "compositional effect": "EVIDENCE_AGAINST",
+    "cone subtype mixture": "ALIASED",
+    "depth": "EVIDENCE_AGAINST",
+    "remodelling with disease": "ALIASED",
+    "retinal region": "NOT_TESTABLE_HERE",
+    "rod carry-over in the sorted fraction": "EVIDENCE_AGAINST",
+    "strain or batch": "ALIASED"
+   },
+   "strongest_rival": "A difference between strains. The wild-type comparison available is C57BL/6J against BALB/c, not FVB.",
+   "within_group": "Spearman correlation with Pde6c across six retinas: -0.43 inside rd1 and -0.89 inside BALB/c (descriptive, n = 6 each).",
+   "would_change": "Wild-type FVB cones sorted by the same protocol; the same gene in the same mutation on a second background; the animal of each retina; a light response per living cone measured in the same unit as the RNA."
+  },
+  {
+   "contrary_result": "None in the second sorted model, where the direction is the same (-2.124). In whole retina, relative to the identity genes, it is lower in 3 of 4 contrasts where it can be computed.",
+   "favoured": "None can be favoured. Genotype, strain and series are one column of the design.",
+   "gene": "Guca1b",
+   "limit": "RNA of 1,000 sorted cones per retina. Not protein, not enzyme activity, not a light response, not a cell count. One age.",
+   "observed": "A fall was observed in sorted rd1 cones against BALB/c cones (-1.049 log2, six retinas against six).",
+   "share_of_absolute_sum": 0.135234,
+   "statuses": {
+    "compensatory response": "NOT_EXCLUDED",
+    "compositional effect": "EVIDENCE_AGAINST",
+    "cone subtype mixture": "NOT_EXCLUDED",
+    "depth": "EVIDENCE_AGAINST",
+    "remodelling with disease": "ALIASED",
+    "retinal region": "NOT_TESTABLE_HERE",
+    "rod carry-over in the sorted fraction": "EVIDENCE_AGAINST",
+    "strain or batch": "ALIASED"
+   },
+   "strongest_rival": "A difference between strains. The wild-type comparison available is C57BL/6J against BALB/c, not FVB.",
+   "within_group": "Spearman correlation with Pde6c across six retinas: -0.49 inside rd1 and +0.20 inside BALB/c (descriptive, n = 6 each).",
+   "would_change": "Wild-type FVB cones sorted by the same protocol; the same gene in the same mutation on a second background; the animal of each retina; a light response per living cone measured in the same unit as the RNA."
+  }
+ ],
+ "grade": "F2",
+ "id": "C6-SIGNALS/1",
+ "minimal_data_needed": [
+  "a light response measured on cones, in the same unit as the RNA",
+  "a count of living cones in that unit",
+  "at least two independent studies with that outcome",
+  "the animal of every sample"
+ ],
+ "out_of_sample_error": "NOT_ESTIMABLE: one study per model and no outcome outside RNA",
+ "pde6c_gnat2": {
+  "bulk": [
+   {
+    "Gnat2": -1.479363,
+    "Pde6c": -1.765986,
+    "context": "Bulk retina, GSE3249, Rpe65-/- vs wild type at 2 months"
+   },
+   {
+    "Gnat2": -1.569098,
+    "Pde6c": -2.246072,
+    "context": "Bulk retina, GSE3249, Rpe65-/- vs wild type at 4 months"
+   },
+   {
+    "Gnat2": -1.773808,
+    "Pde6c": -2.50383,
+    "context": "Bulk retina, GSE3249, Rpe65-/- vs wild type at 6 months"
+   },
+   {
+    "Gnat2": 0.143147,
+    "Pde6c": 0.842754,
+    "context": "Bulk retina, GSE94534, rd10 vs wild type at P30"
+   },
+   {
+    "Gnat2": 0.179527,
+    "Pde6c": 0.477079,
+    "context": "Bulk retina, GSE156533, Rho P23H/WT vs wild-type littermates at P90"
+   },
+   {
+    "Gnat2": -0.187376,
+    "Pde6c": 0.577345,
+    "context": "Bulk retina, GSE200621, rd10 with saline vs wild type at P28"
+   },
+   {
+    "Gnat2": -2.287903,
+    "Pde6c": -3.065702,
+    "context": "Bulk retina, GSE238216, Rpe65-/- vs wild type at P64, base diet"
+   }
+  ],
+  "single_cell_rd10": {
+   "Gnat2": -1.118769,
+   "Pde6c": -0.225637
+  },
+  "sorted_RhoKO": {
+   "Gnat2": -1.357951,
+   "Pde6c": -1.844504
+  },
+  "sorted_rd1": {
+   "Gnat2": -0.960166,
+   "Pde6c": 3.171557
+  }
+ },
+ "reference_genes": {
+  "bulk_GSE156533_4": {
+   "Arr3": 0.745112,
+   "Rxrg": 0.360951,
+   "gap": 0.384161,
+   "identity_mean": 0.553032,
+   "label": "Bulk retina, GSE156533, Rho P23H/WT vs wild-type littermates at P90",
+   "token": "REFERENCE_CONCORDANT"
+  },
+  "bulk_GSE200621_5": {
+   "Arr3": -0.403359,
+   "Rxrg": 0.402734,
+   "gap": 0.806093,
+   "identity_mean": -0.000312,
+   "label": "Bulk retina, GSE200621, rd10 with saline vs wild type at P28",
+   "token": "REFERENCE_DISCORDANT"
+  },
+  "bulk_GSE238216_6": {
+   "Arr3": -2.474576,
+   "Rxrg": -0.325872,
+   "gap": 2.148704,
+   "identity_mean": -1.400224,
+   "label": "Bulk retina, GSE238216, Rpe65-/- vs wild type at P64, base diet",
+   "token": "REFERENCE_DISCORDANT"
+  },
+  "bulk_GSE3249_0": {
+   "Arr3": -1.960514,
+   "Rxrg": -0.220702,
+   "gap": 1.739812,
+   "identity_mean": -1.090608,
+   "label": "Bulk retina, GSE3249, Rpe65-/- vs wild type at 2 months",
+   "token": "REFERENCE_DISCORDANT"
+  },
+  "bulk_GSE3249_1": {
+   "Arr3": -1.264362,
+   "Rxrg": -0.23105,
+   "gap": 1.033312,
+   "identity_mean": -0.747706,
+   "label": "Bulk retina, GSE3249, Rpe65-/- vs wild type at 4 months",
+   "token": "REFERENCE_DISCORDANT"
+  },
+  "bulk_GSE3249_2": {
+   "Arr3": -1.42651,
+   "Rxrg": -0.223916,
+   "gap": 1.202594,
+   "identity_mean": -0.825213,
+   "label": "Bulk retina, GSE3249, Rpe65-/- vs wild type at 6 months",
+   "token": "REFERENCE_DISCORDANT"
+  },
+  "bulk_GSE94534_3": {
+   "Arr3": 1.636196,
+   "Rxrg": 0.270776,
+   "gap": 1.36542,
+   "identity_mean": 0.953486,
+   "label": "Bulk retina, GSE94534, rd10 vs wild type at P30",
+   "token": "REFERENCE_DISCORDANT"
+  },
+  "single_cell_rd10": {
+   "Arr3": null,
+   "Rxrg": null,
+   "gap": null,
+   "identity_mean": null,
+   "label": "Single-cell rd10 against wild type (D03), shared cone calls, stored aggregates",
+   "token": "NOT_COMPUTABLE"
+  },
+  "sorted_RhoKO": {
+   "Arr3": -0.747266,
+   "Rxrg": -0.985676,
+   "gap": 0.238411,
+   "identity_mean": -0.866471,
+   "label": "Sorted cones, Rho-/- P90 minus C57BL/6J P35",
+   "token": "REFERENCE_CONCORDANT"
+  },
+  "sorted_rd1": {
+   "Arr3": 0.505873,
+   "Rxrg": -0.340496,
+   "gap": 0.846369,
+   "identity_mean": 0.082688,
+   "label": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "token": "REFERENCE_DISCORDANT"
+  }
+ },
+ "rival_matrix": [
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Two wild-type groups (C57BL/6J P35 minus BALB/c P21) differ by +0.386; rd1 minus BALB/c is -0.960. Genotype, strain and series are one column of the design. No wild-type FVB cone is in these series.",
+   "gene": "Gnat2",
+   "rival": "strain or batch",
+   "status": "ALIASED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "The balance of the two opsins differs between the groups (C6-INFLUENCE/1, I7). Whether this gene differs between cone subtypes is not measured here.",
+   "gene": "Gnat2",
+   "rival": "cone subtype mixture",
+   "status": "NOT_EXCLUDED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "The region of the sorted cells is not recorded; whole retinas were dissociated.",
+   "gene": "Gnat2",
+   "rival": "retinal region",
+   "status": "NOT_TESTABLE_HERE"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Rod transcripts are far more abundant in the wild-type libraries (rod score difference -3.839). Dilution by rod RNA lowers every cone gene in the wild-type libraries, so it can only raise rd1 minus wild type. This gene is lower in rd1.",
+   "gene": "Gnat2",
+   "rival": "rod carry-over in the sorted fraction",
+   "status": "EVIDENCE_AGAINST"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Smallest level of the gene in any of the 12 libraries: 2368.6 per million. The scale adds 1 per million before the logarithm.",
+   "gene": "Gnat2",
+   "rival": "depth",
+   "status": "EVIDENCE_AGAINST"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Relative to the mean of Arr3 and Rxrg the difference is -1.043 against -0.960. The two identity genes move in opposite directions in this contrast, so the reference itself is not stable.",
+   "gene": "Gnat2",
+   "rival": "compositional effect",
+   "status": "EVIDENCE_AGAINST"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "One age, no intervention: a change caused by degeneration cannot be told from a response to it, nor either of them from strain.",
+   "gene": "Gnat2",
+   "rival": "remodelling with disease",
+   "status": "ALIASED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Not needed to explain the data where strain alone suffices. In the second model (Rho-/- against C57BL/6J) the gene changes by -1.358, the same direction. No measurement links the level of this gene to a better response or to survival.",
+   "gene": "Gnat2",
+   "rival": "compensatory response",
+   "status": "NOT_EXCLUDED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Two wild-type groups (C57BL/6J P35 minus BALB/c P21) differ by +0.071; rd1 minus BALB/c is +0.096. Genotype, strain and series are one column of the design. No wild-type FVB cone is in these series.",
+   "gene": "Cnga3",
+   "rival": "strain or batch",
+   "status": "SUFFICIENT_ALONE"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "The balance of the two opsins differs between the groups (C6-INFLUENCE/1, I7). Whether this gene differs between cone subtypes is not measured here.",
+   "gene": "Cnga3",
+   "rival": "cone subtype mixture",
+   "status": "NOT_EXCLUDED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "The region of the sorted cells is not recorded; whole retinas were dissociated.",
+   "gene": "Cnga3",
+   "rival": "retinal region",
+   "status": "NOT_TESTABLE_HERE"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Rod transcripts are far more abundant in the wild-type libraries (rod score difference -3.839). Dilution by rod RNA lowers every cone gene in the wild-type libraries, so it can only raise rd1 minus wild type. The two identity genes, diluted alike, change by +0.083 on average; relative to them this gene changes by +0.013.",
+   "gene": "Cnga3",
+   "rival": "rod carry-over in the sorted fraction",
+   "status": "NOT_EXCLUDED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Smallest level of the gene in any of the 12 libraries: 239.6 per million. The scale adds 1 per million before the logarithm.",
+   "gene": "Cnga3",
+   "rival": "depth",
+   "status": "EVIDENCE_AGAINST"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Relative to the mean of Arr3 and Rxrg the difference is +0.013 against +0.096. The two identity genes move in opposite directions in this contrast, so the reference itself is not stable.",
+   "gene": "Cnga3",
+   "rival": "compositional effect",
+   "status": "NOT_EXCLUDED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "One age, no intervention: a change caused by degeneration cannot be told from a response to it, nor either of them from strain.",
+   "gene": "Cnga3",
+   "rival": "remodelling with disease",
+   "status": "ALIASED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Not needed to explain the data where strain alone suffices. In the second model (Rho-/- against C57BL/6J) the gene changes by -0.380, the opposite direction. No measurement links the level of this gene to a better response or to survival.",
+   "gene": "Cnga3",
+   "rival": "compensatory response",
+   "status": "NOT_EXCLUDED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Two wild-type groups (C57BL/6J P35 minus BALB/c P21) differ by +2.575; rd1 minus BALB/c is +3.172. Genotype, strain and series are one column of the design. No wild-type FVB cone is in these series.",
+   "gene": "Pde6c",
+   "rival": "strain or batch",
+   "status": "SUFFICIENT_ALONE"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "The balance of the two opsins differs between the groups (C6-INFLUENCE/1, I7). Whether this gene differs between cone subtypes is not measured here.",
+   "gene": "Pde6c",
+   "rival": "cone subtype mixture",
+   "status": "NOT_EXCLUDED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "The region of the sorted cells is not recorded; whole retinas were dissociated.",
+   "gene": "Pde6c",
+   "rival": "retinal region",
+   "status": "NOT_TESTABLE_HERE"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Rod transcripts are far more abundant in the wild-type libraries (rod score difference -3.839). Dilution by rod RNA lowers every cone gene in the wild-type libraries, so it can only raise rd1 minus wild type. The two identity genes, diluted alike, change by +0.083 on average; relative to them this gene changes by +3.089.",
+   "gene": "Pde6c",
+   "rival": "rod carry-over in the sorted fraction",
+   "status": "EVIDENCE_AGAINST"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Smallest level of the gene in any of the 12 libraries: 341.5 per million. The scale adds 1 per million before the logarithm.",
+   "gene": "Pde6c",
+   "rival": "depth",
+   "status": "EVIDENCE_AGAINST"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Relative to the mean of Arr3 and Rxrg the difference is +3.089 against +3.172. The two identity genes move in opposite directions in this contrast, so the reference itself is not stable.",
+   "gene": "Pde6c",
+   "rival": "compositional effect",
+   "status": "EVIDENCE_AGAINST"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "One age, no intervention: a change caused by degeneration cannot be told from a response to it, nor either of them from strain.",
+   "gene": "Pde6c",
+   "rival": "remodelling with disease",
+   "status": "ALIASED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Not needed to explain the data where strain alone suffices. In the second model (Rho-/- against C57BL/6J) the gene changes by -1.845, the opposite direction. No measurement links the level of this gene to a better response or to survival.",
+   "gene": "Pde6c",
+   "rival": "compensatory response",
+   "status": "NOT_EXCLUDED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Two wild-type groups (C57BL/6J P35 minus BALB/c P21) differ by +1.127; rd1 minus BALB/c is -0.061. Genotype, strain and series are one column of the design. No wild-type FVB cone is in these series.",
+   "gene": "Opn1mw",
+   "rival": "strain or batch",
+   "status": "ALIASED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "The gene is an opsin, the marker of a cone subtype: its level can be a share of cells.",
+   "gene": "Opn1mw",
+   "rival": "cone subtype mixture",
+   "status": "ALIASED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "The region of the sorted cells is not recorded; whole retinas were dissociated.",
+   "gene": "Opn1mw",
+   "rival": "retinal region",
+   "status": "NOT_TESTABLE_HERE"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Rod transcripts are far more abundant in the wild-type libraries (rod score difference -3.839). Dilution by rod RNA lowers every cone gene in the wild-type libraries, so it can only raise rd1 minus wild type. This gene is lower in rd1.",
+   "gene": "Opn1mw",
+   "rival": "rod carry-over in the sorted fraction",
+   "status": "EVIDENCE_AGAINST"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Smallest level of the gene in any of the 12 libraries: 2872.9 per million. The scale adds 1 per million before the logarithm.",
+   "gene": "Opn1mw",
+   "rival": "depth",
+   "status": "EVIDENCE_AGAINST"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Relative to the mean of Arr3 and Rxrg the difference is -0.144 against -0.061. The two identity genes move in opposite directions in this contrast, so the reference itself is not stable.",
+   "gene": "Opn1mw",
+   "rival": "compositional effect",
+   "status": "EVIDENCE_AGAINST"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "One age, no intervention: a change caused by degeneration cannot be told from a response to it, nor either of them from strain.",
+   "gene": "Opn1mw",
+   "rival": "remodelling with disease",
+   "status": "ALIASED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Not needed to explain the data where strain alone suffices. In the second model (Rho-/- against C57BL/6J) the gene changes by -0.928, the same direction. No measurement links the level of this gene to a better response or to survival.",
+   "gene": "Opn1mw",
+   "rival": "compensatory response",
+   "status": "NOT_EXCLUDED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Two wild-type groups (C57BL/6J P35 minus BALB/c P21) differ by -0.048; rd1 minus BALB/c is -2.418. Genotype, strain and series are one column of the design. No wild-type FVB cone is in these series.",
+   "gene": "Opn1sw",
+   "rival": "strain or batch",
+   "status": "ALIASED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "The gene is an opsin, the marker of a cone subtype: its level can be a share of cells.",
+   "gene": "Opn1sw",
+   "rival": "cone subtype mixture",
+   "status": "ALIASED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "The region of the sorted cells is not recorded; whole retinas were dissociated.",
+   "gene": "Opn1sw",
+   "rival": "retinal region",
+   "status": "NOT_TESTABLE_HERE"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Rod transcripts are far more abundant in the wild-type libraries (rod score difference -3.839). Dilution by rod RNA lowers every cone gene in the wild-type libraries, so it can only raise rd1 minus wild type. This gene is lower in rd1.",
+   "gene": "Opn1sw",
+   "rival": "rod carry-over in the sorted fraction",
+   "status": "EVIDENCE_AGAINST"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Smallest level of the gene in any of the 12 libraries: 5203.6 per million. The scale adds 1 per million before the logarithm.",
+   "gene": "Opn1sw",
+   "rival": "depth",
+   "status": "EVIDENCE_AGAINST"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Relative to the mean of Arr3 and Rxrg the difference is -2.501 against -2.418. The two identity genes move in opposite directions in this contrast, so the reference itself is not stable.",
+   "gene": "Opn1sw",
+   "rival": "compositional effect",
+   "status": "EVIDENCE_AGAINST"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "One age, no intervention: a change caused by degeneration cannot be told from a response to it, nor either of them from strain.",
+   "gene": "Opn1sw",
+   "rival": "remodelling with disease",
+   "status": "ALIASED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Not needed to explain the data where strain alone suffices. In the second model (Rho-/- against C57BL/6J) the gene changes by -3.083, the same direction. No measurement links the level of this gene to a better response or to survival.",
+   "gene": "Opn1sw",
+   "rival": "compensatory response",
+   "status": "NOT_EXCLUDED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Two wild-type groups (C57BL/6J P35 minus BALB/c P21) differ by +1.038; rd1 minus BALB/c is -1.049. Genotype, strain and series are one column of the design. No wild-type FVB cone is in these series.",
+   "gene": "Guca1b",
+   "rival": "strain or batch",
+   "status": "ALIASED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "The balance of the two opsins differs between the groups (C6-INFLUENCE/1, I7). Whether this gene differs between cone subtypes is not measured here.",
+   "gene": "Guca1b",
+   "rival": "cone subtype mixture",
+   "status": "NOT_EXCLUDED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "The region of the sorted cells is not recorded; whole retinas were dissociated.",
+   "gene": "Guca1b",
+   "rival": "retinal region",
+   "status": "NOT_TESTABLE_HERE"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Rod transcripts are far more abundant in the wild-type libraries (rod score difference -3.839). Dilution by rod RNA lowers every cone gene in the wild-type libraries, so it can only raise rd1 minus wild type. This gene is lower in rd1.",
+   "gene": "Guca1b",
+   "rival": "rod carry-over in the sorted fraction",
+   "status": "EVIDENCE_AGAINST"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Smallest level of the gene in any of the 12 libraries: 128.2 per million. The scale adds 1 per million before the logarithm.",
+   "gene": "Guca1b",
+   "rival": "depth",
+   "status": "EVIDENCE_AGAINST"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Relative to the mean of Arr3 and Rxrg the difference is -1.132 against -1.049. The two identity genes move in opposite directions in this contrast, so the reference itself is not stable.",
+   "gene": "Guca1b",
+   "rival": "compositional effect",
+   "status": "EVIDENCE_AGAINST"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "One age, no intervention: a change caused by degeneration cannot be told from a response to it, nor either of them from strain.",
+   "gene": "Guca1b",
+   "rival": "remodelling with disease",
+   "status": "ALIASED"
+  },
+  {
+   "contrast": "Sorted cones, rd1 (FVB) P21 minus BALB/c P21",
+   "evidence": "Not needed to explain the data where strain alone suffices. In the second model (Rho-/- against C57BL/6J) the gene changes by -2.124, the same direction. No measurement links the level of this gene to a better response or to survival.",
+   "gene": "Guca1b",
+   "rival": "compensatory response",
+   "status": "NOT_EXCLUDED"
+  }
+ ],
+ "status": "exploratory, post hoc, descriptive",
+ "verdict": "none",
+ "within_group_spearman_with_Pde6c": {
+  "BALBc_P21": {
+   "Cnga3": 0.542857,
+   "Gnat2": -0.828571,
+   "Guca1b": 0.2,
+   "Opn1mw": 1.0,
+   "Opn1sw": -0.885714
+  },
+  "rd1_P21": {
+   "Cnga3": -0.028571,
+   "Gnat2": 0.371429,
+   "Guca1b": -0.485714,
+   "Opn1mw": 0.771429,
+   "Opn1sw": -0.428571
+  }
+ },
+ "wording": "molecular pattern associated with the group; not a signature of function, of recovery, or a validated biomarker"
+}

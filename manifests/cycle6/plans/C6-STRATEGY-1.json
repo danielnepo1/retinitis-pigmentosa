@@ -1,0 +1,39 @@
+{
+ "id": "C6-STRATEGY/1",
+ "title": "Directed search, eligibility audit, contracts, strategic paths and priorities (front 6E; O08, O09)",
+ "written": "2027-01-01, before the audit of the screen, the correlation table, the two searches of GEO and the two rankings were computed",
+ "grade": "Planning and metadata. The correlation table is F2 exploratory, post hoc, on sorted-cone libraries already exposed. Rankings are judgments on stated criteria and add no evidence grade.",
+ "screen_audit": {
+  "inputs": ["manifests/cycle5/COHORT_ELIGIBILITY.csv", "manifests/cycle5/eligibility_summary.json", "manifests/cycle5/sra_design_scan.json"],
+  "questions": ["Do the counts of the summary follow from the table?", "At which step were the known cohorts lost: tissue filter, degeneration label, or assay declaration?", "Do the unlabelled known cohorts carry a design key that the scan did not read?", "What is the smallest missing item of each of the eight rows blocked by data?"],
+  "rule": "Frozen files are read and not changed. No cohort is opened. Zero eligible rows is an observation about this screen; it does not show that no data exist."
+ },
+ "g4_check": "Availability only, from the pinned series matrix of GSE183206 already in custody: supplementary files by series and by sample, processing lines, links to the read archive. No download, no reprocessing.",
+ "geo_search": {
+  "source": "NCBI E-utilities, database gds, esearch then esummary, 40 records at most",
+  "queries": ["cone[All Fields] AND (sorted[All Fields] OR FACS[All Fields] OR \"flow cytometry\"[All Fields]) AND (rd1[All Fields] OR rd10[All Fields] OR \"retinitis pigmentosa\"[All Fields]) AND \"Mus musculus\"[Organism] AND gse[Entry Type]",
+              "(cone[All Fields] OR cones[All Fields]) AND (electroretinogra*[All Fields] OR \"light response\"[All Fields]) AND (\"single cell\"[All Fields] OR \"RNA-seq\"[All Fields]) AND (rd10[All Fields] OR rd1[All Fields] OR P23H[All Fields]) AND \"Mus musculus\"[Organism] AND gse[Entry Type]"],
+  "custody": "An accession is computed from the identifier before any summary is asked. A reserved accession is listed as reserved and its summary is not requested. Only titles, sample counts and dates are stored. No data file is opened."
+ },
+ "hrca": "Metadata of the human atlas (PMID 41578023) from the open-access text of the article only: what it states about cells, donors, version, licence and access. No file of the atlas is downloaded and no individual human record is read. The counts of what Cycle 6 examined are reported apart.",
+ "coexpression": {
+  "data": "The sorted-cone libraries of C5-SORTED/1, one library of sorted cones per retina; groups as recorded.",
+  "genes": ["Gnat2", "Cnga3", "Pde6c", "Opn1mw", "Opn1sw", "Guca1b", "Arr3", "Rxrg"],
+  "statistic": "Spearman correlation across retinas within a group, on the recorded level of each gene. Two-sided p by all permutations of one side. Holm over the 28 pairs within a group.",
+  "edge": "A pair is an edge of a group when its Holm p is at most 1/20.",
+  "stated_before": "With six retinas the smallest p is 2/720 and the smallest Holm p is 28 x 2/720 = 7/90, above 1/20. If no group has more retinas, no edge can exist and the network is reported as unavailable. A correlation across retinas is not coexpression within a cell, an inverse one is not compensation, and a set of correlations is not a causal network."
+ },
+ "hypothesis_ranking": {
+  "criteria": ["measure_matches_mechanism", "units_linked", "confounders_separated", "independence", "direction_consistent", "precision", "contrary_tests_survived", "transportable"],
+  "levels": "0 none, 1 weak, 2 moderate, 3 strong. Each level is a judgment written with its basis. F1 results enter no level.",
+  "rule": "Within one context (model and stage) hypothesis a ranks above b only if every level of a is at least that of b and one is higher. Otherwise the two are tied or incomparable. No rank is given across contexts. A cell without any source is INSUFFICIENT_DATA, which is different from evidence against. Each biological origin counts once.",
+  "no_probability": "A position is not a probability that a hypothesis is true."
+ },
+ "measurement_ranking": {
+  "criteria": {"pairs_separated": "number of hypothesis pairs of C6-MODELS/1 that the measurement separates, with optional effects excluded (F1 count)", "access": "3 open now, 2 public but not deposited in usable form, 1 needs a request, 0 needs a new experiment", "independence": "3 new animals and laboratory, 2 new animals, 1 same animals, 0 same cells", "relative_cost": "3 computation only, 2 reuse of existing material, 1 a new cohort, 0 a new paired experiment"},
+  "rule": "Dominance first: a ranks above b only if it is at least as good on every criterion and better on one. The non-dominated set is the frontier. Three sets of weights are then shown (equal; access and cost doubled; separation doubled) to see whether the order changes. No budget, probability of success, power or money is stated.",
+  "queues": ["IMMEDIATE_COMPUTATION", "FUTURE_COLLABORATION"]
+ },
+ "paths": "Ten sheets with the fields of the mandate, and for each whether it was executed in this cycle or stays a proposal. Levels for ordering are the same kind of judgment as above.",
+ "clinical_n": 0
+}

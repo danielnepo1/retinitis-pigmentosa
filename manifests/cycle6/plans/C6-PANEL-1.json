@@ -1,0 +1,46 @@
+{
+ "id": "C6-PANEL/1",
+ "title": "Two sources of the difference between the main and the identity-only reading of C5-ARTIFACT/1, taken one at a time",
+ "written": "2027-01-01, before reading B was computed",
+ "grade": "F2 exploratory, post hoc. An extension on exposed data, not an independent pre-registration.",
+ "question": "The identity-only reading of C5-ARTIFACT/1 changes the reference genes and the outcome genes at once. How much of the change of the adjusted contrast comes from each step, on the path reference first and panel second?",
+ "motivation": "Main reading 4/0/3 against identity-only 1/0/6 (ARTIFACT / SURVIVES / INDETERMINATE). The two readings differ in two things.",
+ "prior_exposure": "Readings A and C are recorded in manifests/cycle5/artifact/result.json and were recomputed in C6-AUDIT/1. The point value of reading B follows by arithmetic from stored values (outcome index of A minus reference index of C). What is new in B is its exact p and its reading by the registered rule. No table is opened that was not already read.",
+ "population": "The seven contrasts of the five open series of C5-ARTIFACT/1. The held series GSE281959 is not read.",
+ "unit": "The sample column of each series, as the series reports it (animal or pool). Not cells.",
+ "exclusions": "None beyond the registered ones. A gene below the registered floor or absent from a table is left out of its set and named.",
+ "readings": {
+  "A": {"reference": ["Arr3", "Rxrg", "Gnat2", "Pde6h"], "outcome": "the registered cone outcome genes"},
+  "B": {"reference": ["Arr3", "Rxrg"], "outcome": "the registered cone outcome genes, unchanged"},
+  "C": {"reference": ["Arr3", "Rxrg"], "outcome": "the registered cone outcome genes plus Gnat2 and Pde6h"}
+ },
+ "not_computed": "The other path (widen the outcome first, under the four reference genes) would put Gnat2 and Pde6h in the numerator and in the denominator. It is not a valid reading and is not computed. The decomposition is therefore path-dependent and is stated as such.",
+ "scale": "As registered: counts per million of the kept rows for count-like tables, the linear value for arrays; index = log2 of the mean over genes of sample over control mean. GSE3249 is read as the record read it (linear); the log2 reading is reported as a sensitivity.",
+ "common_support": "A contrast enters the decomposition only if A, B and C can all be computed on the same samples with the registered minimum of two usable genes per set. Otherwise its status is BLOCKED_INPUT_INCOMPLETE and the missing gene is named.",
+ "statistics": {
+  "adjusted_contrast": "Delta_R = mean over cases minus mean over controls of (outcome index minus reference index), for R in A, B, C.",
+  "reference_step": "Delta_B - Delta_A. Equal to the fall of the four-gene reference index minus the fall of the two-gene one.",
+  "panel_step": "Delta_C - Delta_B. Equal to the change of the outcome index when Gnat2 and Pde6h join it.",
+  "sum_check": "reference_step + panel_step must equal Delta_C - Delta_A within 1e-12. A failure stops the analysis.",
+  "per_sample": "The two steps for each sample, the control means used as denominators, the genes actually used in each set, the signs."
+ },
+ "test": "Exact permutation over all assignments of the samples, absolute-value rule as registered in C5-ARTIFACT/1, with every index computed again for each assignment (the corrected procedure of C6-REFIT/1). The recorded procedure is given beside it.",
+ "family_and_multiplicity": "One family: the two steps in each of the seven contrasts, 14 tests. Holm within the family. Raw and adjusted p are both shown.",
+ "power_stated_beforehand": "Five of the seven contrasts are three against three, where the smallest p is 1/10 (1/20 under the refit). No Holm-adjusted p of this family can be below 1/20. The analysis is therefore descriptive: sizes and signs are the result; no step is called significant and no step is called absent.",
+ "interval": "For each step, the set of shifts not rejected at 1/20 by the exact test with the doubling rule on the per-sample values, where the design can reach 1/20 (four against four). Elsewhere: not attainable.",
+ "reading_tokens": {
+  "REFERENCE_DOMINANT": "abs(reference_step) >= 2 * abs(panel_step)",
+  "PANEL_DOMINANT": "abs(panel_step) >= 2 * abs(reference_step)",
+  "BOTH": "neither of the two",
+  "OPPOSED": "added when the two steps have opposite signs",
+  "BLOCKED_INPUT_INCOMPLETE": "a reading cannot be computed on the common support"
+ },
+ "verdict": "None. The verdicts of C5-ARTIFACT/1 stay as recorded. The reading of B by the registered rule is reported as a reading of this exploratory plan.",
+ "stop": "Sum check failure; a table whose digest is not the pinned one.",
+ "limits": [
+  "An arithmetic decomposition along one path. It is not a causal mediation analysis.",
+  "Bulk tissue: a change of an index can be a change of cell numbers.",
+  "Three of the four original reference genes take part in the cone light response."
+ ],
+ "clinical_n": 0
+}

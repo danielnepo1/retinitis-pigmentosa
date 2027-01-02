@@ -1,0 +1,41 @@
+{
+ "id": "C6-ATLAS/1",
+ "title": "Atlas of functional states and reversibility (front 6C; O03, O05)",
+ "written": "2027-01-01, after the claim table of C5-MEASURES/3 was read for its columns, stage formats and linkage notes, and before any event, relation, edge, window or matrix of this plan was computed",
+ "grade": "Descriptive. Author statements keep the status they have in C5-MEASURES/3 (read, not reanalysed). Project rows are F2 and keep their recorded verdicts. The atlas adds no evidence grade.",
+ "inputs": ["manifests/cycle5/measures/CONE_MEASURES.csv (87 rows, frozen, read only)", "manifests/cycle5/measures/measures.json (sources, licences)",
+            "manifests/cycle6/results/C6-SIGNALS-1.json and C6-AUDIT-1.summary.json (project recalculations, kept apart from author statements)",
+            "manifests/discovery/observatory/sources.json (overlap of sources)", "manifests/cycle6/products/O10/records.json (titles confirmed in PubMed)"],
+ "missing_values": {"ZERO": "a measured zero", "MEASURED": "the line gives a result", "QUALITATIVE": "observed and reported without a number",
+                    "NOT_MEASURED": "the source says it has none, or the text has none", "UNKNOWN": "not stated on the line or not extracted",
+                    "NOT_APPLICABLE": "a design or method line"},
+ "state_axes": ["identity", "cell body integrity", "outer segment", "stress", "relative expression", "absolute abundance", "protein activity", "metabolism",
+                "native cone current", "post-synaptic response", "behaviour", "device support", "final fate"],
+ "state_rule": "Axes can coexist; no linear sequence is imposed. A line about a layer or the whole retina is kept as 'tissue, not cone-specific' and fills no cone axis. The loss of a label is not classed as death.",
+ "relations": {
+  "types": ["SAME_UNIT", "SAME_ANIMAL_OTHER_REGION", "PAIRED_EYES", "SAME_COHORT", "OVERLAP_POSSIBLE", "CROSS_STUDY", "INDEPENDENT_VERIFIED", "UNKNOWN"],
+  "rule": ["the same deposited libraries on both sides: SAME_UNIT, whoever computed the number",
+           "the same source and a linkage note that says different animals: SAME_COHORT, not paired",
+           "the same source, the same stage and the same group reference: SAME_COHORT; whether the same eyes were used stays unstated",
+           "the same source otherwise: UNKNOWN, because the text does not say whether the same animals were used",
+           "different sources: CROSS_STUDY",
+           "INDEPENDENT_VERIFIED only with a recorded proof that animals, laboratory and data are separate; studies are never joined by genotype, age or shared authors"],
+  "critical_examples": ["the density of PNA-labelled cones in rd10 at P21 and the RNA of the rd10 P21 single-cell series are a bridge between studies",
+                        "the label of segments does not necessarily count cell bodies", "the tomography of other animals does not pair with the four libraries",
+                        "a second analysis of the same series in another article does not multiply the sample"]
+ },
+ "reversibility_scale": {"R0": "no temporal or functional datum sufficient", "R1": "structure and function dissociated in a cross-section: a cone structure line and a cone function line from the same source and stage",
+                         "R2": "functional change followed in the same regional unit or animal, cellular attribution uncertain", "R3": "native recovery documented in the same tracked viable cell, with identity, initial condition, comparator, error and time",
+                         "R_UNKNOWN": "information insufficient or incompatible, for instance no stage or a title only", "note": "A description of the temporal link. It is not F1 to F4 and not a clinical probability."},
+ "events": {
+  "vocabulary": ["ROD_LOSS", "SUBSTRATE_CHANGE", "OXIDATIVE_STRESS", "INFLAMMATION", "MOLECULAR_EXPRESSION_CHANGE", "CONE_CURRENT_REDUCTION", "SEGMENT_CHANGE", "CIRCUIT_RESPONSE_DECREASE", "CELL_LOSS"],
+  "added": ["PHOTORECEPTOR_LAYER_THINNING (rods and cones together)", "CONE_ULTRASTRUCTURE_DAMAGE", "CAPTURED_CONE_SHARE_CHANGE (organoids)"],
+  "interval": "For each event and source: the last age reported without the change and the first age reported with it. No earlier age sampled: LEFT_CENSORED. Never seen up to the last age: RIGHT_CENSORED. No line at all: NOT_MEASURED.",
+  "edge": "A BEFORE B only if the first age with A is at most the last age without B, both known and on the same clock in the same model. Otherwise ORDER_INDETERMINATE. No order is imposed in advance.",
+  "levels": ["SAME_CONE", "SAME_RETINA", "SAME_ANIMAL", "BETWEEN_AGE_GROUPS", "BETWEEN_STUDIES"],
+  "limits": "First detection is not biological onset. Different ages in different animals are cross-sections. Postnatal days of rd1 and rd10 are not aligned, organoid days are another clock, and no animal age is converted to human time. A coincident peak shows no colocalisation, precedence or cause."
+ },
+ "recovery": "A recovery needs an earlier worsening and a later improvement in the stated unit. Without the earlier measure the line is described as residual function, observed gain or preservation. Without suitable data the window is WINDOW_NOT_ESTIMABLE and the missing link is named. A limit of observation, a candidate window and a biological threshold of irreversibility are kept apart.",
+ "stated_before": "The claim table was read for structure. Its stage and linkage columns suggest that every age group is a different set of animals and that no line follows one animal or one cone. If so, SAME_CONE, SAME_RETINA and SAME_ANIMAL precedence, R2, R3 and every recovery window are expected to be empty, and that emptiness is the result to report.",
+ "clinical_n": 0
+}

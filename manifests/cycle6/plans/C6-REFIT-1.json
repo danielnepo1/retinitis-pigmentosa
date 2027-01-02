@@ -1,0 +1,31 @@
+{
+ "id": "C6-REFIT/1",
+ "grade": "F2, exploratory correction of an exact test (part A); F1 (part B)",
+ "written": "2027-01-01 (UTC), before either part was run",
+ "status": "Versioned correction of C5-ARTIFACT/1 and of the selection-bound test of C5-STRESS/1, under a new identifier. The frozen plans, results and modules of Cycle 5 are not edited.",
+ "raised_by": "Review of pull request 24 by copilot-pull-request-reviewer, 2027-01-01, comments 5114912073 (retina_cycle5/artifact.py:308) and 5114912099 (retina_cycle5/states.py:131).",
+ "defect": "Both procedures fit something on the observed control group and then permute the fitted values. Under another assignment the control group is different, so the fitted values would be different too. The recorded p is therefore the p of a statistic with the reference frozen at the observed labels, and not the exact permutation p of the procedure as written.",
+ "part_A": {
+  "target": "C5-ARTIFACT/1: the seven contrasts, the indices P, C and A, and the identity-only sensitivity.",
+  "what_depends_on_the_labels": ["the control mean of each gene, which divides every value of that gene", "the state of each gene (used, below_floor, not_numeric), which is decided on the control mean", "hence the weight of each gene inside the arithmetic mean of an index"],
+  "readings": {
+   "R0_recorded": "Indices computed once with the observed controls, then permuted. Reproduced for comparison.",
+   "R1_refit": "For every assignment of the columns to case and control, the whole procedure is run again: control means, gene states, ratios, indices and the difference of means. The p is the share of assignments whose difference is at least as far from zero as the observed one (the absolute-value rule of the record). An assignment in which an index cannot be computed (fewer than two usable genes, or a zero mean) is counted as at least as extreme.",
+   "R2_pooled_reference": "Each gene is divided by its mean over all columns of the contrast, which no relabelling changes; a gene is used when that mean is above the floor of the plan. Permuting the resulting indices is then exact. The observed difference can differ slightly from the recorded one."
+  },
+  "decision": "The verdict rule of C5-ARTIFACT/1 is applied unchanged to each reading, with the registered threshold max(1/20, smallest p of the design). A contrast CHANGES when its verdict token under R1 differs from the recorded one; R2 is reported beside it. The recorded verdicts stay as recorded; a change is reported as a correction under this identifier.",
+  "also_reported": "The same comparison with the threshold fixed at 1/20 (post hoc sensitivity)."
+ },
+ "part_B": {
+  "target": "retina_cycle5.states.cohort_test as used by the stress battery on the development seeds 11 and 12 (F1). The sealed seed is not run.",
+  "what_depends_on_the_labels": ["the leave-one-wild-type-out references, which are fitted on the animals labelled wild type", "hence the bound of every animal"],
+  "reading": "For every assignment of the animals to the two arms, the references and the bounds are fitted again and the difference of mean bound is recomputed. p_upper is the share of assignments with a difference at least as large as the observed one. The verdict rule of the module is applied unchanged.",
+  "decision": "For each scenario and replicate of the two development seeds: the recorded verdict of the selection-bound method, the verdict with the refitted p, and whether it changes. Scores of the battery are recomputed with the refitted verdicts and compared with the recorded ones.",
+  "budget": "If the whole grid does not finish within the compute budget of the session, the part is reported PARTIAL with the scenarios done, in the recorded order, never a chosen subset."
+ },
+ "tolerance": "As in C6-AUDIT/1.",
+ "limits": [
+  "A refitted exact test is exact for exchangeability of the units. It does not repair a confounded design.",
+  "Part B concerns simulated cohorts only."
+ ]
+}

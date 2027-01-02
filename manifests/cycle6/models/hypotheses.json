@@ -1,0 +1,119 @@
+{
+ "id": "C6-MODELS/1 hypotheses",
+ "written": "2027-01-01",
+ "grade": "A map of hypotheses. It adds no evidence grade. Each source keeps the grade and the reading extent stated beside it.",
+ "rule": "Hypotheses may hold together. No share of the cause is given to any of them: nothing in the open data identifies one.",
+ "reading": {"CLAIM": "a statement of the authors extracted in C5-MEASURES/3, cited by its identifier", "TITLE": "only the title of the confirmed PubMed record was read", "FULL_TEXT_TERMS": "the open-access text was searched for terms and the sentences around them were read", "RECORD": "a result on record in this repository"},
+ "edges": [
+  {"from": "loss of rods", "to": "less support of cone glucose use", "hypothesis": "C6-MET", "status": "assumed"},
+  {"from": "less support of cone glucose use", "to": "lower energy state of cones", "hypothesis": "C6-MET", "status": "assumed"},
+  {"from": "lower energy state of cones", "to": "lower native current", "hypothesis": "C6-MET", "status": "assumed"},
+  {"from": "lower cascade amount or activity", "to": "lower native current", "hypothesis": "C6-PHOTO", "status": "assumed"},
+  {"from": "loss of the outer segment", "to": "lower native current", "hypothesis": "C6-STRUCT", "status": "assumed"},
+  {"from": "change of transmission after the cone", "to": "lower neural output", "hypothesis": "C6-CIRCUIT", "status": "assumed"},
+  {"from": "loss of rods", "to": "oxidative and inflammatory injury", "hypothesis": "C6-REDOX", "status": "assumed"},
+  {"from": "oxidative and inflammatory injury", "to": "loss of cones", "hypothesis": "C6-REDOX", "status": "assumed"},
+  {"from": "selection, capture and normalisation", "to": "apparent change of cone RNA", "hypothesis": "C6-MEASURE", "status": "shown possible on synthetic tables (F1); reference dependence observed in the open bulk data (F2 exploratory)"}
+ ],
+ "hypotheses": {
+  "C6-MET": {
+   "statement": "After rods are lost, cones receive or use less glucose and lactate, and their function and survival fall for lack of energy.",
+   "support": [
+    {"source": "PMID 25957687", "reading": "TITLE", "says": "rod-derived cone viability factor promotes cone survival by stimulating aerobic glycolysis"},
+    {"source": "PMID 33847261", "reading": "TITLE", "says": "a gene delivered to cones prolongs cone survival and vision in mouse models"},
+    {"source": "PMID 39932789", "reading": "TITLE", "says": "a change in rods modulates glycolysis of the pigment epithelium and improves a preclinical model"},
+    {"source": "PMID 41769936", "reading": "TITLE", "says": "combined expression of the two products of the viability factor gene is studied as a treatment"},
+    {"source": "TOM-07", "reading": "CLAIM", "says": "Pkm transcript lower in the cone cluster of P23H mice at 7 weeks"}],
+   "contrary_or_limits": ["RNA of an enzyme is not flux.", "Total NXNL1 RNA does not separate the two isoforms.", "No result of this repository bears on uptake, carbon incorporation or energy state."],
+   "unobserved": ["glucose uptake", "carbon incorporation", "lactate", "energy state", "the two isoforms of the viability factor", "association of BSG1 and GLUT1", "transport by the pigment epithelium"],
+   "indispensable_measurement": "A flux measure in the outer retina or in cones, with cone counts in the same animals.",
+   "would_weaken": "Normal uptake and incorporation per cone at a stage where the cone light response has already fallen.",
+   "inconclusive": "A lower concentration without flux, or a lower transcript of a glycolytic enzyme.",
+   "validity_by_model": "The four papers concern mouse or preclinical models, by their titles. Nothing is stated here about people.",
+   "coexists_with": ["C6-REDOX", "C6-STRUCT", "C6-PHOTO"],
+   "conditional_decision": "If counts and a flux measure from the same animals become available, test the prediction on them; until then the hypothesis is kept and not ranked."
+  },
+  "C6-PHOTO": {
+   "statement": "In cones that are still alive, the amount or the activity of the phototransduction cascade falls, and the light response with it.",
+   "support": [
+    {"source": "KAR-06", "reading": "CLAIM", "says": "phototransduction transcripts, Gnat2 among them, lower in rd10 cone cells at P21"},
+    {"source": "TOM-06", "reading": "CLAIM", "says": "phototransduction and segment genes lower in the cone cluster of P23H mice at 7 weeks"},
+    {"source": "D03-E4", "reading": "RECORD", "says": "the contrast of Gnat2 against Cnga3 and Pde6c is below zero in 8 of 8 selections of the same 4 mice (F2)"},
+    {"source": "C6-SIGNALS/1", "reading": "RECORD", "says": "Gnat2 lower in 8 of 10 open contexts (F2 exploratory)"}],
+   "contrary_or_limits": [
+    "D01 is REFUTED for the comparison it tested.",
+    "Pde6c moves in opposite directions across contexts (C6-SIGNALS/1).",
+    "In sorted cones genotype and strain change together (C6-INFLUENCE/1).",
+    "PMID 36977418 (FULL_TEXT_TERMS): degenerating cones keep working cyclic-nucleotide-gated channels and still respond to light. A lower RNA does not establish a lost response.",
+    "Most of the change between bulk readings comes from the reference (C6-PANEL/1)."],
+   "unobserved": ["absolute GNAT2 protein", "transducin activity", "the native light response of the same cones"],
+   "indispensable_measurement": "A cone light response or transducin activity, and Gnat2 RNA, from the same unit.",
+   "would_weaken": "A normal activity or response where the RNA is lower.",
+   "inconclusive": "A lower relative RNA in cells that were selected with genes of the same cascade.",
+   "validity_by_model": "RNA in rd10 and P23H mice. No human data. The Observatory entry H2, that early function and late survival may have different limits, is kept as two outcomes (see the frame of O07).",
+   "coexists_with": ["C6-MET", "C6-STRUCT", "C6-MEASURE"],
+   "conditional_decision": "If a cohort gives cone identity by a measure that is not an outcome gene, repeat the contrast there; if it also gives a light response, test the link. Without either, no functional claim is made."
+  },
+  "C6-STRUCT": {
+   "statement": "The cell body stays alive while the outer segment and its renewal are lost; sensitivity falls with structure, not with cell number.",
+   "support": [
+    {"source": "TOM-05", "reading": "CLAIM", "says": "cone inner and outer segments shorter in P23H mice at 4 and 7 weeks"},
+    {"source": "KAR-09", "reading": "CLAIM", "says": "cones without outer segments in rd10 at P59, not given as a number"},
+    {"source": "MUR-07", "reading": "CLAIM", "says": "cone inner segment wider in rd10 at P21 and more at P42"},
+    {"source": "MUR-10", "reading": "CLAIM", "says": "swollen cytoplasm and disrupted structure of cones in rd10 at P42"}],
+   "contrary_or_limits": ["PMID 36977418 (FULL_TEXT_TERMS): cones that lost outer segment discs and pedicles still gave light responses. Loss of structure is not loss of response.", "The number of discs is not their rate of renewal; traffic of rhodopsin is not signalling (P1 and P2 of this repository are cited by name only and were not re-read)."],
+   "unobserved": ["rate of disc renewal", "cone density by region", "tomography and sensitivity in the same eye"],
+   "indispensable_measurement": "Structure and light response of the same cones or the same region.",
+   "would_weaken": "A preserved response at a matched loss of the outer segment, in more than one model.",
+   "inconclusive": "A thinner layer that holds rods and cones together.",
+   "validity_by_model": "rd10 and P23H mice. Layer thickness in ROS-08 mixes rods and cones.",
+   "coexists_with": ["C6-MET", "C6-PHOTO", "C6-REDOX"],
+   "conditional_decision": "If structure and response are reported for the same region, place the model in the frame of O07; otherwise the cell stays NOT_EVALUABLE."
+  },
+  "C6-CIRCUIT": {
+   "statement": "Cones respond, and what changes is transmission, noise or the reading of their signal by the inner retina and beyond.",
+   "support": [
+    {"source": "ROS-06", "reading": "CLAIM", "says": "the full-field flash response of the whole rd10 retina is abolished at later ages; it is not a response isolated from cones (ROS-16)"}],
+   "contrary_or_limits": ["PMID 36977418 (TITLE and FULL_TEXT_TERMS): cones and cone pathways remain functional in advanced degeneration in the model studied.", "PMID 42842903 (TITLE): vision restored through an assisted route is a different outcome from native cone function (H10 against H09 of this repository, cited by name only)."],
+   "unobserved": ["synaptic transmission", "ganglion cell responses to cone-driven light", "perception", "dependence on assistance"],
+   "indispensable_measurement": "Cone current and the output of the circuit, in the same preparation.",
+   "would_weaken": "An output that follows the cone current in proportion at every stage.",
+   "inconclusive": "A whole-retina response without a cone-isolating protocol.",
+   "validity_by_model": "One mouse time course for the whole-retina response. Nothing extracted for people.",
+   "coexists_with": ["C6-PHOTO", "C6-STRUCT"],
+   "conditional_decision": "If recordings of cones and of ganglion cells from the same retinas are found, compare them; a whole-retina response alone decides nothing here."
+  },
+  "C6-MEASURE": {
+   "statement": "Part or all of the apparent change of cone RNA comes from which cells are recovered and called cones, from ambient RNA and doublets, from the fall of identity markers, and from the reference used to normalise.",
+   "support": [
+    {"source": "C6-PANEL/1", "reading": "RECORD", "says": "the reference step is the larger one in 6 of 7 bulk contrasts (F2 exploratory)"},
+    {"source": "C6-SIGNALS/1", "reading": "RECORD", "says": "the two identity genes disagree in 7 of 9 contexts (F2 exploratory)"},
+    {"source": "C5-WITHIN/1", "reading": "RECORD", "says": "the within-cone reading was INFEASIBLE"},
+    {"source": "C6-INFLUENCE/1", "reading": "RECORD", "says": "the sign of the sorted-cone panel depends on the genes kept (F2 exploratory)"},
+    {"source": "C6-MODELS/1", "reading": "RECORD", "says": "two synthetic scenarios with opposite truths give the same tables (F1)"}],
+   "contrary_or_limits": ["The contrast of D03-E4 keeps its sign across eight selections, but these are the same four mice.", "It is a rival explanation of the measurements. It says nothing about the disease."],
+   "unobserved": ["recovery of each cell class", "counts that do not depend on capture", "libraries before aggregation"],
+   "indispensable_measurement": "Cone identity by a measure that is not an outcome gene, and counts that do not depend on capture.",
+   "would_weaken": "The same difference in cones identified without any gene of the cascade, with equal recovery in the two groups.",
+   "inconclusive": "Agreement between two analyses of the same cells.",
+   "validity_by_model": "Every RNA result of this repository.",
+   "coexists_with": ["C6-MET", "C6-PHOTO", "C6-STRUCT", "C6-CIRCUIT", "C6-REDOX"],
+   "conditional_decision": "If libraries before aggregation and the mapping of barcodes become available (contract of G4), rerun the selections per library; if not, every RNA reading stays exploratory."
+  },
+  "C6-REDOX": {
+   "statement": "After rods are lost, relative excess or lack of oxygen, oxidative stress and the response of glia and microglia injure cones.",
+   "support": [
+    {"source": "PMID 27551484", "reading": "TITLE", "says": "necrotic enlargement of cone cells and release of a damage signal in a model of retinitis pigmentosa"},
+    {"source": "MUR-10", "reading": "CLAIM", "says": "swollen cytoplasm and disrupted structure of cones in rd10 at P42"}],
+   "contrary_or_limits": ["A damage marker can follow any of the other mechanisms.", "The Observatory entries H02, H03, H06, H07 and H08 are the ones this hypothesis gathers, by the mandate; they were not re-read in this block.", "No result of this repository measures oxygen, oxidative damage or microglia."],
+   "unobserved": ["oxygen tension", "oxidative damage in cones", "state of microglia and glia", "clearance"],
+   "indispensable_measurement": "A direct damage marker and an energy measure in the same animals at more than one time: the order would separate lack of energy from injury.",
+   "would_weaken": "Cone loss at the usual rate with the damage marker absent.",
+   "inconclusive": "A damage marker at one late age.",
+   "validity_by_model": "One mouse model, by a title and two extracted claims.",
+   "coexists_with": ["C6-MET", "C6-STRUCT"],
+   "conditional_decision": "If a time course with a damage marker and an energy measure in the same animals is found, read the order; a single age decides nothing."
+  }
+ },
+ "clinical_n": 0
+}

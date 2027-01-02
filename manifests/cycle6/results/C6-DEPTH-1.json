@@ -1,0 +1,13 @@
+{
+ "changed": [],
+ "flag_changes_without_outcome_genes": 0,
+ "grade": "F1",
+ "id": "C6-DEPTH/1",
+ "reading": "The flag compares the median depth of called cones between the arms. The recorded one counts the outcome genes in the depth; this one leaves them out, so a fall of the outcome genes cannot raise the flag.",
+ "recomputed_flag_equals_recorded": 480,
+ "rows": 480,
+ "seeds": [
+  11,
+  12
+ ]
+}

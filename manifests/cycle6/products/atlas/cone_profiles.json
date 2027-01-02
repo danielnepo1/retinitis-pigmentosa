@@ -1,0 +1,285 @@
+{
+ "clinical_n": 0,
+ "id": "C6-ATLAS/1 profiles",
+ "profiles": {
+  "P23H, week 7": {
+   "experiments": 1,
+   "lines": [
+    {
+     "field": "cell body integrity",
+     "line": "TOM-09",
+     "note": "",
+     "origin": "AUTHOR_STATEMENT",
+     "source": "Exp Mol Med. 2021 Nov 19;53(11):1748\u201358. doi: 10.1038/s12276-021-00693-w",
+     "value": "count of cone somas: none in the text: not reported"
+    },
+    {
+     "field": "outer segment",
+     "line": "TOM-05",
+     "note": "",
+     "origin": "AUTHOR_STATEMENT",
+     "source": "Exp Mol Med. 2021 Nov 19;53(11):1748\u201358. doi: 10.1038/s12276-021-00693-w",
+     "value": "length of cone inner and outer segments: lower"
+    },
+    {
+     "field": "GNAT2",
+     "line": "TOM-06",
+     "note": "the line names gene groups of the cascade, not Gnat2 by name",
+     "origin": "AUTHOR_STATEMENT",
+     "source": "Exp Mol Med. 2021 Nov 19;53(11):1748\u201358. doi: 10.1038/s12276-021-00693-w",
+     "value": "genes of phototransduction, inner and outer segment, cilium and photoreceptor development: lower"
+    },
+    {
+     "field": "metabolism",
+     "line": "TOM-07",
+     "note": "a transcript of one enzyme, not a flux",
+     "origin": "AUTHOR_STATEMENT",
+     "source": "Exp Mol Med. 2021 Nov 19;53(11):1748\u201358. doi: 10.1038/s12276-021-00693-w",
+     "value": "Pkm transcript: lower"
+    },
+    {
+     "field": "function",
+     "line": "TOM-08",
+     "note": "",
+     "origin": "AUTHOR_STATEMENT",
+     "source": "Exp Mol Med. 2021 Nov 19;53(11):1748\u201358. doi: 10.1038/s12276-021-00693-w",
+     "value": "electroretinogram: none in the text: not reported"
+    },
+    {
+     "field": "recovery",
+     "line": "none",
+     "note": "",
+     "origin": "none",
+     "source": "none",
+     "value": "NOT_MEASURED in the atlas for this model and stage"
+    }
+   ],
+   "lines_from_different_experiments": false,
+   "missing": [
+    "recovery"
+   ],
+   "model": "P23H",
+   "stage": "PW7",
+   "warning": "One source. Whether its lines come from the same animals is not stated."
+  },
+  "rd1 sorted cones, day 21": {
+   "experiments": 1,
+   "lines": [
+    {
+     "field": "cell body integrity",
+     "line": "none",
+     "note": "",
+     "origin": "none",
+     "source": "none",
+     "value": "NOT_MEASURED in the atlas for this model and stage"
+    },
+    {
+     "field": "outer segment",
+     "line": "none",
+     "note": "",
+     "origin": "none",
+     "source": "none",
+     "value": "NOT_MEASURED in the atlas for this model and stage"
+    },
+    {
+     "field": "GNAT2",
+     "line": "C6-P01",
+     "note": "",
+     "origin": "PROJECT_RECALCULATION",
+     "source": "C5-SORTED/1, recomputed by C6-AUDIT/1 and C6-INFLUENCE/1",
+     "value": "Gnat2 RNA in 1,000 sorted cones per retina: lower (-0.960 log2)"
+    },
+    {
+     "field": "metabolism",
+     "line": "none",
+     "note": "",
+     "origin": "none",
+     "source": "none",
+     "value": "NOT_MEASURED in the atlas for this model and stage"
+    },
+    {
+     "field": "function",
+     "line": "none",
+     "note": "",
+     "origin": "none",
+     "source": "none",
+     "value": "NOT_MEASURED in the atlas for this model and stage"
+    },
+    {
+     "field": "recovery",
+     "line": "none",
+     "note": "",
+     "origin": "none",
+     "source": "none",
+     "value": "NOT_MEASURED in the atlas for this model and stage"
+    }
+   ],
+   "lines_from_different_experiments": false,
+   "missing": [
+    "cell body integrity",
+    "outer segment",
+    "metabolism",
+    "function",
+    "recovery"
+   ],
+   "model": "rd1",
+   "stage": "P21",
+   "warning": "One source. Whether its lines come from the same animals is not stated."
+  },
+  "rd10, day 21": {
+   "experiments": 3,
+   "lines": [
+    {
+     "field": "cell body integrity",
+     "line": "MUR-05",
+     "note": "a label of segments, not a count of cell bodies",
+     "origin": "AUTHOR_STATEMENT",
+     "source": "Cell Death Discov. 2015 Nov 30;1:15058\u2013. doi: 10.1038/cddiscovery.2015.58",
+     "value": "density of PNA-positive cone cells: comparable to wild type"
+    },
+    {
+     "field": "outer segment",
+     "line": "MUR-07",
+     "note": "",
+     "origin": "AUTHOR_STATEMENT",
+     "source": "Cell Death Discov. 2015 Nov 30;1:15058\u2013. doi: 10.1038/cddiscovery.2015.58",
+     "value": "width of the cone inner segment: increased at P21; further enlarged by P42; P<0.01"
+    },
+    {
+     "field": "GNAT2",
+     "line": "KAR-06",
+     "note": "",
+     "origin": "AUTHOR_STATEMENT",
+     "source": "BMC Biol. 2022 Apr 12;20:86. doi: 10.1186/s12915-022-01280-9",
+     "value": "phototransduction transcripts Gnat2, Opn1sw, Opn1mw, Guca1b, Pde6g and Pdc: lower"
+    },
+    {
+     "field": "GNAT2",
+     "line": "C6-P02",
+     "note": "",
+     "origin": "PROJECT_RECALCULATION",
+     "source": "D03-E4, recomputed by C6-AUDIT/1",
+     "value": "contrast of Gnat2 in computational cone calls: below zero in 8 of 8 selections of the same 4 mice"
+    },
+    {
+     "field": "metabolism",
+     "line": "none",
+     "note": "",
+     "origin": "none",
+     "source": "none",
+     "value": "NOT_MEASURED in the atlas for this model and stage"
+    },
+    {
+     "field": "function",
+     "line": "ROS-06",
+     "note": "whole retina, not isolated from cones",
+     "origin": "AUTHOR_STATEMENT",
+     "source": "J Ophthalmol. 2014 Jan 19;2014:874751. doi: 10.1155/2014/874751",
+     "value": "a- and b-wave amplitude of the full-field flash ERG: rises up to 3 weeks; abolished in older rd10 mice"
+    },
+    {
+     "field": "function",
+     "line": "ROS-16",
+     "note": "",
+     "origin": "AUTHOR_STATEMENT",
+     "source": "J Ophthalmol. 2014 Jan 19;2014:874751. doi: 10.1155/2014/874751",
+     "value": "response isolated from cones: none in the text: not reported"
+    },
+    {
+     "field": "recovery",
+     "line": "none",
+     "note": "",
+     "origin": "none",
+     "source": "none",
+     "value": "NOT_MEASURED in the atlas for this model and stage"
+    }
+   ],
+   "lines_from_different_experiments": true,
+   "missing": [
+    "metabolism",
+    "recovery"
+   ],
+   "model": "rd10",
+   "stage": "P21",
+   "warning": "A composite sheet. Its lines come from different experiments and animals. It is not the observed trajectory of one cell."
+  },
+  "rd10, day 42": {
+   "experiments": 2,
+   "lines": [
+    {
+     "field": "cell body integrity",
+     "line": "MUR-06",
+     "note": "",
+     "origin": "AUTHOR_STATEMENT",
+     "source": "Cell Death Discov. 2015 Nov 30;1:15058\u2013. doi: 10.1038/cddiscovery.2015.58",
+     "value": "density of PNA-positive cone cells: significantly decreased, P<0.05"
+    },
+    {
+     "field": "outer segment",
+     "line": "MUR-07",
+     "note": "",
+     "origin": "AUTHOR_STATEMENT",
+     "source": "Cell Death Discov. 2015 Nov 30;1:15058\u2013. doi: 10.1038/cddiscovery.2015.58",
+     "value": "width of the cone inner segment: increased at P21; further enlarged by P42; P<0.01"
+    },
+    {
+     "field": "outer segment",
+     "line": "MUR-10",
+     "note": "",
+     "origin": "AUTHOR_STATEMENT",
+     "source": "Cell Death Discov. 2015 Nov 30;1:15058\u2013. doi: 10.1038/cddiscovery.2015.58",
+     "value": "ultrastructure of cone cells: swollen cytoplasm and disrupted mitochondrial cristae"
+    },
+    {
+     "field": "GNAT2",
+     "line": "none",
+     "note": "",
+     "origin": "none",
+     "source": "none",
+     "value": "NOT_MEASURED in the atlas for this model and stage"
+    },
+    {
+     "field": "metabolism",
+     "line": "none",
+     "note": "",
+     "origin": "none",
+     "source": "none",
+     "value": "NOT_MEASURED in the atlas for this model and stage"
+    },
+    {
+     "field": "function",
+     "line": "ROS-06",
+     "note": "whole retina, not isolated from cones",
+     "origin": "AUTHOR_STATEMENT",
+     "source": "J Ophthalmol. 2014 Jan 19;2014:874751. doi: 10.1155/2014/874751",
+     "value": "a- and b-wave amplitude of the full-field flash ERG: rises up to 3 weeks; abolished in older rd10 mice"
+    },
+    {
+     "field": "function",
+     "line": "ROS-16",
+     "note": "",
+     "origin": "AUTHOR_STATEMENT",
+     "source": "J Ophthalmol. 2014 Jan 19;2014:874751. doi: 10.1155/2014/874751",
+     "value": "response isolated from cones: none in the text: not reported"
+    },
+    {
+     "field": "recovery",
+     "line": "none",
+     "note": "",
+     "origin": "none",
+     "source": "none",
+     "value": "NOT_MEASURED in the atlas for this model and stage"
+    }
+   ],
+   "lines_from_different_experiments": true,
+   "missing": [
+    "GNAT2",
+    "metabolism",
+    "recovery"
+   ],
+   "model": "rd10",
+   "stage": "P42",
+   "warning": "A composite sheet. Its lines come from different experiments and animals. It is not the observed trajectory of one cell."
+  }
+ }
+}

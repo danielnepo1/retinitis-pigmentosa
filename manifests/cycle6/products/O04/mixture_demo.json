@@ -1,0 +1,106 @@
+{
+ "clinical_n": 0,
+ "explanations_of_a_mean_of_36": [
+  {
+   "counts": [
+    20,
+    80
+   ],
+   "levels": [
+    100,
+    20
+   ],
+   "name": "composition only",
+   "recovered": [
+    1,
+    1
+   ]
+  },
+  {
+   "counts": [
+    80,
+    20
+   ],
+   "levels": [
+    40,
+    20
+   ],
+   "name": "levels only",
+   "recovered": [
+    1,
+    1
+   ]
+  },
+  {
+   "counts": [
+    20,
+    80
+   ],
+   "levels": [
+    20,
+    40
+   ],
+   "name": "composition and levels",
+   "recovered": [
+    1,
+    1
+   ]
+  },
+  {
+   "counts": [
+    80,
+    20
+   ],
+   "levels": [
+    100,
+    20
+   ],
+   "name": "capture only",
+   "note": "the tissue did not change; A cells were recovered sixteen times less often; observed shares 1/5 and 4/5",
+   "recovered": [
+    "1/16",
+    1
+   ]
+  }
+ ],
+ "grade": "F1",
+ "id": "C6-MODELS/1 O04",
+ "means": {
+  "difference": "-48",
+  "fixed_composition": "36",
+  "relative_fall": "4/7",
+  "relative_fall_per_cent": 57.14,
+  "sample_1": "84",
+  "sample_2": "36"
+ },
+ "observation": [
+  {
+   "observed": "the mean only",
+   "separates": "nothing",
+   "why": "all four explanations give 36; any shares and levels with the same weighted sum fit"
+  },
+  {
+   "observed": "the mean and the shares of the captured cells",
+   "separates": "levels only (shares 80/20) from the other three (shares 20/80)",
+   "why": "with the shares known, one equation still holds two unknown levels: 0.2 a + 0.8 b = 36 is met by (100, 20) and by (20, 40); and captured shares do not tell a change of the tissue from a change of capture"
+  },
+  {
+   "observed": "the mean and the profile of each subtype",
+   "separates": "composition only, levels only, and composition and levels",
+   "why": "the levels are read directly; capture only still gives the same table as composition only, and is told apart only by counts that do not depend on capture"
+  }
+ ],
+ "steps": [
+  "sample 1: (80 x 100 + 20 x 20) / 100 = 84",
+  "sample 2: (20 x 100 + 80 x 20) / 100 = 36",
+  "difference: 36 - 84 = -48",
+  "relative fall: 48 / 84 = 4/7 = 57.14 per cent, with the level of each subtype unchanged",
+  "fixed composition: (80 x 40 + 20 x 20) / 100 = 36, the same mean with the level of A changed"
+ ],
+ "still_open": "With subtype profiles, a change of the tissue and a change of capture remain the same table.",
+ "subtypes": {
+  "A": 100,
+  "B": 20
+ },
+ "units": "arbitrary units; two synthetic samples, not one cell that becomes another and not a natural history"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "C6-REVIEW/1",
+ "title": "Corrections that answer the review comments of pull request 24",
+ "written": "2027-01-01, before the depth check (C6-DEPTH/1) was run and after the refit of C5-ARTIFACT/1 was read",
+ "grade": "F1 for the synthetic parts (C6-DEPTH/1, C6-SEAL/1); F2 exploratory post hoc for the parts on exposed public tables; code corrections carry no grade",
+ "question": "Does any merged verdict change when each defect named by the reviewer is corrected?",
+ "motivation": "Eleven inline comments of copilot-pull-request-reviewer on pull request 24, read after the merge. The owner asked for each one to be handled as a versioned correction that leaves the frozen records as they are.",
+ "prior_exposure": "Every result touched here was already read. Nothing in this plan is an independent pre-registration.",
+ "rule": "No frozen module, plan or result is edited. A defect is corrected in a function of retina_cycle6 under an identifier of its own. Where a defect can be shown, a test calls the old function and shows it.",
+ "parts": {
+  "C6-REFIT/1": "Comments 5114912073 and 5114912099. Planned separately in C6-REFIT-1.json.",
+  "C6-SEAL/1": "Comment 5114912089. An addendum pins battery.py and the digest of its rule tables. It does not re-seal the development runs. The sealed seed is not run.",
+  "C6-REPLAY/1": "Comments 5114912112 and 5114912178. A guarded replay writes to a temporary folder, compares bytes with the frozen files and refuses on a difference. What a plain replay would have changed is recorded.",
+  "C6-DEPTH/1": {
+   "comment": 5114912153,
+   "population": "The 160 development cohorts of seeds 11 and 12 of C5-STRESS/1, generated again by the recorded generator (F1). The sealed seed is not run.",
+   "unit": "One reading: one cohort under one identification rule.",
+   "statistic": "The flag DEPTH_ASYMMETRY as the recorded module computes it, with the depth of a called cone taken once with the outcome genes (the recorded way) and once without them.",
+   "check": "The flag computed the recorded way must equal the flag stored in the development results for every reading. If it does not, the check is reported as NOT_REPRODUCED and no conclusion is drawn.",
+   "decision": "Report the number of readings whose flag changes. A flag is a diagnostic and enters no verdict of the battery, so no verdict can change through it. If any flag changes, list the readings.",
+   "multiplicity": "None: a count is reported, no test is made.",
+   "limit": "Synthetic cohorts only. The size of the effect in real data depends on how much of a cone's depth the outcome genes carry."
+  },
+  "selection_loss": "Comment 5114912121. Corrected function in retina_cycle6.review. Test: the old function raises on levels [4, 1], shares [1, 0], target 2; both agree whenever every share is above zero.",
+  "eligibility_models": "Comment 5114912143. The models column written again in a fixed order in a new table. The class of no row is recomputed.",
+  "zero_total_library": "Comment 5114912167. Handled in retina_cycle6.sorted_audit.describe. Test: the old function raises on a total of zero.",
+  "pairing": "Comment 5114912198. Clarified by the both-groups pairing of C6-INFLUENCE/1 (planned there before it was run).",
+  "claim_restriction": "Comment 5114912210. A restricted wording is recorded in docs/cycle6/REVIEW_PR24.md. The frozen docstring stays."
+ },
+ "dispositions": ["FIXED_UNDER_NEW_IDENTIFIER", "CLARIFIED", "DISPUTED_WITH_EVIDENCE", "FIXED_IN_PLACE"],
+ "stop": "If a correction changes a merged verdict, the old verdict stays in its record, the change is reported to the owner with the smallest example, and the contested value is not used as correct in later modules.",
+ "clinical_n": 0
+}

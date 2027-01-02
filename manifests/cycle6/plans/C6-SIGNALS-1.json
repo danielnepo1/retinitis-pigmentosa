@@ -1,0 +1,56 @@
+{
+ "id": "C6-SIGNALS/1",
+ "title": "Candidate molecular patterns (O01) and discordant genes (O02) in the open data",
+ "written": "2027-01-01, after C6-INFLUENCE/1 was read and before the tables of O01 and O02 were computed",
+ "grade": "F2 exploratory, post hoc, descriptive. The synthetic example is F1 and is kept in a separate file.",
+ "question": "O01: is there a pattern of cone genes whose direction repeats across the open contrasts, and what would be needed to call it a sign of reduced function in living cones? O02: why do genes of one cascade move in opposite directions, and what speaks for and against a compensatory response?",
+ "prior_exposure": "All contrasts used were read before: C5-SORTED/1 and C6-INFLUENCE/1 (sorted cones), C5-ARTIFACT/1 (bulk), D03-E4 (single-cell, stored aggregates). The per-gene values of Guca1b in the bulk tables are read here for the first time, from tables already opened.",
+ "target_defined_before_modelling": {
+  "outcome_outside_rna": "Reduced native light response of cones whose viability is documented.",
+  "what_counts": "A response measured on cones (single-cone recording, cone-isolating ERG component, calcium or voltage imaging of identified cones) together with a count of living cones in the same unit (histology, reporter, adaptive optics), so that response per living cone can be formed.",
+  "pairing_unit": "The finest unit at which expression, viability and response were all measured. An ERG of the animal is not assigned to each cell. Genotype is not a synonym of dysfunction.",
+  "status_in_the_open_data": "No open contrast used here has a functional measurement paired with expression at any unit. The functional level is therefore not run: every entry stays at the descriptive level."
+ },
+ "levels": {
+  "descriptive": "Direction and size of each candidate in each contrast. The wording is 'molecular pattern associated with the group'.",
+  "functional": "Only with documented pairing of expression, viability and response. Not available: status BLOCKED_NO_PAIRED_FUNCTION."
+ },
+ "candidates": {
+  "single_genes": ["Gnat2", "Cnga3", "Pde6c", "Opn1mw", "Opn1sw", "Guca1b"],
+  "registered_panel": "The six-gene mean of C5-SORTED/1, on its own scale.",
+  "observatory_contrast": "S = G - (C + P)/2 of D03, on its own scale.",
+  "extension": "None. No independent sample supports a wider panel."
+ },
+ "contexts": [
+  "Sorted cones, rd1 P21 minus BALB/c P21, 6 against 6 retinas (strain-confounded)",
+  "Sorted cones, Rho-/- P90 minus C57BL/6J P35, 4 against 3 retinas (age-confounded)",
+  "Bulk retina, the seven contrasts of C5-ARTIFACT/1, raw and relative to the two identity genes",
+  "Single-cell rd10 P21 of D03, four mice, stored aggregates of the shared cone calls"
+ ],
+ "reference_genes": {
+  "check": "Arr3 and Rxrg are tested before they are used as a reference: their own change in each context, and the gap between them.",
+  "token": "REFERENCE_DISCORDANT when the two changes have opposite signs or differ by more than log2(1.5), the ratio the recorded depth flag uses. Fixed here, before the table."
+ },
+ "rules": {
+  "no_circularity": "A gene of the outcome does not select the cells and does not define the reference. Where it did in a source (the owner markers Gnat2 and Pde6h in the bulk main reading), the row says so.",
+  "direction_stability": "For each candidate: the number of contexts where it is lower, higher, or not computable. A context counts once whatever its number of cell selections. No pooling of p values and no meta-analysis: the contexts differ in model, age, tissue and scale.",
+  "out_of_sample": "Error outside the sample with and without the panel needs at least two independent studies with one common outcome. There is one study per model and no outcome outside RNA. Status NOT_ESTIMABLE. GSE183206 with four animals is not used to train anything.",
+  "multiplicity": "No new test is made. Exact p values already computed under C6-INFLUENCE/1 are quoted with their Holm adjustment."
+ },
+ "o02": {
+  "start": "The discordance between Pde6c and Gnat2.",
+  "rivals": ["strain or batch", "cone subtype mixture", "retinal region", "rod carry-over in the sorted fraction", "depth", "compositional effect", "remodelling with disease", "compensatory response"],
+  "status_tokens": {
+   "SUFFICIENT_ALONE": "the data show that this factor alone produces a change of that sign and at least half that size",
+   "ALIASED": "changes together with genotype in this design and cannot be separated",
+   "NOT_EXCLUDED": "possible, no observation here speaks for or against",
+   "EVIDENCE_AGAINST": "an observation here is contrary to it",
+   "NOT_TESTABLE_HERE": "the needed variable was not recorded"
+  },
+  "within_group": "Spearman correlation across the six retinas inside each group, reported as descriptive (n = 6). A correlation across the two groups pooled is not reported as evidence: it can come entirely from the difference between the group means.",
+  "wording": "A raised level allows the sentence 'a rise was observed'. Compensation is called plausible only with concordant evidence, and a protective role only with a published comparison able to test it, limited to its model. The rise of Pde6c is not described as proven compensation."
+ },
+ "synthetic_example": "F1, separate file: leave-one-study-out error with and without a panel, on simulated studies where the panel carries information and where it does not. It shows the method and says nothing about biology.",
+ "verdict": "None.",
+ "clinical_n": 0
+}

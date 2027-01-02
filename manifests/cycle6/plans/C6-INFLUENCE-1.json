@@ -1,0 +1,74 @@
+{
+ "id": "C6-INFLUENCE/1",
+ "grade": "F2, exploratory and post hoc",
+ "label": "strain-confounded F2, as the result it examines",
+ "written": "2027-01-01 (UTC), before any number of this plan was computed",
+ "status": "Plan of an exploratory extension of C5-SORTED/1. It is not a pre-registration: the data were exposed by C5-SORTED/1 and its result is published in this repository.",
+ "question": "On what does the LOWER reading of C5-SORTED/1 rest? Does it depend on the opsins, on Pde6c, on single retinas, on the two identity genes, and is a difference of this size also seen between two wild-type groups of the same experiment?",
+ "motivation": "The recorded primary difference is a mean of six genes that move in opposite directions. A mean that is stable when a retina is left out can still change sign when a gene is left out.",
+ "prior_exposure": {
+  "known_when_this_plan_was_written": [
+   "The verdict LOWER on both scales, the primary difference near -0.203 (p = 1/231) and the co-primary difference near -0.286 (p = 1/462).",
+   "The per-gene differences of the six outcome genes between rd1 and BALB/c, quoted in the owner's mandate: near -0.960 (Gnat2), +0.096 (Cnga3), +3.172 (Pde6c), -0.061 (Opn1mw), -2.418 (Opn1sw), -1.049 (Guca1b).",
+   "That the primary difference without Opn1sw is near +0.240."
+  ],
+  "not_read_by_the_author_when_this_plan_was_written": [
+   "The values of the seven retinas of the descriptive contrast (four Rho-/- at P90, three C57BL/6J at P35). They are printed in the frozen result of C5-SORTED/1, so this statement rests on the session record only."
+  ]
+ },
+ "population": "The 19 per-sample count files pinned in manifests/cycle5/sorted/plan.json: 6 rd1 (FVB) P21, 6 BALB/c P21, 4 Rho-/- P90, 3 C57BL/6J P35. All are control eyes (reporter alone).",
+ "unit": "The retina. Animal linkage is not reported. One thousand sorted cones per sample are one unit, not one thousand.",
+ "exclusions": "The three rules of C5-SORTED/1, unchanged. A library with a total of zero is LIBRARY_BELOW_MINIMUM and its levels are not estimable.",
+ "scale": "level = log2(count x 1,000,000 / total + 1), as in C5-SORTED/1. The co-primary scale subtracts the mean level of Arr3 and Rxrg of the same retina.",
+ "parts": {
+  "I1_contribution": "For each outcome gene g, d_g is the difference of mean level, rd1 minus BALB/c. The primary difference is the mean of the six d_g, so gene g contributes d_g / 6. Reported with its share of the sum of |d_g|.",
+  "I2_gene_subsets": "The primary and co-primary differences for every non-empty subset of the six outcome genes (63 subsets): the count of subsets with a difference below zero, by subset size. Leave-one-gene-out (6) and leave-two-genes-out (15) are the subsets of size 5 and 4.",
+  "I3_declared_panels": {
+   "family": "Five panels on two scales, ten exact tests. p is the doubling rule over the 924 assignments; Holm within the ten. Descriptive: none of these is a verdict.",
+   "panels": {
+    "all_six": ["Gnat2", "Cnga3", "Pde6c", "Opn1mw", "Opn1sw", "Guca1b"],
+    "without_opsins": ["Gnat2", "Cnga3", "Pde6c", "Guca1b"],
+    "without_Opn1sw": ["Gnat2", "Cnga3", "Pde6c", "Opn1mw", "Guca1b"],
+    "without_Pde6c": ["Gnat2", "Cnga3", "Opn1mw", "Opn1sw", "Guca1b"],
+    "cascade_core": ["Gnat2", "Cnga3", "Pde6c"]
+   }
+  },
+  "I4_retina_removal": "The primary and co-primary differences without one retina (12), without two retinas (66 pairs) and without one retina of each group (36): the range and the number of removals that change the sign. Compared with I2: sign changes under retina removal against sign changes under gene removal.",
+  "I5_per_gene": "For each of the twelve genes: the difference of mean level, its exact p and the Holm-adjusted p within the twelve. The recorded table had no correction.",
+  "I6_ranks": "The exact permutation test of the difference of mean ranks (ranks over the 12 retinas, mid-ranks for ties) on both scales, as a check that one extreme retina does not carry the result.",
+  "I7_opsin_mix": "For each retina, the level of Opn1sw minus the level of Opn1mw. Its difference between the groups and its exact p. Within each group, the rank correlation (Spearman, n = 6, descriptive, no p) between that balance and the primary score.",
+  "I8_identity_genes": "Arr3 and Rxrg separately: the difference of each between the groups, and the co-primary difference recomputed with Arr3 alone and with Rxrg alone as the reference.",
+  "I9_rod_carry_over": "The rod score by group; within BALB/c, the rank correlation (n = 6, descriptive) of the rod score with the level of each outcome gene. Guca1b is expected to follow rod RNA if it is carried over.",
+  "I10_wild_type_yardstick": {
+   "what": "The same scores and the same twelve genes compared between the two wild-type groups of GSE168503: C57BL/6J at P35 (3 retinas) minus BALB/c at P21 (6 retinas). These groups differ in strain and in age and share the genotype, the reporter, the laboratory and the series.",
+   "design": "3 against 6: 84 assignments, smallest two-sided p 1/42.",
+   "reading_fixed_here": [
+    "For each gene and each score, the absolute wild-type difference |Y| is printed beside the absolute rd1 minus BALB/c difference |D|.",
+    "A gene is called WITHIN_WILD_TYPE_RANGE when |Y| >= |D| / 2 and Y has the sign of D: a difference of that direction and of at least half that size exists between two wild-type groups.",
+    "A gene is called BEYOND_WILD_TYPE_RANGE when |Y| < |D| / 2 or the signs differ.",
+    "The same for the primary and the co-primary score."
+   ],
+   "what_it_can_show": "Whether a strain or age difference between wild-type cones, on this platform and in this laboratory, is large enough to produce a difference like the one read between rd1 and BALB/c.",
+   "what_it_cannot_show": "It is not a test of the FVB background: no wild-type FVB cone is in these series. BALB/c against C57BL/6J is not BALB/c against FVB, and P35 is not P21. WITHIN_WILD_TYPE_RANGE does not show that the rd1 difference is a strain effect; BEYOND_WILD_TYPE_RANGE does not show that it is not."
+  },
+  "I11_design_rank": "The design matrix of the twelve retinas of the verdict contrast with columns intercept, genotype (rd1), strain (FVB), series (GSE161622) and day of the experiment where reported: its rank and the aliased columns. No batch adjustment is made and no wild-type FVB value is imputed.",
+  "I12_second_model": "The descriptive contrast Rho-/- P90 against C57BL/6J P35, gene by gene, kept apart: age and genotype differ together. It enters no verdict and no pooled estimate."
+ },
+ "multiplicity": "Families are named in each part. Raw p are printed beside Holm-adjusted p. Nothing is selected by p.",
+ "decision_rules": {
+  "verdict": "This plan gives no verdict and changes none. C5-SORTED/1 stays LOWER on both scales with its qualifier strain-confounded F2.",
+  "summary_tokens": {
+   "OPSIN_DEPENDENT": "The primary difference is at or above zero without Opn1sw or without both opsins.",
+   "STABLE_TO_RETINAS": "No removal of one retina and no removal of two retinas changes the sign on a scale.",
+   "FRAGILE_TO_GENES": "At least one leave-one-gene-out reading changes the sign on a scale.",
+   "MIXED_DIRECTIONS": "At least one outcome gene differs upward and one downward by more than 0.5 log2."
+  }
+ },
+ "stop": "A file that does not match its pin stops the plan.",
+ "limits": [
+  "All twelve retinas of the verdict contrast come from one laboratory and one experiment, and strain, genotype and series are the same partition of them.",
+  "A lower mean level of a panel is not a uniform fall of the cascade, and a transcript level is not a protein level or a light response.",
+  "Sorted cones of rd1 are surviving, reporter-positive cones. Selection by the sort is not measured here.",
+  "A rank correlation over six retinas is a description. It supports no claim."
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "cause": "The audit's own definition of the smallest attainable p. For unequal groups it used 1 / C(n, k), the smallest p of an absolute-value rule. The registered test uses the doubling rule, whose smallest p is 2 / C(n, k) for any group sizes. The record was right and the audit code was corrected (retina_cycle6.exact.smallest_two_sided). No recorded value was involved in the fix.",
+   "mismatches": 39,
+   "run": 1
+  },
+  {
+   "cause": "For a design that cannot reach 1/20 the audit returned no point estimate. The record stores the median of the crossings there too. The audit code was corrected to do the same.",
+   "mismatches": 2,
+   "run": 2
+  },
+  {
+   "mismatches": "see tally",
+   "run": 3
+  }
+ ],
+ "grade": "F2 (of the record checked)",
+ "id": "C6-AUDIT/1",
+ "knew_the_results": true,
+ "label": "strain-confounded F2",
+ "level": "A",
+ "name": "internal computational check, not an independent review",
+ "plan_sha256": "88c2c111a41b1856d362eb7addca858f3f212b5f1b9039cebca0eb77acd3add4",
+ "rows": [],
+ "rows_compared": 1081,
+ "tally": {
+  "INDETERMINATE_BY_ROUNDING": 0,
+  "MATCH": 1081,
+  "MATCH_WITHIN_ROUNDING": 0,
+  "MISMATCH": 0,
+  "NOT_RECOMPUTED": 0
+ },
+ "target": "C5-SORTED/1"
+}

@@ -1,0 +1,1975 @@
+{
+ "I10_wild_type_yardstick": {
+  "not_shown": "No wild-type FVB cone is in these series. This is not a test of the FVB background.",
+  "rows": [
+   {
+    "C57BL6J_P35_minus_BALBc_P21": 0.3862,
+    "assignments": 84,
+    "measure": "Gnat2",
+    "p": {
+     "exact": "2/21",
+     "value": 0.095238
+    },
+    "rd1_minus_BALBc": -0.960166,
+    "reading": "BEYOND_WILD_TYPE_RANGE",
+    "smallest_p": {
+     "exact": "1/42",
+     "value": 0.02381
+    }
+   },
+   {
+    "C57BL6J_P35_minus_BALBc_P21": 0.071263,
+    "assignments": 84,
+    "measure": "Cnga3",
+    "p": {
+     "exact": "13/21",
+     "value": 0.619048
+    },
+    "rd1_minus_BALBc": 0.09603,
+    "reading": "WITHIN_WILD_TYPE_RANGE",
+    "smallest_p": {
+     "exact": "1/42",
+     "value": 0.02381
+    }
+   },
+   {
+    "C57BL6J_P35_minus_BALBc_P21": 2.57486,
+    "assignments": 84,
+    "measure": "Pde6c",
+    "p": {
+     "exact": "1/42",
+     "value": 0.02381
+    },
+    "rd1_minus_BALBc": 3.171557,
+    "reading": "WITHIN_WILD_TYPE_RANGE",
+    "smallest_p": {
+     "exact": "1/42",
+     "value": 0.02381
+    }
+   },
+   {
+    "C57BL6J_P35_minus_BALBc_P21": 1.127457,
+    "assignments": 84,
+    "measure": "Opn1mw",
+    "p": {
+     "exact": "1/42",
+     "value": 0.02381
+    },
+    "rd1_minus_BALBc": -0.061014,
+    "reading": "BEYOND_WILD_TYPE_RANGE",
+    "smallest_p": {
+     "exact": "1/42",
+     "value": 0.02381
+    }
+   },
+   {
+    "C57BL6J_P35_minus_BALBc_P21": -0.047882,
+    "assignments": 84,
+    "measure": "Opn1sw",
+    "p": {
+     "exact": "37/42",
+     "value": 0.880952
+    },
+    "rd1_minus_BALBc": -2.41818,
+    "reading": "BEYOND_WILD_TYPE_RANGE",
+    "smallest_p": {
+     "exact": "1/42",
+     "value": 0.02381
+    }
+   },
+   {
+    "C57BL6J_P35_minus_BALBc_P21": 1.038311,
+    "assignments": 84,
+    "measure": "Guca1b",
+    "p": {
+     "exact": "1/42",
+     "value": 0.02381
+    },
+    "rd1_minus_BALBc": -1.048849,
+    "reading": "BEYOND_WILD_TYPE_RANGE",
+    "smallest_p": {
+     "exact": "1/42",
+     "value": 0.02381
+    }
+   },
+   {
+    "C57BL6J_P35_minus_BALBc_P21": 0.911163,
+    "assignments": 84,
+    "measure": "Arr3",
+    "p": {
+     "exact": "1/42",
+     "value": 0.02381
+    },
+    "rd1_minus_BALBc": 0.505873,
+    "reading": "WITHIN_WILD_TYPE_RANGE",
+    "smallest_p": {
+     "exact": "1/42",
+     "value": 0.02381
+    }
+   },
+   {
+    "C57BL6J_P35_minus_BALBc_P21": 0.379078,
+    "assignments": 84,
+    "measure": "Rxrg",
+    "p": {
+     "exact": "1/6",
+     "value": 0.166667
+    },
+    "rd1_minus_BALBc": -0.340496,
+    "reading": "BEYOND_WILD_TYPE_RANGE",
+    "smallest_p": {
+     "exact": "1/42",
+     "value": 0.02381
+    }
+   },
+   {
+    "C57BL6J_P35_minus_BALBc_P21": 1.016631,
+    "assignments": 84,
+    "measure": "Rho",
+    "p": {
+     "exact": "23/42",
+     "value": 0.547619
+    },
+    "rd1_minus_BALBc": -2.777018,
+    "reading": "BEYOND_WILD_TYPE_RANGE",
+    "smallest_p": {
+     "exact": "1/42",
+     "value": 0.02381
+    }
+   },
+   {
+    "C57BL6J_P35_minus_BALBc_P21": 0.838999,
+    "assignments": 84,
+    "measure": "Gnat1",
+    "p": {
+     "exact": "23/42",
+     "value": 0.547619
+    },
+    "rd1_minus_BALBc": -5.218009,
+    "reading": "BEYOND_WILD_TYPE_RANGE",
+    "smallest_p": {
+     "exact": "1/42",
+     "value": 0.02381
+    }
+   },
+   {
+    "C57BL6J_P35_minus_BALBc_P21": 0.773572,
+    "assignments": 84,
+    "measure": "Pde6b",
+    "p": {
+     "exact": "9/14",
+     "value": 0.642857
+    },
+    "rd1_minus_BALBc": -3.866304,
+    "reading": "BEYOND_WILD_TYPE_RANGE",
+    "smallest_p": {
+     "exact": "1/42",
+     "value": 0.02381
+    }
+   },
+   {
+    "C57BL6J_P35_minus_BALBc_P21": 0.74918,
+    "assignments": 84,
+    "measure": "Nrl",
+    "p": {
+     "exact": "23/42",
+     "value": 0.547619
+    },
+    "rd1_minus_BALBc": -3.494533,
+    "reading": "BEYOND_WILD_TYPE_RANGE",
+    "smallest_p": {
+     "exact": "1/42",
+     "value": 0.02381
+    }
+   },
+   {
+    "C57BL6J_P35_minus_BALBc_P21": 0.858368,
+    "assignments": 84,
+    "measure": "primary",
+    "p": {
+     "exact": "1/42",
+     "value": 0.02381
+    },
+    "rd1_minus_BALBc": -0.203437,
+    "reading": "BEYOND_WILD_TYPE_RANGE",
+    "smallest_p": {
+     "exact": "1/42",
+     "value": 0.02381
+    }
+   },
+   {
+    "C57BL6J_P35_minus_BALBc_P21": 0.213248,
+    "assignments": 84,
+    "measure": "co_primary",
+    "p": {
+     "exact": "1/21",
+     "value": 0.047619
+    },
+    "rd1_minus_BALBc": -0.286126,
+    "reading": "BEYOND_WILD_TYPE_RANGE",
+    "smallest_p": {
+     "exact": "1/42",
+     "value": 0.02381
+    }
+   },
+   {
+    "C57BL6J_P35_minus_BALBc_P21": 0.645121,
+    "assignments": 84,
+    "measure": "identity",
+    "p": {
+     "exact": "1/42",
+     "value": 0.02381
+    },
+    "rd1_minus_BALBc": 0.082688,
+    "reading": "WITHIN_WILD_TYPE_RANGE",
+    "smallest_p": {
+     "exact": "1/42",
+     "value": 0.02381
+    }
+   },
+   {
+    "C57BL6J_P35_minus_BALBc_P21": 0.844596,
+    "assignments": 84,
+    "measure": "rod",
+    "p": {
+     "exact": "4/7",
+     "value": 0.571429
+    },
+    "rd1_minus_BALBc": -3.838966,
+    "reading": "BEYOND_WILD_TYPE_RANGE",
+    "smallest_p": {
+     "exact": "1/42",
+     "value": 0.02381
+    }
+   }
+  ],
+  "what": "C57BL/6J P35 (3 retinas) minus BALB/c P21 (6 retinas): two wild-type groups of one series that differ in strain and age"
+ },
+ "I11_design_rank": {
+  "aliased": "genotype, strain and series are the same column",
+  "columns": [
+   "intercept",
+   "genotype rd1",
+   "strain FVB",
+   "series GSE161622"
+  ],
+  "estimable": "one difference between the two groups, which is genotype, strain and series together",
+  "rank": 2,
+  "rows": 12
+ },
+ "I12_second_model": {
+  "rows": [
+   {
+    "assignments": 35,
+    "difference": -1.357951,
+    "gene": "Gnat2",
+    "means": {
+     "case": 11.250125,
+     "control": 12.608076
+    },
+    "n": {
+     "case": 4,
+     "control": 3
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "2/35",
+     "value": 0.057143
+    },
+    "p_lower": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "p_upper": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "smallest_p": {
+     "exact": "2/35",
+     "value": 0.057143
+    }
+   },
+   {
+    "assignments": 35,
+    "difference": -0.380499,
+    "gene": "Cnga3",
+    "means": {
+     "case": 7.760445,
+     "control": 8.140943
+    },
+    "n": {
+     "case": 4,
+     "control": 3
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "4/35",
+     "value": 0.114286
+    },
+    "p_lower": {
+     "exact": "2/35",
+     "value": 0.057143
+    },
+    "p_upper": {
+     "exact": "34/35",
+     "value": 0.971429
+    },
+    "smallest_p": {
+     "exact": "2/35",
+     "value": 0.057143
+    }
+   },
+   {
+    "assignments": 35,
+    "difference": -1.844504,
+    "gene": "Pde6c",
+    "means": {
+     "case": 9.365189,
+     "control": 11.209693
+    },
+    "n": {
+     "case": 4,
+     "control": 3
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "2/35",
+     "value": 0.057143
+    },
+    "p_lower": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "p_upper": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "smallest_p": {
+     "exact": "2/35",
+     "value": 0.057143
+    }
+   },
+   {
+    "assignments": 35,
+    "difference": -0.927811,
+    "gene": "Opn1mw",
+    "means": {
+     "case": 11.85565,
+     "control": 12.783461
+    },
+    "n": {
+     "case": 4,
+     "control": 3
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "2/35",
+     "value": 0.057143
+    },
+    "p_lower": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "p_upper": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "smallest_p": {
+     "exact": "2/35",
+     "value": 0.057143
+    }
+   },
+   {
+    "assignments": 35,
+    "difference": -3.082856,
+    "gene": "Opn1sw",
+    "means": {
+     "case": 11.815379,
+     "control": 14.898235
+    },
+    "n": {
+     "case": 4,
+     "control": 3
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "2/35",
+     "value": 0.057143
+    },
+    "p_lower": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "p_upper": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "smallest_p": {
+     "exact": "2/35",
+     "value": 0.057143
+    }
+   },
+   {
+    "assignments": 35,
+    "difference": -2.123951,
+    "gene": "Guca1b",
+    "means": {
+     "case": 7.194041,
+     "control": 9.317992
+    },
+    "n": {
+     "case": 4,
+     "control": 3
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "2/35",
+     "value": 0.057143
+    },
+    "p_lower": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "p_upper": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "smallest_p": {
+     "exact": "2/35",
+     "value": 0.057143
+    }
+   },
+   {
+    "assignments": 35,
+    "difference": -0.747266,
+    "gene": "Arr3",
+    "means": {
+     "case": 12.302566,
+     "control": 13.049832
+    },
+    "n": {
+     "case": 4,
+     "control": 3
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "4/35",
+     "value": 0.114286
+    },
+    "p_lower": {
+     "exact": "2/35",
+     "value": 0.057143
+    },
+    "p_upper": {
+     "exact": "34/35",
+     "value": 0.971429
+    },
+    "smallest_p": {
+     "exact": "2/35",
+     "value": 0.057143
+    }
+   },
+   {
+    "assignments": 35,
+    "difference": -0.985676,
+    "gene": "Rxrg",
+    "means": {
+     "case": 5.932587,
+     "control": 6.918263
+    },
+    "n": {
+     "case": 4,
+     "control": 3
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "4/35",
+     "value": 0.114286
+    },
+    "p_lower": {
+     "exact": "2/35",
+     "value": 0.057143
+    },
+    "p_upper": {
+     "exact": "34/35",
+     "value": 0.971429
+    },
+    "smallest_p": {
+     "exact": "2/35",
+     "value": 0.057143
+    }
+   },
+   {
+    "assignments": 35,
+    "difference": -8.885156,
+    "gene": "Rho",
+    "means": {
+     "case": 1.308583,
+     "control": 10.193739
+    },
+    "n": {
+     "case": 4,
+     "control": 3
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "2/35",
+     "value": 0.057143
+    },
+    "p_lower": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "p_upper": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "smallest_p": {
+     "exact": "2/35",
+     "value": 0.057143
+    }
+   },
+   {
+    "assignments": 35,
+    "difference": -2.98434,
+    "gene": "Gnat1",
+    "means": {
+     "case": 6.414816,
+     "control": 9.399157
+    },
+    "n": {
+     "case": 4,
+     "control": 3
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "2/35",
+     "value": 0.057143
+    },
+    "p_lower": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "p_upper": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "smallest_p": {
+     "exact": "2/35",
+     "value": 0.057143
+    }
+   },
+   {
+    "assignments": 35,
+    "difference": -2.782989,
+    "gene": "Pde6b",
+    "means": {
+     "case": 5.20945,
+     "control": 7.992438
+    },
+    "n": {
+     "case": 4,
+     "control": 3
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "2/35",
+     "value": 0.057143
+    },
+    "p_lower": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "p_upper": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "smallest_p": {
+     "exact": "2/35",
+     "value": 0.057143
+    }
+   },
+   {
+    "assignments": 35,
+    "difference": -3.505045,
+    "gene": "Nrl",
+    "means": {
+     "case": 1.480017,
+     "control": 4.985063
+    },
+    "n": {
+     "case": 4,
+     "control": 3
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "2/35",
+     "value": 0.057143
+    },
+    "p_lower": {
+     "exact": "1/35",
+     "value": 0.028571
+    },
+    "p_upper": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "smallest_p": {
+     "exact": "2/35",
+     "value": 0.057143
+    }
+   }
+  ],
+  "what": "Rho-/- P90 (4) minus C57BL/6J P35 (3). Age and genotype differ together. Descriptive only."
+ },
+ "I1_contribution": [
+  {
+   "contribution_to_primary": -0.160028,
+   "difference": -0.960166,
+   "gene": "Gnat2",
+   "share_of_absolute_sum": 0.1238
+  },
+  {
+   "contribution_to_primary": 0.016005,
+   "difference": 0.09603,
+   "gene": "Cnga3",
+   "share_of_absolute_sum": 0.012382
+  },
+  {
+   "contribution_to_primary": 0.528593,
+   "difference": 3.171557,
+   "gene": "Pde6c",
+   "share_of_absolute_sum": 0.408927
+  },
+  {
+   "contribution_to_primary": -0.010169,
+   "difference": -0.061014,
+   "gene": "Opn1mw",
+   "share_of_absolute_sum": 0.007867
+  },
+  {
+   "contribution_to_primary": -0.40303,
+   "difference": -2.41818,
+   "gene": "Opn1sw",
+   "share_of_absolute_sum": 0.31179
+  },
+  {
+   "contribution_to_primary": -0.174808,
+   "difference": -1.048849,
+   "gene": "Guca1b",
+   "share_of_absolute_sum": 0.135234
+  }
+ ],
+ "I2_gene_subsets": {
+  "by_size": {
+   "1": {
+    "co_primary_below_zero": 4,
+    "primary_at_or_above_zero": null,
+    "primary_below_zero": 4,
+    "primary_range": [
+     -2.41818,
+     3.171557
+    ],
+    "subsets": 6
+   },
+   "2": {
+    "co_primary_below_zero": 10,
+    "primary_at_or_above_zero": null,
+    "primary_below_zero": 9,
+    "primary_range": [
+     -1.733515,
+     1.633793
+    ],
+    "subsets": 15
+   },
+   "3": {
+    "co_primary_below_zero": 12,
+    "primary_at_or_above_zero": null,
+    "primary_below_zero": 12,
+    "primary_range": [
+     -1.475732,
+     1.068857
+    ],
+    "subsets": 20
+   },
+   "4": {
+    "co_primary_below_zero": 10,
+    "primary_at_or_above_zero": [
+     [
+      "Gnat2",
+      "Cnga3",
+      "Pde6c",
+      "Opn1mw"
+     ],
+     [
+      "Gnat2",
+      "Cnga3",
+      "Pde6c",
+      "Guca1b"
+     ],
+     [
+      "Gnat2",
+      "Pde6c",
+      "Opn1mw",
+      "Guca1b"
+     ],
+     [
+      "Cnga3",
+      "Pde6c",
+      "Opn1mw",
+      "Opn1sw"
+     ],
+     [
+      "Cnga3",
+      "Pde6c",
+      "Opn1mw",
+      "Guca1b"
+     ]
+    ],
+    "primary_below_zero": 10,
+    "primary_range": [
+     -1.122053,
+     0.561601
+    ],
+    "subsets": 15
+   },
+   "5": {
+    "co_primary_below_zero": 5,
+    "primary_at_or_above_zero": [
+     [
+      "Gnat2",
+      "Cnga3",
+      "Pde6c",
+      "Opn1mw",
+      "Guca1b"
+     ]
+    ],
+    "primary_below_zero": 5,
+    "primary_range": [
+     -0.878436,
+     0.239511
+    ],
+    "subsets": 6
+   },
+   "6": {
+    "co_primary_below_zero": 1,
+    "primary_at_or_above_zero": [],
+    "primary_below_zero": 1,
+    "primary_range": [
+     -0.203437,
+     -0.203437
+    ],
+    "subsets": 1
+   }
+  },
+  "co_primary_below_zero": 42,
+  "primary_below_zero": 41,
+  "total": 63
+ },
+ "I3_declared_panels": {
+  "all_six": {
+   "co_primary": {
+    "assignments": 924,
+    "difference": -0.286126,
+    "means": {
+     "case": 1.009646,
+     "control": 1.295772
+    },
+    "n": {
+     "case": 6,
+     "control": 6
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "1/462",
+     "value": 0.002165
+    },
+    "p_holm_of_10": {
+     "exact": "5/231",
+     "value": 0.021645
+    },
+    "p_lower": {
+     "exact": "1/924",
+     "value": 0.001082
+    },
+    "p_upper": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "smallest_p": {
+     "exact": "1/462",
+     "value": 0.002165
+    }
+   },
+   "genes": [
+    "Gnat2",
+    "Cnga3",
+    "Pde6c",
+    "Opn1mw",
+    "Opn1sw",
+    "Guca1b"
+   ],
+   "primary": {
+    "assignments": 924,
+    "difference": -0.203437,
+    "means": {
+     "case": 10.431261,
+     "control": 10.634699
+    },
+    "n": {
+     "case": 6,
+     "control": 6
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "1/231",
+     "value": 0.004329
+    },
+    "p_holm_of_10": {
+     "exact": "5/231",
+     "value": 0.021645
+    },
+    "p_lower": {
+     "exact": "1/462",
+     "value": 0.002165
+    },
+    "p_upper": {
+     "exact": "923/924",
+     "value": 0.998918
+    },
+    "smallest_p": {
+     "exact": "1/462",
+     "value": 0.002165
+    }
+   }
+  },
+  "cascade_core": {
+   "co_primary": {
+    "assignments": 924,
+    "difference": 0.686452,
+    "means": {
+     "case": 0.989655,
+     "control": 0.303203
+    },
+    "n": {
+     "case": 6,
+     "control": 6
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "1/462",
+     "value": 0.002165
+    },
+    "p_holm_of_10": {
+     "exact": "5/231",
+     "value": 0.021645
+    },
+    "p_lower": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "p_upper": {
+     "exact": "1/924",
+     "value": 0.001082
+    },
+    "smallest_p": {
+     "exact": "1/462",
+     "value": 0.002165
+    }
+   },
+   "genes": [
+    "Gnat2",
+    "Cnga3",
+    "Pde6c"
+   ],
+   "primary": {
+    "assignments": 924,
+    "difference": 0.76914,
+    "means": {
+     "case": 10.41127,
+     "control": 9.64213
+    },
+    "n": {
+     "case": 6,
+     "control": 6
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "1/462",
+     "value": 0.002165
+    },
+    "p_holm_of_10": {
+     "exact": "5/231",
+     "value": 0.021645
+    },
+    "p_lower": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "p_upper": {
+     "exact": "1/924",
+     "value": 0.001082
+    },
+    "smallest_p": {
+     "exact": "1/462",
+     "value": 0.002165
+    }
+   }
+  },
+  "without_Opn1sw": {
+   "co_primary": {
+    "assignments": 924,
+    "difference": 0.156823,
+    "means": {
+     "case": 0.590311,
+     "control": 0.433488
+    },
+    "n": {
+     "case": 6,
+     "control": 6
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "4/231",
+     "value": 0.017316
+    },
+    "p_holm_of_10": {
+     "exact": "5/231",
+     "value": 0.021645
+    },
+    "p_lower": {
+     "exact": "131/132",
+     "value": 0.992424
+    },
+    "p_upper": {
+     "exact": "2/231",
+     "value": 0.008658
+    },
+    "smallest_p": {
+     "exact": "1/462",
+     "value": 0.002165
+    }
+   },
+   "genes": [
+    "Gnat2",
+    "Cnga3",
+    "Pde6c",
+    "Opn1mw",
+    "Guca1b"
+   ],
+   "primary": {
+    "assignments": 924,
+    "difference": 0.239511,
+    "means": {
+     "case": 10.011926,
+     "control": 9.772415
+    },
+    "n": {
+     "case": 6,
+     "control": 6
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "1/462",
+     "value": 0.002165
+    },
+    "p_holm_of_10": {
+     "exact": "5/231",
+     "value": 0.021645
+    },
+    "p_lower": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "p_upper": {
+     "exact": "1/924",
+     "value": 0.001082
+    },
+    "smallest_p": {
+     "exact": "1/462",
+     "value": 0.002165
+    }
+   }
+  },
+  "without_Pde6c": {
+   "co_primary": {
+    "assignments": 924,
+    "difference": -0.961124,
+    "means": {
+     "case": 0.73462,
+     "control": 1.695745
+    },
+    "n": {
+     "case": 6,
+     "control": 6
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "1/462",
+     "value": 0.002165
+    },
+    "p_holm_of_10": {
+     "exact": "5/231",
+     "value": 0.021645
+    },
+    "p_lower": {
+     "exact": "1/924",
+     "value": 0.001082
+    },
+    "p_upper": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "smallest_p": {
+     "exact": "1/462",
+     "value": 0.002165
+    }
+   },
+   "genes": [
+    "Gnat2",
+    "Cnga3",
+    "Opn1mw",
+    "Opn1sw",
+    "Guca1b"
+   ],
+   "primary": {
+    "assignments": 924,
+    "difference": -0.878436,
+    "means": {
+     "case": 10.156235,
+     "control": 11.034672
+    },
+    "n": {
+     "case": 6,
+     "control": 6
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "1/462",
+     "value": 0.002165
+    },
+    "p_holm_of_10": {
+     "exact": "5/231",
+     "value": 0.021645
+    },
+    "p_lower": {
+     "exact": "1/924",
+     "value": 0.001082
+    },
+    "p_upper": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "smallest_p": {
+     "exact": "1/462",
+     "value": 0.002165
+    }
+   }
+  },
+  "without_opsins": {
+   "co_primary": {
+    "assignments": 924,
+    "difference": 0.231954,
+    "means": {
+     "case": 0.194545,
+     "control": -0.037409
+    },
+    "n": {
+     "case": 6,
+     "control": 6
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "1/462",
+     "value": 0.002165
+    },
+    "p_holm_of_10": {
+     "exact": "5/231",
+     "value": 0.021645
+    },
+    "p_lower": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "p_upper": {
+     "exact": "1/924",
+     "value": 0.001082
+    },
+    "smallest_p": {
+     "exact": "1/462",
+     "value": 0.002165
+    }
+   },
+   "genes": [
+    "Gnat2",
+    "Cnga3",
+    "Pde6c",
+    "Guca1b"
+   ],
+   "primary": {
+    "assignments": 924,
+    "difference": 0.314643,
+    "means": {
+     "case": 9.61616,
+     "control": 9.301518
+    },
+    "n": {
+     "case": 6,
+     "control": 6
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "1/462",
+     "value": 0.002165
+    },
+    "p_holm_of_10": {
+     "exact": "5/231",
+     "value": 0.021645
+    },
+    "p_lower": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "p_upper": {
+     "exact": "1/924",
+     "value": 0.001082
+    },
+    "smallest_p": {
+     "exact": "1/462",
+     "value": 0.002165
+    }
+   }
+  }
+ },
+ "I4_retina_removal": {
+  "co_primary": {
+   "one_of_each_group": {
+    "at_or_above_zero": 0,
+    "range": [
+     -0.337538,
+     -0.234189
+    ],
+    "removals": 36
+   },
+   "one_retina": {
+    "at_or_above_zero": 0,
+    "range": [
+     -0.315088,
+     -0.258072
+    ],
+    "removals": 12
+   },
+   "two_retinas": {
+    "at_or_above_zero": 0,
+    "range": [
+     -0.343304,
+     -0.224792
+    ],
+    "removals": 66
+   }
+  },
+  "primary": {
+   "one_of_each_group": {
+    "at_or_above_zero": 0,
+    "range": [
+     -0.252153,
+     -0.160821
+    ],
+    "removals": 36
+   },
+   "one_retina": {
+    "at_or_above_zero": 0,
+    "range": [
+     -0.230506,
+     -0.180606
+    ],
+    "removals": 12
+   },
+   "two_retinas": {
+    "at_or_above_zero": 0,
+    "range": [
+     -0.252153,
+     -0.159818
+    ],
+    "removals": 66
+   }
+  }
+ },
+ "I5_per_gene": [
+  {
+   "assignments": 924,
+   "difference": -0.960166,
+   "gene": "Gnat2",
+   "means": {
+    "case": 11.261709,
+    "control": 12.221876
+   },
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "near_ties": 0,
+   "p": {
+    "exact": "1/462",
+    "value": 0.002165
+   },
+   "p_holm_of_12": {
+    "exact": "2/77",
+    "value": 0.025974
+   },
+   "p_lower": {
+    "exact": "1/924",
+    "value": 0.001082
+   },
+   "p_upper": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "smallest_p": {
+    "exact": "1/462",
+    "value": 0.002165
+   }
+  },
+  {
+   "assignments": 924,
+   "difference": 0.09603,
+   "gene": "Cnga3",
+   "means": {
+    "case": 8.16571,
+    "control": 8.06968
+   },
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "near_ties": 0,
+   "p": {
+    "exact": "7/33",
+    "value": 0.212121
+   },
+   "p_holm_of_12": {
+    "exact": "7/33",
+    "value": 0.212121
+   },
+   "p_lower": {
+    "exact": "827/924",
+    "value": 0.895022
+   },
+   "p_upper": {
+    "exact": "7/66",
+    "value": 0.106061
+   },
+   "smallest_p": {
+    "exact": "1/462",
+    "value": 0.002165
+   }
+  },
+  {
+   "assignments": 924,
+   "difference": 3.171557,
+   "gene": "Pde6c",
+   "means": {
+    "case": 11.80639,
+    "control": 8.634834
+   },
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "near_ties": 0,
+   "p": {
+    "exact": "1/462",
+    "value": 0.002165
+   },
+   "p_holm_of_12": {
+    "exact": "2/77",
+    "value": 0.025974
+   },
+   "p_lower": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "p_upper": {
+    "exact": "1/924",
+    "value": 0.001082
+   },
+   "smallest_p": {
+    "exact": "1/462",
+    "value": 0.002165
+   }
+  },
+  {
+   "assignments": 924,
+   "difference": -0.061014,
+   "gene": "Opn1mw",
+   "means": {
+    "case": 11.594989,
+    "control": 11.656004
+   },
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "near_ties": 0,
+   "p": {
+    "exact": "19/231",
+    "value": 0.082251
+   },
+   "p_holm_of_12": {
+    "exact": "38/231",
+    "value": 0.164502
+   },
+   "p_lower": {
+    "exact": "19/462",
+    "value": 0.041126
+   },
+   "p_upper": {
+    "exact": "887/924",
+    "value": 0.959957
+   },
+   "smallest_p": {
+    "exact": "1/462",
+    "value": 0.002165
+   }
+  },
+  {
+   "assignments": 924,
+   "difference": -2.41818,
+   "gene": "Opn1sw",
+   "means": {
+    "case": 12.527936,
+    "control": 14.946117
+   },
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "near_ties": 0,
+   "p": {
+    "exact": "1/462",
+    "value": 0.002165
+   },
+   "p_holm_of_12": {
+    "exact": "2/77",
+    "value": 0.025974
+   },
+   "p_lower": {
+    "exact": "1/924",
+    "value": 0.001082
+   },
+   "p_upper": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "smallest_p": {
+    "exact": "1/462",
+    "value": 0.002165
+   }
+  },
+  {
+   "assignments": 924,
+   "difference": -1.048849,
+   "gene": "Guca1b",
+   "means": {
+    "case": 7.230832,
+    "control": 8.279681
+   },
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "near_ties": 0,
+   "p": {
+    "exact": "1/462",
+    "value": 0.002165
+   },
+   "p_holm_of_12": {
+    "exact": "2/77",
+    "value": 0.025974
+   },
+   "p_lower": {
+    "exact": "1/924",
+    "value": 0.001082
+   },
+   "p_upper": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "smallest_p": {
+    "exact": "1/462",
+    "value": 0.002165
+   }
+  },
+  {
+   "assignments": 924,
+   "difference": 0.505873,
+   "gene": "Arr3",
+   "means": {
+    "case": 12.644541,
+    "control": 12.138668
+   },
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "near_ties": 0,
+   "p": {
+    "exact": "1/462",
+    "value": 0.002165
+   },
+   "p_holm_of_12": {
+    "exact": "2/77",
+    "value": 0.025974
+   },
+   "p_lower": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "p_upper": {
+    "exact": "1/924",
+    "value": 0.001082
+   },
+   "smallest_p": {
+    "exact": "1/462",
+    "value": 0.002165
+   }
+  },
+  {
+   "assignments": 924,
+   "difference": -0.340496,
+   "gene": "Rxrg",
+   "means": {
+    "case": 6.198689,
+    "control": 6.539185
+   },
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "near_ties": 0,
+   "p": {
+    "exact": "1/231",
+    "value": 0.004329
+   },
+   "p_holm_of_12": {
+    "exact": "2/77",
+    "value": 0.025974
+   },
+   "p_lower": {
+    "exact": "1/462",
+    "value": 0.002165
+   },
+   "p_upper": {
+    "exact": "923/924",
+    "value": 0.998918
+   },
+   "smallest_p": {
+    "exact": "1/462",
+    "value": 0.002165
+   }
+  },
+  {
+   "assignments": 924,
+   "difference": -2.777018,
+   "gene": "Rho",
+   "means": {
+    "case": 6.40009,
+    "control": 9.177108
+   },
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "near_ties": 0,
+   "p": {
+    "exact": "1/462",
+    "value": 0.002165
+   },
+   "p_holm_of_12": {
+    "exact": "2/77",
+    "value": 0.025974
+   },
+   "p_lower": {
+    "exact": "1/924",
+    "value": 0.001082
+   },
+   "p_upper": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "smallest_p": {
+    "exact": "1/462",
+    "value": 0.002165
+   }
+  },
+  {
+   "assignments": 924,
+   "difference": -5.218009,
+   "gene": "Gnat1",
+   "means": {
+    "case": 3.342148,
+    "control": 8.560157
+   },
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "near_ties": 0,
+   "p": {
+    "exact": "1/462",
+    "value": 0.002165
+   },
+   "p_holm_of_12": {
+    "exact": "2/77",
+    "value": 0.025974
+   },
+   "p_lower": {
+    "exact": "1/924",
+    "value": 0.001082
+   },
+   "p_upper": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "smallest_p": {
+    "exact": "1/462",
+    "value": 0.002165
+   }
+  },
+  {
+   "assignments": 924,
+   "difference": -3.866304,
+   "gene": "Pde6b",
+   "means": {
+    "case": 3.352562,
+    "control": 7.218866
+   },
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "near_ties": 0,
+   "p": {
+    "exact": "1/462",
+    "value": 0.002165
+   },
+   "p_holm_of_12": {
+    "exact": "2/77",
+    "value": 0.025974
+   },
+   "p_lower": {
+    "exact": "1/924",
+    "value": 0.001082
+   },
+   "p_upper": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "smallest_p": {
+    "exact": "1/462",
+    "value": 0.002165
+   }
+  },
+  {
+   "assignments": 924,
+   "difference": -3.494533,
+   "gene": "Nrl",
+   "means": {
+    "case": 0.74135,
+    "control": 4.235883
+   },
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "near_ties": 0,
+   "p": {
+    "exact": "1/462",
+    "value": 0.002165
+   },
+   "p_holm_of_12": {
+    "exact": "2/77",
+    "value": 0.025974
+   },
+   "p_lower": {
+    "exact": "1/924",
+    "value": 0.001082
+   },
+   "p_upper": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "smallest_p": {
+    "exact": "1/462",
+    "value": 0.002165
+   }
+  }
+ ],
+ "I6_ranks": {
+  "co_primary": {
+   "assignments": 924,
+   "difference": -6.0,
+   "means": {
+    "case": 3.5,
+    "control": 9.5
+   },
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "near_ties": 0,
+   "p": {
+    "exact": "1/462",
+    "value": 0.002165
+   },
+   "p_lower": {
+    "exact": "1/924",
+    "value": 0.001082
+   },
+   "p_upper": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "smallest_p": {
+    "exact": "1/462",
+    "value": 0.002165
+   }
+  },
+  "primary": {
+   "assignments": 924,
+   "difference": -5.666667,
+   "means": {
+    "case": 3.666667,
+    "control": 9.333333
+   },
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "near_ties": 0,
+   "p": {
+    "exact": "1/231",
+    "value": 0.004329
+   },
+   "p_lower": {
+    "exact": "1/462",
+    "value": 0.002165
+   },
+   "p_upper": {
+    "exact": "923/924",
+    "value": 0.998918
+   },
+   "smallest_p": {
+    "exact": "1/462",
+    "value": 0.002165
+   }
+  }
+ },
+ "I7_opsin_mix": {
+  "contrast": {
+   "assignments": 924,
+   "difference": -2.357166,
+   "means": {
+    "case": 0.932947,
+    "control": 3.290113
+   },
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "near_ties": 0,
+   "p": {
+    "exact": "1/462",
+    "value": 0.002165
+   },
+   "p_lower": {
+    "exact": "1/924",
+    "value": 0.001082
+   },
+   "p_upper": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "smallest_p": {
+    "exact": "1/462",
+    "value": 0.002165
+   }
+  },
+  "per_retina": {
+   "GSM4911295": 1.249226,
+   "GSM4911296": 0.921277,
+   "GSM4911297": 1.094704,
+   "GSM4911298": 0.750799,
+   "GSM4911299": 0.796162,
+   "GSM4911300": 0.785513,
+   "GSM5144836": 3.017313,
+   "GSM5144837": 3.405468,
+   "GSM5144838": 2.879,
+   "GSM5144839": 3.565279,
+   "GSM5144840": 3.640901,
+   "GSM5144841": 3.232715
+  },
+  "spearman_with_primary_n6": {
+   "BALBc_P21": 0.485714,
+   "rd1_P21": 0.6
+  },
+  "what": "level of Opn1sw minus level of Opn1mw, per retina"
+ },
+ "I8_identity_genes": {
+  "Arr3": {
+   "co_primary_with_this_gene_alone": {
+    "assignments": 924,
+    "difference": -0.70931,
+    "means": {
+     "case": -2.21328,
+     "control": -1.50397
+    },
+    "n": {
+     "case": 6,
+     "control": 6
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "1/462",
+     "value": 0.002165
+    },
+    "p_lower": {
+     "exact": "1/924",
+     "value": 0.001082
+    },
+    "p_upper": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "smallest_p": {
+     "exact": "1/462",
+     "value": 0.002165
+    }
+   },
+   "level": {
+    "assignments": 924,
+    "difference": 0.505873,
+    "means": {
+     "case": 12.644541,
+     "control": 12.138668
+    },
+    "n": {
+     "case": 6,
+     "control": 6
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "1/462",
+     "value": 0.002165
+    },
+    "p_lower": {
+     "exact": "1",
+     "value": 1.0
+    },
+    "p_upper": {
+     "exact": "1/924",
+     "value": 0.001082
+    },
+    "smallest_p": {
+     "exact": "1/462",
+     "value": 0.002165
+    }
+   }
+  },
+  "Rxrg": {
+   "co_primary_with_this_gene_alone": {
+    "assignments": 924,
+    "difference": 0.137059,
+    "means": {
+     "case": 4.232573,
+     "control": 4.095513
+    },
+    "n": {
+     "case": 6,
+     "control": 6
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "113/462",
+     "value": 0.244589
+    },
+    "p_lower": {
+     "exact": "29/33",
+     "value": 0.878788
+    },
+    "p_upper": {
+     "exact": "113/924",
+     "value": 0.122294
+    },
+    "smallest_p": {
+     "exact": "1/462",
+     "value": 0.002165
+    }
+   },
+   "level": {
+    "assignments": 924,
+    "difference": -0.340496,
+    "means": {
+     "case": 6.198689,
+     "control": 6.539185
+    },
+    "n": {
+     "case": 6,
+     "control": 6
+    },
+    "near_ties": 0,
+    "p": {
+     "exact": "1/231",
+     "value": 0.004329
+    },
+    "p_lower": {
+     "exact": "1/462",
+     "value": 0.002165
+    },
+    "p_upper": {
+     "exact": "923/924",
+     "value": 0.998918
+    },
+    "smallest_p": {
+     "exact": "1/462",
+     "value": 0.002165
+    }
+   }
+  }
+ },
+ "I9_rod_carry_over": {
+  "rod_score": {
+   "BALBc_P21": [
+    7.277739,
+    7.409272,
+    7.464627,
+    7.359733,
+    6.833654,
+    7.442996
+   ],
+   "rd1_P21": [
+    3.103106,
+    3.697068,
+    3.611552,
+    2.956859,
+    3.731577,
+    3.654063
+   ]
+  },
+  "rod_score_contrast": {
+   "assignments": 924,
+   "difference": -3.838966,
+   "means": {
+    "case": 3.459038,
+    "control": 7.298004
+   },
+   "n": {
+    "case": 6,
+    "control": 6
+   },
+   "near_ties": 0,
+   "p": {
+    "exact": "1/462",
+    "value": 0.002165
+   },
+   "p_lower": {
+    "exact": "1/924",
+    "value": 0.001082
+   },
+   "p_upper": {
+    "exact": "1",
+    "value": 1.0
+   },
+   "smallest_p": {
+    "exact": "1/462",
+    "value": 0.002165
+   }
+  },
+  "spearman_with_rod_score_within_BALBc_n6": {
+   "Cnga3": 0.028571,
+   "Gnat2": -0.371429,
+   "Guca1b": -0.257143,
+   "Opn1mw": 0.314286,
+   "Opn1sw": -0.657143,
+   "Pde6c": 0.314286
+  },
+  "spearman_with_rod_score_within_rd1_n6": {
+   "Cnga3": -0.2,
+   "Gnat2": -0.142857,
+   "Guca1b": -0.428571,
+   "Opn1mw": -0.085714,
+   "Opn1sw": -0.371429,
+   "Pde6c": 0.371429
+  }
+ },
+ "both_groups_paired": {
+  "co_primary": {
+   "all_lower": true,
+   "assignments": 20,
+   "at_smallest_p": 225,
+   "below_alpha": 0,
+   "mice": {
+    "case": 3,
+    "control": 3
+   },
+   "p_max": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "p_min": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "pairings": 225,
+   "reading": "With three mice in each group the smallest two-sided p is 1/10, so no pairing can reach 1/20. If each mouse gave two retinas to both groups, the registered threshold is out of reach.",
+   "smallest_p": {
+    "exact": "1/10",
+    "value": 0.1
+   }
+  },
+  "primary": {
+   "all_lower": true,
+   "assignments": 20,
+   "at_smallest_p": 225,
+   "below_alpha": 0,
+   "mice": {
+    "case": 3,
+    "control": 3
+   },
+   "p_max": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "p_min": {
+    "exact": "1/10",
+    "value": 0.1
+   },
+   "pairings": 225,
+   "reading": "With three mice in each group the smallest two-sided p is 1/10, so no pairing can reach 1/20. If each mouse gave two retinas to both groups, the registered threshold is out of reach.",
+   "smallest_p": {
+    "exact": "1/10",
+    "value": 0.1
+   }
+  }
+ },
+ "clinical_n": 0,
+ "contrast": "rd1 (FVB) P21 minus BALB/c P21, 6 retinas against 6",
+ "grade": "F2",
+ "id": "C6-INFLUENCE/1",
+ "label": "strain-confounded F2",
+ "status": "exploratory, post hoc",
+ "summary_tokens": {
+  "FRAGILE_TO_GENES": {
+   "co_primary": true,
+   "primary": true
+  },
+  "MIXED_DIRECTIONS": true,
+  "OPSIN_DEPENDENT": true,
+  "STABLE_TO_RETINAS": {
+   "co_primary": true,
+   "primary": true
+  }
+ },
+ "unit": "retina",
+ "verdict": "none: this plan gives no verdict and changes none. C5-SORTED/1 stays LOWER, strain-confounded F2."
+}

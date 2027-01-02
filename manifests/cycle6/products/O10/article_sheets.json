@@ -1,0 +1,106 @@
+{
+ "id": "C6-NOVELTY/1 article sheets",
+ "status": "INTERNAL. Five working questions. Nothing here is submitted, deposited or sent to anyone.",
+ "written": "2027-01-01, after the novelty matrix. Sheets C, D and E were written before fronts 6C and 6D of this cycle were run and name that dependency.",
+ "rule": "Every number in a sheet is an entry of its list 'numbers' with the file it comes from. The other fields carry no number. F1 and F2 are never combined in one statement.",
+ "sheets": [
+  {
+   "id": "A", "title": "Robustness of the relative Gnat2 signal across cone selection rules", "type": "reanalysis", "grade": "F2",
+   "question": "Does Gnat2 RNA, taken relative to Cnga3 and Pde6c, stay below the comparators in cones of RP models in independent data, and how does the way the cones are identified change what it means?",
+   "nearest_studies": [35413909, 36293024], "novelty_rows": ["N01"],
+   "shared_data": "The single-cell rd10 series of the Observatory, the sorted-cone libraries and the bulk tables, all already exposed.",
+   "already_published": "The authors of the rd10 single-cell data report the fall of Gnat2, with other phototransduction genes, in rd10 cones before degeneration.",
+   "difference_of_cycle6": "The contrast inside the cascade, its arithmetic over overlapping selections of cone cells, and its direction in the other open contexts.",
+   "favourable_finding": "The contrast is below zero in every selection of the rd10 data, whatever the weights of the two comparators, and Gnat2 is lower in most open contexts.",
+   "negative_result": "The selections are the same mice counted again; the within-cone reading was infeasible; the first prediction of the Observatory was refuted.",
+   "biggest_threat": "Cones are called with genes of the same cascade, and a relative RNA contrast is not an activity of the protein.",
+   "main_figure": "The contrast by selection with the range over weights, beside its direction by context.",
+   "pending_dependency": "An independent cohort with cone identity measured apart from the outcome. The one reserved for this stays closed.",
+   "feasibility": "Low as a paper of its own.",
+   "decision": "MERGE_INTO B, as a worked example.",
+   "numbers": [
+    {"statement": "S is below zero in 8 of 8 selections of the same 4 mice.", "source": "manifests/cycle6/results/C6-RECORDS-AUDIT-1.json"},
+    {"statement": "S is lower in 6 of the 7 contexts where it can be computed; Gnat2 is lower in 8 of 10.", "source": "manifests/cycle6/results/C6-SIGNALS-1.json"},
+    {"statement": "With 2 mice against 2 the smallest two-sided p is 1/3.", "source": "manifests/cycle6/results/C6-RECORDS-AUDIT-1.json"}
+   ]
+  },
+  {
+   "id": "B", "title": "Cell composition and normalization in retinal transcriptomics", "type": "methodological reanalysis", "grade": "F2",
+   "question": "How far do cell composition, the fall of marker genes and the choice of the denominator change what whole-retina and sorted-cell RNA say about cone genes in degeneration models?",
+   "nearest_studies": [37873318, 33847261, 35413909], "novelty_rows": ["N02", "N03", "N04", "N08"],
+   "shared_data": "Five public bulk series and two public sorted-cone series, each pinned by digest; all already exposed.",
+   "already_published": "Deconvolution of bulk retina by cell type, in health and in age-related macular degeneration. A rise of cone genes in rd1 retina, discussed as compensation.",
+   "difference_of_cycle6": "One registered marker-based rule read on several public series; the change between two readings split into a reference step and a panel step; the reference genes tested before use; the sorted-cone sign traced to single genes; a wild-type yardstick for strain.",
+   "favourable_finding": "The instability is reproducible and has a stated source: most of the change between the two bulk readings comes from the reference, and the sorted-cone sign turns with the choice of genes while staying stable to the choice of retinas.",
+   "negative_result": "No contrast survives adjustment in the registered sense; the two identity genes disagree in most contexts; the rise of Pde6c cannot be told from strain; with three samples against three nothing reaches the threshold after correction.",
+   "biggest_threat": "Every analysis is exploratory on data already read, by one author who knew the results; the series carry no independent measure of composition; genotype and strain are one column in the sorted data.",
+   "main_figure": "For each bulk contrast the three adjusted readings with the two steps, beside the sorted-cone difference by gene and by panel.",
+   "pending_dependency": "A reviewer who did not write the code. Wild-type cones of the matching strain would turn one limit into a test.",
+   "feasibility": "High: everything needed is public, pinned and recomputed by separate code.",
+   "decision": "SELECTED for the internal draft.",
+   "numbers": [
+    {"statement": "Main reading 4 ARTIFACT, 0 SURVIVES, 3 INDETERMINATE; identity-only reading 1, 0, 6.", "source": "manifests/cycle5/artifact/result.json"},
+    {"statement": "The reference step is the larger one in 6 of 7 contrasts and both steps are negative in 7 of 7.", "source": "manifests/cycle6/results/C6-PANEL-1.json"},
+    {"statement": "Arr3 and Rxrg are discordant in 7 of 9 contexts.", "source": "manifests/cycle6/results/C6-SIGNALS-1.json"},
+    {"statement": "41 of 63 gene subsets give a sorted-cone difference below zero; the six-gene mean differs by -0.203 between rd1 and BALB/c and by +0.858 between two wild-type groups.", "source": "manifests/cycle6/results/C6-INFLUENCE-1.json"},
+    {"statement": "Separate code reproduces 1425 of 1425 recorded values of the two Cycle 5 readings.", "source": "manifests/cycle6/results/C6-AUDIT-1.summary.json"}
+   ]
+  },
+  {
+   "id": "C", "title": "Cone survival and native light responses in retinal degeneration", "type": "evidence synthesis", "grade": "F2",
+   "question": "Where do integrity, survival and light response of cones come apart in published work, once the unit and the kind of response are kept as reported?",
+   "nearest_studies": [36977418, 40171489, 20576849, 27050517], "novelty_rows": ["N05"],
+   "shared_data": "Published reports only; no new data.",
+   "already_published": "Cones that lose outer segments can survive and still respond to light; their reactivation has been reported in animal models.",
+   "difference_of_cycle6": "A table that refuses to merge units: a response of the animal is not assigned to a cell.",
+   "favourable_finding": "None of its own yet.",
+   "negative_result": "The subject is established, so a new text would be a synthesis and not a finding.",
+   "biggest_threat": "Selective reading of a large literature without a registered search.",
+   "main_figure": "Survival against function, by model and unit, with empty cells shown as empty.",
+   "pending_dependency": "Front 6C of this cycle.",
+   "feasibility": "Moderate, as a section of D.",
+   "decision": "MERGE_INTO D.",
+   "numbers": []
+  },
+  {
+   "id": "D", "title": "Evidence atlas of cone states and recovery in retinitis pigmentosa models", "type": "evidence synthesis", "grade": "F2",
+   "question": "What is the quality of the temporal links between cone states in published models, what recovery has been published, and which gaps forbid a defined recovery window?",
+   "nearest_studies": [35070660, 37108642], "novelty_rows": ["N06"],
+   "shared_data": "The claims extracted in Cycle 5 from published papers.",
+   "already_published": "Narrative reviews of cone rescue and of therapies.",
+   "difference_of_cycle6": "Each claim keeps its unit, its relation to the other claims and its censoring; a window is reported only when one unit was followed.",
+   "favourable_finding": "None yet: the atlas is front 6C of this cycle.",
+   "negative_result": "Expected: most sequences are rebuilt across studies and give no window.",
+   "biggest_threat": "The set of papers was chosen by earlier cycles and is not a systematic sample.",
+   "main_figure": "A precedence graph whose edges are drawn by the kind of link.",
+   "pending_dependency": "Front 6C; a registered search if it is to be called systematic.",
+   "feasibility": "Moderate.",
+   "decision": "KEEP, second in line, after front 6C.",
+   "numbers": [
+    {"statement": "87 claims of 7 papers were extracted in Cycle 5.", "source": "docs/cycle5/README.md"}
+   ]
+  },
+  {
+   "id": "E", "title": "Identifiability of secondary cone degeneration mechanisms", "type": "hypothesis and methods article", "grade": "F1",
+   "question": "Which proposed mechanisms of secondary cone degeneration give the same observations of counts, RNA and function, and which added measurement would tell them apart under stated assumptions?",
+   "nearest_studies": [35585866, 34687673, 27519951, 23063618], "novelty_rows": ["N07"],
+   "shared_data": "None: simulated cohorts only.",
+   "already_published": "Mathematical models of single mechanisms, the trophic factor hypothesis and the metabolic contribution among them, with conditions that could be tested.",
+   "difference_of_cycle6": "Several mechanisms set side by side, with counterexamples in which different causes give the same data.",
+   "favourable_finding": "None yet: the simulations are front 6D of this cycle.",
+   "negative_result": "A reproducible demonstration that a question cannot be answered from given measurements is the intended result.",
+   "biggest_threat": "A simulator returns what was put into it. The result would test designs and say nothing new about biology.",
+   "main_figure": "Observations by mechanism, with the cells that coincide marked.",
+   "pending_dependency": "Front 6D.",
+   "feasibility": "Moderate, restricted to synthetic methodology.",
+   "decision": "KEEP, third in line, as methodology only.",
+   "numbers": []
+  }
+ ],
+ "grouping": {
+  "overlap": "A is a worked example of B. C is a section of D. E stands apart and is synthetic.",
+  "not_as_papers_of_their_own": ["A", "C"],
+  "selected": "B",
+  "why": "Its question is one sentence, its inputs are public and pinned, its arithmetic is recomputed by separate code, its main results are negative or cautionary and do not rest on a favourable trend, and the recorded searches found close work by another method but not this comparison. That last point leaves originality uncertain; it does not establish it."
+ }
+}

@@ -1,0 +1,327 @@
+{
+ "clinical_n": 0,
+ "id": "RC6/1 products",
+ "note": "One entry per product. Observed and simulated rows are counted apart.",
+ "products": [
+  {
+   "allowed_inputs": "the pinned tables of analyses already exposed (exposure register)",
+   "code": "retina_cycle6/signals.py",
+   "command": "python -m retina_cycle6 panels --inputs <folder>",
+   "components": {
+    "descriptive level (direction by context)": "VERIFIED",
+    "functional level": "BLOCKED: no light response in the same unit as the RNA",
+    "out-of-sample level": "VERIFIED, descriptive"
+   },
+   "evidence_class": "F2 exploratory, post hoc",
+   "id": "O01",
+   "limitation": "No context links RNA to a measured cone function.",
+   "missing_files": [],
+   "next_action": "a cone light response and RNA from the same unit (M3 of PRIORITIES.md)",
+   "output_files": [
+    "manifests/cycle6/products/O01/signature_candidates.csv",
+    "manifests/cycle6/products/O01/synthetic_example_F1.json",
+    "docs/cycle6/SIGNALS.md"
+   ],
+   "provenance": "plan C6-SIGNALS/1 under manifests/cycle6/plans, written before the analysis",
+   "question": "Is there a molecular signature of cone dysfunction that holds across contexts and is linked to a measured function?",
+   "reproduction_level": "recomputed from values by sample",
+   "rows_by_file": {
+    "manifests/cycle6/products/O01/signature_candidates.csv": 80,
+    "manifests/cycle6/products/O01/synthetic_example_F1.json": 1
+   },
+   "rows_observed": 80,
+   "rows_simulated": 0,
+   "source": "the pinned tables of analyses already exposed (exposure register)",
+   "technical_state": "PARTIAL",
+   "test": "tests/cycle6/test_panels.py",
+   "verdict": "no validated signature; Gnat2 lower in 8 of 10 contexts, a difference of RNA between groups"
+  },
+  {
+   "allowed_inputs": "the pinned tables of analyses already exposed",
+   "code": "retina_cycle6/signals.py",
+   "command": "python -m retina_cycle6 panels --inputs <folder>",
+   "components": {
+    "whole product": "VERIFIED"
+   },
+   "evidence_class": "F2 exploratory, post hoc",
+   "id": "O02",
+   "limitation": "Genotype, strain and series are one column of the design.",
+   "missing_files": [],
+   "next_action": "wild-type cones of the matching strain (M9)",
+   "output_files": [
+    "manifests/cycle6/products/O02/compensation_evidence.csv",
+    "manifests/cycle6/products/O02/rival_explanations.csv",
+    "docs/cycle6/SIGNALS.md"
+   ],
+   "provenance": "plan C6-SIGNALS/1 under manifests/cycle6/plans, written before the analysis",
+   "question": "Is the rise of Pde6c evidence of compensation, or do rival explanations fit as well?",
+   "reproduction_level": "recomputed from values by sample",
+   "rows_by_file": {
+    "manifests/cycle6/products/O02/compensation_evidence.csv": 60,
+    "manifests/cycle6/products/O02/rival_explanations.csv": 48
+   },
+   "rows_observed": 108,
+   "rows_simulated": 0,
+   "source": "the pinned tables of analyses already exposed",
+   "technical_state": "VERIFIED",
+   "test": "tests/cycle6/test_panels.py",
+   "verdict": "not described as compensation: the large rise appears only where the two groups are different strains"
+  },
+  {
+   "allowed_inputs": "manifests/cycle5/measures/CONE_MEASURES.csv (frozen)",
+   "code": "retina_cycle6/atlas.py",
+   "command": "python -m retina_cycle6 atlas",
+   "components": {
+    "whole product": "VERIFIED"
+   },
+   "evidence_class": "descriptive; author statements not reanalysed",
+   "id": "O03",
+   "limitation": "Every event is cross-sectional; first detection is not biological onset. Evidence rows of earlier cycles are not merged.",
+   "missing_files": [],
+   "next_action": "a series that follows identified cones (path 06)",
+   "output_files": [
+    "manifests/cycle6/products/O03/events.csv",
+    "manifests/cycle6/products/O03/temporal_edges.csv",
+    "manifests/cycle6/products/O03/precedence_graph.json",
+    "docs/cycle6/EVIDENCE_ATLAS.md"
+   ],
+   "provenance": "plan C6-ATLAS/1 under manifests/cycle6/plans, written before the analysis",
+   "question": "In what order were events first detected, and in which unit?",
+   "reproduction_level": "deterministic, offline",
+   "rows_by_file": {
+    "manifests/cycle6/products/O03/events.csv": 27,
+    "manifests/cycle6/products/O03/temporal_edges.csv": 37
+   },
+   "rows_observed": 64,
+   "rows_simulated": 0,
+   "source": "manifests/cycle5/measures/CONE_MEASURES.csv (frozen)",
+   "technical_state": "VERIFIED",
+   "test": "tests/cycle6/test_atlas.py",
+   "verdict": "four ordered pairs in rd10, all between different animals; none inside one cone, retina or animal"
+  },
+  {
+   "allowed_inputs": "none: synthetic tables from new seeds",
+   "code": "retina_cycle6/sim_generator.py; retina_cycle6/sim_evaluator.py; retina_cycle6/models.py",
+   "command": "python -m retina_cycle6 simulate",
+   "components": {
+    "whole product": "VERIFIED"
+   },
+   "evidence_class": "F1, arbitrary units",
+   "id": "O04",
+   "limitation": "Synthetic. It tests the reading, not biology.",
+   "missing_files": [],
+   "next_action": "none inside F1; the separating measurements are in O09",
+   "output_files": [
+    "manifests/cycle6/products/O04/bias_benchmark.csv",
+    "manifests/cycle6/products/O04/mixture_demo.json",
+    "docs/cycle6/SIMULATION_REPORT.md"
+   ],
+   "provenance": "plan C6-MODELS/1 under manifests/cycle6/plans, written before the analysis",
+   "question": "How do the reading rules behave on tables whose truth is known, and can a mean change without any cell changing?",
+   "reproduction_level": "deterministic for the recorded seeds",
+   "rows_by_file": {
+    "manifests/cycle6/products/O04/bias_benchmark.csv": 128,
+    "manifests/cycle6/products/O04/mixture_demo.json": 1
+   },
+   "rows_observed": 0,
+   "rows_simulated": 128,
+   "source": "none: synthetic tables from new seeds",
+   "technical_state": "VERIFIED",
+   "test": "tests/cycle6/test_models.py",
+   "verdict": "no verdict by plan; each rule has a scenario that defeats it in nearly every table"
+  },
+  {
+   "allowed_inputs": "manifests/cycle5/measures/CONE_MEASURES.csv (frozen) and stored results of Cycle 6",
+   "code": "retina_cycle6/atlas.py",
+   "command": "python -m retina_cycle6 atlas",
+   "components": {
+    "whole product": "VERIFIED"
+   },
+   "evidence_class": "descriptive",
+   "id": "O05",
+   "limitation": "Absence of follow-up or of measurement, not evidence that recovery is impossible.",
+   "missing_files": [],
+   "next_action": "a cone response before and after in the same unit",
+   "output_files": [
+    "manifests/cycle6/products/O05/recovery_windows.csv",
+    "docs/cycle6/EVIDENCE_ATLAS.md"
+   ],
+   "provenance": "plan C6-ATLAS/1 under manifests/cycle6/plans, written before the analysis",
+   "question": "Is any window of recovery estimable from the lines available?",
+   "reproduction_level": "deterministic, offline",
+   "rows_by_file": {
+    "manifests/cycle6/products/O05/recovery_windows.csv": 5
+   },
+   "rows_observed": 5,
+   "rows_simulated": 0,
+   "source": "manifests/cycle5/measures/CONE_MEASURES.csv (frozen) and stored results of Cycle 6",
+   "technical_state": "VERIFIED",
+   "test": "tests/cycle6/test_atlas.py",
+   "verdict": "WINDOW_NOT_ESTIMABLE for every model; no line of recovery"
+  },
+  {
+   "allowed_inputs": "C5-MEASURES/3 claims and stored results of Cycle 6",
+   "code": "retina_cycle6/models.py",
+   "command": "python -m retina_cycle6 simulate",
+   "components": {
+    "clustering": "NOT_RUN: no row has three directly measured axes, the criterion of the plan",
+    "descriptive matrix": "VERIFIED"
+   },
+   "evidence_class": "F2 descriptive",
+   "id": "O06",
+   "limitation": "Only structure is measured directly in any row.",
+   "missing_files": [],
+   "next_action": "rows with three directly measured axes",
+   "output_files": [
+    "manifests/cycle6/products/O06/mechanism_profiles.csv",
+    "manifests/cycle6/products/O06/stability_report.json",
+    "docs/cycle6/CAUSAL_MODELS.md"
+   ],
+   "provenance": "plan C6-MODELS/1 under manifests/cycle6/plans, written before the analysis",
+   "question": "Do molecular profiles group by mechanism across genotypes, or by platform, stage and strain?",
+   "reproduction_level": "deterministic, offline",
+   "rows_by_file": {
+    "manifests/cycle6/products/O06/mechanism_profiles.csv": 18
+   },
+   "rows_observed": 18,
+   "rows_simulated": 0,
+   "source": "C5-MEASURES/3 claims and stored results of Cycle 6",
+   "technical_state": "PARTIAL",
+   "test": "tests/cycle6/test_models.py",
+   "verdict": "descriptive only; no grouping was computed"
+  },
+  {
+   "allowed_inputs": "none for the pairs; the seven papers of C5-MEASURES/3 for the frame",
+   "code": "retina_cycle6/models.py",
+   "command": "python -m retina_cycle6 simulate",
+   "components": {
+    "whole product": "VERIFIED"
+   },
+   "evidence_class": "F1 for the pairs; published sources placed in the frame are descriptive",
+   "id": "O07",
+   "limitation": "A toy model; the seven published sources cannot be placed in the survival and function frame.",
+   "missing_files": [],
+   "next_action": "the measurements of O09",
+   "output_files": [
+    "manifests/cycle6/products/O07/published_sources_in_the_frame.csv",
+    "manifests/cycle6/products/O07/identifiability.csv",
+    "manifests/cycle6/products/O07/survival_function.json",
+    "docs/cycle6/CAUSAL_MODELS.md"
+   ],
+   "provenance": "plan C6-MODELS/1 under manifests/cycle6/plans, written before the analysis",
+   "question": "Which pairs of explanations give the same observations, and what would separate them?",
+   "reproduction_level": "exact arithmetic, deterministic",
+   "rows_by_file": {
+    "manifests/cycle6/products/O07/identifiability.csv": 16,
+    "manifests/cycle6/products/O07/published_sources_in_the_frame.csv": 7
+   },
+   "rows_observed": 7,
+   "rows_simulated": 16,
+   "source": "none for the pairs; the seven papers of C5-MEASURES/3 for the frame",
+   "technical_state": "VERIFIED",
+   "test": "tests/cycle6/test_models.py",
+   "verdict": "in the observed data every pair is indistinguishable; in the toy model (F1) 10 of 15 hypothesis pairs separate under stated assumptions"
+  },
+  {
+   "allowed_inputs": "the pinned sorted-cone tables; the open-access text of the atlas article; GEO titles",
+   "code": "retina_cycle6/strategy.py",
+   "command": "python -m retina_cycle6 prioritize --inputs <folder> --offline",
+   "components": {
+    "correlations across retinas": "VERIFIED; network UNAVAILABLE (no group can reach the threshold)",
+    "coverage and register of reuse": "VERIFIED",
+    "expression tables of the human atlas": "BLOCKED: hosts outside the network policy; 0 cells and 0 donors examined"
+   },
+   "evidence_class": "metadata; correlations F2 exploratory, post hoc",
+   "id": "O08",
+   "limitation": "The human atlas was read as metadata only.",
+   "missing_files": [],
+   "next_action": "aggregate expression tables by cell type from an allowed host",
+   "output_files": [
+    "manifests/cycle6/products/O08/public_reference_coverage.csv",
+    "manifests/cycle6/products/O08/coexpression_edges.csv",
+    "manifests/cycle6/products/O08/studies_used_more_than_once.csv",
+    "docs/cycle6/COHORT_ELIGIBILITY.md"
+   ],
+   "provenance": "plan C6-STRATEGY/1 under manifests/cycle6/plans, written before the analysis",
+   "question": "What do public references cover, and is any coexpression network supported?",
+   "reproduction_level": "deterministic from the cache; the searches are dated",
+   "rows_by_file": {
+    "manifests/cycle6/products/O08/coexpression_edges.csv": 84,
+    "manifests/cycle6/products/O08/public_reference_coverage.csv": 11,
+    "manifests/cycle6/products/O08/studies_used_more_than_once.csv": 8
+   },
+   "rows_observed": 103,
+   "rows_simulated": 0,
+   "source": "the pinned sorted-cone tables; the open-access text of the atlas article; GEO titles",
+   "technical_state": "PARTIAL",
+   "test": "tests/cycle6/test_strategy.py",
+   "verdict": "no network; a correlation across retinas is not coexpression within a cell"
+  },
+  {
+   "allowed_inputs": "C5-MEASURES/3 claims, stored results of Cycle 6, C6-MODELS/1 for the count of separated pairs",
+   "code": "retina_cycle6/strategy.py",
+   "command": "python -m retina_cycle6 prioritize --inputs <folder> --offline",
+   "components": {
+    "whole product": "VERIFIED"
+   },
+   "evidence_class": "judgments on stated criteria; no evidence grade",
+   "id": "O09",
+   "limitation": "Levels are judgments; a position is not a probability.",
+   "missing_files": [],
+   "next_action": "repeat the scan with the keys not read (M10), then the paired measurements",
+   "output_files": [
+    "manifests/cycle6/products/O09/hypothesis_evidence.csv",
+    "manifests/cycle6/products/O09/measurement_priority.csv",
+    "docs/cycle6/PRIORITIES.md"
+   ],
+   "provenance": "plan C6-STRATEGY/1 under manifests/cycle6/plans, written before the analysis",
+   "question": "Which hypothesis is best supported in each context, and which measurement would change a decision?",
+   "reproduction_level": "deterministic",
+   "rows_by_file": {
+    "manifests/cycle6/products/O09/hypothesis_evidence.csv": 24,
+    "manifests/cycle6/products/O09/measurement_priority.csv": 10
+   },
+   "rows_observed": 34,
+   "rows_simulated": 0,
+   "source": "C5-MEASURES/3 claims, stored results of Cycle 6, C6-MODELS/1 for the count of separated pairs",
+   "technical_state": "VERIFIED",
+   "test": "tests/cycle6/test_strategy.py",
+   "verdict": "no global ranking; dominance inside each context; the first measurement changes with the weights"
+  },
+  {
+   "allowed_inputs": "PubMed and Europe PMC through public interfaces; open-access text where available",
+   "code": "retina_cycle6/novelty.py",
+   "command": "python -m retina_cycle6 search --date <date> --offline",
+   "components": {
+    "external critical review": "PENDING",
+    "five article sheets": "VERIFIED",
+    "internal draft": "VERIFIED as an internal draft; not submitted, not published",
+    "recorded search and matrix": "VERIFIED"
+   },
+   "evidence_class": "literature search; adds no evidence grade",
+   "id": "O10",
+   "limitation": "Embase, Scopus, Web of Science, patents and conference abstracts were not searched.",
+   "missing_files": [],
+   "next_action": "critical reading of proposal B by a person",
+   "output_files": [
+    "manifests/cycle6/products/O10/novelty_matrix.csv",
+    "manifests/cycle6/products/O10/article_sheets.json",
+    "docs/cycle6/NOVELTY.md",
+    "docs/cycle6/INTERNAL_DRAFT.md"
+   ],
+   "provenance": "plan C6-NOVELTY/1 and 1a under manifests/cycle6/plans, written before the analysis",
+   "question": "Was each candidate contribution published before, and which article proposal deserves critical reading?",
+   "reproduction_level": "dated queries; the cache replays them offline",
+   "rows_by_file": {
+    "manifests/cycle6/products/O10/novelty_matrix.csv": 21
+   },
+   "rows_observed": 21,
+   "rows_simulated": 0,
+   "source": "PubMed and Europe PMC through public interfaces; open-access text where available",
+   "technical_state": "PARTIAL",
+   "test": "tests/cycle6/test_novelty.py",
+   "verdict": "no label of originality; 4 CLOSE_PRIOR_WORK, 2 UNKNOWN, 1 PRIOR_WORK_FOUND, 1 METHOD_KNOWN"
+  }
+ ],
+ "schema": 1
+}

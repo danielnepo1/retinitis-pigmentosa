@@ -1,0 +1,94 @@
+{
+ "id": "C6-NOVELTY/1 reading notes",
+ "written": "2027-01-01, after the searches, by reading the records named below to the extent stated for each",
+ "rule": "A label describes what the recorded searches and readings found. UNKNOWN means that originality stays uncertain.",
+ "claims": {
+  "N01": {
+   "label": "CLOSE_PRIOR_WORK",
+   "nearest_pmid": 35413909,
+   "reading_extent": "FULL_TEXT_TERMS",
+   "comparison": "The authors of the rd10 single-cell data report that several phototransduction genes, Gnat2, Opn1sw, Opn1mw and Guca1b among them, are downregulated in rd10 cones before the cones degenerate. The fall of Gnat2 in rd10 cones is therefore published, on the same data. The open-access text does not mention Cnga3 or Pde6c. The recorded searches found no publication of Gnat2 taken relative to Cnga3 and Pde6c, nor of its stability across rules for calling cones.",
+   "studies": [
+    {"pmid": 35413909, "reading_extent": "FULL_TEXT_TERMS", "note": "Source of GSE183206. One sentence names Gnat2 among phototransduction genes downregulated in rd10 cones; Cnga3 and Pde6c do not occur in the text."},
+    {"pmid": 36293024, "reading_extent": "FULL_TEXT_TERMS", "note": "Single-cell rd1 retina. A figure legend lists changes of the PDE6 and CNG channel genes, Pde6c and Cnga3 among them, in rods and in cones. The direction was not read from the figure."},
+    {"pmid": 35147831, "reading_extent": "TITLE", "note": "RNA-seq and ATAC-seq of a phosphodiesterase 6 mutation model."},
+    {"pmid": 41010033, "reading_extent": "TITLE", "note": "Review of single-cell transcriptomics in inherited retinal dystrophies."}
+   ]
+  },
+  "N02": {
+   "label": "CLOSE_PRIOR_WORK",
+   "nearest_pmid": 37873318,
+   "reading_extent": "ABSTRACT",
+   "comparison": "Deconvolution of bulk retina by cell type with single-cell references is published, with a benchmark of healthy retinas and a cohort with age-related macular degeneration. That answers composition by another method and in another disease. The recorded searches found no publication that splits the change between two marker-based readings of degenerating mouse retina into a reference step and a panel step, nor one that tests Arr3 and Rxrg as a reference.",
+   "studies": [
+    {"pmid": 37873318, "reading_extent": "ABSTRACT", "note": "A deconvolution framework for bulk tissue using matched single-cell data; retina benchmark; 453 patients with age-related macular degeneration."},
+    {"pmid": 37099020, "reading_extent": "TITLE", "note": "Retinal ageing transcriptome and cellular landscape."}
+   ]
+  },
+  "N03": {
+   "label": "UNKNOWN",
+   "nearest_pmid": 33847261,
+   "reading_extent": "FULL_TEXT_TERMS",
+   "comparison": "The source publication of the sorted-cone libraries studies the effect of a gene therapy on cone survival. Its open-access text compares treated with control cones within a strain, names three strains, and does not mention Gnat2 or Pde6c; Opn1sw occurs only as an antibody. The recorded searches found no publication that compares the control cones of rd1 with wild-type cones for cone phototransduction transcripts, nor one on the dependence of such a score on Opn1sw. Originality stays uncertain.",
+   "studies": [
+    {"pmid": 33847261, "reading_extent": "FULL_TEXT_TERMS", "note": "Source of the sorted-cone libraries. Terms searched: Opn1sw, BALB, FVB, Pde6c, Gnat2, strain."},
+    {"pmid": 35401812, "reading_extent": "TITLE", "note": "The only record of the first PubMed query; about microglia."}
+   ]
+  },
+  "N04": {
+   "label": "CLOSE_PRIOR_WORK",
+   "nearest_pmid": 37440055,
+   "reading_extent": "ABSTRACT",
+   "comparison": "A published study of three mouse models reports an increase of cone-specific genes in Rd1 at the peak of rod death and discusses compensatory mechanisms. A rise of cone genes in rd1 retina is therefore published, with a compensatory framing. Cycle 6 differs in material (sorted cones, one age) and in reading: two wild-type strains differ by a similar amount, so the rise is not taken as compensation. Whether that study names Pde6c was not read: only its abstract is open.",
+   "studies": [
+    {"pmid": 37440055, "reading_extent": "ABSTRACT", "note": "Cnga3-/-, Pde6c cpfl1 and Rd1 mice followed over time for visual function and gene expression."},
+    {"pmid": 23864662, "reading_extent": "TITLE", "note": "Cone phosphodiesterase delivered to rods of a rod phosphodiesterase model: an experimental substitution, not an endogenous rise."},
+    {"pmid": 26085644, "reading_extent": "TITLE", "note": "Exchange of cone for rod phosphodiesterase catalytic subunits in rods."},
+    {"pmid": 36293024, "reading_extent": "FULL_TEXT_TERMS", "note": "Single-cell rd1: a figure legend lists Pde6c among genes shown for cones; direction not read."}
+   ]
+  },
+  "N05": {
+   "label": "PRIOR_WORK_FOUND",
+   "nearest_pmid": 36977418,
+   "reading_extent": "FULL_TEXT_TERMS",
+   "comparison": "That cones can survive without a normal light response, and that surviving cones can still respond to light, is published: single-cell recordings of light responses from degenerating cones after most rods have died, and earlier work on the reactivation of dormant cones. The subject of proposal C is established. What a new text could add is a synthesis that keeps the unit and the kind of response apart, not a finding.",
+   "studies": [
+    {"pmid": 36977418, "reading_extent": "FULL_TEXT_TERMS", "note": "Degenerating cones keep functional cyclic-nucleotide-gated channels and give light responses; the text uses the word dormant for cones that lost outer segments and pedicles."},
+    {"pmid": 40171489, "reading_extent": "ABSTRACT", "note": "Opsin and arrestin expression continues in the cone cell body during outer segment degeneration in two models; a channel-based reactivation improved visual function in mice."},
+    {"pmid": 20576849, "reading_extent": "TITLE", "note": "Genetic reactivation of cone photoreceptors restores visual responses in retinitis pigmentosa."},
+    {"pmid": 27050517, "reading_extent": "TITLE", "note": "Two-step reactivation of dormant cones in retinitis pigmentosa."}
+   ]
+  },
+  "N06": {
+   "label": "UNKNOWN",
+   "nearest_pmid": 35070660,
+   "reading_extent": "TITLE",
+   "comparison": "The recorded searches returned narrative reviews of cone rescue and of therapies. None was identified, by title, as a structured map of cone states with the quality of temporal links and of recovery windows. No record was read beyond its title, so this says little: originality stays uncertain.",
+   "studies": [
+    {"pmid": 35070660, "reading_extent": "TITLE", "note": "Review: metabolic rescue of cone photoreceptors in retinitis pigmentosa."},
+    {"pmid": 37108642, "reading_extent": "TITLE", "note": "Review: clinical management and emerging therapies."}
+   ]
+  },
+  "N07": {
+   "label": "CLOSE_PRIOR_WORK",
+   "nearest_pmid": 35585866,
+   "reading_extent": "ABSTRACT",
+   "comparison": "Mathematical models of secondary cone loss are published, among them an inverse problem that derives testable conditions under which the trophic factor mechanism reproduces the spatial and temporal patterns of human disease, and models of the metabolic contribution. They analyse one mechanism at a time. The recorded searches found no publication that sets several mechanisms side by side and states which observations of counts, RNA and function cannot tell them apart.",
+   "studies": [
+    {"pmid": 35585866, "reading_extent": "ABSTRACT", "note": "Partial differential equation model; inverse problem for the trophic factor hypothesis."},
+    {"pmid": 34687673, "reading_extent": "ABSTRACT", "note": "Reaction-diffusion models of the trophic factor hypothesis; conditions for cone degeneration after loss of a patch of rods."},
+    {"pmid": 27519951, "reading_extent": "TITLE", "note": "Model quantifying the metabolic contribution to photoreceptor death."},
+    {"pmid": 23063618, "reading_extent": "TITLE", "note": "Model of progression through photoreceptor interactions."}
+   ]
+  },
+  "N08": {
+   "label": "METHOD_KNOWN",
+   "nearest_pmid": 11983868,
+   "reading_extent": "TITLE",
+   "comparison": "Repeating every data-dependent step inside a resampling scheme is established statistical practice; the cited paper is a standard reference for the bias that arises when gene selection is left outside. The refit of Cycle 6 applies that practice to its own earlier code. It is a correction, not a candidate for originality.",
+   "studies": [
+    {"pmid": 11983868, "reading_extent": "TITLE", "note": "Selection bias in gene extraction on the basis of microarray gene-expression data."}
+   ]
+  }
+ }
+}

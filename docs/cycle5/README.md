@@ -50,8 +50,15 @@ separated in it, and the sign of the difference depends on the gene list.
 | RC5-4 RNA, structure, abundance and function kept apart | INDETERMINATE | Section 5 and `CONE_MEASURES.md`: 87 rows from seven open-access papers, each quote checked on its line of the PMC text | The linkage graph. Sources beyond these seven. One paper is blocked. Gap G1 narrowed by one cross-study step and stays open: no animal has both measures. |
 | RC5-5 Reversibility hypotheses with falsifiers | FAIL, not delivered | — | The whole document |
 | RC5-6 Visualization validated, if implemented | Not applicable | Not implemented | — |
-| RC5-7 Existing tests, new tests and hashes | INDETERMINATE | 419 tests of `tests/cycle5` pass. `manifests/cycle5/cycle5.sha256` verifies. On this tree, `python3 -m retina_english verify` returns PASS and `.claude/tools/retina_claims.py` matches 59 of 59 claims. | Replay of the other existing suites, and of all of them in the reference container |
-| RC5-8 Independent audit and final report | FAIL, not delivered | — | Independent reimplementation, reviewers, final report |
+| RC5-7 Existing tests, new tests and hashes | INDETERMINATE at the interim close-out. Superseded: see the note below the table | 419 tests of `tests/cycle5` pass. `manifests/cycle5/cycle5.sha256` verifies. On this tree, `python3 -m retina_english verify` returns PASS and `.claude/tools/retina_claims.py` matches 59 of 59 claims. | Replay of all suites in the reference container |
+| RC5-8 Independent audit and final report | FAIL, not delivered, at the interim close-out. Superseded: see the note below the table | — | An independent reimplementation by a separate reviewer |
+
+Note on RC5-7 and RC5-8, added on 2027-01-01. The two lines above were written before the G8 audit. By the owner's statement
+in the Cycle 6 mandate, that audit approved pull request 24 at head `d594c053`, and the pull request was merged as `e32ead1`.
+The audit record itself is not a file of this repository, so this index cannot cite it. Cycle 6 replayed every suite on
+`e32ead1` (`docs/cycle6/BASELINE.md`) and checked the recorded numbers with a second implementation (`docs/cycle6/AUDIT.md`).
+That check was written by the same agent with the results in view: it is an internal computational check and not an
+independent review.
 
 ## 1. The mandatory control: a mixture that looks like a selective deficit
 

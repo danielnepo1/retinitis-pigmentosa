@@ -1,0 +1,6601 @@
+{
+ "changed": [],
+ "cohorts": 160,
+ "done": "all 160 cohorts",
+ "grade": "F1",
+ "id": "C6-REFIT/1",
+ "note": "The cone method of pull request 21 is not on main and was not run here: the m1 rows of the record are not recomputed.",
+ "observed_bounds_reproduced": 275,
+ "p_changes": 137,
+ "part": "B",
+ "predictions_rechecked_on_the_record": {
+  "11": [
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB1",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB2",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "FAILED",
+    "id": "HB3",
+    "recorded": "FAILED"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB4",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB5",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB6",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB7",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB8",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB9",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB10",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB11",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB12",
+    "recorded": "HELD"
+   }
+  ],
+  "12": [
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB1",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB2",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "FAILED",
+    "id": "HB3",
+    "recorded": "FAILED"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB4",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB5",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB6",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB7",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB8",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB9",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB10",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB11",
+    "recorded": "HELD"
+   },
+   {
+    "by_the_predicate_on_the_record": "HELD",
+    "id": "HB12",
+    "recorded": "HELD"
+   }
+  ]
+ },
+ "predictions_with_refit": {
+  "11": [
+   {
+    "id": "HB1",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB2",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB3",
+    "recorded": "FAILED",
+    "refit": "FAILED"
+   },
+   {
+    "id": "HB4",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB5",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB6",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB7",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB8",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB9",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB10",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB11",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB12",
+    "recorded": "HELD",
+    "refit": "HELD"
+   }
+  ],
+  "12": [
+   {
+    "id": "HB1",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB2",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB3",
+    "recorded": "FAILED",
+    "refit": "FAILED"
+   },
+   {
+    "id": "HB4",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB5",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB6",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB7",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB8",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB9",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB10",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB11",
+    "recorded": "HELD",
+    "refit": "HELD"
+   },
+   {
+    "id": "HB12",
+    "recorded": "HELD",
+    "refit": "HELD"
+   }
+  ]
+ },
+ "reading_changes": 0,
+ "recorded_rows_reproduced_exactly": 640,
+ "rows": [
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "131/132",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "743/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "5/22",
+     "p_refit": "89/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "433/462",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "17/22",
+     "p_refit": "170/231",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "703/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "5/22",
+     "p_refit": "4/33",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "5/22",
+     "p_refit": "41/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "733/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "31/42",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S01_uniform_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S01_uniform_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S01_uniform_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S01_uniform_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S01_uniform_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S01_uniform_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S01_uniform_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S01_uniform_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S01_uniform_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S01_uniform_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S04_marker_repression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/11",
+     "p_refit": "25/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S04_marker_repression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "53/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S04_marker_repression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "523/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S04_marker_repression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 462,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "8/11",
+     "p_refit": "23/77",
+     "reference_fits": 462,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S04_marker_repression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "17/22",
+     "p_refit": "145/154",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S04_marker_repression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "3/22",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S04_marker_repression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 462,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "5/11",
+     "p_refit": "58/231",
+     "reference_fits": 462,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S05_hidden_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 0,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S05_hidden_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S05_hidden_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 1,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S05_hidden_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S05_hidden_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 2,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S05_hidden_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S05_hidden_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 3,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S05_hidden_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S05_hidden_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 4,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S05_hidden_deficit",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 1,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/308",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 3,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 3,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 4,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 4,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/11",
+     "p_refit": "1/231",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "5/22",
+     "p_refit": "4/231",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "170/231",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "29/462",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "19/66",
+     "p_refit": "23/154",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "5/22",
+     "p_refit": "53/154",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/33",
+     "p_refit": "1/66",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "129/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "62/231",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "67/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 0,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S08_fragile_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 0,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S08_fragile_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 1,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S08_fragile_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S08_fragile_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 2,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S08_fragile_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 2,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S08_fragile_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/462",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 3,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S08_fragile_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S08_fragile_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 4,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S08_fragile_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 4,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S08_fragile_state",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "10/11",
+     "p_refit": "127/132",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "7/11",
+     "p_refit": "725/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "5/22",
+     "p_refit": "4/33",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "29/66",
+     "p_refit": "185/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "17/22",
+     "p_refit": "577/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "397/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "5/22",
+     "p_refit": "25/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "155/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "37/132",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "5/22",
+     "p_refit": "57/154",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "36/77",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "799/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "397/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "104/231",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "295/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "71/77",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "5/6",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "775/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "353/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "769/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "73/84",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "461/462",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "202/231",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "191/231",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "103/462",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "235/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "6/7",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "29/154",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "169/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "241/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S14_no_empties",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S14_no_empties",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S14_no_empties",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S14_no_empties",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S14_no_empties",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S14_no_empties",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S14_no_empties",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S14_no_empties",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S14_no_empties",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S14_no_empties",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "17/22",
+     "p_refit": "347/462",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "5/22",
+     "p_refit": "16/231",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "35/66",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "41/66",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "5/22",
+     "p_refit": "95/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "53/231",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "19/28",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "631/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "17/22",
+     "p_refit": "106/231",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 11,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "169/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "5/22",
+     "p_refit": "1/33",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "5/66",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "17/22",
+     "p_refit": "827/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "61/84",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "7/11",
+     "p_refit": "355/462",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "865/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/11",
+     "p_refit": "3/77",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "107/132",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "29/42",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S00_null",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "25/66",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S01_uniform_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S01_uniform_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S01_uniform_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S01_uniform_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S01_uniform_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S01_uniform_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S01_uniform_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S01_uniform_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S01_uniform_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S01_uniform_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S02_latent_mixture",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S02_latent_mixture",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S03_new_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S04_marker_repression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "839/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S04_marker_repression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "226/231",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S04_marker_repression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 210,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "199/210",
+     "reference_fits": 252,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S04_marker_repression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "887/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S04_marker_repression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 210,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "29/35",
+     "reference_fits": 252,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S04_marker_repression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "173/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S04_marker_repression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "5/33",
+     "p_refit": "113/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S04_marker_repression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 210,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "2/15",
+     "p_refit": "1/35",
+     "reference_fits": 252,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S05_hidden_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 0,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S05_hidden_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S05_hidden_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 1,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S05_hidden_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/33",
+     "p_refit": "5/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S05_hidden_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 2,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S05_hidden_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S05_hidden_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 3,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S05_hidden_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S05_hidden_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 4,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S05_hidden_deficit",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/132",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 1,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 1,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 2,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/308",
+     "p_refit": "1/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 2,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/462",
+     "p_refit": "1/462",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 3,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S06_opsin_subtypes",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "17/22",
+     "p_refit": "97/154",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "191/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "269/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "1",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "73/77",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "127/154",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "73/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "4/11",
+     "p_refit": "185/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "17/22",
+     "p_refit": "243/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S07_fragile_cones",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "211/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 0,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S08_fragile_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 0,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S08_fragile_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 1,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S08_fragile_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 1,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S08_fragile_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S08_fragile_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S08_fragile_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 3,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S08_fragile_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 3,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S08_fragile_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 4,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S08_fragile_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "INDETERMINATE",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "INDETERMINATE",
+   "replicate": 4,
+   "reproduced_reading": "INDETERMINATE",
+   "scenario": "S08_fragile_state",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "541/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "403/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "2/33",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "169/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "15/28",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "152/231",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "307/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "433/462",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "23/84",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S09_loss_hidden",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "41/77",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "65/77",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "797/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "569/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "157/462",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "221/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "269/462",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/11",
+     "p_refit": "65/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "5/22",
+     "p_refit": "13/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "5/33",
+     "p_refit": "31/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S10_ambient_depth",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "10/33",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "877/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "221/231",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "153/154",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "58/231",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/11",
+     "p_refit": "53/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "257/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "325/462",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "625/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "563/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S11_global_suppression",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "527/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S14_no_empties",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 0,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S14_no_empties",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S14_no_empties",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 1,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S14_no_empties",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S14_no_empties",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "replicate": 2,
+   "reproduced_reading": "DEFICIT_SELECTION_NEEDS_MOST_CONES",
+   "scenario": "S14_no_empties",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_NEEDS_MOST_CONES",
+     "verdict_refit": "SELECTION_NEEDS_MOST_CONES"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S14_no_empties",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 3,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S14_no_empties",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S14_no_empties",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "DEFICIT_SELECTION_BOUNDED",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "DEFICIT_SELECTION_BOUNDED",
+   "replicate": 4,
+   "reproduced_reading": "DEFICIT_SELECTION_BOUNDED",
+   "scenario": "S14_no_empties",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/924",
+     "p_refit": "1/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "SELECTION_BOUND",
+     "verdict_refit": "SELECTION_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "171/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 0,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "4/7",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "835/924",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 1,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1",
+     "p_refit": "1",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "13/66",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 2,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "79/308",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "31/77",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 3,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "5/22",
+     "p_refit": "73/462",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "oracle",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "227/462",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  },
+  {
+   "family": "votes",
+   "other_fields_equal": true,
+   "reading_changes": false,
+   "recorded_reading": "NO_DEFICIT",
+   "recorded_row_reproduced_exactly": true,
+   "refit_reading": "NO_DEFICIT",
+   "replicate": 4,
+   "reproduced_reading": "NO_DEFICIT",
+   "scenario": "S15_doublets",
+   "seed": 12,
+   "tests": [
+    {
+     "assignments": 924,
+     "observed_bounds_reproduced": true,
+     "p_recorded_procedure": "1/2",
+     "p_refit": "193/462",
+     "reference_fits": 792,
+     "verdict_recorded_procedure": "NO_BOUND",
+     "verdict_refit": "NO_BOUND"
+    }
+   ]
+  }
+ ],
+ "rows_compared": 640,
+ "sealed_seed_run": false,
+ "seeds": [
+  11,
+  12
+ ],
+ "selection_bound_tests": 275,
+ "status": "VERIFIED",
+ "test_verdict_changes": 0
+}

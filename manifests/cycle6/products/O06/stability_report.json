@@ -1,0 +1,28 @@
+{
+ "axes_never_measured_directly": [
+  "RP-A",
+  "RP-B",
+  "RP-C",
+  "RP-E"
+ ],
+ "clinical_n": 0,
+ "clustering": "NOT_RUN: the criterion of the plan is not met",
+ "criterion": "Clustering is explored only if at least 8 independent units (one laboratory and one model each) have a DIRECT entry on at least 3 of the 5 axes, measured in comparable units. Otherwise the delivery is the descriptive matrix. Stability would be tested by resampling units, leaving one study out, changing the panel, the normalisation and the treatment of missing data, against a null structure.",
+ "direct_entries": 3,
+ "excluded": [
+  {
+   "source": "PMID 42586989",
+   "why": "organoids without a disease genotype: not a row of a disease profile"
+  }
+ ],
+ "grade": "F2 descriptive",
+ "id": "C6-MODELS/1 O06",
+ "not_a_subtype": "No computed grouping is a clinical subtype. No person is classified.",
+ "origin_confound": "Every row is one laboratory, one model and one technology. Mechanism cannot be separated from the origin of the data.",
+ "rival": "C6-MEASURE stays outside the profiles as a methodological explanation of every INDIRECT entry based on RNA.",
+ "rows": 18,
+ "rows_with_three_direct_axes": 0,
+ "same_genotype_across_stages": "rd10: the rows differ by what each source measured (P21: RP-F; P59: RP-D; 3 to 9 weeks: RP-F; P21 and P42: RP-D). The change of label between rows follows the source, not the stage: no source measured the same axes at two stages.",
+ "shared_signals": "Cone transcripts of phototransduction are reported lower in P23H mice at 7 weeks (TOM-06) and in rd10 mice at P21 (KAR-06). Both are RNA from cells called cones, from two laboratories, at different ages: the contexts are not comparable, and the signal is indirect in both.",
+ "stability_tests": "NOT_RUN: there are no groups to test"
+}

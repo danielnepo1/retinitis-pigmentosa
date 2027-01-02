@@ -1,0 +1,299 @@
+{
+ "blocked_by_data": [
+  {
+   "g6": "EXCLUDED_BY_G6_RULE: REGISTERED:GSE261060",
+   "id": "GSE261060",
+   "m1": "EXCLUDED_BY_M1_RULE: REGISTERED:GSE261060",
+   "note": "Verify independent mice and pool structure for a separate rd1 question. No matched counts established.",
+   "origin": "cycle3_candidate;m1_excluded",
+   "reserve": "none"
+  },
+  {
+   "g6": "EXCLUDED_BY_G6_RULE: REGISTERED:GSE281959",
+   "id": "GSE281959",
+   "m1": "EXCLUDED_BY_M1_RULE: REGISTERED:GSE281959",
+   "note": "Bulk only. Keep measurements closed for possible separate study. No verified reserve.",
+   "origin": "cycle3_candidate;m1_excluded",
+   "reserve": "none"
+  },
+  {
+   "g6": "EXCLUDED_BY_G6_RULE: REGISTERED:PRJNA826720",
+   "id": "PRJNA826720",
+   "m1": "EXCLUDED_BY_M1_RULE: REGISTERED:PRJNA826720",
+   "note": "Only 69 of 72 sample names literally match. All 72 plausible runs share one BioSample, plus 18 brain-labelled runs outside scope.",
+   "origin": "cycle3_candidate",
+   "reserve": "none"
+  },
+  {
+   "g6": "BLOCKED_BY_DATA: ASSAY_NOT_DECLARED_SINGLE_CELL;AGE_NOT_IN_PUBLIC_FIELDS;CONTROL_ARM_NOT_LABELLED;ATTESTATIONS_NOT_IN_PUBLIC_METADATA;LITTER_SEX_BATCH_PAIRING_NOT_IN_PUBLIC_METADATA",
+   "id": "PRJNA1565336",
+   "m1": "NOT_SCREENED: COMPATIBILITY_UNKNOWN:ASSAY_NOT_DECLARED_SINGLE_CELL,CONTROL_ARM_NOT_LABELLED;RAW_MATRICES_AND_EMPTY_DROPLETS_UNVERIFIED;M1_INTAKE_NOT_RUN_BY_CYCLE_5",
+   "note": "",
+   "origin": "sra_scan",
+   "reserve": "RESERVED_PENDING_OWNER_DECISION"
+  },
+  {
+   "g6": "NOT_SCREENED: DESIGN_NOT_READ",
+   "id": "E-MTAB-16122",
+   "m1": "NOT_SCREENED: COMPATIBILITY_UNKNOWN:DESIGN_NOT_READ",
+   "note": "Lead from a web inventory of 2026-12-30, read in search summaries only. Reported design: Pde6b rd10 at P16, P25 and P30 with a C57BL/6J control at P30, pooled animals. If confirmed there is no P21 pair and no one-mouse library. The repository record was not opened: the archive host is outside the network policy.",
+   "origin": "lead",
+   "reserve": "LEAVE_UNOPENED_UNTIL_SCREENED"
+  },
+  {
+   "g6": "NOT_SCREENED: DESIGN_NOT_READ",
+   "id": "E-MTAB-12183",
+   "m1": "NOT_SCREENED: COMPATIBILITY_UNKNOWN:DESIGN_NOT_READ",
+   "note": "Lead from a web inventory of 2026-12-30, read in search summaries only. Reported design: Nr2e3 mutants, single-cell RNA-seq. It may be the study scanned as PRJEB56094. That link is not verified. No rd10 arm is reported.",
+   "origin": "lead",
+   "reserve": "LEAVE_UNOPENED_UNTIL_SCREENED"
+  },
+  {
+   "g6": "NOT_SCREENED: DESIGN_NOT_READ",
+   "id": "PMID:41324324",
+   "m1": "NOT_SCREENED: COMPATIBILITY_UNKNOWN:DESIGN_NOT_READ",
+   "note": "Lead from a web inventory of 2026-12-30, read in search summaries only. Reported design: P23H on a Gnat2-null background at one month, four animals per group, controls Gnat2-null. No accession was located. Gnat2 is one of the six outcome genes and is absent by design, and no rd10 arm is reported. The PMID is in the Cycle 3 PubMed search record.",
+   "origin": "lead",
+   "reserve": "LEAVE_UNOPENED_UNTIL_SCREENED"
+  },
+  {
+   "g6": "NOT_SCREENED: DESIGN_NOT_READ",
+   "id": "PMID:37440060",
+   "m1": "NOT_SCREENED: COMPATIBILITY_UNKNOWN:DESIGN_NOT_READ",
+   "note": "Lead from a web inventory of 2026-12-30, read in search summaries only. Reported design: rd10, droplet single-cell RNA-seq of whole retina. No accession was located and the data may be a registered dataset used again. The PMID is in the Cycle 3 PubMed search record.",
+   "origin": "lead",
+   "reserve": "LEAVE_UNOPENED_UNTIL_SCREENED"
+  }
+ ],
+ "clinical_n": 0,
+ "counts": {
+  "c5_class": {
+   "BLOCKED_BY_DATA": 8,
+   "DEVELOPMENT_ONLY": 10,
+   "INELIGIBLE": 123
+  },
+  "g6_status": {
+   "BLOCKED_BY_DATA": 1,
+   "EXCLUDED_BY_G6_RULE": 20,
+   "INELIGIBLE": 116,
+   "NOT_SCREENED": 4
+  },
+  "m1_status": {
+   "EXCLUDED_BY_M1_RULE": 66,
+   "NOT_ELIGIBLE_UNDER_M1": 4,
+   "NOT_SCREENED": 71
+  },
+  "read": {
+   "geo_series_design_fields": 55,
+   "identifier_only": 4,
+   "register_only": 2,
+   "sra_run_fields": 80
+  },
+  "reserve": {
+   "": 131,
+   "LEAVE_UNOPENED_FOR_M1_SELECTION": 5,
+   "LEAVE_UNOPENED_UNTIL_SCREENED": 4,
+   "RESERVED_PENDING_OWNER_DECISION": 1
+  }
+ },
+ "counts_follow_from_the_table": true,
+ "eligible": 0,
+ "grade": "audit of a frozen metadata screen; no cohort opened",
+ "id": "C6-STRATEGY/1 screen audit",
+ "lost_by_reading": {
+  "a genotype or strain key was read and no model label was recognised in it": 5,
+  "a key that may hold the genotype was present and not read": 4
+ },
+ "lost_by_step": {
+  "degeneration label": 8,
+  "tissue filter": 1
+ },
+ "lost_known_cohorts": [
+  {
+   "degeneration_label": false,
+   "design_keys_read": [
+    "age",
+    "source_name",
+    "strain",
+    "tissue",
+    "treatment"
+   ],
+   "kept_by_tissue_filter": true,
+   "keys_present_and_not_read": [
+    "genetic_modification"
+   ],
+   "project": "PRJNA1106854",
+   "reading": "a key that may hold the genotype was present and not read",
+   "single_cell": true,
+   "step": "degeneration label"
+  },
+  {
+   "degeneration_label": false,
+   "design_keys_read": [
+    "age",
+    "source_name",
+    "strain",
+    "tissue",
+    "treatment"
+   ],
+   "kept_by_tissue_filter": true,
+   "keys_present_and_not_read": [
+    "genetic_modification"
+   ],
+   "project": "PRJNA1235223",
+   "reading": "a key that may hold the genotype was present and not read",
+   "single_cell": true,
+   "step": "degeneration label"
+  },
+  {
+   "degeneration_label": true,
+   "design_keys_read": [
+    "batch",
+    "genotype",
+    "source_name",
+    "time_point",
+    "tissue"
+   ],
+   "kept_by_tissue_filter": false,
+   "keys_present_and_not_read": [],
+   "project": "PRJNA1260435",
+   "reading": "a genotype or strain key was read and no model label was recognised in it",
+   "single_cell": true,
+   "step": "tissue filter"
+  },
+  {
+   "degeneration_label": false,
+   "design_keys_read": [
+    "age",
+    "source_name",
+    "strain",
+    "tissue"
+   ],
+   "kept_by_tissue_filter": true,
+   "keys_present_and_not_read": [
+    "background_strain_sam_s_dpl78",
+    "genotype_variation"
+   ],
+   "project": "PRJNA563908",
+   "reading": "a key that may hold the genotype was present and not read",
+   "single_cell": false,
+   "step": "degeneration label"
+  },
+  {
+   "degeneration_label": false,
+   "design_keys_read": [
+    "age",
+    "replicate",
+    "strain",
+    "tissue"
+   ],
+   "kept_by_tissue_filter": true,
+   "keys_present_and_not_read": [],
+   "project": "PRJNA707351",
+   "reading": "a genotype or strain key was read and no model label was recognised in it",
+   "single_cell": true,
+   "step": "degeneration label"
+  },
+  {
+   "degeneration_label": false,
+   "design_keys_read": [
+    "genotype",
+    "source_name",
+    "strain",
+    "tissue"
+   ],
+   "kept_by_tissue_filter": true,
+   "keys_present_and_not_read": [],
+   "project": "PRJNA767003",
+   "reading": "a genotype or strain key was read and no model label was recognised in it",
+   "single_cell": false,
+   "step": "degeneration label"
+  },
+  {
+   "degeneration_label": false,
+   "design_keys_read": [
+    "age",
+    "dev_stage",
+    "strain",
+    "tissue"
+   ],
+   "kept_by_tissue_filter": true,
+   "keys_present_and_not_read": [
+    "isolate"
+   ],
+   "project": "PRJNA826720",
+   "reading": "a key that may hold the genotype was present and not read",
+   "single_cell": false,
+   "step": "degeneration label"
+  },
+  {
+   "degeneration_label": false,
+   "design_keys_read": [
+    "age",
+    "genotype",
+    "source_name",
+    "strain",
+    "tissue"
+   ],
+   "kept_by_tissue_filter": true,
+   "keys_present_and_not_read": [],
+   "project": "PRJNA840925",
+   "reading": "a genotype or strain key was read and no model label was recognised in it",
+   "single_cell": true,
+   "step": "degeneration label"
+  },
+  {
+   "degeneration_label": false,
+   "design_keys_read": [
+    "age",
+    "cell_type",
+    "source_name",
+    "strain",
+    "tissue"
+   ],
+   "kept_by_tissue_filter": true,
+   "keys_present_and_not_read": [],
+   "project": "PRJNA874429",
+   "reading": "a genotype or strain key was read and no model label was recognised in it",
+   "single_cell": true,
+   "step": "degeneration label"
+  }
+ ],
+ "outcomes_opened": 0,
+ "reading": [
+  "The counts of the summary follow from the table.",
+  "The scan kept 15 of 16 known cohorts at the tissue filter and labelled 8; 7 passed both. Of the 9 lost, 8 were lost at the label step and 1 at the tissue filter.",
+  "216 single-cell retina projects carry no model label in the fields read. The screen says nothing about them: a cohort whose genotype is written in a key that was not read, or in words the label list does not hold, was not seen.",
+  "Zero eligible rows is therefore an observation about this screen. It does not show that no eligible data exist.",
+  "This audit reads the frozen scan. It did not rerun the scan with more keys: that would be a new screen, with its own plan."
+ ],
+ "recall": {
+  "agrees_with_the_summary": {
+   "both": true,
+   "held": true,
+   "kept": true,
+   "labelled": true
+  },
+  "declared_or_hinted_single_cell": 11,
+  "held": 16,
+  "kept_and_labelled": 7,
+  "kept_by_the_tissue_filter": 15,
+  "share": "7/16",
+  "wilson_95": [
+   0.231,
+   0.668
+  ],
+  "with_a_degeneration_label": 8
+ },
+ "rows": 141,
+ "scan_totals": {
+  "mouse_rows": 4470901,
+  "projects_with_a_degeneration_label": 80,
+  "retina_projects": 1297,
+  "retina_runs": 41671,
+  "rows": 46115196,
+  "single_cell_projects": 234,
+  "single_cell_with_a_degeneration_label": 18
+ },
+ "single_cell_projects_without_a_label": 216
+}

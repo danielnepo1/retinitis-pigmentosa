@@ -1,0 +1,9 @@
+dataset,exposure_class,earlier_uses,cycle6_uses,uses,independent_evidence
+GSE183206,EXPOSED_MATRIX,D03; C5-WITHIN/1; C5-ARTIFACT/1 (reference),"C6-AUDIT/1; C6-REPLAY/1; C6-SIGNALS/1; C6-STRATEGY/1 (availability check, metadata only)",7,no: every use reads the same animals; agreement between uses is not replication
+GSE156533,EXPOSED_RESULTS,C5-ARTIFACT/1,C6-AUDIT/1; C6-REFIT/1; C6-PANEL/1; C6-SIGNALS/1,5,no: every use reads the same animals; agreement between uses is not replication
+GSE161622,EXPOSED_RESULTS,C5-SORTED/1,C6-AUDIT/1; C6-INFLUENCE/1; C6-SIGNALS/1; C6-STRATEGY/1 (correlations),5,no: every use reads the same animals; agreement between uses is not replication
+GSE168503,EXPOSED_RESULTS,C5-SORTED/1,C6-AUDIT/1; C6-INFLUENCE/1; C6-SIGNALS/1; C6-STRATEGY/1 (correlations),5,no: every use reads the same animals; agreement between uses is not replication
+GSE200621,EXPOSED_RESULTS,C5-ARTIFACT/1,C6-AUDIT/1; C6-REFIT/1; C6-PANEL/1; C6-SIGNALS/1,5,no: every use reads the same animals; agreement between uses is not replication
+GSE238216,EXPOSED_RESULTS,C5-ARTIFACT/1,C6-AUDIT/1; C6-REFIT/1; C6-PANEL/1; C6-SIGNALS/1,5,no: every use reads the same animals; agreement between uses is not replication
+GSE3249,EXPOSED_RESULTS,C5-ARTIFACT/1,C6-AUDIT/1; C6-REFIT/1; C6-PANEL/1; C6-SIGNALS/1,5,no: every use reads the same animals; agreement between uses is not replication
+GSE94534,EXPOSED_RESULTS,C5-ARTIFACT/1,C6-AUDIT/1; C6-REFIT/1; C6-PANEL/1; C6-SIGNALS/1,5,no: every use reads the same animals; agreement between uses is not replication

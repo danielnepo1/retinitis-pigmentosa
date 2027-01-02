@@ -1,0 +1,91 @@
+model,axis_a,axis_b,closest_link,basis,same_animal_or_cell
+P23H,cell body integrity,outer segment,NEVER_MEASURED,no observed line for: cell body integrity,no
+P23H,cell body integrity,stress,NEVER_MEASURED,"no observed line for: cell body integrity, stress",no
+P23H,cell body integrity,relative expression,NEVER_MEASURED,no observed line for: cell body integrity,no
+P23H,cell body integrity,metabolism,NEVER_MEASURED,"no observed line for: cell body integrity, metabolism",no
+P23H,cell body integrity,native cone current,NEVER_MEASURED,"no observed line for: cell body integrity, native cone current",no
+P23H,outer segment,stress,NEVER_MEASURED,no observed line for: stress,no
+P23H,outer segment,relative expression,UNKNOWN,closest link between any two observed lines of the two axes,no
+P23H,outer segment,metabolism,NEVER_MEASURED,no observed line for: metabolism,no
+P23H,outer segment,native cone current,NEVER_MEASURED,no observed line for: native cone current,no
+P23H,stress,relative expression,NEVER_MEASURED,no observed line for: stress,no
+P23H,stress,metabolism,NEVER_MEASURED,"no observed line for: stress, metabolism",no
+P23H,stress,native cone current,NEVER_MEASURED,"no observed line for: stress, native cone current",no
+P23H,relative expression,metabolism,NEVER_MEASURED,no observed line for: metabolism,no
+P23H,relative expression,native cone current,NEVER_MEASURED,no observed line for: native cone current,no
+P23H,metabolism,native cone current,NEVER_MEASURED,"no observed line for: metabolism, native cone current",no
+PRPF31_organoid,cell body integrity,outer segment,NEVER_MEASURED,"no observed line for: cell body integrity, outer segment",no
+PRPF31_organoid,cell body integrity,stress,NEVER_MEASURED,"no observed line for: cell body integrity, stress",no
+PRPF31_organoid,cell body integrity,relative expression,NEVER_MEASURED,"no observed line for: cell body integrity, relative expression",no
+PRPF31_organoid,cell body integrity,metabolism,NEVER_MEASURED,"no observed line for: cell body integrity, metabolism",no
+PRPF31_organoid,cell body integrity,native cone current,NEVER_MEASURED,"no observed line for: cell body integrity, native cone current",no
+PRPF31_organoid,outer segment,stress,NEVER_MEASURED,"no observed line for: outer segment, stress",no
+PRPF31_organoid,outer segment,relative expression,NEVER_MEASURED,"no observed line for: outer segment, relative expression",no
+PRPF31_organoid,outer segment,metabolism,NEVER_MEASURED,"no observed line for: outer segment, metabolism",no
+PRPF31_organoid,outer segment,native cone current,NEVER_MEASURED,"no observed line for: outer segment, native cone current",no
+PRPF31_organoid,stress,relative expression,NEVER_MEASURED,"no observed line for: stress, relative expression",no
+PRPF31_organoid,stress,metabolism,NEVER_MEASURED,"no observed line for: stress, metabolism",no
+PRPF31_organoid,stress,native cone current,NEVER_MEASURED,"no observed line for: stress, native cone current",no
+PRPF31_organoid,relative expression,metabolism,NEVER_MEASURED,"no observed line for: relative expression, metabolism",no
+PRPF31_organoid,relative expression,native cone current,NEVER_MEASURED,"no observed line for: relative expression, native cone current",no
+PRPF31_organoid,metabolism,native cone current,NEVER_MEASURED,"no observed line for: metabolism, native cone current",no
+PRPF31_organoid_AAV,cell body integrity,outer segment,NEVER_MEASURED,"no observed line for: cell body integrity, outer segment",no
+PRPF31_organoid_AAV,cell body integrity,stress,NEVER_MEASURED,"no observed line for: cell body integrity, stress",no
+PRPF31_organoid_AAV,cell body integrity,relative expression,NEVER_MEASURED,"no observed line for: cell body integrity, relative expression",no
+PRPF31_organoid_AAV,cell body integrity,metabolism,NEVER_MEASURED,"no observed line for: cell body integrity, metabolism",no
+PRPF31_organoid_AAV,cell body integrity,native cone current,NEVER_MEASURED,"no observed line for: cell body integrity, native cone current",no
+PRPF31_organoid_AAV,outer segment,stress,NEVER_MEASURED,"no observed line for: outer segment, stress",no
+PRPF31_organoid_AAV,outer segment,relative expression,NEVER_MEASURED,"no observed line for: outer segment, relative expression",no
+PRPF31_organoid_AAV,outer segment,metabolism,NEVER_MEASURED,"no observed line for: outer segment, metabolism",no
+PRPF31_organoid_AAV,outer segment,native cone current,NEVER_MEASURED,"no observed line for: outer segment, native cone current",no
+PRPF31_organoid_AAV,stress,relative expression,NEVER_MEASURED,"no observed line for: stress, relative expression",no
+PRPF31_organoid_AAV,stress,metabolism,NEVER_MEASURED,"no observed line for: stress, metabolism",no
+PRPF31_organoid_AAV,stress,native cone current,NEVER_MEASURED,"no observed line for: stress, native cone current",no
+PRPF31_organoid_AAV,relative expression,metabolism,NEVER_MEASURED,"no observed line for: relative expression, metabolism",no
+PRPF31_organoid_AAV,relative expression,native cone current,NEVER_MEASURED,"no observed line for: relative expression, native cone current",no
+PRPF31_organoid_AAV,metabolism,native cone current,NEVER_MEASURED,"no observed line for: metabolism, native cone current",no
+organoid_no_disease,cell body integrity,outer segment,UNKNOWN,closest link between any two observed lines of the two axes,no
+organoid_no_disease,cell body integrity,stress,NEVER_MEASURED,no observed line for: stress,no
+organoid_no_disease,cell body integrity,relative expression,UNKNOWN,closest link between any two observed lines of the two axes,no
+organoid_no_disease,cell body integrity,metabolism,NEVER_MEASURED,no observed line for: metabolism,no
+organoid_no_disease,cell body integrity,native cone current,NEVER_MEASURED,no observed line for: native cone current,no
+organoid_no_disease,outer segment,stress,NEVER_MEASURED,no observed line for: stress,no
+organoid_no_disease,outer segment,relative expression,UNKNOWN,closest link between any two observed lines of the two axes,no
+organoid_no_disease,outer segment,metabolism,NEVER_MEASURED,no observed line for: metabolism,no
+organoid_no_disease,outer segment,native cone current,NEVER_MEASURED,no observed line for: native cone current,no
+organoid_no_disease,stress,relative expression,NEVER_MEASURED,no observed line for: stress,no
+organoid_no_disease,stress,metabolism,NEVER_MEASURED,"no observed line for: stress, metabolism",no
+organoid_no_disease,stress,native cone current,NEVER_MEASURED,"no observed line for: stress, native cone current",no
+organoid_no_disease,relative expression,metabolism,NEVER_MEASURED,no observed line for: metabolism,no
+organoid_no_disease,relative expression,native cone current,NEVER_MEASURED,no observed line for: native cone current,no
+organoid_no_disease,metabolism,native cone current,NEVER_MEASURED,"no observed line for: metabolism, native cone current",no
+rd1,cell body integrity,outer segment,NEVER_MEASURED,"no observed line for: cell body integrity, outer segment",no
+rd1,cell body integrity,stress,NEVER_MEASURED,"no observed line for: cell body integrity, stress",no
+rd1,cell body integrity,relative expression,NEVER_MEASURED,no observed line for: cell body integrity,no
+rd1,cell body integrity,metabolism,NEVER_MEASURED,"no observed line for: cell body integrity, metabolism",no
+rd1,cell body integrity,native cone current,NEVER_MEASURED,"no observed line for: cell body integrity, native cone current",no
+rd1,outer segment,stress,NEVER_MEASURED,"no observed line for: outer segment, stress",no
+rd1,outer segment,relative expression,NEVER_MEASURED,no observed line for: outer segment,no
+rd1,outer segment,metabolism,NEVER_MEASURED,"no observed line for: outer segment, metabolism",no
+rd1,outer segment,native cone current,NEVER_MEASURED,"no observed line for: outer segment, native cone current",no
+rd1,stress,relative expression,NEVER_MEASURED,no observed line for: stress,no
+rd1,stress,metabolism,NEVER_MEASURED,"no observed line for: stress, metabolism",no
+rd1,stress,native cone current,NEVER_MEASURED,"no observed line for: stress, native cone current",no
+rd1,relative expression,metabolism,NEVER_MEASURED,no observed line for: metabolism,no
+rd1,relative expression,native cone current,NEVER_MEASURED,no observed line for: native cone current,no
+rd1,metabolism,native cone current,NEVER_MEASURED,"no observed line for: metabolism, native cone current",no
+rd10,cell body integrity,outer segment,SAME_COHORT,closest link between any two observed lines of the two axes,no
+rd10,cell body integrity,stress,UNKNOWN,closest link between any two observed lines of the two axes,no
+rd10,cell body integrity,relative expression,UNKNOWN,closest link between any two observed lines of the two axes,no
+rd10,cell body integrity,metabolism,NEVER_MEASURED,no observed line for: metabolism,no
+rd10,cell body integrity,native cone current,NEVER_MEASURED,no observed line for: native cone current,no
+rd10,outer segment,stress,UNKNOWN,closest link between any two observed lines of the two axes,no
+rd10,outer segment,relative expression,UNKNOWN,closest link between any two observed lines of the two axes,no
+rd10,outer segment,metabolism,NEVER_MEASURED,no observed line for: metabolism,no
+rd10,outer segment,native cone current,NEVER_MEASURED,no observed line for: native cone current,no
+rd10,stress,relative expression,CROSS_STUDY,closest link between any two observed lines of the two axes,no
+rd10,stress,metabolism,NEVER_MEASURED,no observed line for: metabolism,no
+rd10,stress,native cone current,NEVER_MEASURED,no observed line for: native cone current,no
+rd10,relative expression,metabolism,NEVER_MEASURED,no observed line for: metabolism,no
+rd10,relative expression,native cone current,NEVER_MEASURED,no observed line for: native cone current,no
+rd10,metabolism,native cone current,NEVER_MEASURED,"no observed line for: metabolism, native cone current",no

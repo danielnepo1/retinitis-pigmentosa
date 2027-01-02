@@ -1,0 +1,64 @@
+{
+ "id": "C6-MODELS/1",
+ "title": "Rival hypotheses, identifiability and synthetic experiments (front 6D; O04, O06, O07)",
+ "written": "2027-01-01, before any simulation of this plan was run and before the evidence matrix was filled",
+ "grade": "F1 for every simulation and for the identifiability tables (arbitrary units, no physiological scale). F2 descriptive for the evidence matrix of O06, which restates published claims and exploratory results already on record.",
+ "rule": "A simulation tests a design or a rule. It says nothing new about biology. No causal share is given to any hypothesis.",
+ "separation": "retina_cycle6/sim_generator.py builds the tables and keeps the truth. retina_cycle6/sim_evaluator.py reads a table and returns a verdict; it never receives the truth or the name of the scenario.",
+ "seeds": {"development": [20270101, 20270102], "rule": "New seeds. A seed that occurs in the exposure register, in the battery seal addendum or in a frozen Cycle 5 manifest is refused. Results are reported for the two seeds together and for each seed; no seed is selected."},
+ "generator": {
+  "unit": "one tissue sample; values in arbitrary units",
+  "composition_control": {"rods": 0.75, "cones_type1": 0.015, "cones_type2": 0.015},
+  "genes": {"i1": [100, 100], "i2": [100, 100], "x1": [100, 100], "x2": [100, 100], "o1": [0, 200], "o2": [200, 0], "o3": [50, 150], "o4": [100, 100], "o5": [100, 100]},
+  "genes_meaning": "Level per cone of type 1 and of type 2. i: identity markers. x: cascade genes used as markers by the main reading. o: outcome genes; o1 and o2 are opsin-like and specific to one type.",
+  "noise": {"gene_log_sd": 0.2, "animal_cone_log_sd": 0.1},
+  "parameters": "cones, rods: multipliers of cell number in the cases. mix: share of type 2 among cones in the cases (0.5 in controls). identity, cascade, outcome: multipliers of the level per cone in the cases. leak: outcome signal per rod, in both groups. dilution: multiplier of all cone signal, [control, case]. carry: rod-derived outcome signal added with the dilution, [control, case]. depth: multiplier of every value of a case sample. coverage: scale of every value followed by count noise. litter_log_sd: gene-specific effect shared by the animals of a group.",
+  "truth": "per_cone_outcome_lower: the level of the outcome genes per cone is lower in the cases."
+ },
+ "scenarios": {
+  "null": {"truth": false},
+  "deficit_outcome_only": {"outcome": 0.5, "truth": true},
+  "deficit_whole_cascade": {"outcome": 0.5, "cascade": 0.5, "truth": true},
+  "global_proportional": {"outcome": 0.5, "cascade": 0.5, "identity": [0.5, 0.5], "truth": true},
+  "pure_composition": {"cones": 0.5, "truth": false},
+  "marker_loss_state": {"identity": [0.5, 1.0], "truth": false},
+  "marker_loss_with_composition": {"cones": 0.5, "identity": [0.5, 1.0], "truth": false},
+  "regional_mix": {"mix": 0.1, "truth": false},
+  "rod_contamination": {"leak": 2.0, "rods": 0.2, "truth": false},
+  "doublet_dilution": {"dilution": [0.8, 1.0], "carry": [8.0, 0.0], "truth": false},
+  "depth_difference": {"depth": 0.5, "truth": false},
+  "low_coverage_deficit": {"outcome": 0.5, "coverage": 0.5, "truth": true},
+  "low_coverage_null": {"coverage": 0.5, "truth": false},
+  "litter_confounded_null": {"litter_log_sd": 0.35, "truth": false},
+  "adverse_masked_deficit": {"outcome": 0.5, "identity": [0.5, 0.5], "truth": true},
+  "adverse_false_signal": {"cones": 0.5, "identity": [2.0, 2.0], "truth": false}
+ },
+ "rules": {
+  "A_recorded": "historical main reading: markers i1, i2, x1, x2; permutation as recorded in Cycle 5 (R0)",
+  "B_recorded": "historical identity-only reading: markers i1, i2; permutation as recorded (R0)",
+  "B_refit": "extension: identity-only, statistic computed again for every assignment (R1)",
+  "B_abstain": "extension: B_refit, and INDETERMINATE when the two identity genes disagree (opposite signs of log2 ratio, or a gap above log2 1.5), the criterion of C6-SIGNALS/1"
+ },
+ "registered_rule": "alpha, fraction, minimum_genes and the verdict steps of C5-ARTIFACT/1, read from its frozen plan and not changed",
+ "designs": {"3v3": {"replicates_per_seed": 1000}, "5v5": {"replicates_per_seed": 300}},
+ "budget": "At most 90,000 calls of the registered reading in all (two for each table: one for each marker set). With 2000 replicates a proportion has a Monte Carlo standard error of at most 0.0112; with 600, at most 0.0204. Intervals are Wilson 95%.",
+ "metrics": "For each design, scenario and rule: counts of SURVIVES, ARTIFACT and INDETERMINATE with the denominator; wrong calls (SURVIVES when the truth is false, ARTIFACT when it is true); abstention; wrong calls among calls made; and for each rule the worst scenario. No average over scenarios is used as a summary.",
+ "expected_before_running": "global_proportional and pure_composition give the same distribution of tables by construction, with opposite truths: no rule that reads only these tables can be right in both. adverse_masked_deficit and adverse_false_signal are built to defeat the identity-only reading.",
+ "d02": "The decomposition of Cycle 3 (docs/discovery/cycle3/D02_PROTOCOL.md): Y = C + U + M + B + e. C: contrast of log2 rod to cone number ratios. M: change predicted by reweighting fixed wild-type stratum means with the mutant frequencies. U: the remaining contrast at mutant weights; the interaction is assigned to U, with the wild type as reference. B: differential measurement bias. e: residual error. C here is not the marker index of Cycle 5. Channels: Y reads C+U+M+B; K (independent counts) reads C; X (class RNA with shared bias) reads U+M+B; Z (independent bias measurement) reads B; W (independent mixture estimate) reads M. Extensions of Cycle 6: a count channel that shares the bias (K' reads C+B), cancellation, imperfect counts as an interval, and loss of common support.",
+ "pairs": {
+  "axes": {"Vr": "apparent cone number from RNA markers", "Pr": "cascade transcript level per cone-assigned signal", "V": "count of cone somata against the original cohort", "E": "energy state", "P": "protein amount or activity of the cascade", "I": "native light-evoked current per cone", "O": "neural output", "S": "outer segment structure", "D": "direct marker of oxidative damage or inflammation", "T": "order in time of the fall of E and of P in the same unit"},
+  "open_data_axes": ["Vr", "Pr"],
+  "composite_axes": ["T"],
+  "rule": "Each hypothesis is a set of sign patterns: mandatory effects, and optional secondary effects that may or may not occur. Two hypotheses are separated by a set of axes when their pattern sets, restricted to those axes, share no pattern. DISTINGUISHABLE_UNDER_ASSUMPTIONS: separated with every optional effect allowed. INCONCLUSIVE_BY_UNCERTAINTY: separated only when optional effects are excluded. INDISTINGUISHABLE_IN_MODEL: not separated even then. The same test on the open-data axes gives the column for the observed data.",
+  "assumption": "The sign patterns are assumptions of a toy model written from the descriptions of the hypotheses. They are not measurements."
+ },
+ "survival_function": "Toy model: N0 cones, a surviving fraction s, a response per remaining cone q, an output O = G(N q). Linear G and saturating G = x/(x+K) are both shown. Survival is counted against the original cohort; function is per remaining cone against reference cones. Four conditions: reference, survival only, response only, both. Counterexamples: heterogeneous cones with selective loss, rescued cones that do not respond, and a saturating output.",
+ "profiles": {
+  "labels": {"RP-A": "metabolism", "RP-B": "oxidative stress and inflammation", "RP-C": "phototransduction", "RP-D": "structural integrity", "RP-E": "circuit", "RP-F": "more than one axis", "INDETERMINATE": "no axis with a signal"},
+  "labels_note": "Local research conventions. They have no diagnostic or prognostic validity and classify no person.",
+  "entries": ["DIRECT", "INDIRECT", "DISCORDANT", "NO_DATA"],
+  "clustering_criterion": "Clustering is explored only if at least 8 independent units (one laboratory and one model each) have a DIRECT entry on at least 3 of the 5 axes, measured in comparable units. Otherwise the delivery is the descriptive matrix. Stability would be tested by resampling units, leaving one study out, changing the panel, the normalisation and the treatment of missing data, against a null structure.",
+  "rows": "The published claims of C5-MEASURES/3 (axis other than DESIGN) and the exploratory contexts of C6-SIGNALS/1. A missing measurement is NO_DATA, never normal."
+ },
+ "clinical_n": 0
+}

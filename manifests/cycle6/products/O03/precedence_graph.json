@@ -1,0 +1,111 @@
+{
+ "clinical_n": 0,
+ "graphs": {
+  "P23H": {
+   "all_links_indirect": true,
+   "edges": [],
+   "indeterminate": [
+    "MOLECULAR_EXPRESSION_CHANGE | PHOTORECEPTOR_LAYER_THINNING",
+    "MOLECULAR_EXPRESSION_CHANGE | SEGMENT_CHANGE",
+    "PHOTORECEPTOR_LAYER_THINNING | SEGMENT_CHANGE"
+   ],
+   "nodes": [
+    "MOLECULAR_EXPRESSION_CHANGE",
+    "PHOTORECEPTOR_LAYER_THINNING",
+    "SEGMENT_CHANGE"
+   ],
+   "not_measured": [
+    "CELL_LOSS",
+    "CIRCUIT_RESPONSE_DECREASE",
+    "CONE_CURRENT_REDUCTION",
+    "INFLAMMATION",
+    "OXIDATIVE_STRESS",
+    "ROD_LOSS",
+    "SUBSTRATE_CHANGE"
+   ]
+  },
+  "PRPF31_organoid": {
+   "all_links_indirect": true,
+   "edges": [],
+   "indeterminate": [],
+   "nodes": [
+    "CAPTURED_CONE_SHARE_CHANGE"
+   ],
+   "not_measured": [
+    "CELL_LOSS",
+    "CONE_CURRENT_REDUCTION",
+    "SEGMENT_CHANGE"
+   ]
+  },
+  "rd10": {
+   "all_links_indirect": true,
+   "edges": [
+    {
+     "level": "BETWEEN_STUDIES",
+     "relation": "CROSS_STUDY",
+     "source": "MOLECULAR_EXPRESSION_CHANGE",
+     "sources": "KAR-06 -> MUR-05 MUR-06",
+     "target": "CELL_LOSS"
+    },
+    {
+     "level": "BETWEEN_STUDIES",
+     "relation": "CROSS_STUDY",
+     "source": "MOLECULAR_EXPRESSION_CHANGE",
+     "sources": "KAR-06 -> ROS-06",
+     "target": "CIRCUIT_RESPONSE_DECREASE"
+    },
+    {
+     "level": "BETWEEN_AGE_GROUPS",
+     "relation": "inside one source: the same groups at a shared age where the legend says so, other animals at other ages",
+     "source": "SEGMENT_CHANGE",
+     "sources": "MUR-07 -> MUR-05 MUR-06",
+     "target": "CELL_LOSS"
+    },
+    {
+     "level": "BETWEEN_STUDIES",
+     "relation": "CROSS_STUDY",
+     "source": "SEGMENT_CHANGE",
+     "sources": "MUR-07 -> ROS-06",
+     "target": "CIRCUIT_RESPONSE_DECREASE"
+    }
+   ],
+   "indeterminate": [
+    "CELL_LOSS | CIRCUIT_RESPONSE_DECREASE",
+    "CELL_LOSS | CONE_ULTRASTRUCTURE_DAMAGE",
+    "CELL_LOSS | PHOTORECEPTOR_LAYER_THINNING",
+    "CELL_LOSS | ROD_LOSS",
+    "CELL_LOSS | SEGMENT_CHANGE",
+    "CIRCUIT_RESPONSE_DECREASE | CONE_ULTRASTRUCTURE_DAMAGE",
+    "CIRCUIT_RESPONSE_DECREASE | PHOTORECEPTOR_LAYER_THINNING",
+    "CIRCUIT_RESPONSE_DECREASE | ROD_LOSS",
+    "CIRCUIT_RESPONSE_DECREASE | SEGMENT_CHANGE",
+    "CONE_ULTRASTRUCTURE_DAMAGE | MOLECULAR_EXPRESSION_CHANGE",
+    "CONE_ULTRASTRUCTURE_DAMAGE | PHOTORECEPTOR_LAYER_THINNING",
+    "CONE_ULTRASTRUCTURE_DAMAGE | ROD_LOSS",
+    "CONE_ULTRASTRUCTURE_DAMAGE | SEGMENT_CHANGE",
+    "MOLECULAR_EXPRESSION_CHANGE | PHOTORECEPTOR_LAYER_THINNING",
+    "MOLECULAR_EXPRESSION_CHANGE | ROD_LOSS",
+    "MOLECULAR_EXPRESSION_CHANGE | SEGMENT_CHANGE",
+    "PHOTORECEPTOR_LAYER_THINNING | ROD_LOSS",
+    "PHOTORECEPTOR_LAYER_THINNING | SEGMENT_CHANGE",
+    "ROD_LOSS | SEGMENT_CHANGE"
+   ],
+   "nodes": [
+    "CELL_LOSS",
+    "CIRCUIT_RESPONSE_DECREASE",
+    "CONE_ULTRASTRUCTURE_DAMAGE",
+    "MOLECULAR_EXPRESSION_CHANGE",
+    "PHOTORECEPTOR_LAYER_THINNING",
+    "ROD_LOSS",
+    "SEGMENT_CHANGE"
+   ],
+   "not_measured": [
+    "CONE_CURRENT_REDUCTION",
+    "INFLAMMATION",
+    "OXIDATIVE_STRESS",
+    "SUBSTRATE_CHANGE"
+   ]
+  }
+ },
+ "id": "C6-ATLAS/1 graph"
+}
