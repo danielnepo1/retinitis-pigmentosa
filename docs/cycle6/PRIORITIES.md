@@ -1,4 +1,4 @@
-# C6-STRATEGY/1: priorities (O09)
+# C6-STRATEGY/2: priorities (O09)
 
 Two separate tables. The first orders how well each hypothesis is supported inside one context. The second orders the measurements
 that would change a decision. A well supported hypothesis may need little further work, and an uncertain one may justify the next measurement.

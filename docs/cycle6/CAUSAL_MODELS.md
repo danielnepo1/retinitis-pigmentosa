@@ -1,4 +1,4 @@
-# C6-MODELS/1: rival hypotheses and what would tell them apart
+# C6-MODELS/2: rival hypotheses and what would tell them apart
 
 Hypotheses may hold together. No share of the cause is given to any of them: nothing in the open data identifies one. A map of hypotheses. It adds no evidence grade. Each source keeps the grade and the reading extent stated beside it.
 Files: `manifests/cycle6/models/hypotheses.json`, `manifests/cycle6/products/O07/identifiability.csv`,

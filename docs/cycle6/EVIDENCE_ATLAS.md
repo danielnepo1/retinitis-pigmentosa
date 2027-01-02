@@ -1,4 +1,4 @@
-# C6-ATLAS/1: atlas of cone states, order of events (O03) and recovery windows (O05)
+# C6-ATLAS/2: atlas of cone states, order of events (O03) and recovery windows (O05)
 
 State: VERIFIED. Plan: `manifests/cycle6/plans/C6-ATLAS-1.json`, written before any event, relation, edge or window was computed.
 Grade: Descriptive. Author statements keep the status they have in C5-MEASURES/3 (read, not reanalysed). Project rows are F2 and keep their recorded verdicts. The atlas adds no evidence grade.

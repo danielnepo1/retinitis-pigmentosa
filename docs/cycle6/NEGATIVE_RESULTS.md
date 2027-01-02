@@ -17,7 +17,7 @@ A negative or infeasible result is a result. Nothing here was regenerated to mak
 | C6-MODELS/1 (O07) | every pair of explanations is INDISTINGUISHABLE_IN_OBSERVED_DATA in the open data | `manifests/cycle6/products/O07/identifiability.csv` |
 | C6-STRATEGY/1 (O08) | 84 correlations, 0 edges; network UNAVAILABLE | `manifests/cycle6/products/O08/coexpression_edges.csv` |
 | Cycle 5 screen | 0 eligible of 141 rows; recall on known cohorts 7/16, so zero eligible is not absence | `COHORT_ELIGIBILITY.md` |
-| C6-ATLAS/1 (O03) | 37 of 37 pairs of events have an indeterminate order; none ordered inside one unit | `manifests/cycle6/products/O03/temporal_edges.csv` |
+| C6-ATLAS/2 (O03) | 37 of 37 pairs of events have an indeterminate order; none ordered inside one unit | `manifests/cycle6/products/O03/temporal_edges.csv` |
 | C6-ATLAS/1 (O05) | 5 models, every window WINDOW_NOT_ESTIMABLE | `manifests/cycle6/products/O05/recovery_windows.csv` |
 | C6-NOVELTY/1 (O10) | no label of originality; two items UNKNOWN after a limited search | `NOVELTY.md` |
 

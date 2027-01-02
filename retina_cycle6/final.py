@@ -280,7 +280,7 @@ def negative_results():
         ["C6-MODELS/1 (O07)", f"every pair of explanations is {', '.join(c['open_data'])} in the open data", "`manifests/cycle6/products/O07/identifiability.csv`"],
         ["C6-STRATEGY/1 (O08)", "84 correlations, 0 edges; network UNAVAILABLE", "`manifests/cycle6/products/O08/coexpression_edges.csv`"],
         ["Cycle 5 screen", f"{s['screen']['eligible']} eligible of {s['screen']['rows']} rows; recall on known cohorts {s['screen']['recall']}, so zero eligible is not absence", "`COHORT_ELIGIBILITY.md`"],
-        ["C6-ATLAS/1 (O03)", f"{a['edges']['by_order'].get('ORDER_INDETERMINATE', 0)} of {a['edges']['rows']} pairs of events have an indeterminate order; none ordered inside one unit", "`manifests/cycle6/products/O03/temporal_edges.csv`"],
+        [a["id"] + " (O03)", f"{a['edges']['by_order'].get('ORDER_INDETERMINATE', 0)} of {a['edges']['rows']} pairs of events have an indeterminate order; none ordered inside one unit", "`manifests/cycle6/products/O03/temporal_edges.csv`"],
         ["C6-ATLAS/1 (O05)", f"{a['windows']['rows']} models, every window WINDOW_NOT_ESTIMABLE", "`manifests/cycle6/products/O05/recovery_windows.csv`"],
         ["C6-NOVELTY/1 (O10)", "no label of originality; two items UNKNOWN after a limited search", "`NOVELTY.md`"],
     ]

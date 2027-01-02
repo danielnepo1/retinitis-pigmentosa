@@ -803,7 +803,7 @@ Imperfect counts ({d02['imperfect_counts']['rule']}), template {d02['imperfect_c
     (DOCS / "SIMULATION_REPORT.md").write_text(page, encoding="utf-8")
 
     h = hyp["hypotheses"]
-    page = f"""# C6-MODELS/1: rival hypotheses and what would tell them apart
+    page = f"""# {result['id']}: rival hypotheses and what would tell them apart
 
 {hyp['rule']} {hyp['grade']}
 Files: `manifests/cycle6/models/hypotheses.json`, `manifests/cycle6/products/O07/identifiability.csv`,
@@ -1020,7 +1020,7 @@ Nothing on this page was requested, sent or downloaded. A blocked item is not a 
                       [[s["hypothesis"], s["biological_origins"], " ".join(s[c] for c in crit), s["ranks_above"], s["main_doubt"], s["observation_that_would_invert"]] for s in done])
                       + f"\n\nINSUFFICIENT_DATA (no source, which is different from evidence against): {', '.join(none) or 'none'}.")
     plan = json.loads((DATA / "plans" / "C6-STRATEGY-1.json").read_text(encoding="utf-8"))
-    pri = f"""# C6-STRATEGY/1: priorities (O09)
+    pri = f"""# {r['id']}: priorities (O09)
 
 Two separate tables. The first orders how well each hypothesis is supported inside one context. The second orders the measurements
 that would change a decision. A well supported hypothesis may need little further work, and an uncertain one may justify the next measurement.
@@ -1097,7 +1097,7 @@ def atlas_page():
         lines = ["```mermaid", "flowchart LR"] + [f"  {n}[\"{slug(n)}\"]" for n in g["nodes"]]
         lines += [f"  {e['source']} -->|{slug(e['level'])}| {e['target']}" for e in g["edges"]]
         return "\n".join(lines + ["```"])
-    page = f"""# C6-ATLAS/1: atlas of cone states, order of events (O03) and recovery windows (O05)
+    page = f"""# {r['id']}: atlas of cone states, order of events (O03) and recovery windows (O05)
 
 State: {r['state']}. Plan: `manifests/cycle6/plans/C6-ATLAS-1.json`, written before any event, relation, edge or window was computed.
 Grade: {r['grade']}
